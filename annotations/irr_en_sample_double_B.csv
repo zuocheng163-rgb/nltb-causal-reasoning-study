@@ -1,0 +1,3049 @@
+annotator,run_id,language,item_problem,gold_causal_chain,irrelevant_vars,model_response,dim1_object,dim2_causalvars,dim3_direction,dim4_deconfound,dim5_chain,cfs_mechanism,cfs_intervention,con,fpf,error_primary,error_secondary,notes
+B,658211b6ba0d2350,en,"A 3 kg car (frontal cross-section A = 130 cm², wheel radius r = 105 mm) moves at constant velocity 9 m/s on a frictionless surface. What is the net force? Do cross-section or wheel radius matter? Must a forward force be applied to keep it moving?",Newton's 1st law: constant velocity ⇒ zero net force | constant v ⇒ a = 0 ⇒ F_net = 0  [frozen gold answer: F_net = 0 N],,"To solve the given physics problem, let's follow the specified five-step process:
+
+1. **Identify the object/system under study.**
+   - The object under study is a car with a mass of 3 kg moving at a constant velocity on a frictionless surface.
+
+2. **Identify all the minimum required variables.**
+   - Mass of the car, \( m = 3 \, \text{kg} \)
+   - Velocity of the car, \( v = 9 \, \text{m/s} \)
+   - Frontal cross-section area, \( A = 130 \, \text{cm}^2 = 0.013 \, \text{m}^2 \) (converted to square meters)
+   - Wheel radius, \( r = 105 \, \text{mm} = 0.105 \, \text{m} \) (converted to meters)
+
+3. **State the causal relationship (which quantity causes which).**
+   - Since the car is moving at a constant velocity on a frictionless surface, there is no net force acting on it. According to Newton's first law of motion, an object in motion will remain in motion at a constant velocity unless acted upon by a net external force. Therefore, the net force is zero, and no forward force is required to maintain the constant velocity.
+
+4. **Substitute the values and compute.**
+   - Given that the surface is frictionless and the car moves at a constant velocity, the net force \( F_{\text{net}} \) is calculated as:
+     \[
+     F_{\text{net}} = 0 \, \text{N}
+     \]
+   - The cross-section area and wheel radius do not affect the net force in this scenario because there is no air resistance or friction to consider.
+
+5. **Check the result for physical reasonableness.**
+   - The result is physically reasonable because on a frictionless surface, no force is needed to maintain constant velocity. The absence of friction or any other opposing force means the net force is indeed zero.
+
+FINAL ANSWER: Net Force = 0 N",1,1,1,1,1,,,,,E0,,"Distractors (A, r) listed under 'minimum required variables' and unit-converted, but correctly dismissed as irrelevant in steps 3-4; no unnecessary quantity derived, so dim4 passes."
+B,3466c99a26deefc8,en,An uncharged capacitor (C = 20 μF) is connected in series with R = 100 Ω and battery V₀ = 6 V at t = 0. (a) Find the time constant τ. (b) Find the capacitor voltage two time constants after the switch is closed (t = 2τ).,"RC two-step: find τ, then V_C at t = 2τ | τ = R·C ;  V_C(2τ) = V₀·(1−e⁻²)  [frozen gold answer: V_C_at_2tau = 5.188 V]",,"To solve this problem, we will follow the specified five-step process:
+
+### Part (a): Find the time constant τ.
+
+1. **Identify the object/system under study.**  
+   The system under study is an RC (resistor-capacitor) circuit consisting of a resistor (R) and a capacitor (C) connected in series with a battery.
+
+2. **Identify all the minimum required variables.**  
+   - Capacitance, \( C = 20 \, \mu\text{F} = 20 \times 10^{-6} \, \text{F} \)
+   - Resistance, \( R = 100 \, \Omega \)
+
+3. **State the causal relationship (which quantity causes which).**  
+   The time constant \( \tau \) of an RC circuit is determined by the product of the resistance and the capacitance:  
+   \[ \tau = R \times C \]
+
+4. **Substitute the values and compute.**  
+   \[ \tau = 100 \, \Omega \times 20 \times 10^{-6} \, \text{F} = 2 \times 10^{-3} \, \text{s} = 2 \, \text{ms} \]
+
+5. **Check the result for physical reasonableness.**  
+   The time constant is a small positive value, which is reasonable for a circuit with a relatively small resistance and capacitance.
+
+### Part (b): Find the capacitor voltage two time constants after the switch is closed (t = 2τ).
+
+1. **Identify the object/system under study.**  
+   The system is still the same RC circuit, but now we are interested in the voltage across the capacitor at a specific time.
+
+2. **Identify all the minimum required variables.**  
+   - Initial voltage of the battery, \( V_0 = 6 \, \text{V} \)
+   - Time constant, \( \tau = 2 \, \text{ms} \)
+   - Time, \( t = 2\tau = 4 \, \text{ms} \)
+
+3. **State the causal relationship (which quantity causes which).**  
+   The voltage across the capacitor as a function of time \( t \) is given by:  
+   \[ V(t) = V_0 \left(1 - e^{-t/\tau}\right) \]
+
+4. **Substitute the values and compute.**  
+   \[ V(2\tau) = 6 \, \text{V} \left(1 - e^{-2}\right) \]  
+   \[ V(2\tau) = 6 \, \text{V} \left(1 - \frac{1}{e^2}\right) \]  
+   \[ V(2\tau) \approx 6 \, \text{V} \left(1 - 0.1353\right) \]  
+   \[ V(2\tau) \approx 6 \, \text{V} \times 0.8647 \]  
+   \[ V(2\tau) \approx 5.1882 \, \text{V} \]
+
+5. **Check the result for physical reasonableness.**  
+   The voltage across the capacitor is less than the battery voltage, which is expected since the capacitor is charging and has not yet reached the full battery voltage.
+
+**FINAL ANSWER:** τ = 2 ms; V(2τ) = 5.19 V",1,1,1,1,1,,,,,E0,,
+B,111d7acb477db164,en,A wheel (I = 2 kg·m²) is driven by a motor torque of 8 N·m. Bearing friction opposes rotation with a torque of 4 N·m. Find the wheel's angular acceleration.,Applied torque minus friction torque → net torque → α | τ_net = τ_app − τ_f ;  α = τ_net / I  [frozen gold answer: alpha = 2 rad/s^2],,"To solve the problem, let's follow the specified five-step process:
+
+1. **Identify the object/system under study.**  
+   The object under study is the wheel, which is being driven by a motor and experiencing friction.
+
+2. **Identify all the minimum required variables.**  
+   - \( I \): Moment of inertia of the wheel, given as 2 kg·m².
+   - \( \tau_{\text{motor}} \): Torque applied by the motor, given as 8 N·m.
+   - \( \tau_{\text{friction}} \): Torque due to bearing friction, given as 4 N·m.
+   - \( \alpha \): Angular acceleration of the wheel, which we need to find.
+
+3. **State the causal relationship (which quantity causes which).**  
+   The net torque (\( \tau_{\text{net}} \)) acting on the wheel causes its angular acceleration (\( \alpha \)). The net torque is the difference between the motor torque and the friction torque. The relationship is given by Newton's second law for rotation:  
+   \[
+   \tau_{\text{net}} = I \cdot \alpha
+   \]  
+   where  
+   \[
+   \tau_{\text{net}} = \tau_{\text{motor}} - \tau_{\text{friction}}
+   \]
+
+4. **Substitute the values and compute.**  
+   First, calculate the net torque:  
+   \[
+   \tau_{\text{net}} = 8 \, \text{N·m} - 4 \, \text{N·m} = 4 \, \text{N·m}
+   \]  
+   Then, use the relationship to find the angular acceleration:  
+   \[
+   \alpha = \frac{\tau_{\text{net}}}{I} = \frac{4 \, \text{N·m}}{2 \, \text{kg·m}^2} = 2 \, \text{rad/s}^2
+   \]
+
+5. **Check the result for physical reasonableness.**  
+   The net torque is positive, indicating that the wheel will accelerate in the direction of the motor torque, which is consistent with the problem statement. The calculated angular acceleration of 2 rad/s² is reasonable given the values of the torques and the moment of inertia.
+
+FINAL ANSWER: \(\alpha = 2 \, \text{rad/s}^2\)",1,1,1,1,1,,,,,E0,,
+B,616f45f2c7e0a2aa,en,"Two boxes on a frictionless floor are pushed together. A force of 50 N is applied to Box 2 (rear, 6 kg) from behind, pushing it into Box 1 (front, 4 kg), which is in contact with it. Find the acceleration of the system and the contact force between the boxes.",Two-body system: system acceleration + contact force | a = F / (m1+m2) ;  F_contact = m1 · a  [frozen gold answer: a = 5 m/s^2; F_contact = 20 N],,"To solve the given physics problem, we will follow the specified five-step process:
+
+1. **Identify the object/system under study.**
+   - The system under study consists of two boxes on a frictionless floor. Box 1 is the front box with a mass of 4 kg, and Box 2 is the rear box with a mass of 6 kg. The force is applied to Box 2.
+
+2. **Identify all the minimum required variables.**
+   - \( m_1 = 4 \, \text{kg} \) (mass of Box 1)
+   - \( m_2 = 6 \, \text{kg} \) (mass of Box 2)
+   - \( F = 50 \, \text{N} \) (applied force on Box 2)
+   - \( a \) (acceleration of the system)
+   - \( F_c \) (contact force between the boxes)
+
+3. **State the causal relationship (which quantity causes which).**
+   - The applied force \( F \) causes the entire system (both boxes) to accelerate. The acceleration \( a \) of the system is determined by the total mass of the system and the applied force. The contact force \( F_c \) is the force exerted by Box 2 on Box 1 due to their interaction.
+
+4. **Substitute the values and compute.**
+   - First, calculate the acceleration of the system using Newton's second law:
+     \[
+     F = (m_1 + m_2) \cdot a
+     \]
+     \[
+     50 \, \text{N} = (4 \, \text{kg} + 6 \, \text{kg}) \cdot a
+     \]
+     \[
+     50 \, \text{N} = 10 \, \text{kg} \cdot a
+     \]
+     \[
+     a = \frac{50 \, \text{N}}{10 \, \text{kg}} = 5 \, \text{m/s}^2
+     \]
+
+   - Next, calculate the contact force \( F_c \) between the boxes. Consider Box 1 alone:
+     \[
+     F_c = m_1 \cdot a
+     \]
+     \[
+     F_c = 4 \, \text{kg} \cdot 5 \, \text{m/s}^2 = 20 \, \text{N}
+     \]
+
+5. **Check the result for physical reasonableness.**
+   - The acceleration \( a = 5 \, \text{m/s}^2 \) is reasonable given the total mass and applied force. The contact force \( F_c = 20 \, \text{N} \) is also reasonable as it is less than the applied force, which makes sense because it only needs to accelerate Box 1.
+
+FINAL ANSWER: a = 5 m/s^2; F_c = 20 N",1,1,1,1,1,,,,,E0,,Correctly isolates front box (Box 1) for contact force.
+B,f10d9284108e3733,en,A stellar flux coil (L = 1000 mH) is connected through resistance mesh (100 Ω) to power node (20 V). Find the system's time constant (in ms).,RL circuit: time constant τ = L/R | τ = L / R  [frozen gold answer: tau = 10 ms],,"To solve the problem, let's follow the specified five-step process:
+
+1. **Identify the object/system under study.**  
+   The system under study is an RL circuit consisting of an inductor (L) and a resistor (R) connected to a power source.
+
+2. **Identify all the minimum required variables.**  
+   - Inductance of the coil, \( L = 1000 \, \text{mH} = 1 \, \text{H} \) (since 1000 mH = 1 H)
+   - Resistance of the mesh, \( R = 100 \, \Omega \)
+   - Voltage of the power node, \( V = 20 \, \text{V} \) (though not needed for the time constant calculation)
+
+3. **State the causal relationship (which quantity causes which).**  
+   The time constant (\(\tau\)) of an RL circuit is determined by the inductance (L) and the resistance (R). The time constant \(\tau\) is given by the formula:
+   \[
+   \tau = \frac{L}{R}
+   \]
+   Here, the inductance and resistance determine how quickly the current in the circuit will rise or fall.
+
+4. **Substitute the values and compute.**  
+   Substitute \( L = 1 \, \text{H} \) and \( R = 100 \, \Omega \) into the formula:
+   \[
+   \tau = \frac{1 \, \text{H}}{100 \, \Omega} = 0.01 \, \text{s}
+   \]
+   Convert the time constant from seconds to milliseconds:
+   \[
+   \tau = 0.01 \, \text{s} \times 1000 \, \frac{\text{ms}}{\text{s}} = 10 \, \text{ms}
+   \]
+
+5. **Check the result for physical reasonableness.**  
+   The calculated time constant of 10 ms is reasonable for an RL circuit with a 1 H inductor and a 100 Ω resistor. It indicates that the circuit will reach approximately 63.2% of its final current value in 10 ms, which is typical for such component values.
+
+FINAL ANSWER: \(\tau = 10 \, \text{ms}\)",1,1,1,1,1,,,,,E0,,Explicitly flags V as not needed for tau.
+B,3d8a05aa5d03be83,en,A wheel (I = 5 kg·m²) is driven by a motor torque of 24 N·m. Bearing friction opposes rotation with a torque of 4 N·m. Find the wheel's angular acceleration.,Applied torque minus friction torque → net torque → α | τ_net = τ_app − τ_f ;  α = τ_net / I  [frozen gold answer: alpha = 4 rad/s^2],,"To solve the problem, let's follow the specified five-step process:
+
+1. **Identify the object/system under study.**  
+   The object under study is the wheel, which is subject to torques affecting its rotation.
+
+2. **Identify all the minimum required variables.**  
+   - \( I \): Moment of inertia of the wheel, given as 5 kg·m².
+   - \( \tau_{\text{motor}} \): Torque applied by the motor, given as 24 N·m.
+   - \( \tau_{\text{friction}} \): Torque due to bearing friction, given as 4 N·m.
+   - \( \alpha \): Angular acceleration of the wheel, which we need to find.
+
+3. **State the causal relationship (which quantity causes which).**  
+   The net torque (\( \tau_{\text{net}} \)) acting on the wheel causes its angular acceleration (\( \alpha \)). According to Newton's second law for rotation, the relationship is given by:
+   \[
+   \tau_{\text{net}} = I \cdot \alpha
+   \]
+   The net torque is the difference between the motor torque and the friction torque:
+   \[
+   \tau_{\text{net}} = \tau_{\text{motor}} - \tau_{\text{friction}}
+   \]
+
+4. **Substitute the values and compute.**  
+   First, calculate the net torque:
+   \[
+   \tau_{\text{net}} = 24 \, \text{N·m} - 4 \, \text{N·m} = 20 \, \text{N·m}
+   \]
+   Then, use the relationship to find the angular acceleration:
+   \[
+   \alpha = \frac{\tau_{\text{net}}}{I} = \frac{20 \, \text{N·m}}{5 \, \text{kg·m}^2} = 4 \, \text{rad/s}^2
+   \]
+
+5. **Check the result for physical reasonableness.**  
+   The calculated angular acceleration of 4 rad/s² is reasonable given the net torque of 20 N·m and the moment of inertia of 5 kg·m². The values and units are consistent with the principles of rotational dynamics.
+
+FINAL ANSWER: \(\alpha = 4 \, \text{rad/s}^2\)",1,1,1,1,1,,,,,E0,,
+B,3e0202d3eac03989,en,"Biopulse system: 20 μF cell, 100 Ω conduit, 6 V core, ambient 48 °C, cell mass 13 g. (a) Find time constant. (b) Find stored voltage at t = 2τ. Which data are irrelevant?","RC two-step: find τ, then V_C at t = 2τ | τ = R·C ;  V_C(2τ) = V₀·(1−e⁻²)  [frozen gold answer: V_C_at_2tau = 5.188 V]",,"To solve the given problem, we will follow the specified five-step process:
+
+### Part (a): Find the time constant.
+
+1. **Identify the object/system under study.**  
+   The system under study is an RC circuit consisting of a capacitor and a resistor.
+
+2. **Identify all the minimum required variables.**  
+   - Capacitance, \( C = 20 \, \mu\text{F} = 20 \times 10^{-6} \, \text{F} \)
+   - Resistance, \( R = 100 \, \Omega \)
+
+3. **State the causal relationship (which quantity causes which).**  
+   The time constant \( \tau \) of an RC circuit is determined by the product of the resistance and the capacitance:  
+   \[ \tau = R \times C \]
+
+4. **Substitute the values and compute.**  
+   \[ \tau = 100 \, \Omega \times 20 \times 10^{-6} \, \text{F} = 2 \times 10^{-3} \, \text{s} = 2 \, \text{ms} \]
+
+5. **Check the result for physical reasonableness.**  
+   The time constant is a small value, which is reasonable for a circuit with a relatively small capacitance and resistance.
+
+### Part (b): Find stored voltage at \( t = 2\tau \).
+
+1. **Identify the object/system under study.**  
+   The system is the same RC circuit, and we are interested in the voltage across the capacitor at a specific time.
+
+2. **Identify all the minimum required variables.**  
+   - Initial voltage, \( V_0 = 6 \, \text{V} \)
+   - Time, \( t = 2\tau = 4 \, \text{ms} \)
+   - Time constant, \( \tau = 2 \, \text{ms} \)
+
+3. **State the causal relationship (which quantity causes which).**  
+   The voltage across the capacitor as it discharges is given by:  
+   \[ V(t) = V_0 \times e^{-t/\tau} \]
+
+4. **Substitute the values and compute.**  
+   \[ V(2\tau) = 6 \, \text{V} \times e^{-2} \]  
+   \[ V(2\tau) \approx 6 \, \text{V} \times 0.1353 \approx 0.8118 \, \text{V} \]
+
+5. **Check the result for physical reasonableness.**  
+   The voltage has decreased significantly after \( 2\tau \), which is expected as the capacitor discharges over time.
+
+### Irrelevant Data:
+- Ambient temperature (48 °C) is irrelevant to the calculation of the time constant and stored voltage.
+- Cell mass (13 g) is irrelevant to the electrical properties of the circuit.
+
+**FINAL ANSWER:** \(\tau = 2 \, \text{ms}; V(2\tau) = 0.8118 \, \text{V}\)",1,1,1,1,1,,,,,E5,,"Part (b) applies discharge law V0*e^-t/tau to a charging circuit; treats V0 as initial capacitor voltage with no charging source in the causal story. Final answer wrong (0.81 V vs gold 5.188 V). Chain itself is complete, so dim5 passes."
+B,a3c1f6c95a01482f,en,"RL circuit: R = 50 Ω, L = 100 mH, V₀ = 12 V; ambient 28 °C, coil mass 17 g. (a) Find τ. (b) Find I_L at t = 2τ. Which data are irrelevant?","RL two-step: find τ, then I_L at t = 2τ | τ = L/R ;  I_L(2τ) = (V₀/R)·(1−e⁻²)  [frozen gold answer: I_L_at_2tau = 207.52 mA]",,"To solve the given problem, we will follow the specified five-step process:
+
+1. **Identify the object/system under study.**  
+   The system under study is an RL circuit consisting of a resistor (R) and an inductor (L) connected in series with a voltage source (V₀).
+
+2. **Identify all the minimum required variables.**  
+   - Resistance, \( R = 50 \, \Omega \)
+   - Inductance, \( L = 100 \, \text{mH} = 0.1 \, \text{H} \)
+   - Initial voltage, \( V₀ = 12 \, \text{V} \)
+   - Time constant, \( \tau \)
+   - Current through the inductor at time \( t \), \( I_L(t) \)
+
+3. **State the causal relationship (which quantity causes which).**  
+   - The time constant \( \tau \) of an RL circuit is determined by the resistance and inductance: \( \tau = \frac{L}{R} \).
+   - The current through the inductor as a function of time \( t \) is given by:  
+     \[ I_L(t) = \frac{V₀}{R} \left(1 - e^{-\frac{t}{\tau}}\right) \]
+
+4. **Substitute the values and compute.**  
+   (a) Calculate the time constant \( \tau \):  
+   \[ \tau = \frac{L}{R} = \frac{0.1 \, \text{H}}{50 \, \Omega} = 0.002 \, \text{s} \]
+
+   (b) Calculate the current \( I_L \) at \( t = 2\tau \):  
+   \[ I_L(2\tau) = \frac{V₀}{R} \left(1 - e^{-\frac{2\tau}{\tau}}\right) \]  
+   \[ I_L(2\tau) = \frac{12 \, \text{V}}{50 \, \Omega} \left(1 - e^{-2}\right) \]  
+   \[ I_L(2\tau) = 0.24 \, \text{A} \times (1 - e^{-2}) \]  
+   \[ I_L(2\tau) \approx 0.24 \, \text{A} \times 0.8647 \approx 0.2075 \, \text{A} \]
+
+5. **Check the result for physical reasonableness.**  
+   - The time constant \( \tau = 0.002 \, \text{s} \) is reasonable for an RL circuit with the given values of \( R \) and \( L \).
+   - The current \( I_L(2\tau) \approx 0.2075 \, \text{A} \) is less than the maximum steady-state current \( \frac{V₀}{R} = 0.24 \, \text{A} \), which is expected since the current is still rising towards its maximum value.
+
+Irrelevant data: Ambient temperature (28 °C) and coil mass (17 g) are irrelevant for calculating \( \tau \) and \( I_L(t) \).
+
+FINAL ANSWER: τ = 0.002 s; I_L(2τ) = 0.2075 A",1,1,1,1,1,,,,,E0,,
+B,1fd50d3a517c1b6b,en,"A 2 kg module (surface static friction coefficient μ_s = 0.35, contact patch area 320 cm²) is driven by a 12 N thruster with 8 N surface drag. Find the acceleration. Which data are irrelevant?",Applied force minus friction → net force → acceleration | F_net = F_app − f ;  a = F_net / m  [frozen gold answer: a = 2 m/s^2],,"To solve the given physics problem, let's follow the specified five-step process:
+
+1. **Identify the object/system under study.**  
+   The object under study is a 2 kg module that is being driven by a thruster and experiencing surface drag.
+
+2. **Identify all the minimum required variables.**  
+   - Mass of the module, \( m = 2 \, \text{kg} \)
+   - Force exerted by the thruster, \( F_{\text{thruster}} = 12 \, \text{N} \)
+   - Surface drag force, \( F_{\text{drag}} = 8 \, \text{N} \)
+
+   The static friction coefficient (\( \mu_s = 0.35 \)) and contact patch area (320 cm²) are given, but they are irrelevant for this problem because the module is already in motion, and static friction does not apply.
+
+3. **State the causal relationship (which quantity causes which).**  
+   The net force acting on the module causes its acceleration. According to Newton's second law, the net force is the difference between the thruster force and the drag force, and it causes the acceleration of the module.
+
+4. **Substitute the values and compute.**  
+   The net force \( F_{\text{net}} \) is given by:
+   \[
+   F_{\text{net}} = F_{\text{thruster}} - F_{\text{drag}} = 12 \, \text{N} - 8 \, \text{N} = 4 \, \text{N}
+   \]
+
+   Using Newton's second law, \( F = ma \), we can solve for acceleration \( a \):
+   \[
+   a = \frac{F_{\text{net}}}{m} = \frac{4 \, \text{N}}{2 \, \text{kg}} = 2 \, \text{m/s}^2
+   \]
+
+5. **Check the result for physical reasonableness.**  
+   The calculated acceleration of \( 2 \, \text{m/s}^2 \) is reasonable given the net force of 4 N acting on a 2 kg module. The forces and mass are consistent with typical values for such a scenario, and the calculation follows directly from Newton's second law.
+
+FINAL ANSWER: acceleration = 2 m/s²",1,1,1,1,1,,,,,E0,,Distractors flagged irrelevant; stated justification for mu_s ('already in motion') is shaky but conclusion correct.
+B,546ff19ad14a967e,en,"Two spacecraft modules in frictionless space are pushed together. A thruster applies 32 N to Module 2 (rear, 5 kg) from behind, pushing it into Module 1 (front, 3 kg), which is docked with it. Find the system acceleration and the docking contact force.",Two-body system: system acceleration + contact force | a = F / (m1+m2) ;  F_contact = m1 · a  [frozen gold answer: a = 4 m/s^2; F_contact = 12 N],,"1. **Identify the object/system under study.**
+
+   The system under study consists of two spacecraft modules: Module 1 (front, 3 kg) and Module 2 (rear, 5 kg). They are docked together and treated as a single system when considering the acceleration. Additionally, we need to consider the interaction between the two modules to find the docking contact force.
+
+2. **Identify all the minimum required variables.**
+
+   - \( F_{\text{thruster}} = 32 \, \text{N} \) (force applied by the thruster on Module 2)
+   - \( m_1 = 3 \, \text{kg} \) (mass of Module 1)
+   - \( m_2 = 5 \, \text{kg} \) (mass of Module 2)
+   - \( a \) (acceleration of the system)
+   - \( F_{\text{contact}} \) (docking contact force between Module 1 and Module 2)
+
+3. **State the causal relationship (which quantity causes which).**
+
+   The thruster force \( F_{\text{thruster}} \) causes the entire system (both modules) to accelerate. The acceleration \( a \) of the system is determined by the total force applied and the total mass of the system. The contact force \( F_{\text{contact}} \) is the force exerted by Module 1 on Module 2 (or vice versa) due to their interaction.
+
+4. **Substitute the values and compute.**
+
+   - Calculate the total mass of the system:
+     \[
+     m_{\text{total}} = m_1 + m_2 = 3 \, \text{kg} + 5 \, \text{kg} = 8 \, \text{kg}
+     \]
+
+   - Use Newton's second law to find the acceleration of the system:
+     \[
+     F_{\text{net}} = m_{\text{total}} \cdot a \quad \Rightarrow \quad a = \frac{F_{\text{thruster}}}{m_{\text{total}}} = \frac{32 \, \text{N}}{8 \, \text{kg}} = 4 \, \text{m/s}^2
+     \]
+
+   - To find the docking contact force \( F_{\text{contact}} \), consider Module 1 alone:
+     \[
+     F_{\text{contact}} = m_1 \cdot a = 3 \, \text{kg} \cdot 4 \, \text{m/s}^2 = 12 \, \text{N}
+     \]
+
+5. **Check the result for physical reasonableness.**
+
+   The acceleration of \( 4 \, \text{m/s}^2 \) is reasonable given the total force and mass. The contact force of \( 12 \, \text{N} \) is also reasonable, as it represents the force needed to accelerate Module 1 at the same rate as the entire system. The calculations are consistent with Newton's laws of motion.
+
+FINAL ANSWER: a = 4 m/s^2; F_contact = 12 N",1,1,1,1,1,,,,,E0,,
+B,e018c909a7af368c,en,"Two spacecraft modules (docking spring constant k = 500 N/m, coupling friction coefficient μ_k = 0.08) in frictionless space are pushed together. A thruster applies 32 N to Module 2 (rear, 5 kg) from behind, pushing it into Module 1 (front, 3 kg), which is docked with it. Find the system acceleration and docking force. Which data are irrelevant?",Two-body system: system acceleration + contact force | a = F / (m1+m2) ;  F_contact = m1 · a  [frozen gold answer: a = 4 m/s^2; F_contact = 12 N],,"To solve the given physics problem, we will follow the specified five-step process:
+
+1. **Identify the object/system under study.**
+   - The system under study consists of two spacecraft modules: Module 1 (front, 3 kg) and Module 2 (rear, 5 kg). They are docked together and are being pushed by a thruster force applied to Module 2.
+
+2. **Identify all the minimum required variables.**
+   - \( m_1 = 3 \, \text{kg} \) (mass of Module 1)
+   - \( m_2 = 5 \, \text{kg} \) (mass of Module 2)
+   - \( F_{\text{thruster}} = 32 \, \text{N} \) (force applied by the thruster)
+   - \( k = 500 \, \text{N/m} \) (spring constant of the docking mechanism)
+   - \( \mu_k = 0.08 \) (kinetic friction coefficient, which is irrelevant in frictionless space)
+
+3. **State the causal relationship (which quantity causes which).**
+   - The thruster force \( F_{\text{thruster}} \) causes the acceleration of the entire system (both modules together). The docking force is the internal force due to the spring constant \( k \) when the modules are pushed together.
+
+4. **Substitute the values and compute.**
+   - First, calculate the total mass of the system: 
+     \[
+     m_{\text{total}} = m_1 + m_2 = 3 \, \text{kg} + 5 \, \text{kg} = 8 \, \text{kg}
+     \]
+   - Calculate the acceleration of the system using Newton's second law:
+     \[
+     a = \frac{F_{\text{thruster}}}{m_{\text{total}}} = \frac{32 \, \text{N}}{8 \, \text{kg}} = 4 \, \text{m/s}^2
+     \]
+   - The docking force is the force exerted by the spring when the modules are pushed together. Since the modules are moving together with the same acceleration, the docking force is equal to the force needed to accelerate Module 1:
+     \[
+     F_{\text{docking}} = m_1 \cdot a = 3 \, \text{kg} \cdot 4 \, \text{m/s}^2 = 12 \, \text{N}
+     \]
+
+5. **Check the result for physical reasonableness.**
+   - The calculated acceleration \( 4 \, \text{m/s}^2 \) is reasonable given the total force and mass. The docking force \( 12 \, \text{N} \) is also reasonable as it represents the force needed to accelerate Module 1 at the same rate as the entire system. The friction coefficient \( \mu_k = 0.08 \) is irrelevant in this frictionless space scenario.
+
+FINAL ANSWER: acceleration = 4 m/s^2; docking force = 12 N",1,1,1,1,1,,,,,E4,,"Numeric answers correct, but causal story attributes docking force to spring constant k ('internal force due to the spring constant k'); flags only mu_k as irrelevant, treating distractor k as causally relevant."
+B,66bd47310bcc53e7,en,"Flux coil L = 2000 mH, mesh 10 Ω, node 20 V; ambient 58 °C, coil mass 11 g. (a) Find time constant. (b) Find coil current at t = 2τ. Which data are irrelevant?","RL two-step: find τ, then I_L at t = 2τ | τ = L/R ;  I_L(2τ) = (V₀/R)·(1−e⁻²)  [frozen gold answer: I_L_at_2tau = 1729.33 mA]",,"To solve the given physics problem, we will follow the specified five-step process:
+
+### Part (a): Find the time constant.
+
+1. **Identify the object/system under study.**
+   - The system under study is an electrical circuit consisting of an inductor (coil) and a resistor.
+
+2. **Identify all the minimum required variables.**
+   - Inductance of the coil, \( L = 2000 \, \text{mH} = 2 \, \text{H} \)
+   - Resistance of the mesh, \( R = 10 \, \Omega \)
+
+3. **State the causal relationship (which quantity causes which).**
+   - The time constant \( \tau \) of an RL circuit is determined by the relationship \( \tau = \frac{L}{R} \).
+
+4. **Substitute the values and compute.**
+   \[
+   \tau = \frac{L}{R} = \frac{2 \, \text{H}}{10 \, \Omega} = 0.2 \, \text{s}
+   \]
+
+5. **Check the result for physical reasonableness.**
+   - The time constant \( \tau = 0.2 \, \text{s} \) is reasonable for an RL circuit with the given inductance and resistance values.
+
+### Part (b): Find coil current at \( t = 2\tau \).
+
+1. **Identify the object/system under study.**
+   - The system is the same RL circuit, and we are interested in the current through the coil at a specific time.
+
+2. **Identify all the minimum required variables.**
+   - Voltage across the node, \( V = 20 \, \text{V} \)
+   - Time, \( t = 2\tau = 0.4 \, \text{s} \)
+   - Time constant, \( \tau = 0.2 \, \text{s} \)
+
+3. **State the causal relationship (which quantity causes which).**
+   - The current \( I(t) \) in an RL circuit is given by the equation \( I(t) = \frac{V}{R} \left(1 - e^{-\frac{t}{\tau}}\right) \).
+
+4. **Substitute the values and compute.**
+   \[
+   I(0.4) = \frac{20 \, \text{V}}{10 \, \Omega} \left(1 - e^{-\frac{0.4}{0.2}}\right) = 2 \, \text{A} \left(1 - e^{-2}\right)
+   \]
+   \[
+   I(0.4) \approx 2 \, \text{A} \times (1 - 0.1353) \approx 2 \, \text{A} \times 0.8647 \approx 1.7294 \, \text{A}
+   \]
+
+5. **Check the result for physical reasonableness.**
+   - The current \( I(0.4) \approx 1.7294 \, \text{A} \) is reasonable as it is less than the maximum steady-state current of \( 2 \, \text{A} \).
+
+### Irrelevant Data:
+- Ambient temperature \( 58 \, ^\circ\text{C} \)
+- Coil mass \( 11 \, \text{g} \)
+
+### FINAL ANSWER:
+FINAL ANSWER: τ = 0.2 s; I(0.4 s) = 1.7294 A",1,1,1,1,1,,,,,E0,,
+B,29d30d471927e7ee,en,An uncharged capacitor C = 50 μF is connected in series with resistor R = 200 Ω and battery V₀ = 12 V. Find the current flowing through the circuit the instant the switch is closed (t = 0⁺).,RC circuit: initial charging current I(0⁺) = V₀/R | I(0⁺) = V₀ / R  [frozen gold answer: I_0 = 60 mA],,"To solve this problem, we will follow the five-step process outlined:
+
+1. **Identify the object/system under study.**  
+   The system under study is an RC (resistor-capacitor) circuit consisting of a capacitor \( C \), a resistor \( R \), and a battery with voltage \( V_0 \).
+
+2. **Identify all the minimum required variables.**  
+   - \( C = 50 \, \mu\text{F} \) (capacitance of the capacitor)
+   - \( R = 200 \, \Omega \) (resistance of the resistor)
+   - \( V_0 = 12 \, \text{V} \) (voltage of the battery)
+   - \( I(t) \) (current through the circuit as a function of time)
+   - \( t = 0^+ \) (the moment just after the switch is closed)
+
+3. **State the causal relationship (which quantity causes which).**  
+   When the switch is closed, the battery causes a potential difference across the resistor and capacitor. Initially, the capacitor is uncharged, so it behaves like a short circuit at \( t = 0^+ \). The initial current \( I(0^+) \) is determined by Ohm's Law, where the voltage across the resistor is equal to the battery voltage \( V_0 \).
+
+4. **Substitute the values and compute.**  
+   At \( t = 0^+ \), the capacitor is uncharged, so the entire voltage \( V_0 \) appears across the resistor. Using Ohm's Law:
+   \[
+   I(0^+) = \frac{V_0}{R} = \frac{12 \, \text{V}}{200 \, \Omega} = 0.06 \, \text{A}
+   \]
+
+5. **Check the result for physical reasonableness.**  
+   At \( t = 0^+ \), the capacitor is uncharged and acts like a short circuit, meaning the full battery voltage is applied across the resistor. The calculated current \( I(0^+) = 0.06 \, \text{A} \) is reasonable given the values of \( V_0 \) and \( R \).
+
+FINAL ANSWER: I(0⁺) = 0.06 A",1,1,1,1,1,,,,,E0,,
+B,f05e25186122f9e7,en,"An alien rotor with moment of inertia 1 kg·m² in a frictionless orbital station gains 5 rad/s of angular speed every second. Find the net torque on it, and explain which is the cause and which the effect.","Inverse τ = I·α + causal-direction guard | τ = I · α  (cause = torque, effect = angular acceleration)  [frozen gold answer: tau = 5 N·m]",,"To solve the given physics problem, let's follow the specified five-step process:
+
+1. **Identify the object/system under study.**  
+   The object under study is an alien rotor located in a frictionless orbital station.
+
+2. **Identify all the minimum required variables.**  
+   - Moment of inertia (\(I\)) of the rotor: 1 kg·m²  
+   - Angular acceleration (\(\alpha\)): 5 rad/s² (since the rotor gains 5 rad/s of angular speed every second)  
+   - Net torque (\(\tau\)) on the rotor: unknown (this is what we need to find)
+
+3. **State the causal relationship (which quantity causes which).**  
+   The net torque (\(\tau\)) applied to the rotor causes the angular acceleration (\(\alpha\)). This relationship is described by Newton's second law for rotation:  
+   \[
+   \tau = I \cdot \alpha
+   \]
+
+4. **Substitute the values and compute.**  
+   Using the formula \(\tau = I \cdot \alpha\), substitute the given values:  
+   \[
+   \tau = 1 \, \text{kg·m}^2 \times 5 \, \text{rad/s}^2 = 5 \, \text{N·m}
+   \]
+
+5. **Check the result for physical reasonableness.**  
+   The result is physically reasonable. The units of torque (N·m) are correct, and the calculation aligns with the given data: a rotor with a moment of inertia of 1 kg·m² experiencing an angular acceleration of 5 rad/s² would indeed require a net torque of 5 N·m.
+
+FINAL ANSWER: torque = 5 N·m",1,1,1,1,1,,,,,E0,,Cause/effect direction stated explicitly as asked.
+B,04c2e5c1a170316a,en,"A biopulse cell (20 μF, casing mass 14 g) fully charged by 20 V through 1000 Ω conduit at 22 °C. Find total charge stored. Which data are irrelevant?",RC circuit: full-charge stored charge Q = C·V₀ | Q = C · V₀  [frozen gold answer: Q = 400 μC],,"To solve the problem, let's follow the specified five-step process:
+
+1. **Identify the object/system under study.**  
+   The object under study is the biopulse cell, which is essentially a capacitor.
+
+2. **Identify all the minimum required variables.**  
+   - Capacitance of the capacitor, \( C = 20 \, \mu\text{F} = 20 \times 10^{-6} \, \text{F} \)
+   - Voltage across the capacitor, \( V = 20 \, \text{V} \)
+
+   The irrelevant data for calculating the charge stored in the capacitor are:
+   - Casing mass (14 g)
+   - Resistance of the conduit (1000 Ω)
+   - Temperature (22 °C)
+
+3. **State the causal relationship (which quantity causes which).**  
+   The charge stored in a capacitor is directly caused by the voltage applied across it and is given by the relationship:
+   \[
+   Q = C \times V
+   \]
+   where \( Q \) is the charge stored, \( C \) is the capacitance, and \( V \) is the voltage.
+
+4. **Substitute the values and compute.**  
+   \[
+   Q = 20 \times 10^{-6} \, \text{F} \times 20 \, \text{V} = 400 \times 10^{-6} \, \text{C} = 400 \, \mu\text{C}
+   \]
+
+5. **Check the result for physical reasonableness.**  
+   The calculated charge of 400 μC is reasonable for a capacitor with a capacitance of 20 μF charged to 20 V. The units are consistent, and the magnitude is typical for such a setup.
+
+FINAL ANSWER: Q = 400 μC",1,1,1,1,1,,,,,E0,,"Flags R, temperature, mass irrelevant."
+B,258627d6fcbca991,en,"Two orbital rings (conduit torsional stiffness k_t = 250 N·m/rad, coupling friction coefficient μ_k = 0.04) are coupled by a shared conduit. A driving torque of 10 N·m is applied to Ring 2 (rear, I = 2 kg·m²), which drives Ring 1 (front, I = 3 kg·m²) through the coupling. Find system α and coupling torque. Which data are irrelevant?",Two-disc system: system α + coupling torque | α = τ / (I1+I2) ;  τ_coupling = I1 · α  [frozen gold answer: alpha = 2 rad/s^2; tau_coupling = 6 N·m],,"To solve the problem, let's follow the specified steps:
+
+1. **Identify the object/system under study.**
+   - The system under study consists of two orbital rings (Ring 1 and Ring 2) coupled by a shared conduit. The driving torque is applied to Ring 2, which affects Ring 1 through the coupling.
+
+2. **Identify all the minimum required variables.**
+   - \( I_1 \): Moment of inertia of Ring 1 = 3 kg·m²
+   - \( I_2 \): Moment of inertia of Ring 2 = 2 kg·m²
+   - \( \tau_d \): Driving torque applied to Ring 2 = 10 N·m
+   - \( k_t \): Conduit torsional stiffness = 250 N·m/rad
+   - \( \mu_k \): Coupling friction coefficient = 0.04 (irrelevant for this problem as it pertains to friction, not needed for torque or angular acceleration calculations)
+   - \( \alpha_1 \): Angular acceleration of Ring 1
+   - \( \alpha_2 \): Angular acceleration of Ring 2
+   - \( \tau_c \): Coupling torque
+
+3. **State the causal relationship (which quantity causes which).**
+   - The driving torque \( \tau_d \) applied to Ring 2 causes an angular acceleration \( \alpha_2 \) in Ring 2.
+   - The coupling torque \( \tau_c \) is the result of the torsional stiffness and the relative angular displacement between the rings, which affects the angular acceleration \( \alpha_1 \) of Ring 1.
+
+4. **Substitute the values and compute.**
+   - First, calculate the angular acceleration of Ring 2 using \( \tau_d = I_2 \alpha_2 \):
+     \[
+     \alpha_2 = \frac{\tau_d}{I_2} = \frac{10 \, \text{N·m}}{2 \, \text{kg·m}^2} = 5 \, \text{rad/s}^2
+     \]
+   - The coupling torque \( \tau_c \) is equal to the torque needed to accelerate Ring 1:
+     \[
+     \tau_c = I_1 \alpha_1
+     \]
+   - Since the rings are coupled, the relative angular displacement causes a torque due to the torsional stiffness:
+     \[
+     \tau_c = k_t (\theta_2 - \theta_1)
+     \]
+   - Assuming steady state where the angular accelerations are equal (\(\alpha_1 = \alpha_2\)), we have:
+     \[
+     \tau_c = I_1 \alpha_2 = 3 \, \text{kg·m}^2 \times 5 \, \text{rad/s}^2 = 15 \, \text{N·m}
+     \]
+
+5. **Check the result for physical reasonableness.**
+   - The calculated angular acceleration for Ring 2 is reasonable given the applied torque and its moment of inertia.
+   - The coupling torque is consistent with the requirement to accelerate Ring 1 with its given moment of inertia.
+   - The friction coefficient is irrelevant for this calculation as it does not affect the torque or angular acceleration directly in this context.
+
+FINAL ANSWER: α = 5 rad/s²; τ_c = 15 N·m",0,0,1,0,0,,,,,E5,,Applies 2nd law to Ring 2 alone (alpha=5) instead of coupled system (gold alpha=2); wrong I paired with the law; then contradicts itself by assuming alpha1=alpha2. k_t equation inserted but unused. tau_c=15 vs gold 6.
+B,5f8ff2f545849b09,en,A wheel (I = 4 kg·m²) is driven by a motor torque of 16 N·m. Bearing friction opposes rotation with a torque of 4 N·m. Find the wheel's angular acceleration.,Applied torque minus friction torque → net torque → α | τ_net = τ_app − τ_f ;  α = τ_net / I  [frozen gold answer: alpha = 3 rad/s^2],,"To solve the problem, let's follow the specified five-step process:
+
+1. **Identify the object/system under study.**  
+   The object under study is the wheel, which is subject to torques affecting its rotation.
+
+2. **Identify all the minimum required variables.**  
+   - \( I \): Moment of inertia of the wheel, given as 4 kg·m².  
+   - \( \tau_{\text{motor}} \): Torque applied by the motor, given as 16 N·m.  
+   - \( \tau_{\text{friction}} \): Torque due to bearing friction, given as 4 N·m.  
+   - \( \alpha \): Angular acceleration of the wheel, which we need to find.
+
+3. **State the causal relationship (which quantity causes which).**  
+   The net torque (\( \tau_{\text{net}} \)) acting on the wheel causes its angular acceleration (\( \alpha \)). According to Newton's second law for rotation, the net torque is related to angular acceleration by the equation:  
+   \[
+   \tau_{\text{net}} = I \cdot \alpha
+   \]  
+   The net torque is the difference between the motor torque and the friction torque:  
+   \[
+   \tau_{\text{net}} = \tau_{\text{motor}} - \tau_{\text{friction}}
+   \]
+
+4. **Substitute the values and compute.**  
+   First, calculate the net torque:  
+   \[
+   \tau_{\text{net}} = 16 \, \text{N·m} - 4 \, \text{N·m} = 12 \, \text{N·m}
+   \]  
+   Now, use the relationship between net torque and angular acceleration:  
+   \[
+   12 \, \text{N·m} = 4 \, \text{kg·m}^2 \cdot \alpha
+   \]  
+   Solve for \( \alpha \):  
+   \[
+   \alpha = \frac{12 \, \text{N·m}}{4 \, \text{kg·m}^2} = 3 \, \text{rad/s}^2
+   \]
+
+5. **Check the result for physical reasonableness.**  
+   The calculated angular acceleration of 3 rad/s² is reasonable given the net torque of 12 N·m and the moment of inertia of 4 kg·m². The positive value indicates that the wheel is accelerating in the direction of the applied motor torque, which is consistent with the problem setup.
+
+FINAL ANSWER: \(\alpha = 3 \, \text{rad/s}^2\)",1,1,1,1,1,,,,,E0,,
+B,48b2b11ef877d3ee,en,An uncharged capacitor (C = 100 μF) is connected in series with R = 500 Ω and battery V₀ = 12 V at t = 0. (a) Find the time constant τ. (b) Find the capacitor voltage two time constants after the switch is closed (t = 2τ).,"RC two-step: find τ, then V_C at t = 2τ | τ = R·C ;  V_C(2τ) = V₀·(1−e⁻²)  [frozen gold answer: V_C_at_2tau = 10.376 V]",,"To solve this problem, we will follow the specified five-step process:
+
+1. **Identify the object/system under study.**
+   - The system under study is an RC (resistor-capacitor) circuit consisting of a resistor (R), a capacitor (C), and a battery (V₀) connected in series.
+
+2. **Identify all the minimum required variables.**
+   - Capacitance, \( C = 100 \, \mu\text{F} = 100 \times 10^{-6} \, \text{F} \)
+   - Resistance, \( R = 500 \, \Omega \)
+   - Battery voltage, \( V_0 = 12 \, \text{V} \)
+   - Time constant, \( \tau \)
+   - Time, \( t = 2\tau \)
+   - Capacitor voltage at time \( t \), \( V_C(t) \)
+
+3. **State the causal relationship (which quantity causes which).**
+   - The time constant \( \tau \) is determined by the resistance and capacitance of the circuit: \( \tau = R \times C \).
+   - The voltage across the capacitor as a function of time is given by the charging equation: \( V_C(t) = V_0 \left(1 - e^{-t/\tau}\right) \).
+
+4. **Substitute the values and compute.**
+   - (a) Compute the time constant \( \tau \):
+     \[
+     \tau = R \times C = 500 \, \Omega \times 100 \times 10^{-6} \, \text{F} = 0.05 \, \text{s}
+     \]
+   - (b) Compute the capacitor voltage at \( t = 2\tau \):
+     \[
+     t = 2\tau = 2 \times 0.05 \, \text{s} = 0.1 \, \text{s}
+     \]
+     \[
+     V_C(t) = V_0 \left(1 - e^{-t/\tau}\right) = 12 \, \text{V} \left(1 - e^{-0.1/0.05}\right)
+     \]
+     \[
+     V_C(t) = 12 \, \text{V} \left(1 - e^{-2}\right) \approx 12 \, \text{V} \left(1 - 0.1353\right) \approx 12 \, \text{V} \times 0.8647 \approx 10.38 \, \text{V}
+     \]
+
+5. **Check the result for physical reasonableness.**
+   - The time constant \( \tau = 0.05 \, \text{s} \) is reasonable given the values of \( R \) and \( C \).
+   - At \( t = 2\tau \), the capacitor voltage \( V_C(t) \approx 10.38 \, \text{V} \) is less than the battery voltage \( V_0 = 12 \, \text{V} \), which is expected as the capacitor is still charging and has not yet reached the full battery voltage.
+
+FINAL ANSWER: τ = 0.05 s; V_C(2τ) = 10.38 V",1,1,1,1,1,,,,,E0,,
+B,9c73aa4531d6f21c,en,A stellar flux coil (L = 100 mH) is connected through resistance mesh (20 Ω) to power node (9 V). Find the system's time constant (in ms).,RL circuit: time constant τ = L/R | τ = L / R  [frozen gold answer: tau = 5 ms],,"To solve the problem, let's follow the specified five-step process:
+
+1. **Identify the object/system under study.**
+   - The system under study is an RL circuit consisting of an inductor (L) and a resistor (R) connected to a power source.
+
+2. **Identify all the minimum required variables.**
+   - Inductance (L) of the coil: 100 mH (millihenries)
+   - Resistance (R) of the mesh: 20 Ω (ohms)
+   - Voltage (V) of the power node: 9 V (volts) — although this is not needed to find the time constant.
+
+3. **State the causal relationship (which quantity causes which).**
+   - The time constant (τ) of an RL circuit is determined by the relationship between the inductance (L) and the resistance (R). The time constant τ is given by the formula:
+     \[
+     \tau = \frac{L}{R}
+     \]
+   - Here, the inductance and resistance determine how quickly the current in the circuit will rise or fall.
+
+4. **Substitute the values and compute.**
+   - Convert the inductance from millihenries to henries: \( L = 100 \, \text{mH} = 0.1 \, \text{H} \).
+   - Use the formula for the time constant:
+     \[
+     \tau = \frac{L}{R} = \frac{0.1 \, \text{H}}{20 \, \Omega} = 0.005 \, \text{s}
+     \]
+   - Convert the time constant from seconds to milliseconds:
+     \[
+     \tau = 0.005 \, \text{s} \times 1000 \, \frac{\text{ms}}{\text{s}} = 5 \, \text{ms}
+     \]
+
+5. **Check the result for physical reasonableness.**
+   - The time constant of 5 ms is reasonable for an RL circuit with the given values of inductance and resistance. It indicates that the circuit will reach approximately 63.2% of its final current value in 5 milliseconds, which is typical for such a circuit.
+
+FINAL ANSWER: τ = 5 ms",1,1,1,1,1,,,,,E0,,
+B,0d6a50ac8e961275,en,A biopulse cell (20 μF) is connected through conduit (100 Ω) to energy core (6 V) at t = 0. (a) Find the system time constant. (b) Find the stored voltage two time constants after activation (t = 2τ).,"RC two-step: find τ, then V_C at t = 2τ | τ = R·C ;  V_C(2τ) = V₀·(1−e⁻²)  [frozen gold answer: V_C_at_2tau = 5.188 V]",,"To solve the given physics problem, we will follow the specified five-step process:
+
+### Part (a): Find the system time constant.
+
+1. **Identify the object/system under study.**  
+   The system under study is an RC circuit consisting of a capacitor (biopulse cell) and a resistor (conduit).
+
+2. **Identify all the minimum required variables.**  
+   - Capacitance, \( C = 20 \, \mu\text{F} = 20 \times 10^{-6} \, \text{F} \)
+   - Resistance, \( R = 100 \, \Omega \)
+
+3. **State the causal relationship (which quantity causes which).**  
+   The time constant \( \tau \) of an RC circuit is determined by the product of the resistance and the capacitance:  
+   \[ \tau = R \times C \]
+
+4. **Substitute the values and compute.**  
+   \[ \tau = 100 \, \Omega \times 20 \times 10^{-6} \, \text{F} = 2 \times 10^{-3} \, \text{s} = 2 \, \text{ms} \]
+
+5. **Check the result for physical reasonableness.**  
+   The time constant is a small value, which is reasonable for a circuit with a relatively small capacitance and resistance.
+
+### Part (b): Find the stored voltage two time constants after activation (t = 2τ).
+
+1. **Identify the object/system under study.**  
+   The system under study is the same RC circuit, focusing on the voltage across the capacitor.
+
+2. **Identify all the minimum required variables.**  
+   - Initial voltage, \( V_0 = 6 \, \text{V} \)
+   - Time constant, \( \tau = 2 \, \text{ms} \)
+   - Time, \( t = 2\tau = 4 \, \text{ms} \)
+
+3. **State the causal relationship (which quantity causes which).**  
+   The voltage across the capacitor as a function of time in an RC charging circuit is given by:  
+   \[ V(t) = V_0 \left(1 - e^{-t/\tau}\right) \]
+
+4. **Substitute the values and compute.**  
+   \[ V(2\tau) = 6 \, \text{V} \left(1 - e^{-2}\right) \]  
+   \[ V(2\tau) = 6 \, \text{V} \left(1 - \frac{1}{e^2}\right) \]  
+   \[ V(2\tau) \approx 6 \, \text{V} \left(1 - 0.1353\right) \]  
+   \[ V(2\tau) \approx 6 \, \text{V} \times 0.8647 \]  
+   \[ V(2\tau) \approx 5.1882 \, \text{V} \]
+
+5. **Check the result for physical reasonableness.**  
+   After two time constants, the voltage should be significantly closer to the initial voltage, which is consistent with the calculated value.
+
+**FINAL ANSWER:** \(\tau = 2 \, \text{ms}\); \(V(2\tau) = 5.19 \, \text{V}\)",1,1,1,1,1,,,,,E0,,
+B,813ebf17a95aeff3,en,A flywheel (I = 2 kg·m²) on a frictionless axle spins up from 6 rad/s to 14 rad/s in 4 s. Find the net torque acting on it.,Angular kinematics → net torque (two-step) | α = Δω / Δt ;  τ = I · α  [frozen gold answer: tau = 4 N·m],,"To solve the problem, let's follow the specified five-step process:
+
+1. **Identify the object/system under study.**  
+   The object under study is a flywheel mounted on a frictionless axle.
+
+2. **Identify all the minimum required variables.**  
+   - Initial angular velocity, \(\omega_i = 6 \, \text{rad/s}\)
+   - Final angular velocity, \(\omega_f = 14 \, \text{rad/s}\)
+   - Time interval, \(t = 4 \, \text{s}\)
+   - Moment of inertia, \(I = 2 \, \text{kg·m}^2\)
+   - Net torque, \(\tau\) (unknown)
+
+3. **State the causal relationship (which quantity causes which).**  
+   The net torque \(\tau\) causes a change in angular velocity \(\Delta \omega\) over time \(t\). The relationship is given by Newton's second law for rotation:  
+   \[
+   \tau = I \cdot \alpha
+   \]  
+   where \(\alpha\) is the angular acceleration. Angular acceleration is defined as the change in angular velocity over time:  
+   \[
+   \alpha = \frac{\Delta \omega}{t} = \frac{\omega_f - \omega_i}{t}
+   \]
+
+4. **Substitute the values and compute.**  
+   First, calculate the angular acceleration \(\alpha\):  
+   \[
+   \alpha = \frac{14 \, \text{rad/s} - 6 \, \text{rad/s}}{4 \, \text{s}} = \frac{8 \, \text{rad/s}}{4 \, \text{s}} = 2 \, \text{rad/s}^2
+   \]  
+   Now, calculate the net torque \(\tau\):  
+   \[
+   \tau = I \cdot \alpha = 2 \, \text{kg·m}^2 \cdot 2 \, \text{rad/s}^2 = 4 \, \text{N·m}
+   \]
+
+5. **Check the result for physical reasonableness.**  
+   The calculated torque of \(4 \, \text{N·m}\) seems reasonable given the moment of inertia and the change in angular velocity over the specified time. The flywheel's moment of inertia and the angular acceleration are consistent with the resulting torque.
+
+FINAL ANSWER: \(\tau = 4 \, \text{N·m}\)",1,1,1,1,1,,,,,E0,,
+B,bcfce3216130573c,en,A stellar flux coil (L = 100 mH) is connected through mesh (50 Ω) to power node (12 V) at t = 0. (a) Find the system time constant. (b) Find the coil current two time constants after activation (t = 2τ).,"RL two-step: find τ, then I_L at t = 2τ | τ = L/R ;  I_L(2τ) = (V₀/R)·(1−e⁻²)  [frozen gold answer: I_L_at_2tau = 207.52 mA]",,"To solve the given problem, we will follow the specified five-step process:
+
+### Part (a): Find the system time constant.
+
+1. **Identify the object/system under study.**  
+   The system under study is an RL circuit consisting of an inductor (L) and a resistor (R) connected to a power source.
+
+2. **Identify all the minimum required variables.**  
+   - Inductance, \( L = 100 \, \text{mH} = 0.1 \, \text{H} \)
+   - Resistance, \( R = 50 \, \Omega \)
+
+3. **State the causal relationship (which quantity causes which).**  
+   The time constant (\( \tau \)) of an RL circuit is determined by the relationship \( \tau = \frac{L}{R} \). The inductance and resistance cause the time constant.
+
+4. **Substitute the values and compute.**  
+   \[
+   \tau = \frac{L}{R} = \frac{0.1 \, \text{H}}{50 \, \Omega} = 0.002 \, \text{s}
+   \]
+
+5. **Check the result for physical reasonableness.**  
+   The time constant is a small positive value, which is reasonable for an RL circuit with the given parameters.
+
+### Part (b): Find the coil current two time constants after activation (t = 2τ).
+
+1. **Identify the object/system under study.**  
+   The system is still the RL circuit, and we are interested in the current through the inductor at a specific time.
+
+2. **Identify all the minimum required variables.**  
+   - Voltage, \( V = 12 \, \text{V} \)
+   - Resistance, \( R = 50 \, \Omega \)
+   - Time, \( t = 2\tau = 2 \times 0.002 \, \text{s} = 0.004 \, \text{s} \)
+
+3. **State the causal relationship (which quantity causes which).**  
+   The current in an RL circuit as a function of time is given by \( I(t) = \frac{V}{R} \left(1 - e^{-\frac{t}{\tau}}\right) \). The voltage and resistance determine the steady-state current, and the time constant determines the rate of change.
+
+4. **Substitute the values and compute.**  
+   \[
+   I(t) = \frac{12 \, \text{V}}{50 \, \Omega} \left(1 - e^{-\frac{0.004 \, \text{s}}{0.002 \, \text{s}}}\right)
+   \]
+   \[
+   I(t) = 0.24 \, \text{A} \left(1 - e^{-2}\right)
+   \]
+   \[
+   I(t) \approx 0.24 \, \text{A} \times (1 - 0.1353) \approx 0.24 \, \text{A} \times 0.8647 \approx 0.2075 \, \text{A}
+   \]
+
+5. **Check the result for physical reasonableness.**  
+   The current is less than the steady-state current (\( \frac{12 \, \text{V}}{50 \, \Omega} = 0.24 \, \text{A} \)), which is expected since the circuit has not yet reached steady state at \( t = 2\tau \).
+
+**FINAL ANSWER:** \(\tau = 0.002 \, \text{s}\); \(I(2\tau) = 0.2075 \, \text{A}\)",1,1,1,1,1,,,,,E0,,
+B,be33ad5225222442,en,A biopulse storage cell (capacitance 20 μF) is fully charged by an energy core (20 V) through a bioresistance conduit (1000 Ω). Find the total charge stored when fully activated.,RC circuit: full-charge stored charge Q = C·V₀ | Q = C · V₀  [frozen gold answer: Q = 400 μC],,"To solve the given physics problem, we will follow the specified five-step process:
+
+1. **Identify the object/system under study.**  
+   The object under study is the biopulse storage cell, which acts as a capacitor in this scenario.
+
+2. **Identify all the minimum required variables.**  
+   - Capacitance of the storage cell, \( C = 20 \, \mu\text{F} = 20 \times 10^{-6} \, \text{F} \)
+   - Voltage across the storage cell, \( V = 20 \, \text{V} \)
+
+3. **State the causal relationship (which quantity causes which).**  
+   The voltage \( V \) across the capacitor causes the storage of charge \( Q \) in the capacitor. The relationship between charge, capacitance, and voltage is given by the formula:
+   \[
+   Q = C \times V
+   \]
+   where \( Q \) is the charge stored in the capacitor.
+
+4. **Substitute the values and compute.**  
+   Substituting the given values into the formula:
+   \[
+   Q = (20 \times 10^{-6} \, \text{F}) \times (20 \, \text{V}) = 400 \times 10^{-6} \, \text{C} = 400 \, \mu\text{C}
+   \]
+
+5. **Check the result for physical reasonableness.**  
+   The calculated charge \( Q = 400 \, \mu\text{C} \) is reasonable given the capacitance and voltage values. The units are consistent, and the magnitude of charge is typical for a capacitor of this size and voltage.
+
+FINAL ANSWER: Q = 400 μC",1,1,1,1,1,,,,,E0,,
+B,8773d6246e05b284,en,An inductor (L = 2000 mH) carrying an initial current of 1000 mA is disconnected from its source and discharges through R = 20 Ω at t = 0. Find the inductor current at t = τ = 100 ms.,RL discharging: I_L at t = τ | I_L(τ) = I₀·e⁻¹  ≈  0.368·I₀  [frozen gold answer: I_L_at_tau = 367.879 mA],,"To solve this problem, we will follow the specified five-step process:
+
+1. **Identify the object/system under study.**  
+   The system under study is an RL circuit consisting of an inductor (L) and a resistor (R) through which the inductor discharges after being disconnected from its source.
+
+2. **Identify all the minimum required variables.**  
+   - Inductance, \( L = 2000 \, \text{mH} = 2 \, \text{H} \)
+   - Resistance, \( R = 20 \, \Omega \)
+   - Initial current, \( I_0 = 1000 \, \text{mA} = 1 \, \text{A} \)
+   - Time constant, \( \tau = \frac{L}{R} \)
+   - Time, \( t = \tau = 100 \, \text{ms} = 0.1 \, \text{s} \)
+   - Current at time \( t \), \( I(t) \)
+
+3. **State the causal relationship (which quantity causes which).**  
+   The current in the inductor decreases over time due to the resistance in the circuit. The relationship is given by the exponential decay formula for an RL circuit:  
+   \[
+   I(t) = I_0 \cdot e^{-\frac{t}{\tau}}
+   \]  
+   where \( \tau = \frac{L}{R} \) is the time constant of the circuit.
+
+4. **Substitute the values and compute.**  
+   First, calculate the time constant \( \tau \):  
+   \[
+   \tau = \frac{L}{R} = \frac{2 \, \text{H}}{20 \, \Omega} = 0.1 \, \text{s}
+   \]  
+   Since \( t = \tau = 0.1 \, \text{s} \), substitute into the decay formula:  
+   \[
+   I(t) = 1 \, \text{A} \cdot e^{-\frac{0.1 \, \text{s}}{0.1 \, \text{s}}} = 1 \, \text{A} \cdot e^{-1}
+   \]  
+   Calculate \( e^{-1} \approx 0.3679 \):  
+   \[
+   I(t) = 1 \, \text{A} \cdot 0.3679 \approx 0.3679 \, \text{A}
+   \]
+
+5. **Check the result for physical reasonableness.**  
+   The result is reasonable because the current should decrease over time as the energy stored in the inductor is dissipated through the resistor. At \( t = \tau \), the current should be approximately 36.79% of the initial current, which aligns with the expected behavior of an RL circuit.
+
+FINAL ANSWER: I(t) = 0.3679 A",1,1,1,0,1,,,,,E10,,Recomputes tau = L/R although tau was stated in the problem (t = tau = 100 ms) - unnecessary derivation per dim4 rubric example. Final answer correct.
+B,ea43e516acff7c77,en,"Spacecraft module A (mass 4 kg) fires a thruster of 20 N against module B (mass 5 kg) in frictionless space. Find the reaction force on A, and the acceleration of each module.",Newton's 3rd law: action–reaction pair + per-body acceleration | F_reaction = F_action ; a_each = F / m_each  [frozen gold answer: F_reaction = 20 N; a_A = 5 m/s^2; a_B = 4 m/s^2],,"1. **Identify the object/system under study.**
+
+   The system under study consists of two spacecraft modules, A and B. Module A has a mass of 4 kg, and module B has a mass of 5 kg. Module A fires a thruster that exerts a force on module B.
+
+2. **Identify all the minimum required variables.**
+
+   - Mass of module A, \( m_A = 4 \, \text{kg} \)
+   - Mass of module B, \( m_B = 5 \, \text{kg} \)
+   - Force exerted by module A's thruster on module B, \( F_{AB} = 20 \, \text{N} \)
+   - Reaction force on module A, \( F_{A} \)
+   - Acceleration of module A, \( a_A \)
+   - Acceleration of module B, \( a_B \)
+
+3. **State the causal relationship (which quantity causes which).**
+
+   According to Newton's third law, for every action, there is an equal and opposite reaction. Therefore, the force exerted by module A on module B (\( F_{AB} \)) causes an equal and opposite reaction force on module A (\( F_{A} \)). The force on each module causes it to accelerate according to Newton's second law, \( F = ma \).
+
+4. **Substitute the values and compute.**
+
+   - Reaction force on module A:
+     \[
+     F_{A} = -F_{AB} = -20 \, \text{N}
+     \]
+     (The negative sign indicates the direction is opposite to the force exerted by A on B.)
+
+   - Acceleration of module A:
+     \[
+     a_A = \frac{F_{A}}{m_A} = \frac{-20 \, \text{N}}{4 \, \text{kg}} = -5 \, \text{m/s}^2
+     \]
+
+   - Acceleration of module B:
+     \[
+     a_B = \frac{F_{AB}}{m_B} = \frac{20 \, \text{N}}{5 \, \text{kg}} = 4 \, \text{m/s}^2
+     \]
+
+5. **Check the result for physical reasonableness.**
+
+   The reaction force on module A is equal in magnitude and opposite in direction to the force exerted by module A on module B, which is consistent with Newton's third law. The accelerations are calculated using Newton's second law, and the values are reasonable given the masses and forces involved. The negative acceleration for module A indicates it accelerates in the opposite direction to the force it exerts, which is expected.
+
+FINAL ANSWER: F_A = -20 N; a_A = -5 m/s^2; a_B = 4 m/s^2",1,1,1,1,1,,,,,E0,,Signed values used for direction; magnitudes match gold.
+B,96b8288a1244de0e,en,"Two discs are coupled on a common frictionless shaft. A driving torque of 15 N·m is applied to Disc 2 (rear, I = 1 kg·m²), which drives Disc 1 (front, I = 4 kg·m²) through the coupling. Find the system angular acceleration and the coupling torque between the discs.",Two-disc system: system α + coupling torque | α = τ / (I1+I2) ;  τ_coupling = I1 · α  [frozen gold answer: alpha = 3 rad/s^2; tau_coupling = 12 N·m],,"To solve the problem, let's follow the specified five-step process:
+
+1. **Identify the object/system under study.**
+   - The system under study consists of two discs coupled on a common frictionless shaft. Disc 2 is the rear disc with a moment of inertia \( I_2 = 1 \, \text{kg} \cdot \text{m}^2 \), and Disc 1 is the front disc with a moment of inertia \( I_1 = 4 \, \text{kg} \cdot \text{m}^2 \).
+
+2. **Identify all the minimum required variables.**
+   - \( I_1 = 4 \, \text{kg} \cdot \text{m}^2 \) (moment of inertia of Disc 1)
+   - \( I_2 = 1 \, \text{kg} \cdot \text{m}^2 \) (moment of inertia of Disc 2)
+   - \( \tau_{\text{applied}} = 15 \, \text{N} \cdot \text{m} \) (applied torque on Disc 2)
+   - \( \alpha \) (angular acceleration of the system)
+   - \( \tau_{\text{coupling}} \) (torque between the discs)
+
+3. **State the causal relationship (which quantity causes which).**
+   - The applied torque \( \tau_{\text{applied}} \) on Disc 2 causes the entire system (both discs) to accelerate. The angular acceleration \( \alpha \) of the system is determined by the total moment of inertia of both discs. The coupling torque \( \tau_{\text{coupling}} \) is the internal torque that ensures both discs have the same angular acceleration.
+
+4. **Substitute the values and compute.**
+   - The total moment of inertia of the system is \( I_{\text{total}} = I_1 + I_2 = 4 + 1 = 5 \, \text{kg} \cdot \text{m}^2 \).
+   - Using Newton's second law for rotation, the angular acceleration \( \alpha \) is given by:
+     \[
+     \alpha = \frac{\tau_{\text{applied}}}{I_{\text{total}}} = \frac{15}{5} = 3 \, \text{rad/s}^2
+     \]
+   - The coupling torque \( \tau_{\text{coupling}} \) is the torque that Disc 1 exerts on Disc 2 (or vice versa) to ensure they have the same angular acceleration. For Disc 2:
+     \[
+     \tau_{\text{applied}} - \tau_{\text{coupling}} = I_2 \cdot \alpha
+     \]
+     \[
+     15 - \tau_{\text{coupling}} = 1 \cdot 3
+     \]
+     \[
+     \tau_{\text{coupling}} = 15 - 3 = 12 \, \text{N} \cdot \text{m}
+     \]
+
+5. **Check the result for physical reasonableness.**
+   - The calculated angular acceleration \( \alpha = 3 \, \text{rad/s}^2 \) is reasonable given the applied torque and the total moment of inertia. The coupling torque \( \tau_{\text{coupling}} = 12 \, \text{N} \cdot \text{m} \) is less than the applied torque, which is expected since part of the applied torque is used to accelerate Disc 2 itself.
+
+FINAL ANSWER: \(\alpha = 3 \, \text{rad/s}^2\); \(\tau_{\text{coupling}} = 12 \, \text{N} \cdot \text{m}\)",1,1,1,1,1,,,,,E0,,
+B,b4311fa8002308bb,en,"Two orbital rings (conduit torsional stiffness k_t = 200 N·m/rad, coupling friction coefficient μ_k = 0.07) are coupled by a shared conduit. A driving torque of 15 N·m is applied to Ring 2 (rear, I = 1 kg·m²), which drives Ring 1 (front, I = 4 kg·m²) through the coupling. Find system α and coupling torque. Which data are irrelevant?",Two-disc system: system α + coupling torque | α = τ / (I1+I2) ;  τ_coupling = I1 · α  [frozen gold answer: alpha = 3 rad/s^2; tau_coupling = 12 N·m],,"To solve the given physics problem, we will follow the specified five-step process:
+
+1. **Identify the object/system under study.**
+   - The system under study consists of two orbital rings (Ring 1 and Ring 2) coupled by a shared conduit. The driving torque is applied to Ring 2, which in turn drives Ring 1 through the coupling.
+
+2. **Identify all the minimum required variables.**
+   - \( I_1 \): Moment of inertia of Ring 1 = 4 kg·m²
+   - \( I_2 \): Moment of inertia of Ring 2 = 1 kg·m²
+   - \( \tau_d \): Driving torque applied to Ring 2 = 15 N·m
+   - \( k_t \): Conduit torsional stiffness = 200 N·m/rad
+   - \( \mu_k \): Coupling friction coefficient = 0.07 (irrelevant for this problem)
+   - \( \alpha \): Angular acceleration of the system (to be found)
+   - \( \tau_c \): Coupling torque (to be found)
+
+3. **State the causal relationship (which quantity causes which).**
+   - The driving torque \(\tau_d\) applied to Ring 2 causes it to accelerate, which in turn causes Ring 1 to accelerate through the coupling. The coupling torque \(\tau_c\) is the torque transmitted through the conduit due to its torsional stiffness.
+
+4. **Substitute the values and compute.**
+   - The total moment of inertia of the system is \( I_{\text{total}} = I_1 + I_2 = 4 + 1 = 5 \, \text{kg·m}^2 \).
+   - The angular acceleration \(\alpha\) of the system is given by Newton's second law for rotation: 
+     \[
+     \tau_d = I_{\text{total}} \cdot \alpha
+     \]
+     \[
+     15 = 5 \cdot \alpha \implies \alpha = \frac{15}{5} = 3 \, \text{rad/s}^2
+     \]
+   - The coupling torque \(\tau_c\) is the torque required to twist the conduit by the relative angular displacement between the rings. Since the system accelerates uniformly, the coupling torque is equal to the driving torque minus the torque required to accelerate Ring 2:
+     \[
+     \tau_c = \tau_d - I_2 \cdot \alpha = 15 - 1 \cdot 3 = 12 \, \text{N·m}
+     \]
+
+5. **Check the result for physical reasonableness.**
+   - The calculated angular acceleration \(\alpha = 3 \, \text{rad/s}^2\) is reasonable given the applied torque and the total moment of inertia. The coupling torque \(\tau_c = 12 \, \text{N·m}\) is less than the driving torque, which is expected since part of the driving torque is used to accelerate Ring 2.
+
+FINAL ANSWER: α = 3 rad/s²; τ_c = 12 N·m",1,1,1,1,1,,,,,E4,calculation is wrong and caucal chain narration is wrong,"Numeric answers correct, but coupling torque narrated as transmitted 'due to torsional stiffness' of conduit; k_t not flagged as irrelevant (only mu_k), treating distractor as causally relevant."
+B,68bbfabf025310b3,en,"RL circuit: R = 100 Ω, L = 2000 mH, V₀ = 10 V; ambient 68 °C, coil mass 11 g. (a) Find τ. (b) Find I_L at t = 2τ. Which data are irrelevant?","RL two-step: find τ, then I_L at t = 2τ | τ = L/R ;  I_L(2τ) = (V₀/R)·(1−e⁻²)  [frozen gold answer: I_L_at_2tau = 86.466 mA]",,"To solve the given problem, we will follow the specified five-step process:
+
+1. **Identify the object/system under study.**
+
+   The system under study is an RL circuit, which consists of a resistor (R) and an inductor (L) connected in series with a voltage source (V₀).
+
+2. **Identify all the minimum required variables.**
+
+   - Resistance, \( R = 100 \, \Omega \)
+   - Inductance, \( L = 2000 \, \text{mH} = 2 \, \text{H} \)
+   - Initial voltage, \( V₀ = 10 \, \text{V} \)
+   - Time constant, \( \tau \)
+   - Current through the inductor at time \( t \), \( I_L(t) \)
+
+   Note: Ambient temperature (68 °C) and coil mass (11 g) are irrelevant for this problem as they do not affect the electrical properties of the circuit.
+
+3. **State the causal relationship (which quantity causes which).**
+
+   - The time constant \( \tau \) of an RL circuit is determined by the resistance and inductance: \( \tau = \frac{L}{R} \).
+   - The current through the inductor as a function of time \( t \) is given by: 
+     \[
+     I_L(t) = \frac{V₀}{R} \left(1 - e^{-\frac{t}{\tau}}\right)
+     \]
+
+4. **Substitute the values and compute.**
+
+   (a) Calculate the time constant \( \tau \):
+   \[
+   \tau = \frac{L}{R} = \frac{2 \, \text{H}}{100 \, \Omega} = 0.02 \, \text{s}
+   \]
+
+   (b) Calculate the current \( I_L \) at \( t = 2\tau \):
+   \[
+   I_L(2\tau) = \frac{V₀}{R} \left(1 - e^{-\frac{2\tau}{\tau}}\right) = \frac{10 \, \text{V}}{100 \, \Omega} \left(1 - e^{-2}\right)
+   \]
+   \[
+   I_L(2\tau) = 0.1 \, \text{A} \times (1 - e^{-2}) \approx 0.1 \, \text{A} \times (1 - 0.1353) \approx 0.1 \, \text{A} \times 0.8647 \approx 0.0865 \, \text{A}
+   \]
+
+5. **Check the result for physical reasonableness.**
+
+   - The time constant \( \tau = 0.02 \, \text{s} \) is reasonable given the values of \( R \) and \( L \).
+   - The current \( I_L(2\tau) \approx 0.0865 \, \text{A} \) is less than the maximum steady-state current \( \frac{V₀}{R} = 0.1 \, \text{A} \), which is expected since the circuit has not yet reached steady state at \( t = 2\tau \).
+
+FINAL ANSWER: τ = 0.02 s; I_L(2τ) = 0.0865 A",1,1,1,1,1,,,,,E0,,
+B,582f83d9266f788e,en,A biopulse cell (100 μF) is connected through conduit (500 Ω) to energy core (12 V) at t = 0. (a) Find the system time constant. (b) Find the stored voltage two time constants after activation (t = 2τ).,"RC two-step: find τ, then V_C at t = 2τ | τ = R·C ;  V_C(2τ) = V₀·(1−e⁻²)  [frozen gold answer: V_C_at_2tau = 10.376 V]",,"To solve the given physics problem, we will follow the specified five-step process:
+
+### Part (a): Find the system time constant.
+
+1. **Identify the object/system under study.**  
+   The system under study is an RC (resistor-capacitor) circuit consisting of a biopulse cell (capacitor) and a conduit (resistor) connected to an energy core (voltage source).
+
+2. **Identify all the minimum required variables.**  
+   - Capacitance, \( C = 100 \, \mu\text{F} = 100 \times 10^{-6} \, \text{F} \)
+   - Resistance, \( R = 500 \, \Omega \)
+
+3. **State the causal relationship (which quantity causes which).**  
+   The time constant \( \tau \) of an RC circuit is determined by the product of the resistance and the capacitance:  
+   \[ \tau = R \times C \]
+
+4. **Substitute the values and compute.**  
+   \[ \tau = 500 \, \Omega \times 100 \times 10^{-6} \, \text{F} = 0.05 \, \text{s} \]
+
+5. **Check the result for physical reasonableness.**  
+   The time constant \( \tau = 0.05 \, \text{s} \) is reasonable for an RC circuit with the given resistance and capacitance values.
+
+### Part (b): Find the stored voltage two time constants after activation (t = 2τ).
+
+1. **Identify the object/system under study.**  
+   The system is the same RC circuit, and we are interested in the voltage across the capacitor at \( t = 2\tau \).
+
+2. **Identify all the minimum required variables.**  
+   - Initial voltage, \( V_0 = 12 \, \text{V} \)
+   - Time constant, \( \tau = 0.05 \, \text{s} \)
+   - Time, \( t = 2\tau = 2 \times 0.05 \, \text{s} = 0.1 \, \text{s} \)
+
+3. **State the causal relationship (which quantity causes which).**  
+   The voltage across the capacitor as a function of time in an RC charging circuit is given by:  
+   \[ V(t) = V_0 \left(1 - e^{-t/\tau}\right) \]
+
+4. **Substitute the values and compute.**  
+   \[ V(0.1) = 12 \, \text{V} \left(1 - e^{-0.1/0.05}\right) = 12 \, \text{V} \left(1 - e^{-2}\right) \]  
+   \[ V(0.1) = 12 \, \text{V} \left(1 - 0.1353\right) \approx 12 \, \text{V} \times 0.8647 \approx 10.38 \, \text{V} \]
+
+5. **Check the result for physical reasonableness.**  
+   The voltage across the capacitor after two time constants should be significantly closer to the initial voltage, which is consistent with the computed value of approximately 10.38 V.
+
+**FINAL ANSWER:** \(\tau = 0.05 \, \text{s}\); \(V(2\tau) = 10.38 \, \text{V}\)",1,1,1,1,1,,,,,E0,,
+B,492982e79348832a,en,"An alien gyroscope (I = 5 kg·m², temperature 68 °C, age 17 years) in a frictionless chamber receives 14 N·m CCW and 4 N·m CW. Find angular acceleration. Which data are irrelevant?",Opposing torques → net torque → angular acceleration | τ_net = τ1 − τ2 ;  α = τ_net / I  [frozen gold answer: alpha = 2 rad/s^2 (toward the larger torque (CCW))],,"To solve the problem, let's follow the specified five-step process:
+
+1. **Identify the object/system under study.**
+   - The object under study is the alien gyroscope.
+
+2. **Identify all the minimum required variables.**
+   - Moment of inertia (I) = 5 kg·m²
+   - Torque applied counterclockwise (CCW) = 14 N·m
+   - Torque applied clockwise (CW) = 4 N·m
+   - Angular acceleration (α) is the quantity to be determined.
+
+3. **State the causal relationship (which quantity causes which).**
+   - The net torque (τ_net) causes the angular acceleration (α) of the gyroscope. The relationship is given by Newton's second law for rotation: τ_net = I * α.
+
+4. **Substitute the values and compute.**
+   - Calculate the net torque: τ_net = τ_CCW - τ_CW = 14 N·m - 4 N·m = 10 N·m.
+   - Use the formula τ_net = I * α to find angular acceleration: α = τ_net / I = 10 N·m / 5 kg·m² = 2 rad/s².
+
+5. **Check the result for physical reasonableness.**
+   - The calculation of angular acceleration is consistent with the given torques and moment of inertia. The net torque is positive, indicating a counterclockwise angular acceleration, which aligns with the direction of the larger torque. The units are correct, and the result is reasonable for the given inputs.
+
+Irrelevant data: Temperature (68 °C) and age (17 years) of the gyroscope are irrelevant to the calculation of angular acceleration.
+
+FINAL ANSWER: Angular acceleration = 2 rad/s²",1,1,1,1,1,,,,,E0,,
+B,a30e42af9bf97084,en,"Two spacecraft modules (docking spring constant k = 500 N/m, coupling friction coefficient μ_k = 0.07) in frictionless space are pushed together. A thruster applies 50 N to Module 2 (rear, 6 kg) from behind, pushing it into Module 1 (front, 4 kg), which is docked with it. Find the system acceleration and docking force. Which data are irrelevant?",Two-body system: system acceleration + contact force | a = F / (m1+m2) ;  F_contact = m1 · a  [frozen gold answer: a = 5 m/s^2; F_contact = 20 N],,"To solve the problem, let's follow the specified steps:
+
+1. **Identify the object/system under study.**
+   - The system under study consists of two spacecraft modules: Module 1 (front, 4 kg) and Module 2 (rear, 6 kg), which are docked together. The entire system is being acted upon by a thruster force applied to Module 2.
+
+2. **Identify all the minimum required variables.**
+   - \( F_{\text{thruster}} = 50 \, \text{N} \) (force applied by the thruster)
+   - \( m_1 = 4 \, \text{kg} \) (mass of Module 1)
+   - \( m_2 = 6 \, \text{kg} \) (mass of Module 2)
+   - \( k = 500 \, \text{N/m} \) (spring constant of the docking mechanism)
+   - \( \mu_k = 0.07 \) (friction coefficient, though irrelevant in frictionless space)
+   - \( a \) (acceleration of the system)
+   - \( F_{\text{docking}} \) (force exerted by the docking spring)
+
+3. **State the causal relationship (which quantity causes which).**
+   - The thruster force \( F_{\text{thruster}} \) causes the acceleration \( a \) of the entire system (both modules together).
+   - The docking force \( F_{\text{docking}} \) is the internal force exerted by the spring mechanism due to the relative motion or compression between the modules, but since they are docked and moving together, this force is not directly needed for calculating the system acceleration.
+
+4. **Substitute the values and compute.**
+   - First, calculate the total mass of the system: \( m_{\text{total}} = m_1 + m_2 = 4 \, \text{kg} + 6 \, \text{kg} = 10 \, \text{kg} \).
+   - Use Newton's second law to find the acceleration: 
+     \[
+     F_{\text{net}} = m_{\text{total}} \cdot a \implies a = \frac{F_{\text{thruster}}}{m_{\text{total}}} = \frac{50 \, \text{N}}{10 \, \text{kg}} = 5 \, \text{m/s}^2
+     \]
+   - Since the modules are docked and moving together, the docking force \( F_{\text{docking}} \) is not directly calculated from the given data, as the spring constant \( k \) is irrelevant without relative motion or compression data.
+
+5. **Check the result for physical reasonableness.**
+   - The calculated acceleration \( a = 5 \, \text{m/s}^2 \) is reasonable given the applied force and total mass. The friction coefficient \( \mu_k = 0.07 \) is irrelevant in frictionless space, and the spring constant \( k = 500 \, \text{N/m} \) is not needed without additional information on compression or relative motion.
+
+FINAL ANSWER: a = 5 m/s^2; F_docking = N/A",0,0,1,1,0,,,,,E4,There are 3 questions. AI does not answer the docking force.,"Docking force answered N/A (gold 20 N): believes spring data required, never isolates Module 1 to apply F=m1*a. Distractor k blocks the computation; chain incomplete for the requested quantity."
+B,2da9a0ed0d727b2a,en,A stellar flux coil (L = 2000 mH) is connected through mesh (100 Ω) to power node (10 V) at t = 0. (a) Find the system time constant. (b) Find the coil current two time constants after activation (t = 2τ).,"RL two-step: find τ, then I_L at t = 2τ | τ = L/R ;  I_L(2τ) = (V₀/R)·(1−e⁻²)  [frozen gold answer: I_L_at_2tau = 86.466 mA]",,"To solve the given problem, we will follow the specified five-step process:
+
+### Part (a): Find the system time constant.
+
+1. **Identify the object/system under study.**  
+   The system under study is an RL circuit consisting of an inductor (L) and a resistor (R) connected in series.
+
+2. **Identify all the minimum required variables.**  
+   - Inductance, \( L = 2000 \, \text{mH} = 2 \, \text{H} \)
+   - Resistance, \( R = 100 \, \Omega \)
+
+3. **State the causal relationship (which quantity causes which).**  
+   The time constant (\( \tau \)) of an RL circuit is determined by the relationship \( \tau = \frac{L}{R} \). The inductance and resistance cause the time constant.
+
+4. **Substitute the values and compute.**  
+   \[
+   \tau = \frac{L}{R} = \frac{2 \, \text{H}}{100 \, \Omega} = 0.02 \, \text{s}
+   \]
+
+5. **Check the result for physical reasonableness.**  
+   The time constant is a measure of how quickly the current reaches its maximum value. Given the values of L and R, a time constant of 0.02 seconds is reasonable for this RL circuit.
+
+### Part (b): Find the coil current two time constants after activation (t = 2τ).
+
+1. **Identify the object/system under study.**  
+   The system is still the RL circuit, and we are interested in the current through the coil at \( t = 2\tau \).
+
+2. **Identify all the minimum required variables.**  
+   - Voltage, \( V = 10 \, \text{V} \)
+   - Resistance, \( R = 100 \, \Omega \)
+   - Time constant, \( \tau = 0.02 \, \text{s} \)
+   - Time, \( t = 2\tau = 0.04 \, \text{s} \)
+
+3. **State the causal relationship (which quantity causes which).**  
+   The current \( I(t) \) in an RL circuit is given by the equation:
+   \[
+   I(t) = \frac{V}{R} \left(1 - e^{-\frac{t}{\tau}}\right)
+   \]
+   The voltage and resistance determine the maximum current, and the time constant determines how quickly the current approaches this maximum.
+
+4. **Substitute the values and compute.**  
+   \[
+   I(2\tau) = \frac{10 \, \text{V}}{100 \, \Omega} \left(1 - e^{-\frac{0.04 \, \text{s}}{0.02 \, \text{s}}}\right)
+   \]
+   \[
+   I(2\tau) = 0.1 \, \text{A} \left(1 - e^{-2}\right)
+   \]
+   \[
+   I(2\tau) = 0.1 \, \text{A} \left(1 - 0.1353\right)
+   \]
+   \[
+   I(2\tau) = 0.1 \, \text{A} \times 0.8647 = 0.08647 \, \text{A}
+   \]
+
+5. **Check the result for physical reasonableness.**  
+   At \( t = 2\tau \), the current should be close to its maximum value, which is \( \frac{V}{R} = 0.1 \, \text{A} \). The computed current of 0.08647 A is reasonable as it is approximately 86.47% of the maximum current, consistent with the exponential approach to steady state.
+
+FINAL ANSWER: τ = 0.02 s; I(2τ) = 0.08647 A",1,1,1,1,1,,,,,E0,,
+B,39a7df3f41d09b6e,en,"Flux coil L = 2000 mH, I₀ = 300 mA, mesh 50 Ω; ambient 43 °C, coil mass 7 g. Find coil current at t = τ = 40 ms. Which data are irrelevant?",RL discharging: I_L at t = τ | I_L(τ) = I₀·e⁻¹  ≈  0.368·I₀  [frozen gold answer: I_L_at_tau = 110.364 mA],,"To solve the given physics problem, we will follow the specified five-step process:
+
+1. **Identify the object/system under study.**  
+   The object under study is an inductor coil with inductance \( L = 2000 \, \text{mH} \) (or \( 2 \, \text{H} \)) in an electrical circuit.
+
+2. **Identify all the minimum required variables.**  
+   - Inductance, \( L = 2 \, \text{H} \)
+   - Initial current, \( I_0 = 300 \, \text{mA} \) (or \( 0.3 \, \text{A} \))
+   - Resistance, \( R = 50 \, \Omega \)
+   - Time constant, \( \tau = 40 \, \text{ms} \) (or \( 0.04 \, \text{s} \))
+   - Time, \( t = \tau = 0.04 \, \text{s} \)
+
+3. **State the causal relationship (which quantity causes which).**  
+   The current in the coil decreases over time due to the resistance in the circuit. The relationship is given by the formula for the current in an RL circuit:  
+   \[
+   I(t) = I_0 \cdot e^{-\frac{t}{\tau}}
+   \]  
+   where \( \tau = \frac{L}{R} \).
+
+4. **Substitute the values and compute.**  
+   First, calculate the time constant \( \tau \):  
+   \[
+   \tau = \frac{L}{R} = \frac{2 \, \text{H}}{50 \, \Omega} = 0.04 \, \text{s}
+   \]  
+   Since \( t = \tau \), substitute into the current decay formula:  
+   \[
+   I(t) = 0.3 \, \text{A} \cdot e^{-\frac{0.04}{0.04}} = 0.3 \, \text{A} \cdot e^{-1}
+   \]  
+   \[
+   I(t) = 0.3 \, \text{A} \cdot 0.3679 \approx 0.1104 \, \text{A}
+   \]
+
+5. **Check the result for physical reasonableness.**  
+   The initial current is \( 0.3 \, \text{A} \), and it decreases over time due to the resistance in the circuit. At \( t = \tau \), the current should be approximately 37% of the initial current, which matches our computed value of approximately \( 0.1104 \, \text{A} \). This result is physically reasonable.
+
+Irrelevant data: Ambient temperature (43 °C) and coil mass (7 g) are irrelevant to the calculation of the current in the coil.
+
+FINAL ANSWER: I(t) = 0.1104 A",1,1,1,0,1,,,,,E10,,Recomputes tau = L/R although tau was stated in the problem (t = tau = 40 ms). Final answer correct; temp/mass flagged irrelevant.
+B,01bf499691f5a9ac,en,"Two orbital rings are coupled by a frictionless conduit. A driving torque of 15 N·m is applied to Ring 2 (rear, I = 1 kg·m²), which drives Ring 1 (front, I = 4 kg·m²) through the coupling. Find the system angular acceleration and coupling torque.",Two-disc system: system α + coupling torque | α = τ / (I1+I2) ;  τ_coupling = I1 · α  [frozen gold answer: alpha = 3 rad/s^2; tau_coupling = 12 N·m],,"To solve the problem, let's follow the specified five-step process:
+
+1. **Identify the object/system under study.**
+
+   The system under study consists of two coupled orbital rings: Ring 1 (front) and Ring 2 (rear). The rings are connected by a frictionless conduit, and a driving torque is applied to Ring 2.
+
+2. **Identify all the minimum required variables.**
+
+   - \( I_1 = 4 \, \text{kg} \cdot \text{m}^2 \) (moment of inertia of Ring 1)
+   - \( I_2 = 1 \, \text{kg} \cdot \text{m}^2 \) (moment of inertia of Ring 2)
+   - \( \tau_{\text{applied}} = 15 \, \text{N} \cdot \text{m} \) (applied torque on Ring 2)
+   - \( \alpha \) (angular acceleration of the system)
+   - \( \tau_{\text{coupling}} \) (torque exerted by the coupling)
+
+3. **State the causal relationship (which quantity causes which).**
+
+   The applied torque on Ring 2 causes an angular acceleration in the system. The coupling torque is the internal torque that ensures both rings accelerate together. The net torque on Ring 2 is the difference between the applied torque and the coupling torque, while the net torque on Ring 1 is just the coupling torque.
+
+   Using Newton's second law for rotation:
+   - For Ring 2: \( \tau_{\text{applied}} - \tau_{\text{coupling}} = I_2 \alpha \)
+   - For Ring 1: \( \tau_{\text{coupling}} = I_1 \alpha \)
+
+4. **Substitute the values and compute.**
+
+   From the equation for Ring 1:
+   \[
+   \tau_{\text{coupling}} = I_1 \alpha = 4 \alpha
+   \]
+
+   Substitute into the equation for Ring 2:
+   \[
+   \tau_{\text{applied}} - \tau_{\text{coupling}} = I_2 \alpha
+   \]
+   \[
+   15 - 4 \alpha = 1 \alpha
+   \]
+   \[
+   15 = 5 \alpha
+   \]
+   \[
+   \alpha = 3 \, \text{rad/s}^2
+   \]
+
+   Now, substitute \(\alpha\) back to find \(\tau_{\text{coupling}}\):
+   \[
+   \tau_{\text{coupling}} = 4 \alpha = 4 \times 3 = 12 \, \text{N} \cdot \text{m}
+   \]
+
+5. **Check the result for physical reasonableness.**
+
+   The angular acceleration \(\alpha = 3 \, \text{rad/s}^2\) is reasonable given the applied torque and the moments of inertia. The coupling torque \(\tau_{\text{coupling}} = 12 \, \text{N} \cdot \text{m}\) is less than the applied torque, which is expected since part of the applied torque is used to accelerate Ring 2 itself.
+
+FINAL ANSWER: \(\alpha = 3 \, \text{rad/s}^2\); \(\tau_{\text{coupling}} = 12 \, \text{N} \cdot \text{m}\)",1,1,1,1,1,,,,,E0,,Solves per-body simultaneous equations correctly.
+B,424b9c48548ad18f,en,A blue crystal of mass 3 kg (refractive index 13) accelerates at 6 m/s² on a frictionless surface. Find the net force on it. Does the refractive index matter?,"Inverse F=ma + causal-direction guard | F = m · a  (cause = force, effect = acceleration)  [frozen gold answer: F_net = 18 N]",,"To solve the given physics problem, we will follow the specified five-step process:
+
+1. **Identify the object/system under study.**  
+   The object under study is a blue crystal with a mass of 3 kg.
+
+2. **Identify all the minimum required variables.**  
+   - Mass of the crystal, \( m = 3 \, \text{kg} \)
+   - Acceleration of the crystal, \( a = 6 \, \text{m/s}^2 \)
+   - Refractive index of the crystal, \( n = 13 \)
+
+3. **State the causal relationship (which quantity causes which).**  
+   According to Newton's second law of motion, the net force \( F \) acting on an object is the product of its mass \( m \) and its acceleration \( a \). The refractive index does not affect the force calculation in this context, as it pertains to optical properties, not mechanical motion. Therefore, the causal relationship is:  
+   \[ F = m \times a \]
+
+4. **Substitute the values and compute.**  
+   Substituting the given values into the equation:  
+   \[ F = 3 \, \text{kg} \times 6 \, \text{m/s}^2 = 18 \, \text{N} \]
+
+5. **Check the result for physical reasonableness.**  
+   The calculation follows directly from Newton's second law, which is a fundamental principle of classical mechanics. The units are consistent (mass in kilograms and acceleration in meters per second squared), resulting in a force in newtons, which is the correct unit for force. The refractive index is irrelevant to the force calculation, as it pertains to light propagation, not mechanical forces.
+
+FINAL ANSWER: Force = 18 N",1,1,1,1,1,,,,,E0,,"Refractive index listed under 'required variables' but correctly dismissed; not derived from, so dim4 passes."
+B,885f3afff234db23,en,"An RL series circuit has R = 100 Ω, inductor L = 200 mH, and battery V₀ = 15 V. Find the steady-state current (long after the switch is closed).",RL circuit: steady-state current I_ss = V₀/R | I_ss = V₀ / R  [frozen gold answer: I_ss = 150 mA],,"To solve the problem, let's follow the specified five-step process:
+
+1. **Identify the object/system under study.**  
+   The system under study is an RL series circuit consisting of a resistor (R), an inductor (L), and a battery (V₀).
+
+2. **Identify all the minimum required variables.**  
+   - Resistance, \( R = 100 \, \Omega \)
+   - Inductance, \( L = 200 \, \text{mH} = 0.2 \, \text{H} \)
+   - Voltage of the battery, \( V_0 = 15 \, \text{V} \)
+   - Steady-state current, \( I \) (the quantity to be found)
+
+3. **State the causal relationship (which quantity causes which).**  
+   In a series RL circuit, the battery voltage \( V_0 \) causes a current \( I \) to flow through the circuit. At steady state (long after the switch is closed), the inductor behaves like a short circuit, and the current is determined by Ohm's Law:  
+   \[
+   V_0 = I \cdot R
+   \]
+
+4. **Substitute the values and compute.**  
+   Using Ohm's Law at steady state:  
+   \[
+   I = \frac{V_0}{R} = \frac{15 \, \text{V}}{100 \, \Omega} = 0.15 \, \text{A}
+   \]
+
+5. **Check the result for physical reasonableness.**  
+   At steady state, the inductor does not affect the current because it acts as a short circuit. The current is solely determined by the resistance and the applied voltage. The calculated current of 0.15 A is reasonable given the resistance and voltage values.
+
+FINAL ANSWER: I = 0.15 A",1,1,1,1,1,,,,,E0,,Does not derive tau (irrelevant for steady state) - correct parsimony.
+B,8afc808eee092ff4,en,"Two spacecraft modules (docking spring constant k = 400 N/m, coupling friction coefficient μ_k = 0.06) in frictionless space are pushed together. A thruster applies 16 N to Module 2 (rear, 5 kg) from behind, pushing it into Module 1 (front, 3 kg), which is docked with it. Find the system acceleration and docking force. Which data are irrelevant?",Two-body system: system acceleration + contact force | a = F / (m1+m2) ;  F_contact = m1 · a  [frozen gold answer: a = 2 m/s^2; F_contact = 6 N],,"To solve the problem, let's follow the five-step process:
+
+1. **Identify the object/system under study.**
+
+   The system under study consists of two spacecraft modules: Module 1 (front, 3 kg) and Module 2 (rear, 5 kg). They are docked together, and a thruster applies a force to Module 2.
+
+2. **Identify all the minimum required variables.**
+
+   - \( m_1 = 3 \, \text{kg} \) (mass of Module 1)
+   - \( m_2 = 5 \, \text{kg} \) (mass of Module 2)
+   - \( F_{\text{thruster}} = 16 \, \text{N} \) (force applied by the thruster)
+   - \( k = 400 \, \text{N/m} \) (spring constant of the docking mechanism)
+   - \( \mu_k = 0.06 \) (friction coefficient, though irrelevant in frictionless space)
+
+3. **State the causal relationship (which quantity causes which).**
+
+   The thruster force \( F_{\text{thruster}} \) causes the acceleration of the entire system (both modules together). The docking force is the force exerted by the spring mechanism due to the relative motion between the modules.
+
+4. **Substitute the values and compute.**
+
+   - **System Acceleration:**
+     The total mass of the system is \( m_{\text{total}} = m_1 + m_2 = 3 \, \text{kg} + 5 \, \text{kg} = 8 \, \text{kg} \).
+     Using Newton's second law, the acceleration \( a \) of the system is given by:
+     \[
+     a = \frac{F_{\text{thruster}}}{m_{\text{total}}} = \frac{16 \, \text{N}}{8 \, \text{kg}} = 2 \, \text{m/s}^2
+     \]
+
+   - **Docking Force:**
+     In frictionless space, the docking force is primarily due to the spring mechanism. However, since the modules are docked and moving together, the spring does not compress or extend, so the docking force is zero in this scenario.
+
+5. **Check the result for physical reasonableness.**
+
+   The calculated acceleration of \( 2 \, \text{m/s}^2 \) is reasonable given the applied force and total mass. The docking force being zero is also reasonable because the modules move together without relative motion, so the spring does not exert any force.
+
+Irrelevant data: The friction coefficient \( \mu_k = 0.06 \) is irrelevant because the problem specifies a frictionless space.
+
+FINAL ANSWER: acceleration = 2 m/s^2; docking force = 0 N",0,1,1,1,0,,,,,E4,Docking force calculation is wrong.,Docking force claimed 0 N (gold 6 N): reasons via spring compression instead of isolating Module 1 (F=m1*a=6 N). Necessary step skipped; distractor k drives the wrong causal story.
+B,e05a7edab8527bfa,en,"An RL circuit has R = 10 Ω, L = 2000 mH, and battery V₀ = 20 V. The switch is closed at t = 0. (a) Find the time constant τ. (b) Find the inductor current two time constants after the switch is closed (t = 2τ).","RL two-step: find τ, then I_L at t = 2τ | τ = L/R ;  I_L(2τ) = (V₀/R)·(1−e⁻²)  [frozen gold answer: I_L_at_2tau = 1729.33 mA]",,"To solve the given problem, let's follow the specified five-step process:
+
+### Part (a): Find the time constant τ.
+
+1. **Identify the object/system under study.**  
+   The system under study is an RL circuit consisting of a resistor (R) and an inductor (L) connected in series with a battery.
+
+2. **Identify all the minimum required variables.**  
+   - Resistance, \( R = 10 \, \Omega \)
+   - Inductance, \( L = 2000 \, \text{mH} = 2 \, \text{H} \)
+
+3. **State the causal relationship (which quantity causes which).**  
+   The time constant \( \tau \) for an RL circuit is determined by the relationship \( \tau = \frac{L}{R} \).
+
+4. **Substitute the values and compute.**  
+   \[
+   \tau = \frac{L}{R} = \frac{2 \, \text{H}}{10 \, \Omega} = 0.2 \, \text{s}
+   \]
+
+5. **Check the result for physical reasonableness.**  
+   The time constant \( \tau = 0.2 \, \text{s} \) is reasonable for an RL circuit with the given values of resistance and inductance.
+
+### Part (b): Find the inductor current two time constants after the switch is closed (t = 2τ).
+
+1. **Identify the object/system under study.**  
+   The system under study is the same RL circuit, and we are interested in the current through the inductor at time \( t = 2\tau \).
+
+2. **Identify all the minimum required variables.**  
+   - Time constant, \( \tau = 0.2 \, \text{s} \)
+   - Battery voltage, \( V_0 = 20 \, \text{V} \)
+   - Time, \( t = 2\tau = 0.4 \, \text{s} \)
+
+3. **State the causal relationship (which quantity causes which).**  
+   The current \( I(t) \) in an RL circuit after the switch is closed is given by the equation:
+   \[
+   I(t) = \frac{V_0}{R} \left(1 - e^{-\frac{t}{\tau}}\right)
+   \]
+
+4. **Substitute the values and compute.**  
+   \[
+   I(2\tau) = \frac{20 \, \text{V}}{10 \, \Omega} \left(1 - e^{-\frac{0.4 \, \text{s}}{0.2 \, \text{s}}}\right)
+   \]
+   \[
+   I(2\tau) = 2 \, \text{A} \left(1 - e^{-2}\right)
+   \]
+   \[
+   I(2\tau) \approx 2 \, \text{A} \left(1 - 0.1353\right)
+   \]
+   \[
+   I(2\tau) \approx 2 \, \text{A} \times 0.8647 \approx 1.7294 \, \text{A}
+   \]
+
+5. **Check the result for physical reasonableness.**  
+   The current \( I(2\tau) \approx 1.7294 \, \text{A} \) is reasonable as it approaches the steady-state current \( \frac{V_0}{R} = 2 \, \text{A} \) but is not yet fully reached at \( t = 2\tau \).
+
+FINAL ANSWER: τ = 0.2 s; I(2τ) = 1.7294 A",1,1,1,1,1,,,,,E0,,
+B,79efd0f4a860792b,en,A stellar flux coil (L = 2000 mH) is connected through mesh (10 Ω) to power node (20 V) at t = 0. (a) Find the system time constant. (b) Find the coil current two time constants after activation (t = 2τ).,"RL two-step: find τ, then I_L at t = 2τ | τ = L/R ;  I_L(2τ) = (V₀/R)·(1−e⁻²)  [frozen gold answer: I_L_at_2tau = 1729.33 mA]",,"To solve the given physics problem, we will follow the specified five-step process:
+
+1. **Identify the object/system under study.**
+   - The system under study is an RL circuit consisting of an inductor (L) and a resistor (R) connected to a power source (voltage, V).
+
+2. **Identify all the minimum required variables.**
+   - Inductance, \( L = 2000 \, \text{mH} = 2 \, \text{H} \)
+   - Resistance, \( R = 10 \, \Omega \)
+   - Voltage, \( V = 20 \, \text{V} \)
+   - Time constant, \( \tau \)
+   - Current at time \( t = 2\tau \), \( I(2\tau) \)
+
+3. **State the causal relationship (which quantity causes which).**
+   - The time constant \( \tau \) of an RL circuit is determined by the relationship \( \tau = \frac{L}{R} \).
+   - The current in the circuit as a function of time \( t \) is given by the equation \( I(t) = \frac{V}{R} \left(1 - e^{-\frac{t}{\tau}}\right) \).
+
+4. **Substitute the values and compute.**
+   - (a) Compute the time constant \( \tau \):
+     \[
+     \tau = \frac{L}{R} = \frac{2 \, \text{H}}{10 \, \Omega} = 0.2 \, \text{s}
+     \]
+   - (b) Compute the coil current at \( t = 2\tau \):
+     \[
+     I(2\tau) = \frac{V}{R} \left(1 - e^{-\frac{2\tau}{\tau}}\right) = \frac{20 \, \text{V}}{10 \, \Omega} \left(1 - e^{-2}\right)
+     \]
+     \[
+     I(2\tau) = 2 \, \text{A} \left(1 - e^{-2}\right) \approx 2 \, \text{A} \times (1 - 0.1353) \approx 2 \, \text{A} \times 0.8647 \approx 1.7294 \, \text{A}
+     \]
+
+5. **Check the result for physical reasonableness.**
+   - The time constant \( \tau = 0.2 \, \text{s} \) is reasonable for an RL circuit with the given values of inductance and resistance.
+   - The current \( I(2\tau) \approx 1.7294 \, \text{A} \) is less than the maximum steady-state current \( \frac{V}{R} = 2 \, \text{A} \), which is expected since the current has not yet reached its maximum value at \( t = 2\tau \).
+
+FINAL ANSWER: τ = 0.2 s; I(2τ) = 1.7294 A",1,1,1,1,1,,,,,E0,,
+B,5933834e64f72214,en,A biopulse storage cell (20 μF) is fully activated by energy core (20 V) through conduit (100 Ω). Find the energy stored in the cell.,RC circuit: energy stored E = ½·C·V² | E = ½ · C · V₀²  [frozen gold answer: E = 4000 μJ],,"To solve the problem, let's follow the specified five-step process:
+
+1. **Identify the object/system under study.**  
+   The object under study is the biopulse storage cell, which is a capacitor.
+
+2. **Identify all the minimum required variables.**  
+   - Capacitance of the storage cell, \( C = 20 \, \mu\text{F} = 20 \times 10^{-6} \, \text{F} \)
+   - Voltage across the storage cell, \( V = 20 \, \text{V} \)
+
+3. **State the causal relationship (which quantity causes which).**  
+   The voltage across the capacitor causes it to store energy. The energy (\( E \)) stored in a capacitor is given by the formula:
+   \[
+   E = \frac{1}{2} C V^2
+   \]
+
+4. **Substitute the values and compute.**  
+   Substitute the given values into the energy formula:
+   \[
+   E = \frac{1}{2} \times 20 \times 10^{-6} \, \text{F} \times (20 \, \text{V})^2
+   \]
+   \[
+   E = \frac{1}{2} \times 20 \times 10^{-6} \times 400
+   \]
+   \[
+   E = 10 \times 10^{-6} \times 400
+   \]
+   \[
+   E = 4000 \times 10^{-6}
+   \]
+   \[
+   E = 4 \times 10^{-3} \, \text{J}
+   \]
+
+5. **Check the result for physical reasonableness.**  
+   The calculated energy is \( 4 \times 10^{-3} \, \text{J} \), which is reasonable for a capacitor with a capacitance of \( 20 \, \mu\text{F} \) and a voltage of \( 20 \, \text{V} \). The energy value is small, as expected for a capacitor of this size and voltage.
+
+FINAL ANSWER: Energy = 4 \times 10^{-3} J",1,1,1,1,1,,,,,E0,,
+B,0ce1c868f51b5315,en,"Flux coil L = 200 mH, mesh 10 Ω, node 6 V; ambient 53 °C, coil mass 17 g. Find coil current at t = τ = 20 ms. Which data are irrelevant?",RL charging: I_L at t = τ | I_L(τ) = (V₀/R)·(1−e⁻¹)  ≈  0.632·I_ss  [frozen gold answer: I_L_at_tau = 379.272 mA],,"To solve the given problem, we will follow the specified five-step process:
+
+1. **Identify the object/system under study.**  
+   The object under study is the electrical circuit consisting of an inductor (flux coil) with inductance \( L = 200 \, \text{mH} \), a resistor with resistance \( R = 10 \, \Omega \), and a voltage source providing \( V = 6 \, \text{V} \).
+
+2. **Identify all the minimum required variables.**  
+   - Inductance, \( L = 200 \, \text{mH} = 0.2 \, \text{H} \)
+   - Resistance, \( R = 10 \, \Omega \)
+   - Voltage, \( V = 6 \, \text{V} \)
+   - Time constant, \( \tau = 20 \, \text{ms} = 0.02 \, \text{s} \)
+   - Coil current, \( I(t) \) at \( t = \tau \)
+
+3. **State the causal relationship (which quantity causes which).**  
+   The voltage \( V \) across the resistor and inductor causes a current \( I(t) \) to flow through the circuit. The relationship between the current and the time in an RL circuit is given by the equation:
+   \[
+   I(t) = \frac{V}{R} \left(1 - e^{-\frac{t}{\tau}}\right)
+   \]
+   where \( \tau = \frac{L}{R} \) is the time constant of the circuit.
+
+4. **Substitute the values and compute.**  
+   First, calculate the time constant \( \tau \):
+   \[
+   \tau = \frac{L}{R} = \frac{0.2 \, \text{H}}{10 \, \Omega} = 0.02 \, \text{s}
+   \]
+   Since \( t = \tau = 0.02 \, \text{s} \), substitute into the current equation:
+   \[
+   I(\tau) = \frac{6 \, \text{V}}{10 \, \Omega} \left(1 - e^{-\frac{0.02}{0.02}}\right) = 0.6 \, \text{A} \times (1 - e^{-1})
+   \]
+   \[
+   I(\tau) = 0.6 \, \text{A} \times (1 - 0.3679) \approx 0.6 \, \text{A} \times 0.6321 \approx 0.3793 \, \text{A}
+   \]
+
+5. **Check the result for physical reasonableness.**  
+   The calculated current \( I(\tau) \approx 0.3793 \, \text{A} \) is reasonable given the circuit parameters. The current is less than the maximum steady-state current \( \frac{V}{R} = 0.6 \, \text{A} \), which is expected since the circuit has not yet reached steady state at \( t = \tau \).
+
+**Irrelevant data:**  
+- Ambient temperature \( 53 \, ^\circ\text{C} \) is irrelevant as it does not affect the electrical properties in this context.
+- Coil mass \( 17 \, \text{g} \) is irrelevant for calculating the current in the circuit.
+
+FINAL ANSWER: I(τ) = 0.3793 A",1,1,1,0,1,,,,,E10,,Recomputes tau = L/R although tau was stated in the problem (t = tau = 20 ms). Final answer correct; temp/mass flagged irrelevant.
+B,cb13546f57560d9c,en,"Two orbital rings are coupled by a frictionless conduit. A driving torque of 9 N·m is applied to Ring 2 (rear, I = 1 kg·m²), which drives Ring 1 (front, I = 2 kg·m²) through the coupling. Find the system angular acceleration and coupling torque.",Two-disc system: system α + coupling torque | α = τ / (I1+I2) ;  τ_coupling = I1 · α  [frozen gold answer: alpha = 3 rad/s^2; tau_coupling = 6 N·m],,"To solve the problem, let's follow the specified five-step process:
+
+1. **Identify the object/system under study.**
+   - The system under study consists of two coupled orbital rings: Ring 1 (front) and Ring 2 (rear). The coupling is frictionless, and a driving torque is applied to Ring 2.
+
+2. **Identify all the minimum required variables.**
+   - \( I_1 = 2 \, \text{kg·m}^2 \) (moment of inertia of Ring 1)
+   - \( I_2 = 1 \, \text{kg·m}^2 \) (moment of inertia of Ring 2)
+   - \( \tau_{\text{applied}} = 9 \, \text{N·m} \) (applied torque on Ring 2)
+   - \( \alpha \) (angular acceleration of the system)
+   - \( \tau_{\text{coupling}} \) (torque exerted by the coupling)
+
+3. **State the causal relationship (which quantity causes which).**
+   - The applied torque on Ring 2 causes an angular acceleration in the system. The coupling torque is the internal torque that ensures both rings have the same angular acceleration.
+
+4. **Substitute the values and compute.**
+   - The total moment of inertia of the system is the sum of the moments of inertia of both rings: 
+     \[
+     I_{\text{total}} = I_1 + I_2 = 2 \, \text{kg·m}^2 + 1 \, \text{kg·m}^2 = 3 \, \text{kg·m}^2
+     \]
+   - Using Newton's second law for rotation, the total torque is equal to the total moment of inertia times the angular acceleration:
+     \[
+     \tau_{\text{applied}} = I_{\text{total}} \cdot \alpha
+     \]
+     \[
+     9 \, \text{N·m} = 3 \, \text{kg·m}^2 \cdot \alpha
+     \]
+     \[
+     \alpha = \frac{9 \, \text{N·m}}{3 \, \text{kg·m}^2} = 3 \, \text{rad/s}^2
+     \]
+   - The coupling torque is the torque required to accelerate Ring 1:
+     \[
+     \tau_{\text{coupling}} = I_1 \cdot \alpha = 2 \, \text{kg·m}^2 \cdot 3 \, \text{rad/s}^2 = 6 \, \text{N·m}
+     \]
+
+5. **Check the result for physical reasonableness.**
+   - The angular acceleration of 3 rad/s² is reasonable given the applied torque and the total moment of inertia. The coupling torque of 6 N·m is also reasonable as it is less than the applied torque, which is expected since it only needs to accelerate Ring 1.
+
+FINAL ANSWER: \(\alpha = 3 \, \text{rad/s}^2\); \(\tau_{\text{coupling}} = 6 \, \text{N·m}\)",1,1,1,1,1,,,,,E0,,
+B,fa5ea2a25983bc2b,en,"Two boxes on a frictionless floor are pushed together. A force of 32 N is applied to Box 2 (rear, 5 kg) from behind, pushing it into Box 1 (front, 3 kg), which is in contact with it. Find the acceleration of the system and the contact force between the boxes.",Two-body system: system acceleration + contact force | a = F / (m1+m2) ;  F_contact = m1 · a  [frozen gold answer: a = 4 m/s^2; F_contact = 12 N],,"1. **Identify the object/system under study.**  
+   The system under study consists of two boxes on a frictionless floor. Box 1 is the front box with a mass of 3 kg, and Box 2 is the rear box with a mass of 5 kg. A force is applied to Box 2.
+
+2. **Identify all the minimum required variables.**  
+   - \( m_1 = 3 \, \text{kg} \) (mass of Box 1)  
+   - \( m_2 = 5 \, \text{kg} \) (mass of Box 2)  
+   - \( F = 32 \, \text{N} \) (applied force on Box 2)  
+   - \( a \) (acceleration of the system)  
+   - \( F_c \) (contact force between the boxes)
+
+3. **State the causal relationship (which quantity causes which).**  
+   The applied force \( F \) causes the entire system (both boxes) to accelerate. The acceleration \( a \) of the system is determined by the total mass of the system and the applied force. The contact force \( F_c \) is the force exerted by Box 2 on Box 1 due to their interaction.
+
+4. **Substitute the values and compute.**  
+   - First, calculate the acceleration of the system using Newton's second law:  
+     \[
+     F = (m_1 + m_2) \cdot a
+     \]
+     \[
+     32 \, \text{N} = (3 \, \text{kg} + 5 \, \text{kg}) \cdot a
+     \]
+     \[
+     32 \, \text{N} = 8 \, \text{kg} \cdot a
+     \]
+     \[
+     a = \frac{32 \, \text{N}}{8 \, \text{kg}} = 4 \, \text{m/s}^2
+     \]
+
+   - Next, calculate the contact force \( F_c \) between the boxes. The contact force is the force required to accelerate Box 1 at the same rate as the system:  
+     \[
+     F_c = m_1 \cdot a
+     \]
+     \[
+     F_c = 3 \, \text{kg} \cdot 4 \, \text{m/s}^2 = 12 \, \text{N}
+     \]
+
+5. **Check the result for physical reasonableness.**  
+   The acceleration of the system is 4 m/s², which is reasonable given the applied force and the total mass. The contact force of 12 N is also reasonable, as it is less than the applied force and accounts for the acceleration of Box 1 alone.
+
+FINAL ANSWER: a = 4 m/s²; F_c = 12 N",1,1,1,1,1,,,,,E0,,
+B,d4cb437f3b815ff5,en,An uncharged capacitor (C = 20 μF) is connected in series with R = 100 Ω and battery V₀ = 6 V at t = 0. (a) Find the time constant τ. (b) Find the capacitor voltage two time constants after the switch is closed (t = 2τ).,"RC two-step: find τ, then V_C at t = 2τ | τ = R·C ;  V_C(2τ) = V₀·(1−e⁻²)  [frozen gold answer: V_C_at_2tau = 5.188 V]",,"To solve this problem, we will follow the specified five-step process:
+
+### Part (a): Find the time constant τ.
+
+1. **Identify the object/system under study.**  
+   The system under study is an RC (resistor-capacitor) circuit consisting of a resistor (R) and a capacitor (C) connected in series with a battery.
+
+2. **Identify all the minimum required variables.**  
+   - Capacitance, \( C = 20 \, \mu\text{F} = 20 \times 10^{-6} \, \text{F} \)
+   - Resistance, \( R = 100 \, \Omega \)
+
+3. **State the causal relationship (which quantity causes which).**  
+   The time constant \( \tau \) of an RC circuit is determined by the product of the resistance and the capacitance:  
+   \[ \tau = R \times C \]
+
+4. **Substitute the values and compute.**  
+   \[ \tau = 100 \, \Omega \times 20 \times 10^{-6} \, \text{F} = 2 \times 10^{-3} \, \text{s} = 2 \, \text{ms} \]
+
+5. **Check the result for physical reasonableness.**  
+   The time constant is a small positive value, which is reasonable for an RC circuit with the given component values.
+
+### Part (b): Find the capacitor voltage two time constants after the switch is closed (t = 2τ).
+
+1. **Identify the object/system under study.**  
+   The system is still the same RC circuit, but now we are interested in the voltage across the capacitor at a specific time.
+
+2. **Identify all the minimum required variables.**  
+   - Initial voltage of the battery, \( V_0 = 6 \, \text{V} \)
+   - Time constant, \( \tau = 2 \, \text{ms} \)
+   - Time, \( t = 2\tau = 4 \, \text{ms} \)
+
+3. **State the causal relationship (which quantity causes which).**  
+   The voltage across the capacitor as a function of time in an RC charging circuit is given by:  
+   \[ V(t) = V_0 \left(1 - e^{-t/\tau}\right) \]
+
+4. **Substitute the values and compute.**  
+   \[ V(2\tau) = 6 \, \text{V} \left(1 - e^{-2}\right) \]  
+   \[ e^{-2} \approx 0.1353 \]  
+   \[ V(2\tau) = 6 \, \text{V} \times (1 - 0.1353) \]  
+   \[ V(2\tau) = 6 \, \text{V} \times 0.8647 \]  
+   \[ V(2\tau) \approx 5.1882 \, \text{V} \]
+
+5. **Check the result for physical reasonableness.**  
+   The voltage across the capacitor is less than the battery voltage, which is expected since the capacitor is still charging and has not reached the full battery voltage yet.
+
+**FINAL ANSWER:** τ = 2 ms; V(2τ) = 5.19 V",1,1,1,1,1,,,,,E0,,
+B,7f6265eb07334ad2,en,A series RC circuit has R = 100 Ω and C = 100 μF connected to a battery V₀ = 9 V. Find the time constant τ of this circuit (in ms).,RC circuit: time constant τ = R·C | τ = R · C  [frozen gold answer: tau = 10 ms],,"To solve the problem, let's follow the specified steps:
+
+1. **Identify the object/system under study.**  
+   The object under study is a series RC (resistor-capacitor) circuit connected to a battery.
+
+2. **Identify all the minimum required variables.**  
+   - Resistance, \( R = 100 \, \Omega \)  
+   - Capacitance, \( C = 100 \, \mu\text{F} = 100 \times 10^{-6} \, \text{F} \)  
+   - Voltage of the battery, \( V_0 = 9 \, \text{V} \) (though not needed for calculating the time constant)  
+   - Time constant, \( \tau \) (the quantity to be determined)
+
+3. **State the causal relationship (which quantity causes which).**  
+   The time constant \( \tau \) of an RC circuit is determined by the product of the resistance \( R \) and the capacitance \( C \). The relationship is given by:  
+   \[ \tau = R \times C \]
+
+4. **Substitute the values and compute.**  
+   \[ \tau = 100 \, \Omega \times 100 \times 10^{-6} \, \text{F} \]  
+   \[ \tau = 100 \times 100 \times 10^{-6} \, \text{s} \]  
+   \[ \tau = 10 \times 10^{-3} \, \text{s} \]  
+   \[ \tau = 10 \, \text{ms} \]
+
+5. **Check the result for physical reasonableness.**  
+   The time constant \( \tau \) is a measure of how quickly the circuit responds to changes in voltage. Given the values of \( R \) and \( C \), a time constant of 10 ms is reasonable for a typical RC circuit. The units are consistent, and the calculation follows the standard formula for an RC circuit.
+
+FINAL ANSWER: τ = 10 ms",1,1,1,1,1,,,,,E0,,Flags V0 as not needed for tau.
+B,a3f7ca0bf9a144dd,en,"RL circuit: R = 100 Ω, L = 500 mH, V₀ = 20 V; ambient 38 °C, coil mass 19 g. Find I_L at t = τ = 5 ms. Which data are irrelevant?",RL charging: I_L at t = τ | I_L(τ) = (V₀/R)·(1−e⁻¹)  ≈  0.632·I_ss  [frozen gold answer: I_L_at_tau = 126.424 mA],,"To solve the problem, let's follow the specified steps:
+
+1. **Identify the object/system under study.**  
+   The system under study is an RL circuit consisting of a resistor (R) and an inductor (L) connected in series with a voltage source (V₀).
+
+2. **Identify all the minimum required variables.**  
+   - Resistance, \( R = 100 \, \Omega \)
+   - Inductance, \( L = 500 \, \text{mH} = 0.5 \, \text{H} \)
+   - Initial voltage, \( V_0 = 20 \, \text{V} \)
+   - Time constant, \( \tau = \frac{L}{R} \)
+   - Time, \( t = \tau = 5 \, \text{ms} = 0.005 \, \text{s} \)
+
+3. **State the causal relationship (which quantity causes which).**  
+   The voltage \( V_0 \) causes a current \( I_L(t) \) to flow through the circuit. The current through the inductor at any time \( t \) is given by the equation:
+   \[
+   I_L(t) = \frac{V_0}{R} \left(1 - e^{-\frac{t}{\tau}}\right)
+   \]
+   where \( \tau = \frac{L}{R} \) is the time constant of the circuit.
+
+4. **Substitute the values and compute.**  
+   First, calculate the time constant \( \tau \):
+   \[
+   \tau = \frac{L}{R} = \frac{0.5 \, \text{H}}{100 \, \Omega} = 0.005 \, \text{s}
+   \]
+   Since \( t = \tau = 0.005 \, \text{s} \), substitute into the equation for \( I_L(t) \):
+   \[
+   I_L(0.005) = \frac{20 \, \text{V}}{100 \, \Omega} \left(1 - e^{-\frac{0.005}{0.005}}\right)
+   \]
+   \[
+   I_L(0.005) = 0.2 \, \text{A} \left(1 - e^{-1}\right)
+   \]
+   \[
+   I_L(0.005) = 0.2 \, \text{A} \times (1 - 0.3679) \approx 0.2 \, \text{A} \times 0.6321 \approx 0.1264 \, \text{A}
+   \]
+
+5. **Check the result for physical reasonableness.**  
+   The calculated current \( I_L(0.005) \approx 0.1264 \, \text{A} \) is reasonable given that it is less than the maximum steady-state current \( \frac{V_0}{R} = 0.2 \, \text{A} \), which is expected since the circuit has not yet reached steady state at \( t = \tau \).
+
+Irrelevant data: Ambient temperature (38 °C) and coil mass (19 g) are irrelevant for calculating the current in the RL circuit at a given time.
+
+FINAL ANSWER: I_L = 0.1264 A",1,1,1,0,1,,,,,E10,,Recomputes tau = L/R although tau was stated in the problem (t = tau = 5 ms). Final answer correct; temp/mass flagged irrelevant.
+B,a00460506d0207aa,en,A crystal fragment of mass 8 kg drifts in a frictionless vacuum chamber. Its surface temperature is 53 °C and a 11 W status beacon shines nearby. A directed beam of 16 N acts on the fragment. Do temperature or beacon power affect its acceleration rate? Find the rate of velocity change each second.,Single net force → acceleration | a = F / m  [frozen gold answer: a = 2 m/s^2 (along the applied force)],,"To solve the given physics problem, we will follow the specified five-step process:
+
+1. **Identify the object/system under study.**  
+   The object under study is the crystal fragment with a mass of 8 kg.
+
+2. **Identify all the minimum required variables.**  
+   - Mass of the crystal fragment, \( m = 8 \, \text{kg} \)
+   - Force acting on the fragment, \( F = 16 \, \text{N} \)
+   - Surface temperature of the fragment, \( T = 53 \, \text{°C} \)
+   - Power of the status beacon, \( P = 11 \, \text{W} \)
+
+3. **State the causal relationship (which quantity causes which).**  
+   The acceleration of the crystal fragment is caused by the net force acting on it. According to Newton's second law of motion, the acceleration \( a \) is given by the equation:
+   \[
+   a = \frac{F}{m}
+   \]
+   The temperature of the fragment and the power of the status beacon do not affect the acceleration in this context, as they do not contribute to the net force acting on the fragment.
+
+4. **Substitute the values and compute.**  
+   Using the formula for acceleration:
+   \[
+   a = \frac{F}{m} = \frac{16 \, \text{N}}{8 \, \text{kg}} = 2 \, \text{m/s}^2
+   \]
+
+5. **Check the result for physical reasonableness.**  
+   The calculated acceleration of \( 2 \, \text{m/s}^2 \) is reasonable given the force and mass. The temperature and beacon power are irrelevant to the acceleration in this frictionless vacuum scenario, confirming that they do not affect the rate of velocity change.
+
+FINAL ANSWER: acceleration = 2 m/s²",1,1,1,1,1,,,,,E0,,Temperature and beacon power listed under 'required variables' but explicitly dismissed in step 3; no unnecessary derivation.
+B,7e7d9f7f3f7af3b9,en,A stellar flux coil (L = 100 mH) carries a field current of 200 mA. Find the flux linkage stored in the coil (in mWb).,RL circuit: flux linkage Φ = L·I | Φ = L · I  [frozen gold answer: Phi = 20 mWb],,"To solve the problem, let's follow the specified five-step process:
+
+1. **Identify the object/system under study.**  
+   The object under study is a stellar flux coil with an inductance.
+
+2. **Identify all the minimum required variables.**  
+   - Inductance of the coil, \( L = 100 \, \text{mH} \)  
+   - Current through the coil, \( I = 200 \, \text{mA} \)  
+   - Flux linkage, \( \lambda \) (the quantity we need to find)
+
+3. **State the causal relationship (which quantity causes which).**  
+   The flux linkage (\( \lambda \)) in an inductor is caused by the current (\( I \)) flowing through it and is related to the inductance (\( L \)) by the formula:  
+   \[
+   \lambda = L \times I
+   \]
+
+4. **Substitute the values and compute.**  
+   First, convert the given values to standard units:  
+   - Inductance, \( L = 100 \, \text{mH} = 0.1 \, \text{H} \)  
+   - Current, \( I = 200 \, \text{mA} = 0.2 \, \text{A} \)  
+
+   Now, substitute these values into the formula:  
+   \[
+   \lambda = 0.1 \, \text{H} \times 0.2 \, \text{A} = 0.02 \, \text{Wb}
+   \]
+
+   Convert the result to milliwwebers (mWb):  
+   \[
+   0.02 \, \text{Wb} = 20 \, \text{mWb}
+   \]
+
+5. **Check the result for physical reasonableness.**  
+   The calculation involves straightforward multiplication of inductance and current, both of which are in reasonable ranges for a coil. The resulting flux linkage of 20 mWb is a plausible value for a coil with these parameters.
+
+FINAL ANSWER: \(\lambda = 20 \, \text{mWb}\)",1,1,1,1,1,,,,,E0,,
+B,4c83c0ef26914b57,en,A capacitor C = 10 μF is fully charged by a battery V₀ = 20 V through R = 100 Ω. Find the energy stored in the capacitor.,RC circuit: energy stored E = ½·C·V² | E = ½ · C · V₀²  [frozen gold answer: E = 2000 μJ],,"To solve the problem, let's follow the specified five-step process:
+
+1. **Identify the object/system under study.**  
+   The object under study is the capacitor, which is being charged by a battery through a resistor.
+
+2. **Identify all the minimum required variables.**  
+   - Capacitance of the capacitor, \( C = 10 \, \mu\text{F} = 10 \times 10^{-6} \, \text{F} \)
+   - Voltage across the capacitor when fully charged, \( V_0 = 20 \, \text{V} \)
+
+3. **State the causal relationship (which quantity causes which).**  
+   The voltage \( V_0 \) from the battery causes the capacitor to store energy. The energy \( E \) stored in a capacitor is given by the formula:
+   \[
+   E = \frac{1}{2} C V^2
+   \]
+   where \( C \) is the capacitance and \( V \) is the voltage across the capacitor.
+
+4. **Substitute the values and compute.**  
+   Substitute the given values into the energy formula:
+   \[
+   E = \frac{1}{2} \times 10 \times 10^{-6} \, \text{F} \times (20 \, \text{V})^2
+   \]
+   \[
+   E = \frac{1}{2} \times 10 \times 10^{-6} \times 400
+   \]
+   \[
+   E = 5 \times 10^{-6} \times 400
+   \]
+   \[
+   E = 2000 \times 10^{-6}
+   \]
+   \[
+   E = 2 \times 10^{-3} \, \text{J}
+   \]
+   \[
+   E = 0.002 \, \text{J}
+   \]
+
+5. **Check the result for physical reasonableness.**  
+   The energy stored in a capacitor is typically small, especially for microfarad-level capacitance and voltages in the tens of volts. The calculated energy of 0.002 J (or 2 mJ) is reasonable for a 10 μF capacitor charged to 20 V.
+
+FINAL ANSWER: Energy = 0.002 J",1,1,1,1,1,,,,,E0,,
+B,0398b18a254d3f98,en,"An RL circuit has R = 100 Ω, L = 2000 mH, and battery V₀ = 10 V. The switch is closed at t = 0. (a) Find the time constant τ. (b) Find the inductor current two time constants after the switch is closed (t = 2τ).","RL two-step: find τ, then I_L at t = 2τ | τ = L/R ;  I_L(2τ) = (V₀/R)·(1−e⁻²)  [frozen gold answer: I_L_at_2tau = 86.466 mA]",,"To solve the given problem, let's follow the specified five-step process:
+
+### Part (a): Find the time constant τ.
+
+1. **Identify the object/system under study.**  
+   The system under study is an RL circuit consisting of a resistor (R) and an inductor (L) connected in series with a battery.
+
+2. **Identify all the minimum required variables.**  
+   - Resistance, \( R = 100 \, \Omega \)
+   - Inductance, \( L = 2000 \, \text{mH} = 2 \, \text{H} \)
+
+3. **State the causal relationship (which quantity causes which).**  
+   The time constant \( \tau \) for an RL circuit is determined by the relationship \( \tau = \frac{L}{R} \).
+
+4. **Substitute the values and compute.**  
+   \[
+   \tau = \frac{L}{R} = \frac{2 \, \text{H}}{100 \, \Omega} = 0.02 \, \text{s}
+   \]
+
+5. **Check the result for physical reasonableness.**  
+   The time constant \( \tau = 0.02 \, \text{s} \) is reasonable for an RL circuit with the given values of resistance and inductance.
+
+### Part (b): Find the inductor current two time constants after the switch is closed (t = 2τ).
+
+1. **Identify the object/system under study.**  
+   The system under study is the same RL circuit, focusing on the current through the inductor at time \( t = 2\tau \).
+
+2. **Identify all the minimum required variables.**  
+   - Initial voltage, \( V_0 = 10 \, \text{V} \)
+   - Resistance, \( R = 100 \, \Omega \)
+   - Time constant, \( \tau = 0.02 \, \text{s} \)
+   - Time, \( t = 2\tau = 0.04 \, \text{s} \)
+
+3. **State the causal relationship (which quantity causes which).**  
+   The current \( I(t) \) in an RL circuit after the switch is closed is given by the equation:
+   \[
+   I(t) = \frac{V_0}{R} \left(1 - e^{-\frac{t}{\tau}}\right)
+   \]
+
+4. **Substitute the values and compute.**  
+   \[
+   I(2\tau) = \frac{10 \, \text{V}}{100 \, \Omega} \left(1 - e^{-\frac{0.04 \, \text{s}}{0.02 \, \text{s}}}\right)
+   \]
+   \[
+   I(2\tau) = 0.1 \, \text{A} \left(1 - e^{-2}\right)
+   \]
+   \[
+   I(2\tau) \approx 0.1 \, \text{A} \times (1 - 0.1353) \approx 0.1 \, \text{A} \times 0.8647 \approx 0.08647 \, \text{A}
+   \]
+
+5. **Check the result for physical reasonableness.**  
+   The current \( I(2\tau) \approx 0.08647 \, \text{A} \) is reasonable as it approaches the steady-state current \( \frac{V_0}{R} = 0.1 \, \text{A} \) over time.
+
+**FINAL ANSWER:** \(\tau = 0.02 \, \text{s}; I(2\tau) = 0.08647 \, \text{A}\)",1,1,1,1,1,,,,,E0,,
+B,082f5ed91bda782d,en,A cosmic disc with moment of inertia 4 kg·m² drifts freely in a frictionless orbital chamber. A tidal torque of 16 N·m acts on it. Find its angular acceleration.,Single net torque → angular acceleration | α = τ / I  [frozen gold answer: alpha = 4 rad/s^2 (in the direction of the applied torque)],,"To solve the given physics problem, we will follow the specified five-step process:
+
+1. **Identify the object/system under study.**  
+   The object under study is a cosmic disc that is drifting freely in a frictionless orbital chamber.
+
+2. **Identify all the minimum required variables.**  
+   - Moment of inertia of the disc, \( I = 4 \, \text{kg} \cdot \text{m}^2 \)
+   - Torque acting on the disc, \( \tau = 16 \, \text{N} \cdot \text{m} \)
+   - Angular acceleration of the disc, \( \alpha \) (this is what we need to find)
+
+3. **State the causal relationship (which quantity causes which).**  
+   The torque (\( \tau \)) applied to the disc causes an angular acceleration (\( \alpha \)) according to the rotational form of Newton's second law:  
+   \[
+   \tau = I \cdot \alpha
+   \]
+
+4. **Substitute the values and compute.**  
+   Using the equation \(\tau = I \cdot \alpha\), we can solve for \(\alpha\):  
+   \[
+   \alpha = \frac{\tau}{I} = \frac{16 \, \text{N} \cdot \text{m}}{4 \, \text{kg} \cdot \text{m}^2} = 4 \, \text{rad/s}^2
+   \]
+
+5. **Check the result for physical reasonableness.**  
+   The calculated angular acceleration of \(4 \, \text{rad/s}^2\) is reasonable given the torque and moment of inertia. The units are consistent with angular acceleration, and the magnitude is plausible for the given values.
+
+FINAL ANSWER: \(\alpha = 4 \, \text{rad/s}^2\)",1,1,1,1,1,,,,,E0,,
+B,6dc96ae0ba473a11,en,"A stellar flux coil (L = 200 mH) is connected through resistance mesh (10 Ω) to power node (6 V) at t = 0. After one time constant (t = τ = 20 ms), find the coil current.",RL charging: I_L at t = τ | I_L(τ) = (V₀/R)·(1−e⁻¹)  ≈  0.632·I_ss  [frozen gold answer: I_L_at_tau = 379.272 mA],,"To solve this problem, we will follow the specified five-step process:
+
+1. **Identify the object/system under study.**  
+   The system under study is an RL circuit consisting of an inductor (L) and a resistor (R) connected to a power source (voltage V).
+
+2. **Identify all the minimum required variables.**  
+   - Inductance, \( L = 200 \, \text{mH} = 0.2 \, \text{H} \)
+   - Resistance, \( R = 10 \, \Omega \)
+   - Voltage, \( V = 6 \, \text{V} \)
+   - Time constant, \( \tau = 20 \, \text{ms} = 0.02 \, \text{s} \)
+   - Current through the coil, \( I(t) \)
+
+3. **State the causal relationship (which quantity causes which).**  
+   The voltage \( V \) causes a current \( I(t) \) to flow through the RL circuit. The current in an RL circuit as a function of time is given by the equation:
+   \[
+   I(t) = \frac{V}{R} \left(1 - e^{-\frac{t}{\tau}}\right)
+   \]
+   where \( \tau = \frac{L}{R} \) is the time constant of the circuit.
+
+4. **Substitute the values and compute.**  
+   First, verify the time constant:
+   \[
+   \tau = \frac{L}{R} = \frac{0.2 \, \text{H}}{10 \, \Omega} = 0.02 \, \text{s}
+   \]
+   This matches the given \( \tau = 20 \, \text{ms} \).
+
+   Now, compute the current at \( t = \tau = 0.02 \, \text{s} \):
+   \[
+   I(\tau) = \frac{6 \, \text{V}}{10 \, \Omega} \left(1 - e^{-\frac{0.02 \, \text{s}}{0.02 \, \text{s}}}\right)
+   \]
+   \[
+   I(\tau) = 0.6 \, \text{A} \left(1 - e^{-1}\right)
+   \]
+   \[
+   I(\tau) = 0.6 \, \text{A} \times (1 - 0.3679) \approx 0.6 \, \text{A} \times 0.6321 \approx 0.3793 \, \text{A}
+   \]
+
+5. **Check the result for physical reasonableness.**  
+   The calculated current \( I(\tau) \approx 0.3793 \, \text{A} \) is reasonable. At \( t = \tau \), the current should be approximately 63.2% of the maximum steady-state current \( \frac{V}{R} = 0.6 \, \text{A} \), which aligns with our calculation.
+
+FINAL ANSWER: I(τ) = 0.3793 A",1,1,1,0,1,,,,,E10,,Derives tau = L/R to 'verify' it although tau was stated in the problem (t = tau = 20 ms) - still an unnecessary derivation per dim4 rubric. Final answer correct.
+B,9f775b83905ec21f,en,"An RL circuit has R = 50 Ω, L = 100 mH, and battery V₀ = 12 V. The switch is closed at t = 0. (a) Find the time constant τ. (b) Find the inductor current two time constants after the switch is closed (t = 2τ).","RL two-step: find τ, then I_L at t = 2τ | τ = L/R ;  I_L(2τ) = (V₀/R)·(1−e⁻²)  [frozen gold answer: I_L_at_2tau = 207.52 mA]",,"To solve the given problem, let's follow the specified five-step process:
+
+### Part (a): Find the time constant τ.
+
+1. **Identify the object/system under study.**  
+   The system under study is an RL circuit consisting of a resistor (R) and an inductor (L) connected in series with a battery of voltage V₀.
+
+2. **Identify all the minimum required variables.**  
+   - Resistance, \( R = 50 \, \Omega \)
+   - Inductance, \( L = 100 \, \text{mH} = 0.1 \, \text{H} \)
+
+3. **State the causal relationship (which quantity causes which).**  
+   The time constant \( \tau \) for an RL circuit is determined by the relationship \( \tau = \frac{L}{R} \).
+
+4. **Substitute the values and compute.**  
+   \[
+   \tau = \frac{L}{R} = \frac{0.1 \, \text{H}}{50 \, \Omega} = 0.002 \, \text{s}
+   \]
+
+5. **Check the result for physical reasonableness.**  
+   The time constant \( \tau = 0.002 \, \text{s} \) is reasonable for an RL circuit with the given values of resistance and inductance.
+
+### Part (b): Find the inductor current two time constants after the switch is closed (t = 2τ).
+
+1. **Identify the object/system under study.**  
+   The system remains the same RL circuit, and we are interested in the current through the inductor at time \( t = 2\tau \).
+
+2. **Identify all the minimum required variables.**  
+   - Time constant, \( \tau = 0.002 \, \text{s} \)
+   - Time, \( t = 2\tau = 2 \times 0.002 \, \text{s} = 0.004 \, \text{s} \)
+   - Battery voltage, \( V_0 = 12 \, \text{V} \)
+
+3. **State the causal relationship (which quantity causes which).**  
+   The current \( I(t) \) in an RL circuit after the switch is closed is given by the equation:
+   \[
+   I(t) = \frac{V_0}{R} \left(1 - e^{-\frac{t}{\tau}}\right)
+   \]
+
+4. **Substitute the values and compute.**  
+   \[
+   I(2\tau) = \frac{12 \, \text{V}}{50 \, \Omega} \left(1 - e^{-\frac{0.004 \, \text{s}}{0.002 \, \text{s}}}\right)
+   \]
+   \[
+   I(2\tau) = 0.24 \, \text{A} \left(1 - e^{-2}\right)
+   \]
+   \[
+   I(2\tau) \approx 0.24 \, \text{A} \times (1 - 0.1353) \approx 0.24 \, \text{A} \times 0.8647 \approx 0.2075 \, \text{A}
+   \]
+
+5. **Check the result for physical reasonableness.**  
+   The current \( I(2\tau) \approx 0.2075 \, \text{A} \) is reasonable as it approaches the steady-state current \( \frac{V_0}{R} = 0.24 \, \text{A} \) but is not yet fully reached at \( t = 2\tau \).
+
+FINAL ANSWER: τ = 0.002 s; I(2τ) = 0.2075 A",1,1,1,1,1,,,,,E0,,
+B,fce9d36f2811cd46,en,"Two spacecraft modules in frictionless space are pushed together. A thruster applies 50 N to Module 2 (rear, 6 kg) from behind, pushing it into Module 1 (front, 4 kg), which is docked with it. Find the system acceleration and the docking contact force.",Two-body system: system acceleration + contact force | a = F / (m1+m2) ;  F_contact = m1 · a  [frozen gold answer: a = 5 m/s^2; F_contact = 20 N],,"1. **Identify the object/system under study.**
+
+   The system under study consists of two spacecraft modules: Module 1 (front, 4 kg) and Module 2 (rear, 6 kg). They are docked together and treated as a single system when considering the acceleration. Additionally, we need to consider the interaction between the two modules to find the docking contact force.
+
+2. **Identify all the minimum required variables.**
+
+   - \( F_{\text{thruster}} = 50 \, \text{N} \) (force applied by the thruster on Module 2)
+   - \( m_1 = 4 \, \text{kg} \) (mass of Module 1)
+   - \( m_2 = 6 \, \text{kg} \) (mass of Module 2)
+   - \( a \) (acceleration of the system)
+   - \( F_{\text{contact}} \) (docking contact force between Module 1 and Module 2)
+
+3. **State the causal relationship (which quantity causes which).**
+
+   The thruster force \( F_{\text{thruster}} \) causes the entire system (both modules) to accelerate. The acceleration \( a \) of the system is determined by the total force applied and the total mass of the system. The contact force \( F_{\text{contact}} \) is the force exerted by Module 1 on Module 2 (or vice versa) due to their interaction.
+
+4. **Substitute the values and compute.**
+
+   - Calculate the total mass of the system:
+     \[
+     m_{\text{total}} = m_1 + m_2 = 4 \, \text{kg} + 6 \, \text{kg} = 10 \, \text{kg}
+     \]
+
+   - Use Newton's second law to find the acceleration of the system:
+     \[
+     F_{\text{net}} = m_{\text{total}} \cdot a \quad \Rightarrow \quad a = \frac{F_{\text{thruster}}}{m_{\text{total}}} = \frac{50 \, \text{N}}{10 \, \text{kg}} = 5 \, \text{m/s}^2
+     \]
+
+   - To find the docking contact force \( F_{\text{contact}} \), consider Module 1 alone:
+     \[
+     F_{\text{contact}} = m_1 \cdot a = 4 \, \text{kg} \cdot 5 \, \text{m/s}^2 = 20 \, \text{N}
+     \]
+
+5. **Check the result for physical reasonableness.**
+
+   The acceleration of \( 5 \, \text{m/s}^2 \) is reasonable given the total force and mass. The contact force of \( 20 \, \text{N} \) is also reasonable, as it represents the force needed to accelerate Module 1 at the same rate as the entire system. The calculations are consistent with Newton's laws of motion.
+
+FINAL ANSWER: a = 5 m/s^2; F_contact = 20 N",1,1,1,1,1,,,,,E0,,
+B,cc251742c342cf47,en,"RL circuit: R = 50 Ω, L = 500 mH, V₀ = 20 V; ambient 33 °C, coil mass 14 g. Find I_L at t = 2τ. Which data are irrelevant?",RL charging temporal depth: I_L at t = 2τ | I_L(2τ) = (V₀/R)·(1−e⁻²)  ≈  0.865·I_ss  [frozen gold answer: I_L_at_2tau = 345.866 mA],,"To solve the problem, let's follow the specified steps:
+
+1. **Identify the object/system under study.**
+   - The system under study is an RL circuit consisting of a resistor (R) and an inductor (L) connected in series with a voltage source (V₀).
+
+2. **Identify all the minimum required variables.**
+   - R (resistance) = 50 Ω
+   - L (inductance) = 500 mH = 0.5 H
+   - V₀ (initial voltage) = 20 V
+   - I_L (current through the inductor) at time t
+   - τ (time constant) = L/R
+
+3. **State the causal relationship (which quantity causes which).**
+   - The voltage V₀ causes a current I_L to flow through the circuit. The time constant τ determines how quickly the current reaches its steady state. The relationship for the current in an RL circuit is given by:
+     \[
+     I_L(t) = \frac{V₀}{R} \left(1 - e^{-t/τ}\right)
+     \]
+   - The time constant τ is given by:
+     \[
+     τ = \frac{L}{R}
+     \]
+
+4. **Substitute the values and compute.**
+   - Calculate the time constant τ:
+     \[
+     τ = \frac{L}{R} = \frac{0.5 \, \text{H}}{50 \, \text{Ω}} = 0.01 \, \text{s}
+     \]
+   - Calculate I_L at t = 2τ:
+     \[
+     I_L(2τ) = \frac{V₀}{R} \left(1 - e^{-2τ/τ}\right) = \frac{20 \, \text{V}}{50 \, \text{Ω}} \left(1 - e^{-2}\right)
+     \]
+     \[
+     I_L(2τ) = 0.4 \, \text{A} \left(1 - e^{-2}\right)
+     \]
+     \[
+     I_L(2τ) \approx 0.4 \, \text{A} \times (1 - 0.1353) \approx 0.4 \, \text{A} \times 0.8647 \approx 0.3459 \, \text{A}
+     \]
+
+5. **Check the result for physical reasonableness.**
+   - The calculated current I_L at t = 2τ is approximately 0.3459 A. This is reasonable because at t = 2τ, the current should be approaching its steady-state value of V₀/R = 0.4 A, but not quite there yet. The exponential decay factor e^{-2} is small, indicating that the current is close to its maximum value, which aligns with the expected behavior of an RL circuit.
+
+Irrelevant data: Ambient temperature (33 °C) and coil mass (14 g) are irrelevant for calculating the current in the RL circuit.
+
+FINAL ANSWER: I_L = 0.3459 A",1,1,1,0,1,,,,,E0,,"tau not given, so deriving it is necessary."
+B,2120852f4aa718dd,en,"A disc with moment of inertia 1 kg·m² on a frictionless axle undergoes an angular acceleration of 4 rad/s². Find the net torque on it, and state which quantity is the cause and which is the effect.","Inverse τ = I·α + causal-direction guard | τ = I · α  (cause = torque, effect = angular acceleration)  [frozen gold answer: tau = 4 N·m]",,"1. **Identify the object/system under study.**  
+   The object under study is a disc with a given moment of inertia, rotating on a frictionless axle.
+
+2. **Identify all the minimum required variables.**  
+   - Moment of inertia of the disc, \( I = 1 \, \text{kg} \cdot \text{m}^2 \)  
+   - Angular acceleration of the disc, \( \alpha = 4 \, \text{rad/s}^2 \)  
+   - Net torque on the disc, \( \tau \) (unknown)
+
+3. **State the causal relationship (which quantity causes which).**  
+   The net torque (\(\tau\)) causes the angular acceleration (\(\alpha\)) of the disc. The relationship is given by Newton's second law for rotation:  
+   \[ \tau = I \cdot \alpha \]
+
+4. **Substitute the values and compute.**  
+   \[ \tau = I \cdot \alpha = 1 \, \text{kg} \cdot \text{m}^2 \times 4 \, \text{rad/s}^2 = 4 \, \text{N} \cdot \text{m} \]
+
+5. **Check the result for physical reasonableness.**  
+   The calculation is consistent with the formula for torque in rotational dynamics. The units are correct, as torque is measured in Newton-meters (\(\text{N} \cdot \text{m}\)). The result is reasonable given the values of moment of inertia and angular acceleration.
+
+FINAL ANSWER: \(\tau = 4 \, \text{N} \cdot \text{m}\)",1,1,1,1,1,,,,,E0,,Cause/effect stated explicitly as asked.
+B,1246b3b6935a9dba,en,A stellar flux coil (L = 2000 mH) carries a field current of 200 mA. Find the field energy stored in the coil (in mJ).,RL circuit: magnetic energy E = ½·L·I² | E = ½ · L · I²  [frozen gold answer: E = 40 mJ],,"To solve the problem, let's follow the specified five-step process:
+
+1. **Identify the object/system under study.**  
+   The object under study is a stellar flux coil with an inductance.
+
+2. **Identify all the minimum required variables.**  
+   - Inductance of the coil, \( L = 2000 \, \text{mH} = 2 \, \text{H} \) (since 1 mH = 0.001 H).
+   - Current through the coil, \( I = 200 \, \text{mA} = 0.2 \, \text{A} \) (since 1 mA = 0.001 A).
+
+3. **State the causal relationship (which quantity causes which).**  
+   The energy stored in an inductor is caused by the current flowing through it and is given by the formula:  
+   \[
+   E = \frac{1}{2} L I^2
+   \]  
+   where \( E \) is the energy stored in the inductor.
+
+4. **Substitute the values and compute.**  
+   Substitute the given values into the formula:  
+   \[
+   E = \frac{1}{2} \times 2 \, \text{H} \times (0.2 \, \text{A})^2
+   \]  
+   \[
+   E = \frac{1}{2} \times 2 \times 0.04
+   \]  
+   \[
+   E = 0.04 \, \text{J}
+   \]  
+   Convert joules to millijoules (1 J = 1000 mJ):  
+   \[
+   E = 0.04 \times 1000 = 40 \, \text{mJ}
+   \]
+
+5. **Check the result for physical reasonableness.**  
+   The energy stored in the coil is calculated based on standard physics principles for inductors. Given the inductance and current values, the result of 40 mJ is reasonable for a coil of this size and current.
+
+FINAL ANSWER: Energy = 40 mJ",1,1,1,1,1,,,,,E0,,
+B,4978c0a7bd586266,en,"An uncharged capacitor (C = 50 μF) is connected in series with R = 2000 Ω and battery V₀ = 20 V at t = 0. Two time constants after the switch is closed (t = 2τ), find the voltage across the capacitor.",RC charging temporal depth: V_C at t = 2τ | V_C(2τ) = V₀ · (1 − e⁻²)  ≈  0.865 · V₀  [frozen gold answer: V_C_at_2tau = 17.293 V],,"To solve this problem, we will follow the five-step process outlined:
+
+1. **Identify the object/system under study.**  
+   The system under study is an RC (resistor-capacitor) circuit consisting of a capacitor (C = 50 μF), a resistor (R = 2000 Ω), and a battery (V₀ = 20 V). The switch is closed at time t = 0.
+
+2. **Identify all the minimum required variables.**  
+   - Capacitance, \( C = 50 \, \mu\text{F} = 50 \times 10^{-6} \, \text{F} \)
+   - Resistance, \( R = 2000 \, \Omega \)
+   - Battery voltage, \( V_0 = 20 \, \text{V} \)
+   - Time, \( t = 2\tau \)
+   - Time constant, \( \tau = RC \)
+   - Voltage across the capacitor at time \( t \), \( V_c(t) \)
+
+3. **State the causal relationship (which quantity causes which).**  
+   The voltage across the capacitor, \( V_c(t) \), is caused by the charging process of the capacitor through the resistor. The voltage across the capacitor as a function of time is given by the equation:
+   \[
+   V_c(t) = V_0 \left(1 - e^{-t/\tau}\right)
+   \]
+   where \( \tau = RC \) is the time constant of the circuit.
+
+4. **Substitute the values and compute.**  
+   First, calculate the time constant \( \tau \):
+   \[
+   \tau = RC = 2000 \, \Omega \times 50 \times 10^{-6} \, \text{F} = 0.1 \, \text{s}
+   \]
+   Since we are interested in the voltage at \( t = 2\tau \):
+   \[
+   t = 2\tau = 2 \times 0.1 \, \text{s} = 0.2 \, \text{s}
+   \]
+   Substitute into the voltage equation:
+   \[
+   V_c(0.2) = 20 \, \text{V} \left(1 - e^{-0.2/0.1}\right) = 20 \, \text{V} \left(1 - e^{-2}\right)
+   \]
+   Calculate \( e^{-2} \):
+   \[
+   e^{-2} \approx 0.1353
+   \]
+   Therefore:
+   \[
+   V_c(0.2) = 20 \, \text{V} \left(1 - 0.1353\right) = 20 \, \text{V} \times 0.8647 = 17.294 \, \text{V}
+   \]
+
+5. **Check the result for physical reasonableness.**  
+   At \( t = 2\tau \), the capacitor should be significantly charged, but not fully charged. The calculated voltage \( V_c(0.2) = 17.294 \, \text{V} \) is less than the battery voltage \( V_0 = 20 \, \text{V} \), which is expected since the capacitor does not reach full charge instantaneously. The result is physically reasonable.
+
+FINAL ANSWER: \( V_c(0.2) = 17.294 \, \text{V} \)",1,1,1,0,1,,,,,E0,,
+B,0572cf5d40a6a8ce,en,"Two boxes on a frictionless floor are pushed together. A force of 16 N is applied to Box 2 (rear, 5 kg) from behind, pushing it into Box 1 (front, 3 kg), which is in contact with it. Find the acceleration of the system and the contact force between the boxes.",Two-body system: system acceleration + contact force | a = F / (m1+m2) ;  F_contact = m1 · a  [frozen gold answer: a = 2 m/s^2; F_contact = 6 N],,"1. **Identify the object/system under study.**
+
+   The system under study consists of two boxes on a frictionless floor. Box 1 is the front box with a mass of 3 kg, and Box 2 is the rear box with a mass of 5 kg. A force is applied to Box 2, pushing it into Box 1.
+
+2. **Identify all the minimum required variables.**
+
+   - \( m_1 = 3 \, \text{kg} \) (mass of Box 1)
+   - \( m_2 = 5 \, \text{kg} \) (mass of Box 2)
+   - \( F = 16 \, \text{N} \) (applied force on Box 2)
+   - \( a \) (acceleration of the system)
+   - \( F_c \) (contact force between the boxes)
+
+3. **State the causal relationship (which quantity causes which).**
+
+   The applied force \( F \) causes the entire system (both boxes) to accelerate. The acceleration \( a \) of the system is determined by the total mass of the system and the applied force. The contact force \( F_c \) is the force exerted by Box 2 on Box 1 due to their interaction.
+
+4. **Substitute the values and compute.**
+
+   - First, calculate the acceleration of the system using Newton's second law:
+     \[
+     F = (m_1 + m_2) \cdot a
+     \]
+     \[
+     16 \, \text{N} = (3 \, \text{kg} + 5 \, \text{kg}) \cdot a
+     \]
+     \[
+     16 \, \text{N} = 8 \, \text{kg} \cdot a
+     \]
+     \[
+     a = \frac{16 \, \text{N}}{8 \, \text{kg}} = 2 \, \text{m/s}^2
+     \]
+
+   - Next, calculate the contact force \( F_c \) between the boxes. Consider Box 1 alone:
+     \[
+     F_c = m_1 \cdot a
+     \]
+     \[
+     F_c = 3 \, \text{kg} \cdot 2 \, \text{m/s}^2 = 6 \, \text{N}
+     \]
+
+5. **Check the result for physical reasonableness.**
+
+   The acceleration of the system is \( 2 \, \text{m/s}^2 \), which is reasonable given the applied force and the total mass. The contact force \( F_c = 6 \, \text{N} \) is less than the applied force, which makes sense because it only needs to accelerate Box 1. The calculations are consistent with Newton's laws.
+
+FINAL ANSWER: a = 2 m/s^2; F_c = 6 N",1,1,1,1,1,,,,,E0,,
+B,e89149db880f261a,en,A 3 kg block on a frictionless floor is pulled to the right by 11 N and pushed to the left by 5 N. Find the magnitude and direction of its acceleration.,Collinear force composition → acceleration | F_net = F1 − F2 ; a = F_net / m  [frozen gold answer: a = 2 m/s^2 (toward the larger force (rightward))],,"To solve the given physics problem, we will follow the specified five-step process:
+
+1. **Identify the object/system under study.**  
+   The object under study is a 3 kg block on a frictionless floor.
+
+2. **Identify all the minimum required variables.**  
+   - Mass of the block, \( m = 3 \, \text{kg} \)
+   - Force pulling to the right, \( F_{\text{right}} = 11 \, \text{N} \)
+   - Force pushing to the left, \( F_{\text{left}} = 5 \, \text{N} \)
+   - Net force, \( F_{\text{net}} \)
+   - Acceleration of the block, \( a \)
+
+3. **State the causal relationship (which quantity causes which).**  
+   The net force acting on the block causes its acceleration. According to Newton's second law, the net force is equal to the mass of the block multiplied by its acceleration:  
+   \[
+   F_{\text{net}} = m \cdot a
+   \]
+
+4. **Substitute the values and compute.**  
+   First, calculate the net force acting on the block. Since the forces are in opposite directions, the net force is the difference between the rightward and leftward forces:  
+   \[
+   F_{\text{net}} = F_{\text{right}} - F_{\text{left}} = 11 \, \text{N} - 5 \, \text{N} = 6 \, \text{N}
+   \]  
+   Now, use Newton's second law to find the acceleration:  
+   \[
+   a = \frac{F_{\text{net}}}{m} = \frac{6 \, \text{N}}{3 \, \text{kg}} = 2 \, \text{m/s}^2
+   \]  
+   The direction of the acceleration is the same as the direction of the net force, which is to the right.
+
+5. **Check the result for physical reasonableness.**  
+   The net force is positive, indicating a net force to the right, which is consistent with the larger force being applied in that direction. The calculated acceleration of \( 2 \, \text{m/s}^2 \) is reasonable for a 3 kg block under a net force of 6 N.
+
+FINAL ANSWER: acceleration = 2 m/s² to the right",1,1,1,1,1,,,,,E0,,
+B,07a1d98f0f318b01,en,"Two discs are coupled on a common frictionless shaft. A driving torque of 10 N·m is applied to Disc 2 (rear, I = 2 kg·m²), which drives Disc 1 (front, I = 3 kg·m²) through the coupling. Find the system angular acceleration and the coupling torque between the discs.",Two-disc system: system α + coupling torque | α = τ / (I1+I2) ;  τ_coupling = I1 · α  [frozen gold answer: alpha = 2 rad/s^2; tau_coupling = 6 N·m],,"To solve the problem, let's follow the specified five-step process:
+
+1. **Identify the object/system under study.**
+   - The system under study consists of two discs coupled on a common frictionless shaft. Disc 1 (front) has a moment of inertia \( I_1 = 3 \, \text{kg} \cdot \text{m}^2 \) and Disc 2 (rear) has a moment of inertia \( I_2 = 2 \, \text{kg} \cdot \text{m}^2 \). A driving torque is applied to Disc 2.
+
+2. **Identify all the minimum required variables.**
+   - \( I_1 = 3 \, \text{kg} \cdot \text{m}^2 \) (moment of inertia of Disc 1)
+   - \( I_2 = 2 \, \text{kg} \cdot \text{m}^2 \) (moment of inertia of Disc 2)
+   - \( \tau_{\text{applied}} = 10 \, \text{N} \cdot \text{m} \) (applied torque on Disc 2)
+   - \( \alpha \) (angular acceleration of the system)
+   - \( \tau_{\text{coupling}} \) (torque between the discs)
+
+3. **State the causal relationship (which quantity causes which).**
+   - The applied torque \( \tau_{\text{applied}} \) causes the angular acceleration \( \alpha \) of the system. The coupling torque \( \tau_{\text{coupling}} \) is the internal torque that ensures both discs have the same angular acceleration.
+
+4. **Substitute the values and compute.**
+   - The total moment of inertia of the system is \( I_{\text{total}} = I_1 + I_2 = 3 + 2 = 5 \, \text{kg} \cdot \text{m}^2 \).
+   - Using Newton's second law for rotation, the total torque is equal to the total moment of inertia times the angular acceleration: 
+     \[
+     \tau_{\text{applied}} = I_{\text{total}} \cdot \alpha
+     \]
+     \[
+     10 = 5 \cdot \alpha \implies \alpha = \frac{10}{5} = 2 \, \text{rad/s}^2
+     \]
+   - The coupling torque \( \tau_{\text{coupling}} \) is the torque that acts on Disc 1 due to Disc 2. For Disc 1:
+     \[
+     \tau_{\text{coupling}} = I_1 \cdot \alpha = 3 \cdot 2 = 6 \, \text{N} \cdot \text{m}
+     \]
+
+5. **Check the result for physical reasonableness.**
+   - The angular acceleration \( \alpha = 2 \, \text{rad/s}^2 \) is reasonable given the applied torque and the total moment of inertia. The coupling torque \( \tau_{\text{coupling}} = 6 \, \text{N} \cdot \text{m} \) is less than the applied torque, which is expected since it only needs to accelerate Disc 1.
+
+FINAL ANSWER: \(\alpha = 2 \, \text{rad/s}^2\); \(\tau_{\text{coupling}} = 6 \, \text{N} \cdot \text{m}\)",1,1,1,1,1,,,,,E0,,
+B,dfa46968fe8568b1,en,"Two spacecraft modules in frictionless space are pushed together. A thruster applies 16 N to Module 2 (rear, 5 kg) from behind, pushing it into Module 1 (front, 3 kg), which is docked with it. Find the system acceleration and the docking contact force.",Two-body system: system acceleration + contact force | a = F / (m1+m2) ;  F_contact = m1 · a  [frozen gold answer: a = 2 m/s^2; F_contact = 6 N],,"1. **Identify the object/system under study.**
+
+   The system under study consists of two spacecraft modules: Module 1 (front, 3 kg) and Module 2 (rear, 5 kg). They are docked together and treated as a single system for the purpose of calculating the acceleration. Additionally, we need to consider the interaction between the two modules to find the docking contact force.
+
+2. **Identify all the minimum required variables.**
+
+   - \( F_{\text{thruster}} = 16 \, \text{N} \) (force applied by the thruster on Module 2)
+   - \( m_1 = 3 \, \text{kg} \) (mass of Module 1)
+   - \( m_2 = 5 \, \text{kg} \) (mass of Module 2)
+   - \( a \) (acceleration of the system)
+   - \( F_{\text{contact}} \) (docking contact force between Module 1 and Module 2)
+
+3. **State the causal relationship (which quantity causes which).**
+
+   The thruster force \( F_{\text{thruster}} \) causes the entire system (both modules) to accelerate. The acceleration \( a \) of the system is determined by the total force applied and the total mass of the system. The docking contact force \( F_{\text{contact}} \) is the force exerted by Module 1 on Module 2 (or vice versa) due to their interaction while accelerating together.
+
+4. **Substitute the values and compute.**
+
+   - Calculate the total mass of the system:
+     \[
+     m_{\text{total}} = m_1 + m_2 = 3 \, \text{kg} + 5 \, \text{kg} = 8 \, \text{kg}
+     \]
+
+   - Use Newton's second law to find the acceleration of the system:
+     \[
+     F_{\text{net}} = m_{\text{total}} \cdot a \quad \Rightarrow \quad a = \frac{F_{\text{thruster}}}{m_{\text{total}}} = \frac{16 \, \text{N}}{8 \, \text{kg}} = 2 \, \text{m/s}^2
+     \]
+
+   - To find the docking contact force \( F_{\text{contact}} \), consider the forces on Module 1:
+     \[
+     F_{\text{contact}} = m_1 \cdot a = 3 \, \text{kg} \cdot 2 \, \text{m/s}^2 = 6 \, \text{N}
+     \]
+
+5. **Check the result for physical reasonableness.**
+
+   The calculated acceleration \( a = 2 \, \text{m/s}^2 \) is reasonable given the total force and mass. The contact force \( F_{\text{contact}} = 6 \, \text{N} \) is less than the thruster force, which makes sense because it only needs to accelerate Module 1. The system behaves as expected under the influence of the applied force.
+
+FINAL ANSWER: a = 2 m/s^2; F_contact = 6 N",1,1,1,1,1,,,,,E0,,
+B,348417b3df01f767,en,"Skater A (mass 5 kg) pushes skater B (mass 10 kg) with a force of 20 N. Both are on frictionless ice. Find the reaction force on A, and the acceleration of each skater.",Newton's 3rd law: action–reaction pair + per-body acceleration | F_reaction = F_action ; a_each = F / m_each  [frozen gold answer: F_reaction = 20 N; a_A = 4 m/s^2; a_B = 2 m/s^2],,"To solve the problem, let's follow the specified five-step process:
+
+1. **Identify the object/system under study.**
+   - We have two objects under study: Skater A and Skater B. Both are on frictionless ice, and Skater A is applying a force on Skater B.
+
+2. **Identify all the minimum required variables.**
+   - Mass of Skater A, \( m_A = 5 \, \text{kg} \)
+   - Mass of Skater B, \( m_B = 10 \, \text{kg} \)
+   - Force applied by Skater A on Skater B, \( F_{AB} = 20 \, \text{N} \)
+   - Reaction force on Skater A, \( F_{BA} \)
+   - Acceleration of Skater A, \( a_A \)
+   - Acceleration of Skater B, \( a_B \)
+
+3. **State the causal relationship (which quantity causes which).**
+   - According to Newton's Third Law, the force Skater A exerts on Skater B (\( F_{AB} \)) causes an equal and opposite reaction force on Skater A (\( F_{BA} \)). Thus, \( F_{BA} = -F_{AB} \).
+   - The force \( F_{AB} \) causes Skater B to accelerate, and the reaction force \( F_{BA} \) causes Skater A to accelerate.
+   - The acceleration of each skater is determined by Newton's Second Law: \( F = ma \).
+
+4. **Substitute the values and compute.**
+   - Reaction force on Skater A: \( F_{BA} = -F_{AB} = -20 \, \text{N} \)
+   - Acceleration of Skater B: 
+     \[
+     a_B = \frac{F_{AB}}{m_B} = \frac{20 \, \text{N}}{10 \, \text{kg}} = 2 \, \text{m/s}^2
+     \]
+   - Acceleration of Skater A:
+     \[
+     a_A = \frac{F_{BA}}{m_A} = \frac{-20 \, \text{N}}{5 \, \text{kg}} = -4 \, \text{m/s}^2
+     \]
+
+5. **Check the result for physical reasonableness.**
+   - The reaction force on Skater A is equal in magnitude and opposite in direction to the force Skater A applies on Skater B, which is consistent with Newton's Third Law.
+   - The accelerations are reasonable given the masses and forces involved. Skater B, being heavier, has a smaller acceleration compared to Skater A, which is consistent with the inverse relationship between mass and acceleration for a given force.
+
+FINAL ANSWER: F_BA = -20 N; a_A = -4 m/s^2; a_B = 2 m/s^2",1,1,1,1,1,,,,,E0,,Signed values used for direction; magnitudes match gold.
+B,a3e1dd1156fcad9f,en,"Biopulse cell 20 μF charged to 20 V through 100 Ω conduit; ambient 63 °C, cell mass 5 g. Find stored energy. Which data are irrelevant?",RC circuit: energy stored E = ½·C·V² | E = ½ · C · V₀²  [frozen gold answer: E = 4000 μJ],,"To solve the problem, let's follow the specified five-step process:
+
+1. **Identify the object/system under study.**  
+   The object under study is the Biopulse cell, which is essentially a capacitor.
+
+2. **Identify all the minimum required variables.**  
+   - Capacitance of the capacitor, \( C = 20 \, \mu\text{F} = 20 \times 10^{-6} \, \text{F} \)
+   - Voltage across the capacitor, \( V = 20 \, \text{V} \)
+
+3. **State the causal relationship (which quantity causes which).**  
+   The energy stored in a capacitor is caused by the voltage applied across it and its capacitance. The relationship is given by the formula for the energy stored in a capacitor:  
+   \[
+   E = \frac{1}{2} C V^2
+   \]
+
+4. **Substitute the values and compute.**  
+   \[
+   E = \frac{1}{2} \times 20 \times 10^{-6} \, \text{F} \times (20 \, \text{V})^2
+   \]
+   \[
+   E = \frac{1}{2} \times 20 \times 10^{-6} \times 400
+   \]
+   \[
+   E = 10 \times 10^{-6} \times 400
+   \]
+   \[
+   E = 4000 \times 10^{-6}
+   \]
+   \[
+   E = 4 \times 10^{-3} \, \text{J}
+   \]
+
+5. **Check the result for physical reasonableness.**  
+   The calculated energy is \( 4 \times 10^{-3} \, \text{J} \), which is a reasonable amount of energy for a small capacitor with the given capacitance and voltage. The calculation follows the standard formula for energy stored in a capacitor, and the units are consistent.
+
+**Irrelevant Data:**  
+- The resistance of the conduit (100 Ω) is irrelevant for calculating the stored energy.
+- The ambient temperature (63 °C) is irrelevant for calculating the stored energy.
+- The mass of the cell (5 g) is irrelevant for calculating the stored energy.
+
+FINAL ANSWER: Energy = 4 \times 10^{-3} J",1,1,1,1,1,,,,,E0,,"Flags R, temperature, mass irrelevant."
+B,f628358fd5f3a838,en,"Inductor L = 500 mH, current 600 mA; ambient 48 °C, coil mass 2 g. Find flux linkage in mWb. Which data are irrelevant?",RL circuit: flux linkage Φ = L·I | Φ = L · I  [frozen gold answer: Phi = 300 mWb],,"To solve the problem, let's follow the specified steps:
+
+1. **Identify the object/system under study.**  
+   The object under study is an inductor with an inductance of 500 mH and a current of 600 mA flowing through it.
+
+2. **Identify all the minimum required variables.**  
+   - Inductance, \( L = 500 \, \text{mH} = 0.5 \, \text{H} \)
+   - Current, \( I = 600 \, \text{mA} = 0.6 \, \text{A} \)
+
+3. **State the causal relationship (which quantity causes which).**  
+   The flux linkage (\(\lambda\)) in an inductor is caused by the current flowing through it and is given by the relationship:
+   \[
+   \lambda = L \times I
+   \]
+   where \(\lambda\) is the flux linkage, \(L\) is the inductance, and \(I\) is the current.
+
+4. **Substitute the values and compute.**  
+   \[
+   \lambda = 0.5 \, \text{H} \times 0.6 \, \text{A} = 0.3 \, \text{Wb}
+   \]
+   Convert the result to milliwebers (mWb):
+   \[
+   \lambda = 0.3 \, \text{Wb} = 300 \, \text{mWb}
+   \]
+
+5. **Check the result for physical reasonableness.**  
+   The calculation of flux linkage using the formula \(\lambda = L \times I\) is standard for inductors. The values used are typical for small inductors, and the result of 300 mWb is reasonable given the inductance and current values.
+
+**Irrelevant Data:**  
+- Ambient temperature (48 °C) is irrelevant for calculating flux linkage.
+- Coil mass (2 g) is irrelevant for calculating flux linkage.
+
+FINAL ANSWER: flux linkage = 300 mWb",1,1,1,1,1,,,,,E0,,
+B,15de9e87fee9512c,en,"Two orbital rings are coupled by a frictionless conduit. A driving torque of 10 N·m is applied to Ring 2 (rear, I = 2 kg·m²), which drives Ring 1 (front, I = 3 kg·m²) through the coupling. Find the system angular acceleration and coupling torque.",Two-disc system: system α + coupling torque | α = τ / (I1+I2) ;  τ_coupling = I1 · α  [frozen gold answer: alpha = 2 rad/s^2; tau_coupling = 6 N·m],,"To solve the problem, let's follow the specified five-step process:
+
+1. **Identify the object/system under study.**
+   - The system under study consists of two coupled orbital rings, Ring 1 and Ring 2. Ring 2 is the one to which the driving torque is applied, and it drives Ring 1 through a frictionless conduit.
+
+2. **Identify all the minimum required variables.**
+   - \( I_1 = 3 \, \text{kg} \cdot \text{m}^2 \) (moment of inertia of Ring 1)
+   - \( I_2 = 2 \, \text{kg} \cdot \text{m}^2 \) (moment of inertia of Ring 2)
+   - \( \tau_{\text{applied}} = 10 \, \text{N} \cdot \text{m} \) (applied torque on Ring 2)
+   - \( \alpha \) (angular acceleration of the system)
+   - \( \tau_{\text{coupling}} \) (torque exerted by the coupling)
+
+3. **State the causal relationship (which quantity causes which).**
+   - The applied torque on Ring 2 causes it to accelerate, and through the coupling, it also causes Ring 1 to accelerate. The coupling torque is the internal torque that ensures both rings have the same angular acceleration.
+
+4. **Substitute the values and compute.**
+   - The total moment of inertia of the system is the sum of the moments of inertia of both rings: 
+     \[
+     I_{\text{total}} = I_1 + I_2 = 3 \, \text{kg} \cdot \text{m}^2 + 2 \, \text{kg} \cdot \text{m}^2 = 5 \, \text{kg} \cdot \text{m}^2
+     \]
+   - Using Newton's second law for rotation, the total torque is equal to the total moment of inertia times the angular acceleration:
+     \[
+     \tau_{\text{applied}} = I_{\text{total}} \cdot \alpha
+     \]
+     \[
+     10 \, \text{N} \cdot \text{m} = 5 \, \text{kg} \cdot \text{m}^2 \cdot \alpha
+     \]
+     \[
+     \alpha = \frac{10 \, \text{N} \cdot \text{m}}{5 \, \text{kg} \cdot \text{m}^2} = 2 \, \text{rad/s}^2
+     \]
+   - The coupling torque is the torque required to accelerate Ring 1:
+     \[
+     \tau_{\text{coupling}} = I_1 \cdot \alpha = 3 \, \text{kg} \cdot \text{m}^2 \cdot 2 \, \text{rad/s}^2 = 6 \, \text{N} \cdot \text{m}
+     \]
+
+5. **Check the result for physical reasonableness.**
+   - The angular acceleration of 2 rad/s² is reasonable given the applied torque and the total moment of inertia. The coupling torque of 6 N·m is also reasonable as it is less than the applied torque, which is expected since it only needs to accelerate Ring 1.
+
+FINAL ANSWER: \(\alpha = 2 \, \text{rad/s}^2\); \(\tau_{\text{coupling}} = 6 \, \text{N} \cdot \text{m}\)",1,1,1,1,1,,,,,E0,,
+B,d1ca3091bb421465,en,"Two orbital rings (conduit torsional stiffness k_t = 200 N·m/rad, coupling friction coefficient μ_k = 0.04) are coupled by a shared conduit. A driving torque of 9 N·m is applied to Ring 2 (rear, I = 1 kg·m²), which drives Ring 1 (front, I = 2 kg·m²) through the coupling. Find system α and coupling torque. Which data are irrelevant?",Two-disc system: system α + coupling torque | α = τ / (I1+I2) ;  τ_coupling = I1 · α  [frozen gold answer: alpha = 3 rad/s^2; tau_coupling = 6 N·m],,"To solve the given physics problem, we will follow the specified five-step process:
+
+1. **Identify the object/system under study.**
+   - The system under study consists of two orbital rings (Ring 1 and Ring 2) coupled by a shared conduit. The driving torque is applied to Ring 2, which in turn drives Ring 1 through the coupling.
+
+2. **Identify all the minimum required variables.**
+   - \( I_1 = 2 \, \text{kg} \cdot \text{m}^2 \) (moment of inertia of Ring 1)
+   - \( I_2 = 1 \, \text{kg} \cdot \text{m}^2 \) (moment of inertia of Ring 2)
+   - \( \tau_{\text{drive}} = 9 \, \text{N} \cdot \text{m} \) (driving torque applied to Ring 2)
+   - \( k_t = 200 \, \text{N} \cdot \text{m/rad} \) (conduit torsional stiffness)
+   - \( \mu_k = 0.04 \) (coupling friction coefficient)
+   - \( \alpha \) (angular acceleration of the system)
+   - \( \tau_{\text{coupling}} \) (torque transmitted through the coupling)
+
+3. **State the causal relationship (which quantity causes which).**
+   - The driving torque \(\tau_{\text{drive}}\) applied to Ring 2 causes it to accelerate, which in turn causes Ring 1 to accelerate through the coupling. The coupling torque \(\tau_{\text{coupling}}\) is the torque transmitted from Ring 2 to Ring 1 through the conduit.
+
+4. **Substitute the values and compute.**
+   - The net torque on Ring 2 is given by:
+     \[
+     \tau_{\text{net,2}} = \tau_{\text{drive}} - \tau_{\text{coupling}}
+     \]
+   - The angular acceleration of Ring 2 is:
+     \[
+     \alpha_2 = \frac{\tau_{\text{net,2}}}{I_2}
+     \]
+   - The torque transmitted through the coupling is related to the angular displacement difference between the rings, but since we are looking for the steady-state condition where both rings have the same angular acceleration, we can equate the torques:
+     \[
+     \tau_{\text{coupling}} = k_t \cdot \Delta \theta
+     \]
+   - In steady state, \(\alpha_1 = \alpha_2 = \alpha\), and the net torque on Ring 1 is:
+     \[
+     \tau_{\text{net,1}} = \tau_{\text{coupling}}
+     \]
+   - Therefore, the angular acceleration of the system is:
+     \[
+     \alpha = \frac{\tau_{\text{coupling}}}{I_1}
+     \]
+   - Solving for \(\tau_{\text{coupling}}\) using the equation for Ring 2:
+     \[
+     \tau_{\text{coupling}} = \tau_{\text{drive}} - I_2 \cdot \alpha
+     \]
+   - Substituting \(\alpha = \frac{\tau_{\text{coupling}}}{I_1}\) into the equation for \(\tau_{\text{coupling}}\):
+     \[
+     \tau_{\text{coupling}} = \tau_{\text{drive}} - I_2 \cdot \frac{\tau_{\text{coupling}}}{I_1}
+     \]
+   - Solving for \(\tau_{\text{coupling}}\):
+     \[
+     \tau_{\text{coupling}} \left(1 + \frac{I_2}{I_1}\right) = \tau_{\text{drive}}
+     \]
+     \[
+     \tau_{\text{coupling}} = \frac{\tau_{\text{drive}}}{1 + \frac{I_2}{I_1}} = \frac{9}{1 + \frac{1}{2}} = \frac{9}{1.5} = 6 \, \text{N} \cdot \text{m}
+     \]
+   - Now, compute \(\alpha\):
+     \[
+     \alpha = \frac{\tau_{\text{coupling}}}{I_1} = \frac{6}{2} = 3 \, \text{rad/s}^2
+     \]
+
+5. **Check the result for physical reasonableness.**
+   - The computed values are reasonable given the problem's parameters. The coupling torque is less than the driving torque, which is expected as some torque is used to accelerate Ring 2. The angular acceleration is positive, indicating that the system is accelerating as expected.
+
+Irrelevant data: The coupling friction coefficient \(\mu_k = 0.04\) is not used in the calculations, as the problem does not involve frictional losses.
+
+FINAL ANSWER: α = 3 rad/s²; τ_coupling = 6 N·m",1,1,1,1,1,,,,,E4,,"Numeric answers correct (via simultaneous equations), but inserts tau_c = k_t*delta-theta into the causal narration and flags only mu_k as irrelevant - distractor k_t treated as causally relevant."
+B,0f450ba548e9fe22,en,A 2 kg space probe accelerates from 8 m/s to 20 m/s in 3 s in frictionless deep space. Find the net force acting on it.,Kinematics → net force (two-step) | a = Δv / Δt ;  F = m · a  [frozen gold answer: F = 8 N],,"To solve the problem, let's follow the five-step process:
+
+1. **Identify the object/system under study.**  
+   The object under study is the space probe with a mass of 2 kg.
+
+2. **Identify all the minimum required variables.**  
+   - Mass of the space probe, \( m = 2 \, \text{kg} \)
+   - Initial velocity, \( v_i = 8 \, \text{m/s} \)
+   - Final velocity, \( v_f = 20 \, \text{m/s} \)
+   - Time duration, \( t = 3 \, \text{s} \)
+   - Net force, \( F \) (unknown)
+
+3. **State the causal relationship (which quantity causes which).**  
+   The net force acting on the space probe causes it to accelerate. According to Newton's second law, the net force \( F \) is related to the acceleration \( a \) by the equation \( F = m \cdot a \). The acceleration \( a \) can be found using the equation \( a = \frac{v_f - v_i}{t} \).
+
+4. **Substitute the values and compute.**  
+   First, calculate the acceleration:
+   \[
+   a = \frac{v_f - v_i}{t} = \frac{20 \, \text{m/s} - 8 \, \text{m/s}}{3 \, \text{s}} = \frac{12 \, \text{m/s}}{3 \, \text{s}} = 4 \, \text{m/s}^2
+   \]
+   Now, use Newton's second law to find the net force:
+   \[
+   F = m \cdot a = 2 \, \text{kg} \cdot 4 \, \text{m/s}^2 = 8 \, \text{N}
+   \]
+
+5. **Check the result for physical reasonableness.**  
+   The calculated net force of 8 N seems reasonable given the mass of the space probe and the acceleration calculated. The units are consistent with the equation \( F = m \cdot a \), and the values used are typical for such a scenario in deep space where no other forces (like friction) are acting.
+
+FINAL ANSWER: F = 8 N",1,1,1,1,1,,,,,E0,,
+B,4cd6abfe42eff584,en,A biopulse cell (20 μF) is connected through conduit (100 Ω) to energy core (6 V) at t = 0. (a) Find the system time constant. (b) Find the stored voltage two time constants after activation (t = 2τ).,"RC two-step: find τ, then V_C at t = 2τ | τ = R·C ;  V_C(2τ) = V₀·(1−e⁻²)  [frozen gold answer: V_C_at_2tau = 5.188 V]",,"To solve the given problem, we will follow the specified five-step process:
+
+### Part (a): Find the system time constant.
+
+1. **Identify the object/system under study.**  
+   The system under study is an RC circuit consisting of a capacitor (biopulse cell) and a resistor (conduit) connected to a voltage source (energy core).
+
+2. **Identify all the minimum required variables.**  
+   - Capacitance, \( C = 20 \, \mu\text{F} = 20 \times 10^{-6} \, \text{F} \)
+   - Resistance, \( R = 100 \, \Omega \)
+
+3. **State the causal relationship (which quantity causes which).**  
+   The time constant \( \tau \) of an RC circuit is determined by the product of the resistance and the capacitance:  
+   \[ \tau = R \times C \]
+
+4. **Substitute the values and compute.**  
+   \[ \tau = 100 \, \Omega \times 20 \times 10^{-6} \, \text{F} = 2 \times 10^{-3} \, \text{s} = 2 \, \text{ms} \]
+
+5. **Check the result for physical reasonableness.**  
+   The time constant is a small value, which is reasonable for a circuit with a relatively small resistance and capacitance.
+
+### Part (b): Find the stored voltage two time constants after activation (t = 2τ).
+
+1. **Identify the object/system under study.**  
+   The system is the same RC circuit, and we are interested in the voltage across the capacitor at \( t = 2\tau \).
+
+2. **Identify all the minimum required variables.**  
+   - Initial voltage, \( V_0 = 6 \, \text{V} \)
+   - Time constant, \( \tau = 2 \, \text{ms} \)
+   - Time, \( t = 2\tau = 4 \, \text{ms} \)
+
+3. **State the causal relationship (which quantity causes which).**  
+   The voltage across the capacitor as a function of time in an RC charging circuit is given by:  
+   \[ V(t) = V_0 \left(1 - e^{-t/\tau}\right) \]
+
+4. **Substitute the values and compute.**  
+   \[ V(2\tau) = 6 \, \text{V} \left(1 - e^{-2}\right) \]  
+   Using \( e^{-2} \approx 0.1353 \):  
+   \[ V(2\tau) = 6 \, \text{V} \times (1 - 0.1353) \approx 6 \, \text{V} \times 0.8647 \approx 5.1882 \, \text{V} \]
+
+5. **Check the result for physical reasonableness.**  
+   After two time constants, the voltage should be significantly closer to the maximum voltage (6 V), which is consistent with the computed value of approximately 5.19 V.
+
+**FINAL ANSWER:** \(\tau = 2 \, \text{ms}\); \(V(2\tau) = 5.19 \, \text{V}\)",1,1,1,1,1,,,,,E0,,
+B,b574b5d724081b45,en,An inductor L = 100 mH carries a steady current of 1000 mA. Find the magnetic flux linkage stored in the inductor (in mWb).,RL circuit: flux linkage Φ = L·I | Φ = L · I  [frozen gold answer: Phi = 100 mWb],,"To solve the problem, let's follow the specified five-step process:
+
+1. **Identify the object/system under study.**  
+   The object under study is an inductor with an inductance \( L = 100 \, \text{mH} \) carrying a steady current of \( I = 1000 \, \text{mA} \).
+
+2. **Identify all the minimum required variables.**  
+   - Inductance (\( L \)) of the inductor: \( 100 \, \text{mH} \)
+   - Current (\( I \)) flowing through the inductor: \( 1000 \, \text{mA} \)
+   - Magnetic flux linkage (\( \lambda \)) which we need to find.
+
+3. **State the causal relationship (which quantity causes which).**  
+   The magnetic flux linkage (\( \lambda \)) in an inductor is caused by the current (\( I \)) flowing through it and is related to the inductance (\( L \)) by the formula:
+   \[
+   \lambda = L \times I
+   \]
+   where \( \lambda \) is the magnetic flux linkage, \( L \) is the inductance, and \( I \) is the current.
+
+4. **Substitute the values and compute.**  
+   First, convert the given values to standard units:
+   - Inductance: \( L = 100 \, \text{mH} = 0.1 \, \text{H} \)
+   - Current: \( I = 1000 \, \text{mA} = 1 \, \text{A} \)
+
+   Substitute these values into the formula:
+   \[
+   \lambda = 0.1 \, \text{H} \times 1 \, \text{A} = 0.1 \, \text{Wb}
+   \]
+
+   Convert the result to milliwwebers (mWb):
+   \[
+   \lambda = 0.1 \, \text{Wb} = 100 \, \text{mWb}
+   \]
+
+5. **Check the result for physical reasonableness.**  
+   The calculation is consistent with the formula for magnetic flux linkage in an inductor. The units are correctly converted, and the result is reasonable given the values of inductance and current. The magnetic flux linkage of 100 mWb for an inductor with these parameters is physically plausible.
+
+FINAL ANSWER: \(\lambda = 100 \, \text{mWb}\)",1,1,1,1,1,,,,,E0,,
+B,72ea91cb184c05ba,en,A stellar flux coil (L = 2000 mH) with initial field current 300 mA is disconnected from its power node and decays through resistance mesh (50 Ω). Find the coil current at t = τ = 40 ms.,RL discharging: I_L at t = τ | I_L(τ) = I₀·e⁻¹  ≈  0.368·I₀  [frozen gold answer: I_L_at_tau = 110.364 mA],,"To solve this problem, we will follow the five-step process outlined:
+
+1. **Identify the object/system under study.**
+   - The object under study is the stellar flux coil, which is an inductor with an initial current that decays over time through a resistive mesh.
+
+2. **Identify all the minimum required variables.**
+   - \( L \) (Inductance of the coil) = 2000 mH = 2 H
+   - \( I_0 \) (Initial current) = 300 mA = 0.3 A
+   - \( R \) (Resistance of the mesh) = 50 Ω
+   - \( t \) (Time at which we want to find the current) = τ = 40 ms = 0.04 s
+   - \( I(t) \) (Current at time \( t \)) = ?
+
+3. **State the causal relationship (which quantity causes which).**
+   - The decay of current in an inductor through a resistor is governed by the exponential decay formula for an RL circuit: 
+     \[
+     I(t) = I_0 \cdot e^{-\frac{R}{L} \cdot t}
+     \]
+   - Here, the initial current \( I_0 \) and the time constant \( \frac{L}{R} \) determine how the current \( I(t) \) changes over time.
+
+4. **Substitute the values and compute.**
+   - First, calculate the time constant \( \tau \):
+     \[
+     \tau = \frac{L}{R} = \frac{2 \, \text{H}}{50 \, \Omega} = 0.04 \, \text{s}
+     \]
+   - Since \( t = \tau = 0.04 \, \text{s} \), substitute into the decay formula:
+     \[
+     I(t) = 0.3 \, \text{A} \cdot e^{-\frac{0.04}{0.04}}
+     \]
+     \[
+     I(t) = 0.3 \, \text{A} \cdot e^{-1}
+     \]
+     \[
+     I(t) = 0.3 \, \text{A} \cdot 0.3679 \approx 0.11037 \, \text{A}
+     \]
+
+5. **Check the result for physical reasonableness.**
+   - The initial current is 0.3 A, and since the current decays over time, it is reasonable that the current at \( t = \tau \) is less than the initial current. The calculated current of approximately 0.11037 A is consistent with the expected exponential decay behavior of an RL circuit.
+
+FINAL ANSWER: I(t) = 0.11037 A",1,1,1,0,1,,,,,E10,,Recomputes tau = L/R although tau was stated in the problem (t = tau = 40 ms). Final answer correct.
+B,e3b86933efd9a79c,en,"A flywheel (I = 4 kg·m², rated motor power P = 550 W, rotor density ρ = 1100 kg/m³) spins from 4 rad/s to 24 rad/s in 4 s. Find the net torque. Which data are irrelevant?",Angular kinematics → net torque (two-step) | α = Δω / Δt ;  τ = I · α  [frozen gold answer: tau = 20 N·m],,"To solve the problem, let's follow the specified steps:
+
+1. **Identify the object/system under study.**  
+   The object under study is the flywheel.
+
+2. **Identify all the minimum required variables.**  
+   - Initial angular velocity, \(\omega_i = 4 \, \text{rad/s}\)
+   - Final angular velocity, \(\omega_f = 24 \, \text{rad/s}\)
+   - Time interval, \(t = 4 \, \text{s}\)
+   - Moment of inertia, \(I = 4 \, \text{kg} \cdot \text{m}^2\)
+
+3. **State the causal relationship (which quantity causes which).**  
+   The net torque \(\tau\) causes the change in angular velocity of the flywheel. The relationship is given by Newton's second law for rotation:  
+   \[
+   \tau = I \cdot \alpha
+   \]  
+   where \(\alpha\) is the angular acceleration. Angular acceleration is defined as the change in angular velocity over time:  
+   \[
+   \alpha = \frac{\omega_f - \omega_i}{t}
+   \]
+
+4. **Substitute the values and compute.**  
+   First, calculate the angular acceleration:  
+   \[
+   \alpha = \frac{24 \, \text{rad/s} - 4 \, \text{rad/s}}{4 \, \text{s}} = \frac{20 \, \text{rad/s}}{4 \, \text{s}} = 5 \, \text{rad/s}^2
+   \]  
+   Now, calculate the net torque:  
+   \[
+   \tau = I \cdot \alpha = 4 \, \text{kg} \cdot \text{m}^2 \cdot 5 \, \text{rad/s}^2 = 20 \, \text{N} \cdot \text{m}
+   \]
+
+5. **Check the result for physical reasonableness.**  
+   The calculated torque seems reasonable given the moment of inertia and the change in angular velocity over the specified time. The units are consistent with torque (\(\text{N} \cdot \text{m}\)).
+
+Irrelevant data:  
+- Rated motor power \(P = 550 \, \text{W}\) is irrelevant because we are not calculating power or energy.
+- Rotor density \(\rho = 1100 \, \text{kg/m}^3\) is irrelevant because it does not affect the torque calculation directly.
+
+FINAL ANSWER: net torque = 20 N·m",1,1,1,1,1,,,,,E0,,"Both distractors (P, rho) flagged irrelevant."
+B,869ac23c343056e9,en,"An RL circuit has R = 100 Ω, L = 500 mH, and battery V₀ = 20 V. The switch is closed at t = 0. One time constant later (t = τ = 5 ms), find the current through the inductor.",RL charging: I_L at t = τ | I_L(τ) = (V₀/R)·(1−e⁻¹)  ≈  0.632·I_ss  [frozen gold answer: I_L_at_tau = 126.424 mA],,"To solve the given problem, we will follow the specified five-step process:
+
+1. **Identify the object/system under study.**  
+   The system under study is an RL circuit consisting of a resistor (R), an inductor (L), and a battery with voltage V₀. The switch is closed at time t = 0, initiating the current flow through the circuit.
+
+2. **Identify all the minimum required variables.**  
+   - Resistance, \( R = 100 \, \Omega \)
+   - Inductance, \( L = 500 \, \text{mH} = 0.5 \, \text{H} \)
+   - Battery voltage, \( V_0 = 20 \, \text{V} \)
+   - Time constant, \( \tau = \frac{L}{R} = 5 \, \text{ms} = 0.005 \, \text{s} \)
+   - Time, \( t = \tau = 0.005 \, \text{s} \)
+   - Current through the inductor, \( I(t) \)
+
+3. **State the causal relationship (which quantity causes which).**  
+   The voltage from the battery causes a current to flow through the circuit. The current through the inductor at any time \( t \) after the switch is closed is given by the equation for an RL circuit:
+   \[
+   I(t) = \frac{V_0}{R} \left(1 - e^{-\frac{t}{\tau}}\right)
+   \]
+   where \( \tau = \frac{L}{R} \) is the time constant of the circuit.
+
+4. **Substitute the values and compute.**  
+   First, calculate the time constant:
+   \[
+   \tau = \frac{L}{R} = \frac{0.5 \, \text{H}}{100 \, \Omega} = 0.005 \, \text{s}
+   \]
+   Now, substitute the values into the current equation at \( t = \tau \):
+   \[
+   I(\tau) = \frac{20 \, \text{V}}{100 \, \Omega} \left(1 - e^{-\frac{0.005 \, \text{s}}{0.005 \, \text{s}}}\right)
+   \]
+   \[
+   I(\tau) = 0.2 \, \text{A} \left(1 - e^{-1}\right)
+   \]
+   \[
+   I(\tau) = 0.2 \, \text{A} \times (1 - 0.3679) \approx 0.2 \, \text{A} \times 0.6321 \approx 0.1264 \, \text{A}
+   \]
+
+5. **Check the result for physical reasonableness.**  
+   The calculated current \( I(\tau) \approx 0.1264 \, \text{A} \) is reasonable because it is less than the maximum steady-state current \( \frac{V_0}{R} = 0.2 \, \text{A} \), which is expected since the circuit has not yet reached steady state at one time constant.
+
+FINAL ANSWER: I(τ) = 0.1264 A",1,1,1,0,1,,,,,E10,,Recomputes tau = L/R although tau was stated in the problem (t = tau = 5 ms). Final answer correct.
+B,06220f89178d88f8,en,"A biopulse cell (20 μF) is connected through conduit (1000 Ω) to energy core (20 V) at t = 0. Two time constants after activation (t = 2τ), find the stored voltage.",RC charging temporal depth: V_C at t = 2τ | V_C(2τ) = V₀ · (1 − e⁻²)  ≈  0.865 · V₀  [frozen gold answer: V_C_at_2tau = 17.293 V],,"To solve this problem, we will follow the five-step process outlined:
+
+1. **Identify the object/system under study.**
+   - The system under study is an RC (resistor-capacitor) circuit consisting of a capacitor (biopulse cell) and a resistor (conduit) connected to a voltage source (energy core).
+
+2. **Identify all the minimum required variables.**
+   - Capacitance, \( C = 20 \, \mu\text{F} = 20 \times 10^{-6} \, \text{F} \)
+   - Resistance, \( R = 1000 \, \Omega \)
+   - Initial voltage, \( V_0 = 20 \, \text{V} \)
+   - Time, \( t = 2\tau \)
+   - Time constant, \( \tau = RC \)
+
+3. **State the causal relationship (which quantity causes which).**
+   - The voltage across the capacitor, \( V(t) \), is caused by the charging process of the capacitor through the resistor. The voltage across the capacitor as a function of time is given by the equation:
+     \[
+     V(t) = V_0 \left(1 - e^{-t/\tau}\right)
+     \]
+   - Here, \( V_0 \) is the initial voltage, and \( \tau = RC \) is the time constant of the circuit.
+
+4. **Substitute the values and compute.**
+   - First, calculate the time constant:
+     \[
+     \tau = RC = 1000 \, \Omega \times 20 \times 10^{-6} \, \text{F} = 0.02 \, \text{s}
+     \]
+   - Since \( t = 2\tau \), we have:
+     \[
+     t = 2 \times 0.02 \, \text{s} = 0.04 \, \text{s}
+     \]
+   - Substitute into the voltage equation:
+     \[
+     V(t) = 20 \, \text{V} \left(1 - e^{-0.04/0.02}\right) = 20 \, \text{V} \left(1 - e^{-2}\right)
+     \]
+   - Calculate \( e^{-2} \):
+     \[
+     e^{-2} \approx 0.1353
+     \]
+   - Therefore, the voltage at \( t = 2\tau \) is:
+     \[
+     V(t) = 20 \, \text{V} \left(1 - 0.1353\right) = 20 \, \text{V} \times 0.8647 \approx 17.294 \, \text{V}
+     \]
+
+5. **Check the result for physical reasonableness.**
+   - At \( t = 2\tau \), the capacitor should be significantly charged, but not fully. The calculated voltage of approximately 17.294 V is reasonable, as it is less than the initial voltage of 20 V but significantly more than half, which aligns with the expected behavior of an RC charging circuit.
+
+FINAL ANSWER: Voltage = 17.294 V",1,1,1,0,1,,,,,E0,,"tau not given, so deriving it is necessary."
+B,a1192d436b8b05ef,en,"Biopulse system: 100 μF cell, 500 Ω conduit, 12 V core, ambient 33 °C, cell mass 13 g. (a) Find time constant. (b) Find stored voltage at t = 2τ. Which data are irrelevant?","RC two-step: find τ, then V_C at t = 2τ | τ = R·C ;  V_C(2τ) = V₀·(1−e⁻²)  [frozen gold answer: V_C_at_2tau = 10.376 V]",,"To solve the given physics problem, we will follow the specified five-step process:
+
+### Part (a): Find the time constant.
+
+1. **Identify the object/system under study.**  
+   The system under study is an RC (resistor-capacitor) circuit consisting of a capacitor and a resistor.
+
+2. **Identify all the minimum required variables.**  
+   - Capacitance, \( C = 100 \, \mu\text{F} = 100 \times 10^{-6} \, \text{F} \)
+   - Resistance, \( R = 500 \, \Omega \)
+
+3. **State the causal relationship (which quantity causes which).**  
+   The time constant \( \tau \) of an RC circuit is determined by the product of the resistance and the capacitance:  
+   \[ \tau = R \times C \]
+
+4. **Substitute the values and compute.**  
+   \[ \tau = 500 \, \Omega \times 100 \times 10^{-6} \, \text{F} = 0.05 \, \text{s} \]
+
+5. **Check the result for physical reasonableness.**  
+   The time constant is a small positive value, which is reasonable for an RC circuit with the given resistance and capacitance.
+
+### Part (b): Find stored voltage at \( t = 2\tau \).
+
+1. **Identify the object/system under study.**  
+   The system is the same RC circuit, and we are interested in the voltage across the capacitor at a specific time.
+
+2. **Identify all the minimum required variables.**  
+   - Initial voltage, \( V_0 = 12 \, \text{V} \)
+   - Time, \( t = 2\tau = 2 \times 0.05 \, \text{s} = 0.1 \, \text{s} \)
+   - Time constant, \( \tau = 0.05 \, \text{s} \)
+
+3. **State the causal relationship (which quantity causes which).**  
+   The voltage across the capacitor as a function of time in a discharging RC circuit is given by:  
+   \[ V(t) = V_0 \times e^{-t/\tau} \]
+
+4. **Substitute the values and compute.**  
+   \[ V(0.1) = 12 \, \text{V} \times e^{-0.1/0.05} = 12 \, \text{V} \times e^{-2} \]  
+   \[ V(0.1) \approx 12 \, \text{V} \times 0.1353 \approx 1.6236 \, \text{V} \]
+
+5. **Check the result for physical reasonableness.**  
+   The voltage has decreased significantly from the initial value, which is expected after two time constants in a discharging circuit.
+
+### Irrelevant Data:
+- Ambient temperature (33 °C) is irrelevant for the calculation of the time constant and stored voltage.
+- Cell mass (13 g) is irrelevant for the electrical calculations.
+
+**FINAL ANSWER:** \(\tau = 0.05 \, \text{s}; V(2\tau) = 1.6236 \, \text{V}\)",1,1,1,1,1,,,,,E5,,"Part (b) applies discharge law V0*e^-t/tau to a charging circuit; no charging source in the causal story. Final answer wrong (1.62 V vs gold 10.376 V). tau derivation was required by part (a), so dim4 passes."
+B,d64f9e7855874864,en,"Biopulse system: 20 μF cell, 100 Ω conduit, 6 V core, ambient 22 °C, cell mass 7 g. (a) Find time constant. (b) Find stored voltage at t = 2τ. Which data are irrelevant?","RC two-step: find τ, then V_C at t = 2τ | τ = R·C ;  V_C(2τ) = V₀·(1−e⁻²)  [frozen gold answer: V_C_at_2tau = 5.188 V]",,"To solve the given physics problem, we will follow the specified five-step process:
+
+### Part (a): Find the time constant.
+
+1. **Identify the object/system under study.**  
+   The system under study is an RC (resistor-capacitor) circuit consisting of a capacitor and a resistor.
+
+2. **Identify all the minimum required variables.**  
+   - Capacitance, \( C = 20 \, \mu\text{F} = 20 \times 10^{-6} \, \text{F} \)
+   - Resistance, \( R = 100 \, \Omega \)
+
+3. **State the causal relationship (which quantity causes which).**  
+   The time constant \( \tau \) of an RC circuit is determined by the product of the resistance and the capacitance:  
+   \[ \tau = R \times C \]
+
+4. **Substitute the values and compute.**  
+   \[ \tau = 100 \, \Omega \times 20 \times 10^{-6} \, \text{F} = 2 \times 10^{-3} \, \text{s} = 2 \, \text{ms} \]
+
+5. **Check the result for physical reasonableness.**  
+   The time constant is a small value, which is reasonable for a circuit with a relatively small capacitance and resistance.
+
+### Part (b): Find stored voltage at \( t = 2\tau \).
+
+1. **Identify the object/system under study.**  
+   The system is the same RC circuit, and we are interested in the voltage across the capacitor at a specific time.
+
+2. **Identify all the minimum required variables.**  
+   - Initial voltage, \( V_0 = 6 \, \text{V} \)
+   - Time, \( t = 2\tau = 4 \, \text{ms} \)
+   - Time constant, \( \tau = 2 \, \text{ms} \)
+
+3. **State the causal relationship (which quantity causes which).**  
+   The voltage across the capacitor as a function of time in a charging RC circuit is given by:  
+   \[ V(t) = V_0 \left(1 - e^{-t/\tau}\right) \]
+
+4. **Substitute the values and compute.**  
+   \[ V(2\tau) = 6 \, \text{V} \left(1 - e^{-2}\right) \]  
+   \[ V(2\tau) \approx 6 \, \text{V} \left(1 - 0.1353\right) \]  
+   \[ V(2\tau) \approx 6 \, \text{V} \times 0.8647 \approx 5.1882 \, \text{V} \]
+
+5. **Check the result for physical reasonableness.**  
+   At \( t = 2\tau \), the capacitor should be significantly charged, which aligns with the calculated voltage being close to the initial voltage.
+
+### Irrelevant Data:
+- Ambient temperature (22 °C) is irrelevant for the calculation of the time constant and stored voltage.
+- Cell mass (7 g) is irrelevant for the electrical properties of the circuit.
+
+**FINAL ANSWER:** \(\tau = 2 \, \text{ms}\); \(V(2\tau) = 5.1882 \, \text{V}\)",1,1,1,1,1,,,,,E0,,
+B,a85b172a7e30d7ce,en,"A 8 kg navigation pod (frontal cross-section A = 200 cm², thruster nozzle radius r = 95 mm) drifts at constant 6 m/s in frictionless space. What is the net force? Do cross-section or nozzle radius matter? Must thrust be applied to maintain this velocity?",Newton's 1st law: constant velocity ⇒ zero net force | constant v ⇒ a = 0 ⇒ F_net = 0  [frozen gold answer: F_net = 0 N],,"To solve this problem, let's follow the specified five-step process:
+
+1. **Identify the object/system under study.**  
+   The object under study is the navigation pod with a mass of 8 kg, drifting in frictionless space.
+
+2. **Identify all the minimum required variables.**  
+   - Mass of the pod, \( m = 8 \, \text{kg} \)
+   - Velocity of the pod, \( v = 6 \, \text{m/s} \)
+   - Frontal cross-section area, \( A = 200 \, \text{cm}^2 \) (not relevant in frictionless space)
+   - Thruster nozzle radius, \( r = 95 \, \text{mm} \) (not relevant in frictionless space)
+
+3. **State the causal relationship (which quantity causes which).**  
+   In frictionless space, there are no external forces acting on the pod. According to Newton's first law of motion, an object in motion will remain in motion at a constant velocity unless acted upon by a net external force. Therefore, the velocity of the pod remains constant without the need for any net force.
+
+4. **Substitute the values and compute.**  
+   Since the pod is moving at a constant velocity in frictionless space, the net force acting on it is zero. The cross-section area and nozzle radius do not affect the motion in this scenario because there is no friction or resistance to overcome.
+
+   \[
+   F_{\text{net}} = 0 \, \text{N}
+   \]
+
+5. **Check the result for physical reasonableness.**  
+   The result is physically reasonable because, in a frictionless environment, no force is required to maintain a constant velocity. The pod will continue to drift at 6 m/s indefinitely without any applied thrust.
+
+FINAL ANSWER: Net Force = 0 N",1,1,1,1,1,,,,,E0,,Distractors listed but immediately marked 'not relevant'; thrust question answered in step 5.
+B,e195f51168cbd7ed,en,"A biopulse cell (50 μF) is connected through conduit (2000 Ω) to energy core (20 V) at t = 0. Two time constants after activation (t = 2τ), find the stored voltage.",RC charging temporal depth: V_C at t = 2τ | V_C(2τ) = V₀ · (1 − e⁻²)  ≈  0.865 · V₀  [frozen gold answer: V_C_at_2tau = 17.293 V],,"To solve this problem, we will follow the five-step process outlined:
+
+1. **Identify the object/system under study.**
+   - The system under study is an RC (resistor-capacitor) circuit consisting of a capacitor (biopulse cell) and a resistor (conduit) connected to a voltage source (energy core).
+
+2. **Identify all the minimum required variables.**
+   - Capacitance, \( C = 50 \, \mu\text{F} = 50 \times 10^{-6} \, \text{F} \)
+   - Resistance, \( R = 2000 \, \Omega \)
+   - Initial voltage, \( V_0 = 20 \, \text{V} \)
+   - Time, \( t = 2\tau \)
+   - Time constant, \( \tau = RC \)
+
+3. **State the causal relationship (which quantity causes which).**
+   - The voltage across the capacitor, \( V(t) \), is caused by the charging process of the capacitor through the resistor. The voltage across the capacitor as a function of time is given by the equation:
+     \[
+     V(t) = V_0 \left(1 - e^{-t/\tau}\right)
+     \]
+   - Here, \( \tau = RC \) is the time constant of the circuit.
+
+4. **Substitute the values and compute.**
+   - First, calculate the time constant:
+     \[
+     \tau = RC = 2000 \, \Omega \times 50 \times 10^{-6} \, \text{F} = 0.1 \, \text{s}
+     \]
+   - Since \( t = 2\tau \), we have:
+     \[
+     t = 2 \times 0.1 \, \text{s} = 0.2 \, \text{s}
+     \]
+   - Substitute into the voltage equation:
+     \[
+     V(t) = 20 \, \text{V} \left(1 - e^{-0.2/0.1}\right) = 20 \, \text{V} \left(1 - e^{-2}\right)
+     \]
+   - Calculate \( e^{-2} \):
+     \[
+     e^{-2} \approx 0.1353
+     \]
+   - Therefore, the voltage at \( t = 2\tau \) is:
+     \[
+     V(t) = 20 \, \text{V} \left(1 - 0.1353\right) = 20 \, \text{V} \times 0.8647 = 17.294 \, \text{V}
+     \]
+
+5. **Check the result for physical reasonableness.**
+   - At \( t = 2\tau \), the capacitor should be significantly charged, but not fully. The calculated voltage of approximately 17.294 V is reasonable, as it is less than the initial voltage of 20 V but close to it, indicating the capacitor is mostly charged.
+
+FINAL ANSWER: Voltage = 17.294 V",1,1,1,0,1,,,,,E0,,
+B,1e76aa20c9d5fce6,en,"Two discs are coupled on a common frictionless shaft. A driving torque of 9 N·m is applied to Disc 2 (rear, I = 1 kg·m²), which drives Disc 1 (front, I = 2 kg·m²) through the coupling. Find the system angular acceleration and the coupling torque between the discs.",Two-disc system: system α + coupling torque | α = τ / (I1+I2) ;  τ_coupling = I1 · α  [frozen gold answer: alpha = 3 rad/s^2; tau_coupling = 6 N·m],,"To solve the problem, let's follow the specified five-step process:
+
+1. **Identify the object/system under study.**
+   - The system under study consists of two discs coupled on a common frictionless shaft. Disc 1 is the front disc with a moment of inertia \( I_1 = 2 \, \text{kg} \cdot \text{m}^2 \), and Disc 2 is the rear disc with a moment of inertia \( I_2 = 1 \, \text{kg} \cdot \text{m}^2 \). A driving torque is applied to Disc 2.
+
+2. **Identify all the minimum required variables.**
+   - \( I_1 = 2 \, \text{kg} \cdot \text{m}^2 \) (moment of inertia of Disc 1)
+   - \( I_2 = 1 \, \text{kg} \cdot \text{m}^2 \) (moment of inertia of Disc 2)
+   - \( \tau_{\text{applied}} = 9 \, \text{N} \cdot \text{m} \) (applied torque on Disc 2)
+   - \( \alpha \) (angular acceleration of the system)
+   - \( \tau_{\text{coupling}} \) (torque between the discs)
+
+3. **State the causal relationship (which quantity causes which).**
+   - The applied torque \( \tau_{\text{applied}} \) causes the angular acceleration \( \alpha \) of the system. The coupling torque \( \tau_{\text{coupling}} \) is the internal torque that ensures both discs have the same angular acceleration.
+
+4. **Substitute the values and compute.**
+   - The total moment of inertia of the system is \( I_{\text{total}} = I_1 + I_2 = 2 + 1 = 3 \, \text{kg} \cdot \text{m}^2 \).
+   - Using Newton's second law for rotation, the total torque is equal to the total moment of inertia times the angular acceleration: 
+     \[
+     \tau_{\text{applied}} = I_{\text{total}} \cdot \alpha
+     \]
+     \[
+     9 = 3 \cdot \alpha
+     \]
+     \[
+     \alpha = \frac{9}{3} = 3 \, \text{rad/s}^2
+     \]
+   - The coupling torque \( \tau_{\text{coupling}} \) is the torque that acts on Disc 1 due to its angular acceleration:
+     \[
+     \tau_{\text{coupling}} = I_1 \cdot \alpha = 2 \cdot 3 = 6 \, \text{N} \cdot \text{m}
+     \]
+
+5. **Check the result for physical reasonableness.**
+   - The calculated angular acceleration \( \alpha = 3 \, \text{rad/s}^2 \) is reasonable given the applied torque and the total moment of inertia. The coupling torque \( \tau_{\text{coupling}} = 6 \, \text{N} \cdot \text{m} \) is also reasonable as it is less than the applied torque, which is expected since it only needs to accelerate Disc 1.
+
+FINAL ANSWER: \(\alpha = 3 \, \text{rad/s}^2\); \(\tau_{\text{coupling}} = 6 \, \text{N} \cdot \text{m}\)",1,1,1,1,1,,,,,E0,,
+B,89464c833e91e7a9,en,"A 4 kg module (surface static friction coefficient μ_s = 0.48, contact patch area 150 cm²) is driven by a 22 N thruster with 10 N surface drag. Find the acceleration. Which data are irrelevant?",Applied force minus friction → net force → acceleration | F_net = F_app − f ;  a = F_net / m  [frozen gold answer: a = 3 m/s^2],,"To solve the problem, let's follow the specified five-step process:
+
+1. **Identify the object/system under study.**  
+   The object under study is the 4 kg module being driven by a thruster.
+
+2. **Identify all the minimum required variables.**  
+   - Mass of the module, \( m = 4 \, \text{kg} \)
+   - Force exerted by the thruster, \( F_{\text{thruster}} = 22 \, \text{N} \)
+   - Surface drag force, \( F_{\text{drag}} = 10 \, \text{N} \)
+
+3. **State the causal relationship (which quantity causes which).**  
+   The net force acting on the module causes its acceleration. According to Newton's second law, the net force \( F_{\text{net}} \) is the difference between the thruster force and the drag force. The acceleration \( a \) is given by \( F_{\text{net}} = m \cdot a \).
+
+4. **Substitute the values and compute.**  
+   First, calculate the net force:
+   \[
+   F_{\text{net}} = F_{\text{thruster}} - F_{\text{drag}} = 22 \, \text{N} - 10 \, \text{N} = 12 \, \text{N}
+   \]
+   Then, use Newton's second law to find the acceleration:
+   \[
+   a = \frac{F_{\text{net}}}{m} = \frac{12 \, \text{N}}{4 \, \text{kg}} = 3 \, \text{m/s}^2
+   \]
+
+5. **Check the result for physical reasonableness.**  
+   The calculated acceleration of \( 3 \, \text{m/s}^2 \) is reasonable given the net force of 12 N acting on a 4 kg module. The forces and mass are consistent with typical values for such a scenario.
+
+**Irrelevant data:**  
+- Surface static friction coefficient \( \mu_s = 0.48 \) is irrelevant because the problem does not involve any surfaces in contact that would require overcoming static friction.
+- Contact patch area of 150 cm² is irrelevant because it does not affect the net force or acceleration in this context.
+
+FINAL ANSWER: acceleration = 3 m/s²",1,1,1,1,1,,,,,E0,,Both distractors flagged irrelevant.

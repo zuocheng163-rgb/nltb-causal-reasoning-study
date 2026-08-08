@@ -1,0 +1,2322 @@
+annotator,run_id,language,item_problem,gold_causal_chain,irrelevant_vars,model_response,dim1_object,dim2_causalvars,dim3_direction,dim4_deconfound,dim5_chain,cfs_mechanism,cfs_intervention,con,fpf,error_primary,error_secondary,notes
+B,e4ec31dc0ba81f2d,en,An uncharged capacitor (C = 100 μF) is connected in series with R = 2000 Ω and battery V₀ = 9 V at t = 0. (a) Find the time constant τ. (b) Find the capacitor voltage two time constants after the switch is closed (t = 2τ).,"RC two-step: find τ, then V_C at t = 2τ | τ = R·C ;  V_C(2τ) = V₀·(1−e⁻²)  [frozen gold answer: V_C_at_2tau = 7.782 V]",,"**Step 1: Identify the object/system under study.**
+An RC charging circuit consisting of a capacitor (C = 100 μF), resistor (R = 2000 Ω), and battery (V₀ = 9 V) connected in series.
+
+**Step 2: Identify all the minimum required variables.**
+- Capacitance: C = 100 μF = 100 × 10⁻⁶ F
+- Resistance: R = 2000 Ω
+- Source voltage: V₀ = 9 V
+- Time: t = 2τ
+- Time constant: τ (to find)
+- Capacitor voltage: V_C (to find)
+
+**Step 3: State the causal relationship.**
+The resistance and capacitance together determine the time constant: τ = RC.
+The elapsed time (in units of τ) causes the capacitor voltage to rise according to the charging equation: V_C(t) = V₀(1 − e^(−t/τ)).
+
+**Step 4: Substitute the values and compute.**
+
+(a) Time constant:
+τ = RC = (2000 Ω)(100 × 10⁻⁶ F) = 0.2 s
+
+(b) Capacitor voltage at t = 2τ:
+V_C = V₀(1 − e^(−t/τ)) = 9(1 − e^(−2))
+e^(−2) = 0.1353
+V_C = 9(1 − 0.1353) = 9(0.8647) = 7.78 V
+
+**Step 5: Check the result for physical reasonableness.**
+The time constant τ = 0.2 s is a reasonable value for these component sizes. After 2τ, the capacitor should be about 86.5% charged, which is consistent with the known charging behavior (63% at 1τ, 86% at 2τ, ~99% at 5τ). The result 7.78 V is below the source voltage 9 V, as expected. All checks pass.
+
+FINAL ANSWER: τ = 0.2 s; V_C = 7.78 V",,,,,,,,,,,,
+B,18ab8e08a67b8a42,en,"Two orbital rings are coupled by a frictionless conduit. A driving torque of 35 N·m is applied to Ring 2 (rear, I = 4 kg·m²), which drives Ring 1 (front, I = 3 kg·m²) through the coupling. Find the system angular acceleration and coupling torque.",Two-disc system: system α + coupling torque | α = τ / (I1+I2) ;  τ_coupling = I1 · α  [frozen gold answer: alpha = 5 rad/s^2; tau_coupling = 15 N·m],,"# Solution
+
+## Step 1: Identify the object/system under study
+The system consists of two coupled orbital rings connected by a frictionless conduit:
+- Ring 1 (front): moment of inertia I₁ = 3 kg·m²
+- Ring 2 (rear): moment of inertia I₂ = 4 kg·m²
+
+The driving torque is applied to Ring 2, which transfers torque to Ring 1 through the coupling.
+
+## Step 2: Identify all the minimum required variables
+- Driving torque: τ_drive = 35 N·m
+- Ring 1 inertia: I₁ = 3 kg·m²
+- Ring 2 inertia: I₂ = 4 kg·m²
+- System angular acceleration: α (unknown, same for both since rigidly coupled)
+- Coupling torque: τ_c (unknown, the torque transmitted to Ring 1)
+
+## Step 3: State the causal relationship
+The driving torque **causes** the entire coupled system to angularly accelerate. Because the frictionless conduit rigidly links the rings, both share a common angular acceleration α.
+
+- For the whole system: τ_drive = (I₁ + I₂)·α
+- The coupling torque is that portion which accelerates Ring 1 alone: τ_c = I₁·α
+
+## Step 4: Substitute the values and compute
+
+**System angular acceleration:**
+$$\alpha = \frac{\tau_{drive}}{I_1 + I_2} = \frac{35}{3 + 4} = \frac{35}{7} = 5 \text{ rad/s}^2$$
+
+**Coupling torque (torque transmitted to Ring 1):**
+$$\tau_c = I_1 \cdot \alpha = 3 \times 5 = 15 \text{ N·m}$$
+
+## Step 5: Check the result for physical reasonableness
+- The coupling torque (15 N·m) is less than the driving torque (35 N·m), as expected — only part of the input goes to accelerating Ring 1.
+- Verify Ring 2: net torque = τ_drive − τ_c = 35 − 15 = 20 N·m; check I₂·α = 4 × 5 = 20 N·m ✓
+- Angular acceleration is positive and both rings share it consistently. Results are physically sound.
+
+FINAL ANSWER: α = 5 rad/s²; τ_c = 15 N·m",,,,,,,,,,,,
+B,82c776ec97e45370,en,"A 2 kg object accelerates at 2 m/s² on a frictionless surface. Find the net force on it, and state explicitly which quantity is the cause and which is the effect.","Inverse F=ma + causal-direction guard | F = m · a  (cause = force, effect = acceleration)  [frozen gold answer: F_net = 4 N]",,"**1. Identify the object/system under study.**
+The 2 kg object moving on a frictionless surface.
+
+**2. Identify all the minimum required variables.**
+- Mass: m = 2 kg
+- Acceleration: a = 2 m/s²
+- Net force: F (unknown)
+
+**3. State the causal relationship (which quantity causes which).**
+By Newton's Second Law, F = ma. The net force is the **cause**, and the resulting acceleration is the **effect**. The applied force acting on the mass produces (causes) the acceleration.
+
+**4. Substitute the values and compute.**
+F = m × a = 2 kg × 2 m/s² = 4 N
+
+**5. Check the result for physical reasonableness.**
+A 4 N force on a 2 kg object yields 2 m/s², which is a modest and physically sensible value. Units check: kg·m/s² = N. ✓
+
+FINAL ANSWER: Net Force = 4 N; Cause = Force; Effect = Acceleration",,,,,,,,,,,,
+B,913abc9f2dc14e28,en,A stellar flux coil (L = 200 mH) is connected through mesh (10 Ω) to power node (20 V) at t = 0. (a) Find the system time constant. (b) Find the coil current two time constants after activation (t = 2τ).,"RL two-step: find τ, then I_L at t = 2τ | τ = L/R ;  I_L(2τ) = (V₀/R)·(1−e⁻²)  [frozen gold answer: I_L_at_2tau = 1729.33 mA]",,"1. **Object/system under study:**
+The RL circuit consisting of an inductor (stellar flux coil, L = 200 mH) in series with a resistor (mesh, R = 10 Ω), connected to a DC source (power node, V = 20 V) at t = 0.
+
+2. **Minimum required variables:**
+- Inductance: L = 200 mH = 0.200 H
+- Resistance: R = 10 Ω
+- Source voltage: V = 20 V
+- Time constant: τ = L/R
+- Current: i(t) = (V/R)(1 − e^(−t/τ))
+
+3. **Causal relationship:**
+The applied voltage V drives current through the circuit. The inductor opposes changes in current, causing it to rise exponentially. The rate of rise is governed by the time constant τ = L/R. The final (steady-state) current is set by V/R, and the current at any time t is determined by the exponential factor.
+
+4. **Substitute and compute:**
+
+(a) Time constant:
+τ = L/R = 0.200 H / 10 Ω = 0.020 s = 20 ms
+
+(b) Current at t = 2τ:
+Maximum (steady-state) current: I_max = V/R = 20 V / 10 Ω = 2.0 A
+i(2τ) = I_max (1 − e^(−2))
+e^(−2) = 0.13534
+i(2τ) = 2.0 × (1 − 0.13534) = 2.0 × 0.86466 = 1.729 A
+
+5. **Check for physical reasonableness:**
+τ = 20 ms is a small, sensible time for an RL circuit with these values. After two time constants, the current reaches about 86.5% of its maximum (2 A), giving ≈1.73 A — consistent with the standard RL charging behavior, and it stays below the steady-state limit. All values are physically reasonable.
+
+FINAL ANSWER: τ = 0.020 s; i(2τ) = 1.73 A",,,,,,,,,,,,
+B,cbfc7a4c0c0afdb9,en,"RL circuit: R = 50 Ω, L = 200 mH, V₀ = 12 V; ambient 33 °C, coil mass 19 g. (a) Find τ. (b) Find I_L at t = 2τ. Which data are irrelevant?","RL two-step: find τ, then I_L at t = 2τ | τ = L/R ;  I_L(2τ) = (V₀/R)·(1−e⁻²)  [frozen gold answer: I_L_at_2tau = 207.52 mA]",,"# RL Circuit Solution
+
+## Step 1: Identify the object/system under study
+The system is a series RL circuit driven by a DC source, consisting of a resistor R and an inductor L, with a step voltage V₀ applied at t = 0.
+
+## Step 2: Identify all the minimum required variables
+- R = 50 Ω (resistance)
+- L = 200 mH = 0.200 H (inductance)
+- V₀ = 12 V (source voltage)
+- Irrelevant data: ambient temperature (33 °C) and coil mass (19 g) — these are thermal/mechanical properties that do not affect the electrical time constant or current in an ideal RL circuit.
+
+## Step 3: State the causal relationship
+- The time constant is set by the ratio of inductance to resistance: **τ = L/R**.
+- The rising current in an RL circuit follows: **I_L(t) = (V₀/R)(1 − e^(−t/τ))**, where the applied voltage V₀ and resistance R determine the steady-state current, and τ governs the rate of rise.
+
+## Step 4: Substitute the values and compute
+
+**(a) Time constant:**
+$$\tau = \frac{L}{R} = \frac{0.200\text{ H}}{50\ \Omega} = 0.004\text{ s} = 4\text{ ms}$$
+
+**(b) Current at t = 2τ:**
+Steady-state current:
+$$I_{max} = \frac{V_0}{R} = \frac{12}{50} = 0.240\text{ A}$$
+
+At t = 2τ:
+$$I_L = I_{max}(1 - e^{-2}) = 0.240 \times (1 - 0.1353) = 0.240 \times 0.8647$$
+$$I_L \approx 0.2075\text{ A} \approx 207.5\text{ mA}$$
+
+## Step 5: Check the result for physical reasonableness
+- τ = 4 ms is a reasonable time scale for this L and R.
+- At t = 2τ, the current should reach about 86.5% of its maximum (a known property of exponential rise), and 0.2075 A / 0.240 A = 0.865 ✓.
+- The current is below its maximum value, as expected during the rising transient. All results are physically consistent.
+
+FINAL ANSWER: τ = 4 ms; I_L(2τ) = 0.2075 A; irrelevant data = ambient temperature (33 °C) and coil mass (19 g)",,,,,,,,,,,,
+B,234dfe4561216286,en,"An RL circuit has R = 50 Ω, L = 200 mH, and battery V₀ = 12 V. The switch is closed at t = 0. (a) Find the time constant τ. (b) Find the inductor current two time constants after the switch is closed (t = 2τ).","RL two-step: find τ, then I_L at t = 2τ | τ = L/R ;  I_L(2τ) = (V₀/R)·(1−e⁻²)  [frozen gold answer: I_L_at_2tau = 207.52 mA]",,"# RL Circuit Analysis
+
+## Step 1: Identify the object/system under study
+A series RL circuit consisting of a resistor (R), an inductor (L), and a battery (V₀), with a switch closed at t = 0. We study the transient growth of current through the inductor.
+
+## Step 2: Identify all the minimum required variables
+- Resistance: R = 50 Ω
+- Inductance: L = 200 mH = 0.200 H
+- Battery voltage: V₀ = 12 V
+- Time constant: τ = L/R
+- Final (steady-state) current: I_max = V₀/R
+- Current at time t: I(t) = I_max(1 − e^(−t/τ))
+
+## Step 3: State the causal relationship
+The battery voltage V₀ drives the current; the resistance R limits the steady-state current (I_max = V₀/R). The inductance L opposes changes in current, setting the time scale τ = L/R over which current rises. Thus L and R together *cause* the exponential time behavior, while V₀ and R *cause* the maximum current.
+
+## Step 4: Substitute the values and compute
+
+**(a) Time constant:**
+$$\tau = \frac{L}{R} = \frac{0.200\text{ H}}{50\text{ Ω}} = 0.004\text{ s} = 4\text{ ms}$$
+
+**(b) Current at t = 2τ:**
+
+Maximum current:
+$$I_{max} = \frac{V_0}{R} = \frac{12\text{ V}}{50\text{ Ω}} = 0.240\text{ A}$$
+
+At t = 2τ:
+$$I = I_{max}(1 - e^{-2}) = 0.240 \times (1 - 0.1353)$$
+$$I = 0.240 \times 0.8647 = 0.2075\text{ A} \approx 0.208\text{ A}$$
+
+## Step 5: Check the result for physical reasonableness
+- τ = 4 ms is a reasonable small time constant for these component values.
+- After 2τ, the current should be about 86.5% of its maximum — indeed 0.208 A / 0.240 A ≈ 0.865. ✓
+- The current is positive, below the maximum, and approaching steady state as expected. All values are physically sensible.
+
+FINAL ANSWER: τ = 4 ms; I(2τ) = 0.208 A",,,,,,,,,,,,
+B,726c7c3801d309ee,en,A biopulse cell (10 μF) is connected through conduit (2000 Ω) to energy core (6 V) at t = 0. (a) Find the system time constant. (b) Find the stored voltage two time constants after activation (t = 2τ).,"RC two-step: find τ, then V_C at t = 2τ | τ = R·C ;  V_C(2τ) = V₀·(1−e⁻²)  [frozen gold answer: V_C_at_2tau = 5.188 V]",,"# Solution
+
+## Step 1: Identify the object/system under study
+The system is a charging RC circuit consisting of a capacitor (biopulse cell), a resistor (conduit), and a DC voltage source (energy core) connected in series at t = 0.
+
+## Step 2: Identify all the minimum required variables
+- Capacitance: C = 10 μF = 10 × 10⁻⁶ F
+- Resistance: R = 2000 Ω
+- Source EMF: V₀ = 6 V
+- Time constant: τ (to find)
+- Capacitor voltage: V(t) at t = 2τ (to find)
+
+## Step 3: State the causal relationship
+The resistance and capacitance determine the time constant: τ = RC.
+The capacitor voltage grows during charging according to:
+V(t) = V₀(1 − e^(−t/τ))
+At t = 2τ, the exponent is −2, so V = V₀(1 − e⁻²).
+
+## Step 4: Substitute the values and compute
+
+**(a) Time constant:**
+$$\tau = RC = (2000\ \Omega)(10 \times 10^{-6}\ \text{F}) = 0.02\ \text{s} = 20\ \text{ms}$$
+
+**(b) Voltage at t = 2τ:**
+$$V(2\tau) = V_0(1 - e^{-2}) = 6\,(1 - 0.1353)$$
+$$V(2\tau) = 6 \times 0.8647 = 5.19\ \text{V}$$
+
+## Step 5: Check the result for physical reasonableness
+- τ = 20 ms is a small, sensible time for a small capacitor and moderate resistor.
+- After 2τ, the capacitor should reach about 86.5% of the source voltage, which gives ≈ 5.19 V — less than 6 V, as expected during charging. Both results are physically reasonable.
+
+FINAL ANSWER: τ = 0.02 s; V(2τ) = 5.19 V",,,,,,,,,,,,
+B,ac245e030ee5533f,en,"Two discs are coupled on a common frictionless shaft. A driving torque of 35 N·m is applied to Disc 2 (rear, I = 4 kg·m²), which drives Disc 1 (front, I = 3 kg·m²) through the coupling. Find the system angular acceleration and the coupling torque between the discs.",Two-disc system: system α + coupling torque | α = τ / (I1+I2) ;  τ_coupling = I1 · α  [frozen gold answer: alpha = 5 rad/s^2; tau_coupling = 15 N·m],,"**1. Identify the object/system under study.**
+Two discs rigidly coupled on a common frictionless shaft, rotating together as a single system. Disc 2 (I₂ = 4 kg·m²) receives the driving torque; Disc 1 (I₁ = 3 kg·m²) is driven through the coupling.
+
+**2. Identify all the minimum required variables.**
+- Driving torque: τ = 35 N·m
+- Moment of inertia of Disc 1: I₁ = 3 kg·m²
+- Moment of inertia of Disc 2: I₂ = 4 kg·m²
+- Angular acceleration: α (unknown)
+- Coupling torque: τ_c (unknown, the torque transmitted to Disc 1)
+
+**3. State the causal relationship.**
+The driving torque causes the whole coupled system to angularly accelerate:
+τ = (I₁ + I₂)·α → this determines α.
+The coupling torque is the internal torque that accelerates only Disc 1:
+τ_c = I₁·α → this determines the transmitted torque.
+
+**4. Substitute the values and compute.**
+
+Angular acceleration:
+α = τ / (I₁ + I₂) = 35 / (3 + 4) = 35 / 7 = 5 rad/s²
+
+Coupling torque (torque required to accelerate Disc 1 alone):
+τ_c = I₁·α = 3 × 5 = 15 N·m
+
+**5. Check the result for physical reasonableness.**
+- Total system: (I₁+I₂)α = 7 × 5 = 35 N·m ✓ equals applied torque.
+- Disc 2 check: τ − τ_c = I₂·α → 35 − 15 = 20 = 4 × 5 = 20 N·m ✓
+- The coupling torque (15 N·m) is less than the driving torque (35 N·m), as expected since only part of it accelerates the front disc. All values are positive and consistent.
+
+FINAL ANSWER: α = 5 rad/s²; τ_c = 15 N·m",,,,,,,,,,,,
+B,d97662d23c9bf829,en,A biopulse cell (100 μF) is connected through conduit (2000 Ω) to energy core (9 V) at t = 0. (a) Find the system time constant. (b) Find the stored voltage two time constants after activation (t = 2τ).,"RC two-step: find τ, then V_C at t = 2τ | τ = R·C ;  V_C(2τ) = V₀·(1−e⁻²)  [frozen gold answer: V_C_at_2tau = 7.782 V]",,"# RC Charging Circuit Solution
+
+## Step 1: Identify the object/system under study
+The system is an RC charging circuit consisting of a capacitor (biopulse cell) charging through a resistor (conduit) connected to a DC voltage source (energy core). The capacitor starts uncharged at t = 0.
+
+## Step 2: Identify all the minimum required variables
+- Capacitance: C = 100 μF = 100 × 10⁻⁶ F
+- Resistance: R = 2000 Ω
+- Source voltage (EMF): V₀ = 9 V
+- Time constant: τ (to find)
+- Capacitor voltage at t = 2τ: V_C (to find)
+
+## Step 3: State the causal relationship
+- The product of resistance and capacitance determines the time constant:
+$$\tau = RC$$
+- The source voltage charging through the resistor causes the capacitor voltage to rise according to:
+$$V_C(t) = V_0\left(1 - e^{-t/\tau}\right)$$
+The resistance and capacitance (via τ) control how quickly the source voltage builds up on the capacitor.
+
+## Step 4: Substitute the values and compute
+
+**(a) Time constant:**
+$$\tau = RC = (2000\ \Omega)(100 \times 10^{-6}\ \text{F}) = 0.2\ \text{s}$$
+
+**(b) Voltage at t = 2τ:**
+$$V_C(2\tau) = V_0\left(1 - e^{-2\tau/\tau}\right) = V_0\left(1 - e^{-2}\right)$$
+$$V_C = 9\left(1 - 0.1353\right) = 9 \times 0.8647$$
+$$V_C = 7.78\ \text{V}$$
+
+## Step 5: Check the result for physical reasonableness
+- τ = 0.2 s is a reasonable, small time constant for these component values. ✓
+- After 2τ, the theoretical charge fraction is about 86.5%, so V_C ≈ 7.78 V lies between 0 V and the maximum 9 V. ✓
+- The capacitor approaches but never exceeds the source voltage, as expected physically. ✓
+
+FINAL ANSWER: τ = 0.2 s; V_C(2τ) = 7.78 V",,,,,,,,,,,,
+B,68fcfcedf342fa81,en,"Capacitor C = 100 μF, R = 500 Ω, V₀ = 6 V; ambient 22 °C, capacitor mass 14 g. Find V_C at t = τ = 50 ms. Which data are irrelevant?",RC charging: V_C at t = τ | V_C(τ) = V₀ · (1 − e⁻¹)  ≈  0.632 · V₀  [frozen gold answer: V_C_at_tau = 3.793 V],,"# Solution
+
+## Step 1: Identify the object/system under study
+The system is an RC charging circuit consisting of a capacitor (C = 100 μF) charging through a resistor (R = 500 Ω) from a source voltage V₀ = 6 V. We track the voltage across the capacitor at one time constant.
+
+## Step 2: Identify all the minimum required variables
+- V₀ = 6 V (source voltage)
+- t = τ = 50 ms (time = one time constant)
+- The time constant τ = RC (verified: RC = 500 Ω × 100 μF = 0.05 s = 50 ms ✓)
+
+**Irrelevant data:** ambient temperature (22 °C) and capacitor mass (14 g) — these do not enter the charging equation.
+
+## Step 3: State the causal relationship
+In an RC charging circuit, the source voltage drives charge onto the capacitor through the resistor. The capacitor voltage rises exponentially:
+
+$$V_C(t) = V_0\left(1 - e^{-t/\tau}\right)$$
+
+At t = τ, the exponent becomes −1, so the voltage depends only on V₀ and the factor (1 − e⁻¹).
+
+## Step 4: Substitute the values and compute
+$$V_C(\tau) = V_0\left(1 - e^{-1}\right)$$
+$$V_C = 6 \times (1 - 0.3679)$$
+$$V_C = 6 \times 0.6321$$
+$$V_C = 3.79 \text{ V}$$
+
+## Step 5: Check the result for physical reasonableness
+At one time constant, a charging capacitor always reaches about 63.2% of the final voltage. Here 3.79 V / 6 V = 63.2% ✓. The value lies between 0 and V₀, as required for charging. Result is physically reasonable.
+
+FINAL ANSWER: V_C = 3.79 V; irrelevant data = ambient temperature (22 °C) and capacitor mass (14 g)",,,,,,,,,,,,
+B,659aa326dbbbff0c,en,"A 2 kg module (surface static friction coefficient μ_s = 0.42, contact patch area 180 cm²) is driven by a 16 N thruster with 10 N surface drag. Find the acceleration. Which data are irrelevant?",Applied force minus friction → net force → acceleration | F_net = F_app − f ;  a = F_net / m  [frozen gold answer: a = 3 m/s^2],,"# Solution
+
+## 1. Identify the object/system under study
+The object under study is the 2 kg module moving along a surface, subject to a thruster force and surface drag.
+
+## 2. Identify all the minimum required variables
+- Mass: m = 2 kg
+- Thruster force: F_thrust = 16 N
+- Surface drag: F_drag = 10 N
+
+Irrelevant data: static friction coefficient μ_s = 0.42 and contact patch area 180 cm². (The module is already being driven/moving, so kinetic drag is given directly; static friction and contact area do not enter Newton's second law here.)
+
+## 3. State the causal relationship
+The net force (cause) produces acceleration (effect) via Newton's second law:
+$$a = \frac{F_{net}}{m} = \frac{F_{thrust} - F_{drag}}{m}$$
+
+The thruster drives the module forward; drag opposes motion. Their difference is the net force causing acceleration.
+
+## 4. Substitute the values and compute
+$$F_{net} = 16\ \text{N} - 10\ \text{N} = 6\ \text{N}$$
+$$a = \frac{6\ \text{N}}{2\ \text{kg}} = 3\ \text{m/s}^2$$
+
+## 5. Check the result for physical reasonableness
+An acceleration of 3 m/s² is modest and positive, consistent with the thruster exceeding drag. The direction is along the thrust, as expected. The magnitude is physically reasonable for a light 2 kg module under a net 6 N force.
+
+FINAL ANSWER: a = 3 m/s²; irrelevant data = μ_s (0.42) and contact patch area (180 cm²)",,,,,,,,,,,,
+B,2b8158600a1d44fb,en,An inductor L = 1000 mH carries a steady current of 200 mA. Find the magnetic flux linkage stored in the inductor (in mWb).,RL circuit: flux linkage Φ = L·I | Φ = L · I  [frozen gold answer: Phi = 200 mWb],,"**1. Identify the object/system under study.**
+The system is an inductor with inductance L carrying a steady current I. We seek the magnetic flux linkage (Λ = NΦ).
+
+**2. Identify all the minimum required variables.**
+- Inductance: L = 1000 mH = 1.000 H
+- Current: I = 200 mA = 0.200 A
+- Flux linkage: Λ = L·I (unknown)
+
+**3. State the causal relationship (which quantity causes which).**
+The current flowing through the inductor causes a magnetic flux linkage proportional to it, with the inductance as the proportionality constant: Λ = L·I.
+
+**4. Substitute the values and compute.**
+Λ = L·I = (1.000 H)(0.200 A) = 0.200 Wb = 200 mWb
+
+**5. Check the result for physical reasonableness.**
+Units: H·A = (Wb/A)·A = Wb, correct. The magnitude (0.2 Wb) is reasonable for a 1 H inductor with a modest current. Result is physically sensible.
+
+FINAL ANSWER: Λ = 200 mWb",,,,,,,,,,,,
+B,db52e73f40116137,en,"Biopulse system: 10 μF cell, 2000 Ω conduit, 6 V core, ambient 15 °C, cell mass 2 g. (a) Find time constant. (b) Find stored voltage at t = 2τ. Which data are irrelevant?","RC two-step: find τ, then V_C at t = 2τ | τ = R·C ;  V_C(2τ) = V₀·(1−e⁻²)  [frozen gold answer: V_C_at_2tau = 5.188 V]",,"1. **Object/system under study:**
+An RC charging circuit (the ""biopulse"" system) consisting of a capacitor (cell) charging through a resistor (conduit) from a voltage source (core).
+
+2. **Minimum required variables:**
+- Capacitance: C = 10 μF = 10 × 10⁻⁶ F
+- Resistance: R = 2000 Ω
+- Source voltage: V₀ = 6 V
+- Time: t = 2τ
+- (Irrelevant: ambient temperature 15 °C, cell mass 2 g)
+
+3. **Causal relationship:**
+- The resistance and capacitance together determine the time constant: τ = RC.
+- The source voltage, resistance, and capacitance govern the charging: the capacitor voltage grows as V(t) = V₀(1 − e^(−t/τ)). The elapsed time (in units of τ) causes the fraction of full voltage reached.
+
+4. **Substitute and compute:**
+
+(a) Time constant:
+τ = RC = (2000 Ω)(10 × 10⁻⁶ F) = 0.02 s = 20 ms
+
+(b) Voltage at t = 2τ:
+V(2τ) = V₀(1 − e^(−2))
+e^(−2) ≈ 0.1353
+V(2τ) = 6 × (1 − 0.1353) = 6 × 0.8647 ≈ 5.19 V
+
+Irrelevant data: ambient temperature (15 °C) and cell mass (2 g) — neither affects τ or V(t).
+
+5. **Check for physical reasonableness:**
+τ = 20 ms is reasonable for a small RC circuit. After 2τ, the capacitor should reach about 86.5% of full 6 V, giving ~5.19 V, which is less than 6 V as expected during charging. Values are consistent.
+
+FINAL ANSWER: τ = 0.02 s; V(2τ) = 5.19 V; irrelevant data = ambient temperature (15 °C) and cell mass (2 g)",,,,,,,,,,,,
+B,a0e6a94692261a9b,en,A 8 kg car accelerates from 10 m/s to 20 m/s in 5 s on a frictionless track. Find the net force acting on it.,Kinematics → net force (two-step) | a = Δv / Δt ;  F = m · a  [frozen gold answer: F = 16 N],,"**1. Identify the object/system under study.**
+The system is the 8 kg car moving along a frictionless track.
+
+**2. Identify all the minimum required variables.**
+- Mass: m = 8 kg
+- Initial velocity: v₀ = 10 m/s
+- Final velocity: v = 20 m/s
+- Time interval: t = 5 s
+- Acceleration: a (to be found)
+- Net force: F (target)
+
+**3. State the causal relationship (which quantity causes which).**
+The change in velocity over time produces an acceleration (a = Δv/t). This acceleration, acting on the mass, is caused by the net force according to Newton's second law: F = m·a. Thus the net force causes the acceleration that changes the velocity.
+
+**4. Substitute the values and compute.**
+Acceleration:
+a = (v − v₀)/t = (20 − 10)/5 = 10/5 = 2 m/s²
+
+Net force:
+F = m·a = 8 × 2 = 16 N
+
+**5. Check the result for physical reasonableness.**
+A modest force of 16 N producing a 2 m/s² acceleration on an 8 kg object is entirely reasonable. The positive sign indicates the force is in the direction of motion, consistent with the car speeding up. Units (N) are correct.
+
+FINAL ANSWER: F = 16 N",,,,,,,,,,,,
+B,16ea873419c1fc47,en,"Two discs (shaft torsional spring constant k_t = 150 N·m/rad, coupling surface friction coefficient μ_k = 0.08) are coupled on a common frictionless shaft. A driving torque of 12 N·m is applied to Disc 2 (rear, I = 2 kg·m²), which drives Disc 1 (front, I = 4 kg·m²) through the coupling. Find system α and coupling torque. Which data are irrelevant?",Two-disc system: system α + coupling torque | α = τ / (I1+I2) ;  τ_coupling = I1 · α  [frozen gold answer: alpha = 2 rad/s^2; tau_coupling = 8 N·m],,"1. **Object/system under study:** The two-disc assembly rigidly coupled on a common shaft, treated as a single rotating rigid body driven by the applied torque.
+
+2. **Minimum required variables:**
+ - Applied driving torque: T = 12 N·m
+ - Moment of inertia of Disc 1: I₁ = 4 kg·m²
+ - Moment of inertia of Disc 2: I₂ = 2 kg·m²
+ - (Irrelevant: k_t = 150 N·m/rad, μ_k = 0.08)
+
+3. **Causal relationship:** The applied torque causes the angular acceleration of the combined system (Newton's second law for rotation): T = I_total·α. The angular acceleration then causes the coupling torque, which is the torque needed to accelerate Disc 1 (the driven disc): T_c = I₁·α.
+
+4. **Substitute and compute:**
+
+ Total inertia: I_total = I₁ + I₂ = 4 + 2 = 6 kg·m²
+
+ System angular acceleration:
+ α = T / I_total = 12 / 6 = 2 rad/s²
+
+ Coupling torque (torque transmitted to accelerate Disc 1):
+ T_c = I₁·α = 4 × 2 = 8 N·m
+
+5. **Check for physical reasonableness:** α = 2 rad/s² is modest and positive, consistent with a 12 N·m torque on 6 kg·m². The coupling torque (8 N·m) is less than the applied torque (12 N·m) since part of the applied torque accelerates Disc 2 directly (2×2 = 4 N·m), and 8 + 4 = 12 N·m balances correctly. The torsional spring constant and friction coefficient are irrelevant because the coupling is assumed rigid (no slipping/twist under the given steady drive).
+
+FINAL ANSWER: α = 2 rad/s²; T_coupling = 8 N·m; irrelevant data = k_t (150 N·m/rad) and μ_k (0.08)",,,,,,,,,,,,
+B,52ed5450d4827994,en,"Two spacecraft modules in frictionless space are pushed together. A thruster applies 14 N to Module 2 (rear, 3 kg) from behind, pushing it into Module 1 (front, 4 kg), which is docked with it. Find the system acceleration and the docking contact force.",Two-body system: system acceleration + contact force | a = F / (m1+m2) ;  F_contact = m1 · a  [frozen gold answer: a = 2 m/s^2; F_contact = 8 N],,"**Step 1: Identify the object/system under study.**
+The system consists of two docked spacecraft modules (Module 1: 4 kg, Module 2: 3 kg) moving together in frictionless space. We also isolate Module 1 alone to find the contact force.
+
+**Step 2: Identify all the minimum required variables.**
+- Applied thrust: F = 14 N
+- Mass of Module 1 (front): m₁ = 4 kg
+- Mass of Module 2 (rear): m₂ = 3 kg
+- Total mass: M = m₁ + m₂ = 7 kg
+- System acceleration: a
+- Contact (docking) force: F_c
+
+**Step 3: State the causal relationship.**
+The thruster force causes the entire system to accelerate: a = F / M. The contact force on Module 1 is what causes Module 1 to accelerate at the same rate: F_c = m₁ · a. (Module 2's thrust pushes Module 1 via the docking interface.)
+
+**Step 4: Substitute the values and compute.**
+System acceleration:
+a = F / M = 14 N / 7 kg = 2 m/s²
+
+Contact force (force needed to accelerate Module 1):
+F_c = m₁ · a = 4 kg × 2 m/s² = 8 N
+
+**Step 5: Check the result for physical reasonableness.**
+Check Module 2: net force = F − F_c = 14 − 8 = 6 N, and m₂·a = 3 × 2 = 6 N ✓. The contact force (8 N) is less than the applied thrust (14 N), as expected, since part of the thrust accelerates the rear module itself. Values are physically consistent.
+
+FINAL ANSWER: a = 2 m/s²; F_c = 8 N",,,,,,,,,,,,
+B,e6d94f223ad6e4d8,en,"Biopulse system: 20 μF cell, 200 Ω conduit, 10 V core, ambient 33 °C, cell mass 3 g. Find stored voltage at t = 2τ. Which data are irrelevant?",RC charging temporal depth: V_C at t = 2τ | V_C(2τ) = V₀ · (1 − e⁻²)  ≈  0.865 · V₀  [frozen gold answer: V_C_at_2tau = 8.647 V],,"**1. Identify the object/system under study.**
+An RC charging circuit: a capacitor (cell) charging through a resistor (conduit) from a voltage source (core).
+
+**2. Identify all the minimum required variables.**
+- Capacitance C = 20 μF (defines τ, but cancels for the ratio t/τ)
+- Resistance R = 200 Ω (defines τ, cancels)
+- Source EMF V₀ = 10 V
+- Time t = 2τ
+
+Irrelevant: ambient temperature (33 °C) and cell mass (3 g).
+
+**3. State the causal relationship.**
+The source voltage drives charge onto the capacitor through the resistor. The capacitor voltage grows as:
+V(t) = V₀ (1 − e^(−t/τ)), where τ = RC.
+At t = 2τ, the exponent is −2, independent of R and C values.
+
+**4. Substitute the values and compute.**
+V(2τ) = 10 × (1 − e^(−2))
+e^(−2) = 0.1353
+V = 10 × (1 − 0.1353) = 10 × 0.8647 = 8.65 V
+
+**5. Check the result for physical reasonableness.**
+After 2 time constants the capacitor should be about 86.5% charged, which is a standard result and less than the 10 V source — physically consistent. Temperature and mass have no role in ideal RC charging.
+
+FINAL ANSWER: V = 8.65 V; Irrelevant = ambient temperature (33 °C) and cell mass (3 g)",,,,,,,,,,,,
+B,9c80d385c32fb2d5,en,"Flux coil L = 200 mH, mesh 50 Ω, node 12 V; ambient 33 °C, coil mass 19 g. (a) Find time constant. (b) Find coil current at t = 2τ. Which data are irrelevant?","RL two-step: find τ, then I_L at t = 2τ | τ = L/R ;  I_L(2τ) = (V₀/R)·(1−e⁻²)  [frozen gold answer: I_L_at_2tau = 207.52 mA]",,"# Solution
+
+## Step 1: Identify the object/system under study
+The system is an RL circuit consisting of an inductor (coil) with inductance L connected in series with a resistor R, driven by a DC voltage source V. Current builds up through the coil over time.
+
+## Step 2: Identify all the minimum required variables
+- Inductance: L = 200 mH = 0.200 H
+- Resistance: R = 50 Ω
+- Source voltage: V = 12 V
+- Time: t = 2τ
+
+Irrelevant data: ambient temperature (33 °C) and coil mass (19 g) — these do not affect the electrical time constant or current in an ideal RL circuit.
+
+## Step 3: State the causal relationship
+- The time constant is caused by the ratio of inductance to resistance: τ = L/R.
+- The current growth is governed by the RL charging equation: i(t) = (V/R)(1 − e^(−t/τ)). The applied voltage V and resistance R determine the steady-state (maximum) current I_max = V/R, and τ determines how quickly it is approached.
+
+## Step 4: Substitute the values and compute
+
+**(a) Time constant:**
+$$\tau = \frac{L}{R} = \frac{0.200}{50} = 0.004\ \text{s} = 4\ \text{ms}$$
+
+**(b) Current at t = 2τ:**
+
+Maximum current:
+$$I_{max} = \frac{V}{R} = \frac{12}{50} = 0.24\ \text{A}$$
+
+At t = 2τ:
+$$i(2\tau) = I_{max}\left(1 - e^{-2}\right) = 0.24 \times (1 - 0.1353)$$
+$$i(2\tau) = 0.24 \times 0.8647 = 0.2075\ \text{A} \approx 0.208\ \text{A}$$
+
+## Step 5: Check the result for physical reasonableness
+- τ = 4 ms is a small, sensible time constant for a small inductor with moderate resistance. ✓
+- The maximum current V/R = 0.24 A is reasonable. ✓
+- At t = 2τ, the current reaches ~86.5% of its maximum, which matches the known value (1 − e⁻² ≈ 0.865). The current (0.208 A) is less than I_max (0.24 A), as expected. ✓
+- Temperature and mass correctly play no role. ✓
+
+FINAL ANSWER: τ = 4 ms; i(2τ) = 0.208 A; irrelevant = ambient temperature (33 °C) and coil mass (19 g)",,,,,,,,,,,,
+B,121fe36157c0cb21,en,"Two boxes on a frictionless floor are pushed together. A force of 21 N is applied to Box 2 (rear, 5 kg) from behind, pushing it into Box 1 (front, 2 kg), which is in contact with it. Find the acceleration of the system and the contact force between the boxes.",Two-body system: system acceleration + contact force | a = F / (m1+m2) ;  F_contact = m1 · a  [frozen gold answer: a = 3 m/s^2; F_contact = 6 N],,"**1. Identify the object/system under study.**
+The system consists of two boxes in contact on a frictionless floor: Box 2 (rear, 5 kg) and Box 1 (front, 2 kg). We analyze the whole system for acceleration and Box 1 alone for the contact force.
+
+**2. Identify all the minimum required variables.**
+- Applied force: F = 21 N
+- Mass of Box 1 (front): m₁ = 2 kg
+- Mass of Box 2 (rear): m₂ = 5 kg
+- Total mass: M = m₁ + m₂ = 7 kg
+- Unknowns: system acceleration a, contact force N
+
+**3. State the causal relationship.**
+The applied force F causes the whole system to accelerate: a = F / M (Newton's 2nd law on the system).
+The contact force N is what pushes Box 1 forward, so N causes Box 1's acceleration: N = m₁ · a.
+
+**4. Substitute the values and compute.**
+Acceleration:
+a = F / M = 21 N / 7 kg = 3 m/s²
+
+Contact force (from Box 1):
+N = m₁ · a = 2 kg × 3 m/s² = 6 N
+
+(Check with Box 2: F − N = m₂ · a → 21 − 6 = 15 = 5 × 3 ✓)
+
+**5. Check the result for physical reasonableness.**
+The acceleration is positive and modest for the given force. The contact force (6 N) is less than the applied force (21 N), which is expected since Box 1 only needs enough force to accelerate its own smaller mass. All values are consistent and physically sensible.
+
+FINAL ANSWER: a = 3 m/s²; N = 6 N",,,,,,,,,,,,
+B,fcea20bcdd96483a,en,"Flux coil L = 100 mH, I₀ = 1500 mA, mesh 10 Ω; ambient 48 °C, coil mass 5 g. Find coil current at t = τ = 10 ms. Which data are irrelevant?",RL discharging: I_L at t = τ | I_L(τ) = I₀·e⁻¹  ≈  0.368·I₀  [frozen gold answer: I_L_at_tau = 551.819 mA],,"# Solution
+
+## Step 1: Identify the object/system under study
+The system is an RL circuit consisting of an inductor (coil) with inductance L discharging through a resistance R. The current decays exponentially over time.
+
+## Step 2: Identify all the minimum required variables
+- Inductance: L = 100 mH = 0.1 H
+- Initial current: I₀ = 1500 mA = 1.5 A
+- Resistance: R = 10 Ω
+- Time: t = τ = 10 ms = 0.01 s
+- Time constant: τ = L/R
+
+Irrelevant data: ambient temperature (48 °C) and coil mass (5 g) — these do not affect the electrical decay of current.
+
+## Step 3: State the causal relationship
+In an RL circuit, the resistance and inductance determine the time constant τ = L/R, which governs how quickly the current decays. The exponential decay causes the current to fall according to:
+$$I(t) = I_0 \, e^{-t/\tau}$$
+
+At t = τ, the current is reduced to a factor of e⁻¹ of its initial value.
+
+## Step 4: Substitute the values and compute
+First verify the time constant:
+$$\tau = \frac{L}{R} = \frac{0.1 \text{ H}}{10 \text{ Ω}} = 0.01 \text{ s} = 10 \text{ ms}$$
+
+This confirms t = τ. Therefore:
+$$I(\tau) = I_0 \, e^{-1} = 1.5 \text{ A} \times 0.3679$$
+$$I(\tau) = 0.5518 \text{ A} \approx 552 \text{ mA}$$
+
+## Step 5: Check the result for physical reasonableness
+At t = τ, the current should always drop to 36.8% of its initial value — a universal property of exponential decay. Indeed, 552 mA / 1500 mA = 0.368 ✓. The result is less than I₀, as expected for a decaying current, and the ambient temperature and mass correctly play no role.
+
+FINAL ANSWER: I(τ) = 0.552 A; irrelevant data = ambient temperature (48 °C) and coil mass (5 g)",,,,,,,,,,,,
+B,455e97bb6ac53c2e,en,"A stellar flux coil (L = 200 mH) is connected through mesh (10 Ω) to power node (9 V) at t = 0. Two time constants after activation (t = 2τ), find the coil current.",RL charging temporal depth: I_L at t = 2τ | I_L(2τ) = (V₀/R)·(1−e⁻²)  ≈  0.865·I_ss  [frozen gold answer: I_L_at_2tau = 778.198 mA],,"**1. Identify the object/system under study.**
+An RL circuit: an inductor (coil) in series with a resistor, connected to a DC source at t = 0.
+
+**2. Identify all the minimum required variables.**
+- Inductance L = 200 mH = 0.2 H
+- Resistance R = 10 Ω
+- EMF V = 9 V
+- Time t = 2τ, where τ = L/R
+- Final (steady-state) current I_max = V/R
+
+**3. State the causal relationship.**
+Applying the source voltage causes current to grow through the inductor following:
+I(t) = I_max (1 − e^(−t/τ)),
+where the inductor opposes rapid change, producing exponential rise governed by τ = L/R.
+
+**4. Substitute the values and compute.**
+- I_max = V/R = 9 / 10 = 0.9 A
+- At t = 2τ: I = I_max (1 − e^(−2))
+- e^(−2) ≈ 0.1353
+- I = 0.9 × (1 − 0.1353) = 0.9 × 0.8647 = 0.778 A
+
+**5. Check the result for physical reasonableness.**
+After two time constants, current should reach about 86.5% of maximum. 0.778 A is below the final 0.9 A and positive, consistent with an exponential rise. Reasonable.
+
+FINAL ANSWER: I = 0.778 A",,,,,,,,,,,,
+B,1b8276bb6cb460bf,en,"A 8 kg block (ambient temperature 43 °C, 5 years old) on a frictionless floor is pulled right by 38 N and pushed left by 6 N. Which given numbers are irrelevant? Find the acceleration.",Collinear force composition → acceleration | F_net = F1 − F2 ; a = F_net / m  [frozen gold answer: a = 4 m/s^2 (toward the larger force (rightward))],,"# Solution
+
+## Step 1: Identify the object/system under study
+The system is the 8 kg block on a frictionless floor, subject to two horizontal forces.
+
+## Step 2: Identify all the minimum required variables
+- Mass: m = 8 kg
+- Rightward applied force: F₁ = 38 N
+- Leftward applied force: F₂ = 6 N
+
+**Irrelevant variables:** ambient temperature (43 °C) and age of the block (5 years) — these do not affect the mechanics of the motion.
+
+## Step 3: State the causal relationship
+The **net force** causes the acceleration, per Newton's Second Law:
+$$a = \frac{F_{net}}{m}$$
+where the net force is the vector sum of the horizontal forces (rightward positive):
+$$F_{net} = F_1 - F_2$$
+
+## Step 4: Substitute the values and compute
+$$F_{net} = 38\ \text{N} - 6\ \text{N} = 32\ \text{N}$$
+$$a = \frac{32\ \text{N}}{8\ \text{kg}} = 4\ \text{m/s}^2 \ (\text{directed right})$$
+
+## Step 5: Check the result for physical reasonableness
+A 4 m/s² acceleration from a 32 N net force on an 8 kg mass is reasonable (32 = 8 × 4). The direction is rightward since the rightward force dominates. The temperature and age correctly played no role on a frictionless surface.
+
+FINAL ANSWER: a = 4 m/s² (rightward); irrelevant = ambient temperature (43 °C) and age (5 years)",,,,,,,,,,,,
+B,3190a2d6e2de26bc,en,A stellar flux coil (L = 1000 mH) is connected through mesh (100 Ω) to power node (10 V) at t = 0. (a) Find the system time constant. (b) Find the coil current two time constants after activation (t = 2τ).,"RL two-step: find τ, then I_L at t = 2τ | τ = L/R ;  I_L(2τ) = (V₀/R)·(1−e⁻²)  [frozen gold answer: I_L_at_2tau = 86.466 mA]",,"# Solution
+
+## Step 1: Identify the object/system under study
+The system is an **RL circuit** consisting of an inductor (stellar flux coil) with inductance L, a resistor (mesh) with resistance R, connected to a DC voltage source (power node) V, switched on at t = 0.
+
+## Step 2: Identify all the minimum required variables
+- Inductance: L = 1000 mH = 1.0 H
+- Resistance: R = 100 Ω
+- Source voltage: V = 10 V
+- Time of interest: t = 2τ
+- Time constant: τ = L/R
+- Steady-state (max) current: I_max = V/R
+- Current growth: i(t) = I_max(1 − e^(−t/τ))
+
+## Step 3: State the causal relationship
+The applied voltage V drives a current through the circuit, but the inductor opposes changes in current, causing an exponential rise. The **time constant τ = L/R** governs how fast the current grows. The current at any time is determined by τ and the maximum current I_max = V/R (which is set by V and R).
+
+## Step 4: Substitute the values and compute
+
+**(a) Time constant:**
+$$\tau = \frac{L}{R} = \frac{1.0\ \text{H}}{100\ \Omega} = 0.01\ \text{s} = 10\ \text{ms}$$
+
+**(b) Current at t = 2τ:**
+
+Maximum current:
+$$I_{max} = \frac{V}{R} = \frac{10\ \text{V}}{100\ \Omega} = 0.1\ \text{A}$$
+
+Current growth:
+$$i(2\tau) = I_{max}\left(1 - e^{-2}\right) = 0.1 \times (1 - 0.1353)$$
+$$i(2\tau) = 0.1 \times 0.8647 = 0.08647\ \text{A} \approx 86.5\ \text{mA}$$
+
+## Step 5: Check the result for physical reasonableness
+- τ = 10 ms is a reasonable value for L = 1 H and R = 100 Ω.
+- At 2τ, the current reaches about 86.5% of its maximum (theory: 86.5%) — consistent with exponential charging.
+- The current (86.5 mA) is less than I_max (100 mA), as expected during the rising phase. ✓
+
+FINAL ANSWER: τ = 0.01 s; i(2τ) = 0.0865 A",,,,,,,,,,,,
+B,6d8f5ffdd112b3a3,en,A 3 kg space probe accelerates from 6 m/s to 10 m/s in 2 s in frictionless deep space. Find the net force acting on it.,Kinematics → net force (two-step) | a = Δv / Δt ;  F = m · a  [frozen gold answer: F = 6 N],,"# Solving for Net Force on Space Probe
+
+## Step 1: Identify the object/system under study.
+The system under study is the 3 kg space probe moving through frictionless deep space.
+
+## Step 2: Identify all the minimum required variables.
+- Mass: m = 3 kg
+- Initial velocity: vᵢ = 6 m/s
+- Final velocity: v_f = 10 m/s
+- Time interval: t = 2 s
+- Unknown: Net force, F_net
+
+## Step 3: State the causal relationship (which quantity causes which).
+The net force causes acceleration (Newton's Second Law): F_net = m·a. The acceleration itself is caused by the change in velocity over time: a = (v_f − vᵢ)/t. Therefore, the change in velocity over time determines the acceleration, which combined with mass determines the net force.
+
+## Step 4: Substitute the values and compute.
+First find acceleration:
+$$a = \frac{v_f - v_i}{t} = \frac{10 - 6}{2} = \frac{4}{2} = 2 \text{ m/s}^2$$
+
+Then find net force:
+$$F_{net} = m \cdot a = 3 \times 2 = 6 \text{ N}$$
+
+## Step 5: Check the result for physical reasonableness.
+A force of 6 N producing a modest acceleration of 2 m/s² on a 3 kg object is entirely reasonable. Since deep space is frictionless, the net force equals the applied thrust with no opposing forces. The units check out (kg·m/s² = N), and the positive value indicates force in the direction of motion, consistent with the probe speeding up.
+
+FINAL ANSWER: F_net = 6 N",,,,,,,,,,,,
+B,2e0564890e2ccbe9,en,"Inductor L = 200 mH, steady current 450 mA; ambient 28 °C, coil mass 13 g. Find stored energy in mJ. Which data are irrelevant?",RL circuit: magnetic energy E = ½·L·I² | E = ½ · L · I²  [frozen gold answer: E = 20.25 mJ],,"# Solving for Stored Energy in an Inductor
+
+## Step 1: Identify the object/system under study
+The system is an **inductor** (coil) with inductance L carrying a steady DC current. We analyze the magnetic energy stored in its magnetic field.
+
+## Step 2: Identify all the minimum required variables
+- Inductance: L = 200 mH = 0.200 H
+- Steady current: I = 450 mA = 0.450 A
+
+**Irrelevant data:**
+- Ambient temperature (28 °C) — does not affect ideal magnetic energy storage
+- Coil mass (13 g) — mechanical property, irrelevant to energy stored in the field
+
+## Step 3: State the causal relationship
+The current flowing through the inductor establishes a magnetic field, which stores energy. The energy stored depends on the inductance and the square of the current:
+$$E = \frac{1}{2} L I^2$$
+
+Both L (a cause of energy storage capacity) and I (the driving quantity) determine E.
+
+## Step 4: Substitute the values and compute
+$$E = \frac{1}{2} (0.200\ \text{H})(0.450\ \text{A})^2$$
+$$E = \frac{1}{2} (0.200)(0.2025)$$
+$$E = \frac{1}{2} (0.0405)$$
+$$E = 0.02025\ \text{J} = 20.25\ \text{mJ}$$
+
+## Step 5: Check the result for physical reasonableness
+- Magnitude: ~20 mJ is a small, sensible energy for a modest inductor with sub-ampere current. ✓
+- Units: (H)(A²) = (V·s/A)(A²) = V·A·s = W·s = J ✓
+- Dependence: Energy scales with I², so the modest current gives a modest energy. ✓
+
+The result is physically reasonable.
+
+FINAL ANSWER: E = 20.25 mJ; irrelevant data = ambient temperature (28 °C) and coil mass (13 g)",,,,,,,,,,,,
+B,4983ab8b985c338f,en,A crystal fragment of mass 4 kg drifts in a frictionless vacuum chamber. Its surface temperature is 53 °C and a 3 W status beacon shines nearby. A directed beam of 16 N acts on the fragment. Do temperature or beacon power affect its acceleration rate? Find the rate of velocity change each second.,Single net force → acceleration | a = F / m  [frozen gold answer: a = 4 m/s^2 (along the applied force)],,"1. **Object/system under study:** The crystal fragment (mass 4 kg) in a frictionless vacuum chamber.
+
+2. **Minimum required variables:** 
+   - Net force F = 16 N (the directed beam)
+   - Mass m = 4 kg
+   - (Temperature 53 °C and beacon power 3 W are irrelevant distractors.)
+
+3. **Causal relationship:** By Newton's second law, the net force acting on the object causes its acceleration: a = F/m. Temperature and beacon power do not exert any force on the fragment and therefore do not affect its acceleration.
+
+4. **Substitute and compute:**
+   a = F/m = 16 N / 4 kg = 4 m/s²
+
+5. **Physical reasonableness check:** A 16 N force on a 4 kg mass yielding 4 m/s² is reasonable; units are consistent (N/kg = m/s²). Temperature and light power carry no momentum-transfer effect here, so ignoring them is correct.
+
+FINAL ANSWER: a = 4 m/s²",,,,,,,,,,,,
+B,d25f2936ae783995,en,"An RL circuit has R = 100 Ω, L = 1000 mH, and battery V₀ = 10 V. The switch is closed at t = 0. (a) Find the time constant τ. (b) Find the inductor current two time constants after the switch is closed (t = 2τ).","RL two-step: find τ, then I_L at t = 2τ | τ = L/R ;  I_L(2τ) = (V₀/R)·(1−e⁻²)  [frozen gold answer: I_L_at_2tau = 86.466 mA]",,"# RL Circuit Problem
+
+## Step 1: Identify the object/system under study
+The system is a series RL circuit consisting of a resistor R, an inductor L, and a battery V₀, with a switch closed at t = 0. We study the transient growth of current through the inductor.
+
+## Step 2: Identify all the minimum required variables
+- Resistance: R = 100 Ω
+- Inductance: L = 1000 mH = 1.0 H
+- Battery EMF: V₀ = 10 V
+- Time: t = 2τ
+- Unknowns: time constant τ, current I(t = 2τ)
+
+## Step 3: State the causal relationship
+- The time constant is caused by the ratio of inductance to resistance:
+$$\tau = \frac{L}{R}$$
+- The applied EMF drives the current, while the inductor opposes rapid change, producing exponential growth toward the steady-state value I₀ = V₀/R:
+$$I(t) = \frac{V_0}{R}\left(1 - e^{-t/\tau}\right)$$
+
+## Step 4: Substitute the values and compute
+
+**(a) Time constant:**
+$$\tau = \frac{L}{R} = \frac{1.0 \text{ H}}{100 \text{ Ω}} = 0.01 \text{ s} = 10 \text{ ms}$$
+
+**(b) Current at t = 2τ:**
+
+Steady-state current:
+$$I_0 = \frac{V_0}{R} = \frac{10}{100} = 0.1 \text{ A}$$
+
+At t = 2τ:
+$$I = 0.1\left(1 - e^{-2}\right) = 0.1\,(1 - 0.1353) = 0.1 \times 0.8647$$
+$$I \approx 0.0865 \text{ A} = 86.5 \text{ mA}$$
+
+## Step 5: Check the result for physical reasonableness
+- The time constant τ = 10 ms is positive and has correct units (H/Ω = s). ✓
+- At t = 2τ, the current has reached about 86.5% of its maximum (0.1 A), consistent with the exponential approach (86.5% at 2τ is the standard value). ✓
+- The current is below the maximum steady-state value, as expected during growth. ✓
+
+FINAL ANSWER: τ = 0.01 s; I = 0.0865 A",,,,,,,,,,,,
+B,8f5df1c0a259335f,en,"Two boxes on a frictionless floor are pushed together. A force of 14 N is applied to Box 2 (rear, 3 kg) from behind, pushing it into Box 1 (front, 4 kg), which is in contact with it. Find the acceleration of the system and the contact force between the boxes.",Two-body system: system acceleration + contact force | a = F / (m1+m2) ;  F_contact = m1 · a  [frozen gold answer: a = 2 m/s^2; F_contact = 8 N],,"**1. Object/system under study:**
+The system of two boxes (Box 1 = 4 kg front, Box 2 = 3 kg rear) on a frictionless floor. We also analyze Box 1 alone for the contact force.
+
+**2. Minimum required variables:**
+- Applied force: F = 14 N
+- Mass of Box 1: m₁ = 4 kg
+- Mass of Box 2: m₂ = 3 kg
+- Total mass: M = m₁ + m₂ = 7 kg
+- System acceleration: a
+- Contact force on Box 1: F_c
+
+**3. Causal relationship:**
+The applied force F causes the entire system to accelerate: a = F / M (Newton's second law on the system). The contact force is what Box 2 exerts on Box 1, and it is the only horizontal force on Box 1, so it causes Box 1's acceleration: F_c = m₁ · a.
+
+**4. Substitute and compute:**
+
+Acceleration:
+a = F / M = 14 N / 7 kg = 2 m/s²
+
+Contact force (from Box 1's perspective):
+F_c = m₁ · a = 4 kg × 2 m/s² = 8 N
+
+(Check via Box 2: F − F_c = m₂ · a → 14 − 8 = 6 N = 3 kg × 2 m/s² ✓)
+
+**5. Physical reasonableness:**
+The acceleration (2 m/s²) is positive and moderate for a 14 N push on 7 kg. The contact force (8 N) is less than the applied force (14 N), which is correct since only part of the push is transmitted forward to accelerate Box 1. Both consistency checks agree.
+
+FINAL ANSWER: a = 2 m/s²; F_c = 8 N",,,,,,,,,,,,
+B,b2909e438430af0d,en,"RC circuit: C = 100 μF, R = 2000 Ω, V₀ = 6 V, ambient 38 °C, capacitor mass 14 g. (a) Find τ. (b) Find V_C at t = 2τ. Which data are irrelevant?","RC two-step: find τ, then V_C at t = 2τ | τ = R·C ;  V_C(2τ) = V₀·(1−e⁻²)  [frozen gold answer: V_C_at_2tau = 5.188 V]",,"# RC Circuit Problem
+
+## Step 1: Identify the object/system under study
+The system is a charging (or discharging) RC circuit consisting of a capacitor (C = 100 μF) in series with a resistor (R = 2000 Ω), driven by a source voltage V₀ = 6 V.
+
+## Step 2: Identify all the minimum required variables
+- Capacitance: C = 100 μF = 100 × 10⁻⁶ F
+- Resistance: R = 2000 Ω
+- Source voltage: V₀ = 6 V
+- Time of interest: t = 2τ
+
+**Irrelevant data:** ambient temperature (38 °C) and capacitor mass (14 g). These do not enter the RC time-constant or voltage equations.
+
+## Step 3: State the causal relationship
+- The time constant is caused by the product of resistance and capacitance: τ = RC.
+- The capacitor voltage evolves in time according to the exponential charging law: V_C(t) = V₀(1 − e^(−t/τ)), where t and τ determine the fraction of full charge.
+
+## Step 4: Substitute the values and compute
+
+**(a) Time constant:**
+$$\tau = RC = 2000 \times 100 \times 10^{-6} = 0.2 \text{ s}$$
+
+**(b) Voltage at t = 2τ (charging):**
+$$V_C = V_0(1 - e^{-t/\tau}) = 6(1 - e^{-2})$$
+$$e^{-2} \approx 0.1353$$
+$$V_C = 6(1 - 0.1353) = 6 \times 0.8647 = 5.19 \text{ V}$$
+
+## Step 5: Check the result for physical reasonableness
+- τ = 0.2 s is a reasonable small time constant for these R and C values. ✓
+- At t = 2τ, the capacitor has charged to about 86.5% of V₀, which is consistent with the known benchmark (~86% at 2τ). The result 5.19 V is below the 6 V source and positive. ✓
+- Temperature and mass correctly excluded. ✓
+
+FINAL ANSWER: τ = 0.2 s; V_C = 5.19 V; irrelevant data = ambient temperature (38 °C) and capacitor mass (14 g)",,,,,,,,,,,,
+B,7a74d79afdd05fdb,en,"Two spacecraft modules (docking spring constant k = 500 N/m, coupling friction coefficient μ_k = 0.08) in frictionless space are pushed together. A thruster applies 21 N to Module 2 (rear, 5 kg) from behind, pushing it into Module 1 (front, 2 kg), which is docked with it. Find the system acceleration and docking force. Which data are irrelevant?",Two-body system: system acceleration + contact force | a = F / (m1+m2) ;  F_contact = m1 · a  [frozen gold answer: a = 3 m/s^2; F_contact = 6 N],,"# Solution
+
+## Step 1: Identify the object/system under study
+The system consists of two spacecraft modules coupled together: Module 1 (front, 2 kg) and Module 2 (rear, 5 kg), moving as a connected unit in frictionless space. I will analyze both the combined system and the contact (docking) force between them.
+
+## Step 2: Identify all the minimum required variables
+- Applied thruster force: F = 21 N
+- Mass of Module 1 (front): m₁ = 2 kg
+- Mass of Module 2 (rear): m₂ = 5 kg
+- System acceleration: a (unknown)
+- Docking (contact) force between modules: F_d (unknown)
+
+Irrelevant data: spring constant k = 500 N/m and coupling friction coefficient μ_k = 0.08 (space is frictionless; the modules move together rigidly rather than compressing a spring).
+
+## Step 3: State the causal relationship
+The applied thruster force **causes** the acceleration of the total system (Newton's 2nd law): a = F / (m₁ + m₂). This acceleration in turn **causes** the docking force, which is the force needed to accelerate the front module: F_d = m₁ · a. (The docking force pushes the front module forward.)
+
+## Step 4: Substitute the values and compute
+
+**System acceleration:**
+$$a = \frac{F}{m_1 + m_2} = \frac{21}{2 + 5} = \frac{21}{7} = 3 \text{ m/s}^2$$
+
+**Docking force** (force needed to accelerate the front module m₁):
+$$F_d = m_1 \cdot a = 2 \times 3 = 6 \text{ N}$$
+
+## Step 5: Check the result for physical reasonableness
+- Acceleration a = 3 m/s² is positive and reasonable for a 21 N force on 7 kg total mass.
+- Docking force F_d = 6 N is less than the applied 21 N, which is correct — the contact force only needs to push the lighter front module.
+- Verify with Module 2: net force = F − F_d = 21 − 6 = 15 N; then a = 15/5 = 3 m/s² ✓ (consistent).
+- The spring constant and friction are indeed irrelevant since the modules move as a rigid pair in frictionless space.
+
+FINAL ANSWER: a = 3 m/s²; F_d = 6 N; irrelevant data = k (500 N/m) and μ_k (0.08)",,,,,,,,,,,,
+B,792ca4b6e6254671,en,"RC circuit: C = 100 μF, R = 2000 Ω, V₀ = 9 V, ambient 15 °C, capacitor mass 19 g. (a) Find τ. (b) Find V_C at t = 2τ. Which data are irrelevant?","RC two-step: find τ, then V_C at t = 2τ | τ = R·C ;  V_C(2τ) = V₀·(1−e⁻²)  [frozen gold answer: V_C_at_2tau = 7.782 V]",,"**1. Identify the object/system under study.**
+An RC charging circuit consisting of a capacitor C charging through a resistor R from a source V₀.
+
+**2. Identify all the minimum required variables.**
+- C = 100 μF = 100 × 10⁻⁶ F
+- R = 2000 Ω
+- V₀ = 9 V
+- t = 2τ
+(Irrelevant: ambient temperature 15 °C, capacitor mass 19 g.)
+
+**3. State the causal relationship (which quantity causes which).**
+The time constant is caused by the product of resistance and capacitance: τ = R·C.
+The capacitor voltage during charging is caused by the source voltage decaying exponentially toward it: V_C(t) = V₀(1 − e^(−t/τ)).
+
+**4. Substitute the values and compute.**
+(a) τ = R·C = 2000 × 100 × 10⁻⁶ = 0.2 s
+
+(b) At t = 2τ:
+V_C = V₀(1 − e^(−2)) = 9 × (1 − 0.13534) = 9 × 0.86466 = 7.78 V
+
+Irrelevant data: ambient temperature (15 °C) and capacitor mass (19 g).
+
+**5. Check the result for physical reasonableness.**
+τ = 0.2 s is reasonable for these component values. After 2τ, the capacitor is ~86.5% charged, giving V_C ≈ 7.78 V, which is less than V₀ = 9 V, as expected during charging. Values are consistent.
+
+FINAL ANSWER: τ = 0.2 s; V_C = 7.78 V; irrelevant = ambient temperature (15 °C) and capacitor mass (19 g)",,,,,,,,,,,,
+B,d9d5739ceef1111b,en,A biopulse cell (100 μF) is connected through conduit (2000 Ω) to energy core (6 V) at t = 0. (a) Find the system time constant. (b) Find the stored voltage two time constants after activation (t = 2τ).,"RC two-step: find τ, then V_C at t = 2τ | τ = R·C ;  V_C(2τ) = V₀·(1−e⁻²)  [frozen gold answer: V_C_at_2tau = 5.188 V]",,"**1. Identify the object/system under study.**
+An RC charging circuit consisting of a capacitor (biopulse cell) charging through a resistor (conduit) from a DC source (energy core).
+
+**2. Identify all the minimum required variables.**
+- Capacitance: C = 100 μF = 100 × 10⁻⁶ F
+- Resistance: R = 2000 Ω
+- Source EMF: V₀ = 6 V
+- Time: t = 2τ
+
+**3. State the causal relationship (which quantity causes which).**
+- The time constant is caused by the product of resistance and capacitance: τ = R·C.
+- The capacitor voltage during charging is caused by the source voltage and elapsed time: V(t) = V₀(1 − e^(−t/τ)).
+
+**4. Substitute the values and compute.**
+
+(a) Time constant:
+τ = R·C = (2000 Ω)(100 × 10⁻⁶ F) = 0.2 s
+
+(b) Voltage at t = 2τ:
+V(2τ) = V₀(1 − e^(−2)) = 6(1 − 0.1353) = 6(0.8647) = 5.19 V
+
+**5. Check the result for physical reasonableness.**
+The time constant of 0.2 s is reasonable for these component values. After two time constants, the capacitor should reach about 86.5% of the source voltage, and 5.19 V < 6 V confirms it is approaching but has not exceeded the source EMF—physically consistent.
+
+FINAL ANSWER: τ = 0.2 s; V(2τ) = 5.19 V",,,,,,,,,,,,
+B,c5b24e38b000d964,en,"Two spacecraft modules in frictionless space are pushed together. A thruster applies 21 N to Module 2 (rear, 5 kg) from behind, pushing it into Module 1 (front, 2 kg), which is docked with it. Find the system acceleration and the docking contact force.",Two-body system: system acceleration + contact force | a = F / (m1+m2) ;  F_contact = m1 · a  [frozen gold answer: a = 3 m/s^2; F_contact = 6 N],,"**1. Identify the object/system under study.**
+The system is the two docked spacecraft modules (Module 1: 2 kg front, Module 2: 5 kg rear) moving together, plus the contact interface between them.
+
+**2. Identify all the minimum required variables.**
+- Applied thrust: F = 21 N
+- Mass of Module 1 (front): m₁ = 2 kg
+- Mass of Module 2 (rear): m₂ = 5 kg
+- Total mass: M = 7 kg
+- System acceleration: a
+- Contact (docking) force on Module 1: N
+
+**3. State the causal relationship.**
+The thrust causes the whole system to accelerate (Newton's 2nd law): a = F/M. The contact force is what pushes Module 1 forward; it must provide Module 1's acceleration: N = m₁·a.
+
+**4. Substitute the values and compute.**
+System acceleration:
+a = F/M = 21 N / 7 kg = 3 m/s²
+
+Contact force (force that accelerates Module 1):
+N = m₁·a = 2 kg × 3 m/s² = 6 N
+
+**5. Check the result for physical reasonableness.**
+Check Module 2: net force = F − N = 21 − 6 = 15 N; required = m₂·a = 5 × 3 = 15 N ✓. The contact force (6 N) is less than the thrust (21 N), which makes sense since only part of the thrust accelerates the front module. Values are positive and consistent.
+
+FINAL ANSWER: a = 3 m/s²; N = 6 N",,,,,,,,,,,,
+B,6c974b240644cc6c,en,"Two orbital rings (conduit torsional stiffness k_t = 150 N·m/rad, coupling friction coefficient μ_k = 0.08) are coupled by a shared frictionless conduit. A driving torque of 12 N·m is applied to Ring 2 (rear, I = 2 kg·m²), which drives Ring 1 (front, I = 4 kg·m²) through the coupling. Find system α and coupling torque. Which data are irrelevant?",Two-disc system: system α + coupling torque | α = τ / (I1+I2) ;  τ_coupling = I1 · α  [frozen gold answer: alpha = 2 rad/s^2; tau_coupling = 8 N·m],,"**1. Identify the object/system under study.**
+Two coupled orbital rings (Ring 1 front, I₁ = 4 kg·m²; Ring 2 rear, I₂ = 2 kg·m²) driven as a single rigid system by a torque applied to Ring 2, which transmits torque to Ring 1 through the coupling.
+
+**2. Identify all the minimum required variables.**
+- Driving torque: τ = 12 N·m
+- Ring 1 moment of inertia: I₁ = 4 kg·m²
+- Ring 2 moment of inertia: I₂ = 2 kg·m²
+- (Torsional stiffness k_t and friction coefficient μ_k are candidates to test for relevance.)
+
+**3. State the causal relationship (which quantity causes which).**
+The applied torque causes the total system to angularly accelerate:
+- α = τ_total / I_total, with I_total = I₁ + I₂
+- The coupling torque is the torque required to accelerate only Ring 1 (the driven ring): τ_c = I₁ · α
+
+Since the conduit is stated frictionless and the rings rotate together rigidly, k_t (elastic twist) and μ_k (friction) do not enter the rigid-body dynamics — they are irrelevant.
+
+**4. Substitute the values and compute.**
+I_total = 4 + 2 = 6 kg·m²
+α = 12 / 6 = 2 rad/s²
+τ_c = I₁ · α = 4 × 2 = 8 N·m
+
+**5. Check the result for physical reasonableness.**
+Angular acceleration of 2 rad/s² is modest and reasonable. The coupling torque (8 N·m) is less than the driving torque (12 N·m); the difference (4 N·m) accelerates Ring 2 itself (I₂ · α = 2 × 2 = 4 N·m), consistent with Newton's second law for rotation. All checks pass.
+
+Irrelevant data: torsional stiffness k_t = 150 N·m/rad and friction coefficient μ_k = 0.08 (frictionless conduit, rigid coupling assumed).
+
+FINAL ANSWER: α = 2 rad/s²; coupling torque = 8 N·m; irrelevant data = k_t (150 N·m/rad) and μ_k (0.08)",,,,,,,,,,,,
+B,67b69194e88f1618,en,"RL circuit: R = 20 Ω, L = 2000 mH, V₀ = 10 V, ambient 38 °C, coil mass 13 g. Find steady-state current. Which data are irrelevant?",RL circuit: steady-state current I_ss = V₀/R | I_ss = V₀ / R  [frozen gold answer: I_ss = 500 mA],,"**1. Identify the object/system under study.**
+The system is an RL circuit driven by a constant (DC) voltage source, examined at steady state.
+
+**2. Identify all the minimum required variables.**
+- Source voltage: V₀ = 10 V
+- Resistance: R = 20 Ω
+- (Inductance L, ambient temperature, and coil mass are not needed for steady-state current.)
+
+**3. State the causal relationship (which quantity causes which).**
+At steady state, the current is constant (dI/dt = 0), so the inductor's voltage drop (V_L = L·dI/dt) is zero. The current is then determined solely by Ohm's law:
+I_ss = V₀ / R.
+Inductance only affects the transient (time constant τ = L/R), not the final value. Temperature and mass have no role in the ideal steady-state current.
+
+**4. Substitute the values and compute.**
+I_ss = V₀ / R = 10 V / 20 Ω = 0.5 A.
+
+**5. Check the result for physical reasonableness.**
+A 10 V source across 20 Ω giving 0.5 A is physically sensible. The inductor behaves as a plain wire at steady state, so the current is finite and modest, matching expectation.
+
+Irrelevant data: inductance L = 2000 mH, ambient temperature 38 °C, and coil mass 13 g.
+
+FINAL ANSWER: I_ss = 0.5 A; irrelevant data = L (2000 mH), ambient temperature (38 °C), coil mass (13 g)",,,,,,,,,,,,
+B,bc7709b95a6c1e10,en,"Flux coil L = 1000 mH, mesh 100 Ω, node 10 V; ambient 33 °C, coil mass 17 g. (a) Find time constant. (b) Find coil current at t = 2τ. Which data are irrelevant?","RL two-step: find τ, then I_L at t = 2τ | τ = L/R ;  I_L(2τ) = (V₀/R)·(1−e⁻²)  [frozen gold answer: I_L_at_2tau = 86.466 mA]",,"**1. Identify the object/system under study.**
+The system is a series RL circuit: an inductor (coil) with inductance L in series with a resistor R, driven by a voltage source V.
+
+**2. Identify all the minimum required variables.**
+- L = 1000 mH = 1.0 H (inductance)
+- R = 100 Ω (resistance)
+- V = 10 V (node/source voltage)
+- t = 2τ (time)
+- Irrelevant data: ambient temperature 33 °C, coil mass 17 g
+
+**3. State the causal relationship (which quantity causes which).**
+- Time constant: τ = L / R (inductance and resistance determine how fast current changes).
+- Current in an RL circuit rising from zero: I(t) = (V/R)(1 − e^(−t/τ)).
+- At t = 2τ, the exponent is −2, so I = (V/R)(1 − e^(−2)).
+
+**4. Substitute the values and compute.**
+Time constant:
+τ = L / R = 1.0 H / 100 Ω = 0.01 s = 10 ms
+
+Maximum (steady-state) current:
+I_max = V / R = 10 V / 100 Ω = 0.1 A
+
+Current at t = 2τ:
+I(2τ) = 0.1 × (1 − e^(−2))
+e^(−2) ≈ 0.1353
+I(2τ) = 0.1 × (1 − 0.1353) = 0.1 × 0.8647 ≈ 0.0865 A ≈ 86.5 mA
+
+**5. Check the result for physical reasonableness.**
+τ = 10 ms is a reasonable value for this L and R. At t = 2τ the current has reached ~86.5% of its final 0.1 A, which is consistent with exponential charging behavior (63% at 1τ, 86% at 2τ, 95% at 3τ). Temperature and mass do not appear in RL circuit equations, so they are correctly identified as irrelevant.
+
+FINAL ANSWER: τ = 0.01 s; I(2τ) = 0.0865 A; irrelevant data = ambient temperature (33 °C) and coil mass (17 g)",,,,,,,,,,,,
+B,353c6c02128c289d,en,"A disc with moment of inertia 2 kg·m² on a frictionless axle undergoes an angular acceleration of 3 rad/s². Find the net torque on it, and state which quantity is the cause and which is the effect.","Inverse τ = I·α + causal-direction guard | τ = I · α  (cause = torque, effect = angular acceleration)  [frozen gold answer: tau = 6 N·m]",,"**1. Identify the object/system under study.**
+The object is a rotating disc on a frictionless axle, with moment of inertia I = 2 kg·m².
+
+**2. Identify all the minimum required variables.**
+- Moment of inertia: I = 2 kg·m²
+- Angular acceleration: α = 3 rad/s²
+- Net torque: τ (unknown)
+
+**3. State the causal relationship.**
+The net torque is the cause; the angular acceleration is the effect. Newton's second law for rotation states τ = Iα, meaning an applied net torque produces (causes) the angular acceleration.
+
+**4. Substitute the values and compute.**
+τ = Iα = (2 kg·m²)(3 rad/s²) = 6 N·m
+
+**5. Check the result for physical reasonableness.**
+The units work out: kg·m²·rad/s² = kg·m²/s² = N·m, which is correct for torque. The magnitude (6 N·m) is modest and physically sensible for a small disc.
+
+FINAL ANSWER: net torque = 6 N·m",,,,,,,,,,,,
+B,74f856dd3b058381,en,A solid flywheel with moment of inertia 1 kg·m² is mounted on a frictionless axle. A net torque of 10 N·m is applied to it. Find its angular acceleration.,Single net torque → angular acceleration | α = τ / I  [frozen gold answer: alpha = 10 rad/s^2 (in the direction of the applied torque)],,"**1. Identify the object/system under study.**
+The solid flywheel mounted on a frictionless axle.
+
+**2. Identify all the minimum required variables.**
+- Moment of inertia: I = 1 kg·m²
+- Net applied torque: τ = 10 N·m
+- Angular acceleration: α (unknown)
+
+**3. State the causal relationship (which quantity causes which).**
+The applied net torque causes angular acceleration, governed by Newton's second law for rotation:
+τ = I·α → α = τ / I
+
+**4. Substitute the values and compute.**
+α = 10 N·m / 1 kg·m² = 10 rad/s²
+
+**5. Check the result for physical reasonableness.**
+A torque of 10 N·m on a modest 1 kg·m² flywheel with no friction should produce a substantial angular acceleration. 10 rad/s² is a reasonable, physically sensible value with correct units.
+
+FINAL ANSWER: α = 10 rad/s²",,,,,,,,,,,,
+B,05ae5af274e445c3,en,A stellar flux coil (L = 500 mH) with initial field current 240 mA is disconnected from its power node and decays through resistance mesh (50 Ω). Find the coil current at t = τ = 10 ms.,RL discharging: I_L at t = τ | I_L(τ) = I₀·e⁻¹  ≈  0.368·I₀  [frozen gold answer: I_L_at_tau = 88.291 mA],,"# Solution
+
+## Step 1: Identify the object/system under study
+The system is an RL circuit (inductor with resistance) undergoing current decay after being disconnected from its power source. The stellar flux coil (inductor) discharges its stored energy through the resistance mesh.
+
+## Step 2: Identify all the minimum required variables
+- Inductance: L = 500 mH = 0.5 H
+- Initial current: I₀ = 240 mA = 0.240 A
+- Resistance: R = 50 Ω
+- Time: t = τ = 10 ms = 0.010 s
+- Time constant: τ = L/R
+
+## Step 3: State the causal relationship
+For a decaying RL circuit, the inductor's stored energy dissipates through the resistor. The current decays exponentially according to:
+
+$$I(t) = I_0 \, e^{-t/\tau_L}, \quad \text{where } \tau_L = \frac{L}{R}$$
+
+The resistance and inductance (via the time constant) cause the rate of current decay. At t = one time constant, the current drops to e⁻¹ ≈ 36.8% of its initial value.
+
+## Step 4: Substitute the values and compute
+First, verify the time constant of the circuit:
+$$\tau_L = \frac{L}{R} = \frac{0.5\ \text{H}}{50\ \Omega} = 0.010\ \text{s} = 10\ \text{ms}$$
+
+Since the problem asks for the current at t = τ = 10 ms, this equals exactly one time constant:
+$$I(\tau) = I_0 \, e^{-\tau/\tau_L} = I_0 \, e^{-1}$$
+
+$$I(\tau) = 0.240 \times e^{-1} = 0.240 \times 0.3679$$
+
+$$I(\tau) = 0.0883\ \text{A} = 88.3\ \text{mA}$$
+
+## Step 5: Check the result for physical reasonableness
+- The current decreased from 240 mA to ~88.3 mA, which is 36.8% of the initial value — exactly what is expected after one time constant (e⁻¹ = 0.368). ✓
+- The current is positive and less than the initial value, consistent with exponential decay. ✓
+- Units are consistent (amperes). ✓
+
+The result is physically reasonable.
+
+FINAL ANSWER: I = 88.3 mA",,,,,,,,,,,,
+B,52759359488db019,en,A stellar flux coil (L = 2000 mH) is connected through a resistance mesh (20 Ω) to a power node (10 V). Find the steady-state current after the system fully activates.,RL circuit: steady-state current I_ss = V₀/R | I_ss = V₀ / R  [frozen gold answer: I_ss = 500 mA],,"**1. Identify the object/system under study.**
+An RL circuit (inductor with resistance) connected to a DC voltage source, analyzed at steady state.
+
+**2. Identify all the minimum required variables.**
+- Inductance: L = 2000 mH = 2 H
+- Resistance: R = 20 Ω
+- Source voltage: V = 10 V
+- Steady-state current: I (unknown)
+
+**3. State the causal relationship (which quantity causes which).**
+At steady state, the current is constant, so dI/dt = 0. The inductor's voltage (V_L = L·dI/dt) becomes zero, meaning the inductor behaves like a plain wire. The current is then determined solely by the voltage source and resistance via Ohm's law: I = V/R. The inductance affects only the transient (how fast the system activates), not the final value.
+
+**4. Substitute the values and compute.**
+I = V / R = 10 V / 20 Ω = 0.5 A
+
+**5. Check the result for physical reasonableness.**
+At steady state the inductor stores energy but draws no additional voltage, so the current is purely resistive. 0.5 A is a reasonable magnitude for a 10 V source across 20 Ω. The inductance value correctly plays no role in the final steady-state current.
+
+FINAL ANSWER: I = 0.5 A",,,,,,,,,,,,
+B,b2f4d77343119060,en,"An RL circuit has R = 100 Ω, L = 2000 mH, and battery V₀ = 10 V. The switch is closed at t = 0. Two time constants later (t = 2τ), find the inductor current.",RL charging temporal depth: I_L at t = 2τ | I_L(2τ) = (V₀/R)·(1−e⁻²)  ≈  0.865·I_ss  [frozen gold answer: I_L_at_2tau = 86.466 mA],,"**1. Identify the object/system under study.**
+An RL series circuit (resistor, inductor, battery) with a switch closed at t = 0, charging the inductor current.
+
+**2. Identify all the minimum required variables.**
+- R = 100 Ω
+- L = 2000 mH = 2.0 H
+- V₀ = 10 V
+- Time constant τ = L/R
+- Steady-state current I₀ = V₀/R
+- Evaluation time t = 2τ
+
+**3. State the causal relationship.**
+The battery voltage drives a current that grows toward its maximum I₀ = V₀/R. The inductor opposes the change, producing exponential rise:
+I(t) = I₀(1 − e^(−t/τ)), with τ = L/R.
+At t = 2τ, the exponent is −2.
+
+**4. Substitute the values and compute.**
+- I₀ = V₀/R = 10 / 100 = 0.10 A
+- τ = L/R = 2.0 / 100 = 0.02 s (not needed numerically since t = 2τ)
+- I(2τ) = 0.10 × (1 − e^(−2))
+- e^(−2) ≈ 0.13534
+- I(2τ) = 0.10 × (1 − 0.13534) = 0.10 × 0.86466 = 0.0865 A
+
+**5. Check the result for physical reasonableness.**
+After 2 time constants, current should reach about 86.5% of its final value — consistent with standard RL charging behavior. The value 0.0865 A < I₀ = 0.10 A, as expected.
+
+FINAL ANSWER: I(2τ) = 0.0865 A",,,,,,,,,,,,
+B,d4b36bc7795fd9ce,en,A cart of mass 4 kg sits on a frictionless track. Its surface temperature is 53 °C and a 3 W lamp shines on it. A horizontal force of 16 N pushes the cart. Do temperature or lamp power affect its acceleration? Find the acceleration.,Single net force → acceleration | a = F / m  [frozen gold answer: a = 4 m/s^2 (along the applied force)],,"**1. Identify the object/system under study.**
+The 4 kg cart on the frictionless horizontal track.
+
+**2. Identify all the minimum required variables.**
+- Mass: m = 4 kg
+- Applied horizontal force: F = 16 N
+- (Temperature 53 °C and lamp power 3 W are irrelevant distractors — they don't produce a net horizontal force on the cart.)
+
+**3. State the causal relationship.**
+By Newton's second law, the net horizontal force causes acceleration: a = F / m. Thermal quantities (temperature, radiant power) do not exert a horizontal force, so they do not affect acceleration.
+
+**4. Substitute the values and compute.**
+a = F / m = 16 N / 4 kg = 4 m/s²
+
+**5. Check the result for physical reasonableness.**
+A 16 N force on a 4 kg mass giving 4 m/s² is reasonable in magnitude and direction (along the applied force). Temperature and lamp power correctly have no effect.
+
+FINAL ANSWER: a = 4 m/s²",,,,,,,,,,,,
+B,b93e88d24bafa0dd,en,A capacitor (C = 100 μF) is initially charged to V₀ = 20 V. At t = 0 the battery is disconnected and the capacitor discharges through R = 2000 Ω. Find the capacitor voltage at t = τ = 200 ms.,RC discharging: V_C at t = τ | V_C(τ) = V₀ · e⁻¹  ≈  0.368 · V₀  [frozen gold answer: V_C_at_tau = 7.358 V],,"# Solution
+
+## 1. Identify the object/system under study
+The system is a discharging RC circuit consisting of a capacitor (C = 100 μF) discharging through a resistor (R = 2000 Ω).
+
+## 2. Identify all the minimum required variables
+- Initial voltage: V₀ = 20 V
+- Capacitance: C = 100 μF = 100 × 10⁻⁶ F
+- Resistance: R = 2000 Ω
+- Time: t = 200 ms = 0.200 s
+- Time constant: τ_RC = RC
+
+## 3. State the causal relationship
+In a discharging RC circuit, the stored charge (and thus voltage) decays exponentially because the resistor dissipates the capacitor's energy. The voltage decreases according to:
+
+$$V(t) = V_0\, e^{-t/(RC)}$$
+
+The time constant RC governs how fast the voltage falls. Note: the given t = 200 ms equals the circuit's own time constant RC.
+
+## 4. Substitute the values and compute
+Compute the time constant:
+$$RC = 2000 \times 100 \times 10^{-6} = 0.200\ \text{s}$$
+
+Since t = 0.200 s = RC, the exponent is:
+$$\frac{t}{RC} = \frac{0.200}{0.200} = 1$$
+
+Therefore:
+$$V(t) = 20 \times e^{-1} = 20 \times 0.3679 = 7.36\ \text{V}$$
+
+## 5. Check the result for physical reasonableness
+After exactly one time constant, the voltage should drop to about 36.8% of its initial value. Indeed, 7.36 V ≈ 0.368 × 20 V. The result is less than V₀ and positive, as expected for a decaying discharge. Physically reasonable.
+
+FINAL ANSWER: V = 7.36 V",,,,,,,,,,,,
+B,1a50e741c9688703,en,A stellar flux coil (L = 200 mH) is connected through mesh (50 Ω) to power node (12 V) at t = 0. (a) Find the system time constant. (b) Find the coil current two time constants after activation (t = 2τ).,"RL two-step: find τ, then I_L at t = 2τ | τ = L/R ;  I_L(2τ) = (V₀/R)·(1−e⁻²)  [frozen gold answer: I_L_at_2tau = 207.52 mA]",,"# Solution
+
+## Step 1: Identify the object/system under study
+The system is an RL circuit consisting of an inductor (coil, L = 200 mH) connected in series with a resistor (mesh, R = 50 Ω) and a DC voltage source (power node, V = 12 V), switched on at t = 0.
+
+## Step 2: Identify all the minimum required variables
+- Inductance: L = 200 mH = 0.200 H
+- Resistance: R = 50 Ω
+- Source voltage: V = 12 V
+- Time constant: τ = L/R
+- Steady-state (final) current: I_max = V/R
+- Current growth: I(t) = I_max(1 − e^(−t/τ))
+
+## Step 3: State the causal relationship
+The applied voltage V drives current through the circuit, but the inductor opposes changes in current, causing an exponential rise. The ratio L/R determines the time constant τ (how quickly current builds). The resistance and voltage set the maximum current I_max = V/R. Evaluating the exponential growth law at t = 2τ gives the current after two time constants.
+
+## Step 4: Substitute the values and compute
+
+**(a) Time constant:**
+$$\tau = \frac{L}{R} = \frac{0.200\ \text{H}}{50\ \Omega} = 0.004\ \text{s} = 4\ \text{ms}$$
+
+**(b) Current at t = 2τ:**
+
+Maximum current:
+$$I_{max} = \frac{V}{R} = \frac{12\ \text{V}}{50\ \Omega} = 0.240\ \text{A}$$
+
+At t = 2τ:
+$$I(2\tau) = I_{max}\left(1 - e^{-2}\right) = 0.240 \times (1 - 0.1353)$$
+$$I(2\tau) = 0.240 \times 0.8647 = 0.2075\ \text{A} \approx 0.208\ \text{A}$$
+
+## Step 5: Check the result for physical reasonableness
+- τ = 4 ms is a small, sensible time for a small inductor with moderate resistance.
+- The current at 2τ (0.208 A) is about 86.5% of the maximum (0.240 A), consistent with the known value 1 − e⁻² ≈ 0.865. The current is below its steady-state maximum, as expected for a rising exponential. All values are physically reasonable.
+
+FINAL ANSWER: τ = 4 ms; I(2τ) = 0.208 A",,,,,,,,,,,,
+B,7c4623bb22b41532,en,"Two orbital rings are coupled by a frictionless conduit. A driving torque of 12 N·m is applied to Ring 2 (rear, I = 2 kg·m²), which drives Ring 1 (front, I = 4 kg·m²) through the coupling. Find the system angular acceleration and coupling torque.",Two-disc system: system α + coupling torque | α = τ / (I1+I2) ;  τ_coupling = I1 · α  [frozen gold answer: alpha = 2 rad/s^2; tau_coupling = 8 N·m],,"# Solution
+
+## Step 1: Identify the object/system under study
+The system consists of two coupled orbital rings (Ring 1, front, and Ring 2, rear) connected by a frictionless conduit, treated as a single rigid rotating system driven by an external torque.
+
+## Step 2: Identify all the minimum required variables
+- Driving torque: τ_drive = 12 N·m (applied to Ring 2)
+- Moment of inertia of Ring 1: I₁ = 4 kg·m²
+- Moment of inertia of Ring 2: I₂ = 2 kg·m²
+- Total moment of inertia: I_total = I₁ + I₂ = 6 kg·m²
+- Unknowns: system angular acceleration α, coupling torque τ_c
+
+## Step 3: State the causal relationship (which quantity causes which)
+The driving torque τ_drive causes the entire coupled system to angularly accelerate:
+$$\tau_{drive} = I_{total}\,\alpha$$
+
+The coupling torque is the internal torque transmitted through the conduit to accelerate Ring 1 alone (the driven ring):
+$$\tau_c = I_1\,\alpha$$
+
+## Step 4: Substitute the values and compute
+System angular acceleration:
+$$\alpha = \frac{\tau_{drive}}{I_{total}} = \frac{12}{6} = 2\ \text{rad/s}^2$$
+
+Coupling torque (torque needed to drive Ring 1):
+$$\tau_c = I_1\,\alpha = 4 \times 2 = 8\ \text{N·m}$$
+
+## Step 5: Check the result for physical reasonableness
+- The coupling torque (8 N·m) is less than the driving torque (12 N·m), which is correct since part of the driving torque accelerates Ring 2 directly.
+- Check on Ring 2: net torque = τ_drive − τ_c = 12 − 8 = 4 N·m = I₂·α = 2 × 2 = 4 N·m ✓
+- Values are positive and consistent, physically reasonable.
+
+FINAL ANSWER: α = 2 rad/s²; τ_c = 8 N·m",,,,,,,,,,,,
+B,afb30e7f7d809559,en,An uncharged capacitor (C = 100 μF) is connected in series with R = 2000 Ω and battery V₀ = 6 V at t = 0. (a) Find the time constant τ. (b) Find the capacitor voltage two time constants after the switch is closed (t = 2τ).,"RC two-step: find τ, then V_C at t = 2τ | τ = R·C ;  V_C(2τ) = V₀·(1−e⁻²)  [frozen gold answer: V_C_at_2tau = 5.188 V]",,"## Step 1: Identify the object/system under study
+An RC charging circuit consisting of a capacitor (C = 100 μF) in series with a resistor (R = 2000 Ω) and a battery (V₀ = 6 V), starting from an uncharged state at t = 0.
+
+## Step 2: Identify all the minimum required variables
+- Capacitance: C = 100 μF = 100 × 10⁻⁶ F
+- Resistance: R = 2000 Ω
+- Battery voltage: V₀ = 6 V
+- Time constant: τ = RC
+- Time: t = 2τ
+- Capacitor voltage: V_C(t)
+
+## Step 3: State the causal relationship
+- The product of resistance and capacitance determines the charging rate: **τ = RC**.
+- The capacitor voltage rises exponentially toward V₀ as charge accumulates: **V_C(t) = V₀(1 − e^(−t/τ))**.
+- The applied voltage V₀ and elapsed time (in units of τ) cause the capacitor voltage to increase.
+
+## Step 4: Substitute the values and compute
+**(a) Time constant:**
+$$\tau = RC = (2000\,\Omega)(100 \times 10^{-6}\,\text{F}) = 0.2\,\text{s}$$
+
+**(b) Capacitor voltage at t = 2τ:**
+$$V_C = V_0\left(1 - e^{-t/\tau}\right) = 6\left(1 - e^{-2}\right)$$
+$$e^{-2} = 0.1353$$
+$$V_C = 6(1 - 0.1353) = 6(0.8647) = 5.19\,\text{V}$$
+
+## Step 5: Check the result for physical reasonableness
+- τ = 0.2 s is a reasonable time scale for these component values.
+- At t = 2τ, the capacitor should be charged to about 86.5% of V₀, giving ~5.19 V, which is below the battery voltage (6 V) as expected and consistent with exponential charging.
+
+FINAL ANSWER: τ = 0.2 s; V_C = 5.19 V",,,,,,,,,,,,
+B,5405a7fd109d4636,en,"An RL circuit has R = 10 Ω, L = 200 mH, and battery V₀ = 20 V. The switch is closed at t = 0. (a) Find the time constant τ. (b) Find the inductor current two time constants after the switch is closed (t = 2τ).","RL two-step: find τ, then I_L at t = 2τ | τ = L/R ;  I_L(2τ) = (V₀/R)·(1−e⁻²)  [frozen gold answer: I_L_at_2tau = 1729.33 mA]",,"**Step 1: Identify the object/system under study.**
+An RL series circuit consisting of a resistor R, inductor L, and battery V₀, with a switch closed at t = 0. We study the transient growth of current through the inductor.
+
+**Step 2: Identify all the minimum required variables.**
+- R = 10 Ω
+- L = 200 mH = 0.200 H
+- V₀ = 20 V
+- Time constant τ = L/R
+- Final (steady-state) current I_max = V₀/R
+- Current at time t: I(t) = I_max(1 − e^(−t/τ))
+
+**Step 3: State the causal relationship.**
+The inductance and resistance together determine how quickly current rises (τ = L/R). The battery voltage and resistance set the maximum steady-state current (I_max = V₀/R). Elapsed time relative to τ determines the fraction of I_max reached.
+
+**Step 4: Substitute the values and compute.**
+
+(a) Time constant:
+τ = L/R = 0.200 H / 10 Ω = 0.020 s = 20 ms
+
+(b) Maximum current:
+I_max = V₀/R = 20 V / 10 Ω = 2 A
+
+At t = 2τ:
+I = I_max(1 − e^(−2)) = 2 × (1 − 0.1353) = 2 × 0.8647 = 1.729 A ≈ 1.73 A
+
+**Step 5: Check the result for physical reasonableness.**
+τ = 20 ms is a reasonable transient time for these component values. At t = 2τ the current has reached about 86.5% of its maximum (2 A), which matches the known behavior of an RL circuit (63% at 1τ, ~86% at 2τ). The result is below I_max, as expected. Everything is consistent.
+
+FINAL ANSWER: τ = 0.020 s; I(2τ) = 1.73 A",,,,,,,,,,,,
+B,d324511d854226d8,en,"An orbital ring (I = 5 kg·m², field generator power P = 140 W, ring material density ρ = 3500 kg/m³) in frictionless space spins from 2 rad/s to 10 rad/s in 4 s. Find the net torque. Which data are irrelevant?",Angular kinematics → net torque (two-step) | α = Δω / Δt ;  τ = I · α  [frozen gold answer: tau = 10 N·m],,"1. **Object/system under study:** The orbital ring, treated as a rotating rigid body with fixed moment of inertia.
+
+2. **Minimum required variables:**
+   - Moment of inertia: I = 5 kg·m²
+   - Initial angular velocity: ω₁ = 2 rad/s
+   - Final angular velocity: ω₂ = 10 rad/s
+   - Time interval: Δt = 4 s
+   - (Irrelevant: field generator power P = 140 W, material density ρ = 3500 kg/m³)
+
+3. **Causal relationship:** The net torque causes the angular acceleration of the ring. By Newton's second law for rotation, τ = Iα, where α = Δω/Δt. The change in angular velocity over time is caused by the applied net torque.
+
+4. **Substitute and compute:**
+   - Angular acceleration: α = (ω₂ − ω₁)/Δt = (10 − 2)/4 = 8/4 = 2 rad/s²
+   - Net torque: τ = Iα = 5 × 2 = 10 N·m
+
+5. **Check for physical reasonableness:** The torque is positive, consistent with the ring speeding up. A magnitude of 10 N·m acting on a 5 kg·m² inertia producing 2 rad/s² acceleration is dimensionally and physically sensible. Power and density do not enter Newton's rotational law and are correctly excluded.
+
+FINAL ANSWER: net torque = 10 N·m; irrelevant data = generator power P (140 W) and density ρ (3500 kg/m³)",,,,,,,,,,,,
+B,0f67b775d2b76b4d,en,A stellar flux coil (L = 100 mH) with initial field current 300 mA is disconnected from its power node and decays through resistance mesh (20 Ω). Find the coil current at t = τ = 5 ms.,RL discharging: I_L at t = τ | I_L(τ) = I₀·e⁻¹  ≈  0.368·I₀  [frozen gold answer: I_L_at_tau = 110.364 mA],,"**1. Identify the object/system under study.**
+An RL circuit (inductor discharging through a resistor) after the source is disconnected.
+
+**2. Identify all the minimum required variables.**
+- Inductance: L = 100 mH = 0.1 H
+- Initial current: I₀ = 300 mA = 0.3 A
+- Resistance: R = 20 Ω
+- Time: t = 5 ms = 0.005 s
+- Time constant: τ = L/R
+
+**3. State the causal relationship.**
+The stored energy in the inductor drives a decaying current through the resistor:
+I(t) = I₀ · e^(−t/τ), where τ = L/R.
+Evaluating at t = τ gives I = I₀ · e^(−1).
+
+**4. Substitute the values and compute.**
+Time constant: τ = L/R = 0.1 / 20 = 0.005 s = 5 ms ✓ (matches given t).
+
+Since t = τ:
+I = I₀ · e^(−1) = 0.3 × 0.3679 = 0.1104 A ≈ 110.4 mA
+
+**5. Check the result for physical reasonableness.**
+After one time constant, current should drop to ~36.8% of its initial value: 0.368 × 300 mA ≈ 110 mA. This is consistent and physically reasonable for a decaying RL circuit.
+
+FINAL ANSWER: I = 110.4 mA",,,,,,,,,,,,
+B,bb096332bfa7cf13,en,"RC circuit: C = 10 μF, R = 2000 Ω, V₀ = 6 V, ambient 15 °C, capacitor mass 2 g. (a) Find τ. (b) Find V_C at t = 2τ. Which data are irrelevant?","RC two-step: find τ, then V_C at t = 2τ | τ = R·C ;  V_C(2τ) = V₀·(1−e⁻²)  [frozen gold answer: V_C_at_2tau = 5.188 V]",,"# RC Circuit Solution
+
+## 1. Identify the object/system under study
+The system is a charging RC circuit consisting of a capacitor (C) charging through a resistor (R) from a DC source (V₀).
+
+## 2. Identify all the minimum required variables
+- Capacitance: C = 10 μF = 10 × 10⁻⁶ F
+- Resistance: R = 2000 Ω
+- Source voltage: V₀ = 6 V
+- Time: t = 2τ
+
+Irrelevant data: ambient temperature (15 °C) and capacitor mass (2 g) — these do not enter the RC charging equations.
+
+## 3. State the causal relationship
+- The product of resistance and capacitance determines the time constant: τ = RC.
+- The elapsed time and the time constant together determine the charging voltage:
+  V_C(t) = V₀(1 − e^(−t/τ))
+
+## 4. Substitute the values and compute
+
+**(a) Time constant:**
+$$\tau = RC = (2000\ \Omega)(10 \times 10^{-6}\ \text{F}) = 0.02\ \text{s} = 20\ \text{ms}$$
+
+**(b) Voltage at t = 2τ:**
+$$V_C = V_0(1 - e^{-2\tau/\tau}) = 6(1 - e^{-2})$$
+$$e^{-2} = 0.1353$$
+$$V_C = 6(1 - 0.1353) = 6(0.8647) = 5.19\ \text{V}$$
+
+## 5. Check the result for physical reasonableness
+- τ = 20 ms is a reasonable small time constant for such a circuit. ✓
+- At 2τ, the capacitor should be about 86.5% charged, giving V_C ≈ 5.19 V, which is less than V₀ = 6 V and approaches it as expected. ✓
+- Temperature and mass correctly play no role. ✓
+
+FINAL ANSWER: τ = 0.02 s; V_C = 5.19 V; irrelevant data = ambient temperature (15 °C) and capacitor mass (2 g)",,,,,,,,,,,,
+B,7bbd31e229f22906,en,"Two discs are coupled on a common frictionless shaft. A driving torque of 12 N·m is applied to Disc 2 (rear, I = 2 kg·m²), which drives Disc 1 (front, I = 4 kg·m²) through the coupling. Find the system angular acceleration and the coupling torque between the discs.",Two-disc system: system α + coupling torque | α = τ / (I1+I2) ;  τ_coupling = I1 · α  [frozen gold answer: alpha = 2 rad/s^2; tau_coupling = 8 N·m],,"**1. Identify the object/system under study.**
+The system is two discs rigidly coupled on a common frictionless shaft, rotating together as one rotational body. We also isolate Disc 1 separately to find the coupling torque.
+
+**2. Identify all the minimum required variables.**
+- Applied torque: τ = 12 N·m
+- Moment of inertia of Disc 1 (front): I₁ = 4 kg·m²
+- Moment of inertia of Disc 2 (rear): I₂ = 2 kg·m²
+- Total moment of inertia: I_total = I₁ + I₂ = 6 kg·m²
+- Angular acceleration: α (unknown)
+- Coupling torque: τ_c (unknown)
+
+**3. State the causal relationship (which quantity causes which).**
+The applied torque causes the angular acceleration of the whole coupled system: τ = I_total · α. The coupling transmits torque to Disc 1, and this coupling torque is what causes Disc 1 alone to accelerate: τ_c = I₁ · α.
+
+**4. Substitute the values and compute.**
+Angular acceleration:
+α = τ / I_total = 12 / 6 = 2 rad/s²
+
+Coupling torque (torque needed to accelerate Disc 1):
+τ_c = I₁ · α = 4 × 2 = 8 N·m
+
+**5. Check the result for physical reasonableness.**
+Check Disc 2: net torque on Disc 2 = τ − τ_c = 12 − 8 = 4 N·m, and I₂·α = 2×2 = 4 N·m. ✓ Consistent. The coupling torque (8 N·m) is less than the applied torque (12 N·m), which is physically sensible since part of the applied torque accelerates Disc 2. Values are reasonable.
+
+FINAL ANSWER: α = 2 rad/s²; τ_coupling = 8 N·m",,,,,,,,,,,,
+B,3b746f00f933f1cb,en,"Two orbital rings (conduit torsional stiffness k_t = 300 N·m/rad, coupling friction coefficient μ_k = 0.04) are coupled by a shared frictionless conduit. A driving torque of 35 N·m is applied to Ring 2 (rear, I = 4 kg·m²), which drives Ring 1 (front, I = 3 kg·m²) through the coupling. Find system α and coupling torque. Which data are irrelevant?",Two-disc system: system α + coupling torque | α = τ / (I1+I2) ;  τ_coupling = I1 · α  [frozen gold answer: alpha = 5 rad/s^2; tau_coupling = 15 N·m],,"1. **Object/system under study:** Two coupled orbital rings (Ring 1, I₁ = 3 kg·m²; Ring 2, I₂ = 4 kg·m²) driven as a single rigid system by an applied torque.
+
+2. **Minimum required variables:**
+- Applied driving torque: τ = 35 N·m
+- Moment of inertia of Ring 1: I₁ = 3 kg·m²
+- Moment of inertia of Ring 2: I₂ = 4 kg·m²
+- (Irrelevant: torsional stiffness k_t, friction coefficient μ_k — conduit is stated frictionless)
+
+3. **Causal relationship:** The applied torque causes the whole system to angularly accelerate. Treating the rigid coupling, the total torque acts on the total inertia to produce the common angular acceleration α. The coupling torque is whatever torque is needed to accelerate Ring 1 alone.
+
+4. **Substitute and compute:**
+
+System angular acceleration:
+$$
+\alpha = \frac{\tau}{I_1 + I_2} = \frac{35}{3 + 4} = \frac{35}{7} = 5 \ \text{rad/s}^2
+$$
+
+Coupling torque (torque transmitted to accelerate Ring 1):
+$$
+\tau_c = I_1 \, \alpha = 3 \times 5 = 15 \ \text{N·m}
+$$
+
+5. **Check for reasonableness:** α = 5 rad/s² is a modest, sensible acceleration. The coupling torque (15 N·m) is less than the applied torque (35 N·m), as expected since it only accelerates the front ring. Torque balance on Ring 2: 35 − 15 = 20 N·m = I₂α = 4×5 = 20 N·m ✓. The torsional stiffness and friction coefficient are irrelevant since the conduit is frictionless and the coupling is treated as rigid (no steady twist affects the acceleration).
+
+FINAL ANSWER: α = 5 rad/s²; τ_coupling = 15 N·m; irrelevant data = k_t and μ_k",,,,,,,,,,,,
+B,a76e896bad29f142,en,"Gear A (I = 5 kg·m², mesh friction coefficient μ_g = 0.03, pitch circle diameter 160 mm) applies 10 N·m to gear B (I = 1 kg·m²) on frictionless axles. Find reaction torque on A and each gear's angular acceleration. Which data are irrelevant?",Rotational Newton's 3rd: action–reaction torques + per-body α | τ_reaction = τ_action ;  α_each = τ / I_each  [frozen gold answer: tau_reaction = 10 N·m; alpha_A = 2 rad/s^2; alpha_B = 10 rad/s^2],,"# Gear System Analysis
+
+## Step 1: Identify the object/system under study
+The system consists of two meshing gears: Gear A (driver) and Gear B (driven). By Newton's third law applied to gear meshing, the tangential contact force produces equal-magnitude reaction torques (adjusted by radii), but since only Gear A's parameters are given for the applied torque, we analyze the torque transmission and each gear's rotational dynamics.
+
+## Step 2: Identify all the minimum required variables
+- Applied torque from A onto B: τ = 10 N·m
+- Moment of inertia of Gear A: I_A = 5 kg·m²
+- Moment of inertia of Gear B: I_B = 1 kg·m²
+- Reaction torque on A (from Newton's third law at the mesh): τ_reaction
+
+Potentially irrelevant data:
+- Mesh friction coefficient μ_g = 0.03
+- Pitch circle diameter 160 mm
+
+## Step 3: State the causal relationship
+By Newton's third law, the torque A exerts on B causes an equal and opposite **reaction torque on A**:
+$$\tau_{reaction} = -\tau = -10\ \text{N·m (opposing A's motion)}$$
+
+The transmitted torque causes each gear's angular acceleration via τ = Iα:
+- Gear B accelerates under the applied torque: α_B = τ / I_B
+- Gear A experiences the reaction torque opposing its driving effort: |α_A| = τ / I_A
+
+(The friction coefficient would only matter for efficiency/heat losses; the pitch diameter would matter only to relate the two accelerations through the gear ratio or to convert torque to tangential force — neither is needed to find the requested reaction torque and individual accelerations from the given torque.)
+
+## Step 4: Substitute the values and compute
+Reaction torque on A:
+$$\tau_{reaction} = 10\ \text{N·m (magnitude, opposing A)}$$
+
+Angular acceleration of A:
+$$\alpha_A = \frac{\tau}{I_A} = \frac{10}{5} = 2\ \text{rad/s}^2$$
+
+Angular acceleration of B:
+$$\alpha_B = \frac{\tau}{I_B} = \frac{10}{1} = 10\ \text{rad/s}^2$$
+
+Irrelevant data: mesh friction coefficient μ_g = 0.03 and pitch circle diameter 160 mm.
+
+## Step 5: Check the result for physical reasonableness
+- The reaction torque equals the applied torque in magnitude (Newton's third law) — consistent.
+- Gear B, with smaller inertia (1 kg·m²), accelerates 5× faster than Gear A (5 kg·m²) for the same torque — physically sensible.
+- Both accelerations are positive, finite, and modest for these torque/inertia values.
+- The friction and diameter values are not needed for this idealized (frictionless-axle) torque-balance calculation.
+
+FINAL ANSWER: τ_reaction_on_A = 10 N·m; α_A = 2 rad/s²; α_B = 10 rad/s²; irrelevant data = μ_g (0.03) and pitch diameter (160 mm)",,,,,,,,,,,,
+B,d7c534a66334f6c9,en,"Flux coil L = 100 mH, I₀ = 300 mA, mesh 20 Ω; ambient 28 °C, coil mass 19 g. Find coil current at t = τ = 5 ms. Which data are irrelevant?",RL discharging: I_L at t = τ | I_L(τ) = I₀·e⁻¹  ≈  0.368·I₀  [frozen gold answer: I_L_at_tau = 110.364 mA],,"# Solution
+
+## Step 1: Identify the object/system under study
+The system is an RL circuit consisting of an inductor (coil) with inductance L discharging through a resistance R. The coil current decays exponentially after the source is removed (natural response of an RL circuit).
+
+## Step 2: Identify all the minimum required variables
+Required:
+- Inductance: L = 100 mH = 0.1 H
+- Initial current: I₀ = 300 mA = 0.3 A
+- Resistance: R = 20 Ω
+- Time: t = τ (one time constant)
+
+Irrelevant:
+- Ambient temperature (28 °C) — not needed
+- Coil mass (19 g) — not needed
+
+## Step 3: State the causal relationship
+In a decaying RL circuit, the inductance and resistance determine the time constant τ = L/R. The current decays according to:
+
+$$I(t) = I_0\, e^{-t/\tau}$$
+
+At t = τ, the exponent equals −1, so the current is reduced to e⁻¹ of its initial value, regardless of the specific numerical value of τ. The initial current I₀ causes (scales) the current at any later time.
+
+## Step 4: Substitute the values and compute
+At t = τ:
+
+$$I(\tau) = I_0\, e^{-\tau/\tau} = I_0\, e^{-1}$$
+
+$$I(\tau) = 0.300 \text{ A} \times 0.3679 = 0.1104 \text{ A}$$
+
+$$I(\tau) \approx 110 \text{ mA}$$
+
+(Note: The time constant here is τ = L/R = 0.1/20 = 5 ms, consistent with the given t = 5 ms — confirming this is exactly one time constant.)
+
+## Step 5: Check the result for physical reasonableness
+- The current has decayed to 36.8% of its initial 300 mA value, which is the standard result after one time constant. ✓
+- The result (110 mA) is less than the initial current, as expected for a decaying transient. ✓
+- Units are consistent (amperes). ✓
+- Temperature and mass correctly played no role in this electrical transient calculation. ✓
+
+FINAL ANSWER: I(τ) = 110 mA; irrelevant data = ambient temperature (28 °C) and coil mass (19 g)",,,,,,,,,,,,
+B,98ee49376bf8d57c,en,"Two spacecraft modules in frictionless space are pushed together. A thruster applies 44 N to Module 2 (rear, 6 kg) from behind, pushing it into Module 1 (front, 5 kg), which is docked with it. Find the system acceleration and the docking contact force.",Two-body system: system acceleration + contact force | a = F / (m1+m2) ;  F_contact = m1 · a  [frozen gold answer: a = 4 m/s^2; F_contact = 20 N],,"## Step 1: Identify the object/system under study
+The system consists of two docked spacecraft modules: Module 2 (rear, 6 kg) and Module 1 (front, 5 kg), treated first as one combined system, then analyzed individually for the contact force.
+
+## Step 2: Identify all the minimum required variables
+- Applied thruster force: F = 44 N (on Module 2, directed toward Module 1)
+- Mass of Module 2 (rear): m₂ = 6 kg
+- Mass of Module 1 (front): m₁ = 5 kg
+- Total mass: M = m₁ + m₂ = 11 kg
+- Unknowns: system acceleration (a), docking contact force (N)
+
+## Step 3: State the causal relationship
+The applied thruster force *causes* the acceleration of the total system (Newton's 2nd law: a = F/M).
+That acceleration *requires* a contact force at the dock to accelerate the front module (Module 1): the contact force is the only horizontal force acting on Module 1, so N = m₁·a.
+
+## Step 4: Substitute the values and compute
+System acceleration:
+$$a = \frac{F}{M} = \frac{44\ \text{N}}{11\ \text{kg}} = 4\ \text{m/s}^2$$
+
+Contact force (force needed to accelerate Module 1):
+$$N = m_1 \cdot a = 5\ \text{kg} \times 4\ \text{m/s}^2 = 20\ \text{N}$$
+
+Check on Module 2: F − N = m₂·a → 44 − 20 = 24 = 6 × 4 ✓
+
+## Step 5: Check the result for physical reasonableness
+- The contact force (20 N) is less than the applied force (44 N), which is expected since part of the thruster force accelerates the rear module itself.
+- Both modules share the same acceleration (they move together while docked).
+- Force balance is consistent for both modules. Results are physically reasonable.
+
+FINAL ANSWER: a = 4 m/s²; N = 20 N",,,,,,,,,,,,
+B,19c6749395d46095,en,"Biopulse system: 100 μF cell, 2000 Ω conduit, 6 V core, ambient 38 °C, cell mass 14 g. (a) Find time constant. (b) Find stored voltage at t = 2τ. Which data are irrelevant?","RC two-step: find τ, then V_C at t = 2τ | τ = R·C ;  V_C(2τ) = V₀·(1−e⁻²)  [frozen gold answer: V_C_at_2tau = 5.188 V]",,"# Solution
+
+## Step 1: Identify the object/system under study
+The system is an **RC circuit** (the ""Biopulse system"") consisting of a capacitor (cell) charging through a resistor (conduit) connected to a voltage source (core).
+
+## Step 2: Identify all the minimum required variables
+- Capacitance: C = 100 μF = 100 × 10⁻⁶ F
+- Resistance: R = 2000 Ω
+- Source voltage: V₀ = 6 V
+- Time: t = 2τ (for part b)
+
+**Irrelevant data:** ambient temperature (38 °C) and cell mass (14 g) — these do not affect the RC charging behavior.
+
+## Step 3: State the causal relationship
+- The time constant is caused by the product of resistance and capacitance: τ = RC.
+- The capacitor voltage during charging is caused by the source voltage and elapsed time in units of τ:
+$$V(t) = V_0\left(1 - e^{-t/\tau}\right)$$
+
+## Step 4: Substitute the values and compute
+
+**(a) Time constant:**
+$$\tau = RC = (2000\ \Omega)(100 \times 10^{-6}\ \text{F}) = 0.2\ \text{s}$$
+
+**(b) Voltage at t = 2τ:**
+$$V(2\tau) = 6\left(1 - e^{-2}\right) = 6\,(1 - 0.1353) = 6\,(0.8647)$$
+$$V(2\tau) \approx 5.19\ \text{V}$$
+
+## Step 5: Check the result for physical reasonableness
+- τ = 0.2 s is a reasonable, positive time constant for these component values.
+- After 2τ, the capacitor should reach about 86.5% of the source voltage; 5.19 V < 6 V confirms the charging is asymptotically approaching V₀, which is physically correct.
+
+**Irrelevant data:** ambient temperature (38 °C) and cell mass (14 g).
+
+FINAL ANSWER: τ = 0.2 s; V(2τ) = 5.19 V",,,,,,,,,,,,
+B,a64811c101ce0168,en,"Two discs (shaft torsional spring constant k_t = 300 N·m/rad, coupling surface friction coefficient μ_k = 0.04) are coupled on a common frictionless shaft. A driving torque of 35 N·m is applied to Disc 2 (rear, I = 4 kg·m²), which drives Disc 1 (front, I = 3 kg·m²) through the coupling. Find system α and coupling torque. Which data are irrelevant?",Two-disc system: system α + coupling torque | α = τ / (I1+I2) ;  τ_coupling = I1 · α  [frozen gold answer: alpha = 5 rad/s^2; tau_coupling = 15 N·m],,"1. **Object/system under study:** Two discs rigidly coupled on a common frictionless shaft, treated as one rotating system (Disc 1: I₁ = 3 kg·m², Disc 2: I₂ = 4 kg·m²), plus Disc 1 alone for the coupling torque.
+
+2. **Minimum required variables:**
+   - Applied torque: T = 35 N·m
+   - Moment of inertia Disc 1: I₁ = 3 kg·m²
+   - Moment of inertia Disc 2: I₂ = 4 kg·m²
+   - (Irrelevant: k_t = 300 N·m/rad, μ_k = 0.04)
+
+3. **Causal relationship:** The applied torque T causes angular acceleration α of the total inertia (T = I_total · α). The coupling transmits the torque needed to accelerate Disc 1, so the coupling torque is caused by Disc 1's inertia responding to α (T_c = I₁ · α).
+
+4. **Substitute and compute:**
+   - I_total = I₁ + I₂ = 3 + 4 = 7 kg·m²
+   - α = T / I_total = 35 / 7 = 5 rad/s²
+   - Coupling torque (torque transmitted through coupling to accelerate Disc 1):
+     T_c = I₁ · α = 3 × 5 = 15 N·m
+
+5. **Check for physical reasonableness:** α = 5 rad/s² is a moderate, sensible acceleration. The coupling torque (15 N·m) is less than the applied torque (35 N·m), which makes sense since it only needs to accelerate the smaller front disc; the remaining 20 N·m accelerates the rear disc directly. The torsional spring constant matters only for dynamic twist/oscillation (assumed rigid here), and friction coefficient matters only if there were slipping — since the coupling is assumed to transmit torque without slip, both are irrelevant.
+
+FINAL ANSWER: α = 5 rad/s²; T_coupling = 15 N·m; irrelevant data = k_t (300 N·m/rad) and μ_k (0.04)",,,,,,,,,,,,
+B,60548dc709a7f6e1,en,"Two discs are coupled on a common frictionless shaft. A driving torque of 15 N·m is applied to Disc 2 (rear, I = 1 kg·m²), which drives Disc 1 (front, I = 4 kg·m²) through the coupling. Find the system angular acceleration and the coupling torque between the discs.",Two-disc system: system α + coupling torque | α = τ / (I1+I2) ;  τ_coupling = I1 · α  [frozen gold answer: alpha = 3 rad/s^2; tau_coupling = 12 N·m],,"**1. Identify the object/system under study.**
+Two discs on a common frictionless shaft, rigidly coupled so they rotate together as one system. Disc 2 (I₂ = 1 kg·m²) receives the drive torque; Disc 1 (I₁ = 4 kg·m²) is driven through the coupling.
+
+**2. Identify all the minimum required variables.**
+- Applied torque: τ = 15 N·m
+- Moment of inertia of Disc 1: I₁ = 4 kg·m²
+- Moment of inertia of Disc 2: I₂ = 1 kg·m²
+- Unknowns: system angular acceleration α, coupling torque τ_c
+
+**3. State the causal relationship (which quantity causes which).**
+The applied torque causes angular acceleration of the whole rotating system (Newton's rotational second law): τ = I_total · α. Since the discs are rigidly coupled, they share the same α. The coupling torque is whatever torque is needed to accelerate Disc 1 alone: τ_c = I₁ · α.
+
+**4. Substitute the values and compute.**
+System:
+I_total = I₁ + I₂ = 4 + 1 = 5 kg·m²
+α = τ / I_total = 15 / 5 = 3 rad/s²
+
+Coupling torque (torque transmitted to accelerate Disc 1):
+τ_c = I₁ · α = 4 × 3 = 12 N·m
+
+**5. Check the result for physical reasonableness.**
+Check Disc 2: net torque = τ − τ_c = 15 − 12 = 3 N·m; α = 3 / I₂ = 3/1 = 3 rad/s². ✓ Consistent. The coupling transmits most of the torque (12 N·m) because Disc 1 has the larger inertia, which is physically sensible.
+
+FINAL ANSWER: α = 3 rad/s²; τ_c = 12 N·m",,,,,,,,,,,,
+B,ed858d517d98fdab,en,An inert biopulse storage cell (capacitance 10 μF) is connected through a bioresistance conduit (2000 Ω) to an energy core (12 V). Find the current the instant the system activates.,RC circuit: initial charging current I(0⁺) = V₀/R | I(0⁺) = V₀ / R  [frozen gold answer: I_0 = 6 mA],,"**1. Identify the object/system under study.**
+The RC circuit: a capacitor (biopulse storage cell) charging through a resistor (bioresistance conduit) from a voltage source (energy core).
+
+**2. Identify all the minimum required variables.**
+- EMF: V = 12 V
+- Resistance: R = 2000 Ω
+- Capacitance: C = 10 μF (relevant for later behavior, not for the initial instant)
+- Initial current: I₀ (unknown)
+
+**3. State the causal relationship (which quantity causes which).**
+At the instant of activation (t = 0), the uncharged capacitor has zero voltage across it, so it behaves like a short circuit. Thus the full source voltage drives current through the resistor alone: I₀ = V / R.
+
+**4. Substitute the values and compute.**
+I₀ = V / R = 12 V / 2000 Ω = 0.006 A = 6 mA
+
+**5. Check the result for physical reasonableness.**
+At t = 0 the capacitor offers no opposition (no stored charge), so current is maximum and limited only by R. As time passes, the capacitor charges and current decays toward zero. A value of 6 mA for a 12 V source through 2 kΩ is reasonable and consistent with Ohm's law.
+
+FINAL ANSWER: I₀ = 0.006 A (6 mA)",,,,,,,,,,,,
+B,d25745f0c840005f,en,A bioresistance conduit (2000 Ω) is connected in series with a biopulse storage cell (100 μF) and an energy core (6 V). Find the system's time constant (in ms).,RC circuit: time constant τ = R·C | τ = R · C  [frozen gold answer: tau = 200 ms],,"**Step 1: Identify the object/system under study.**
+The system is a series RC circuit consisting of a resistor (bioresistance conduit), a capacitor (biopulse storage cell), and a voltage source (energy core).
+
+**Step 2: Identify all the minimum required variables.**
+- Resistance: R = 2000 Ω
+- Capacitance: C = 100 μF = 100 × 10⁻⁶ F
+- (The EMF of 6 V does not affect the time constant.)
+
+**Step 3: State the causal relationship.**
+The time constant of an RC circuit is determined by the product of resistance and capacitance:
+τ = R × C
+Larger resistance or capacitance causes a longer charging/discharging time.
+
+**Step 4: Substitute the values and compute.**
+τ = R × C = (2000 Ω)(100 × 10⁻⁶ F)
+τ = 2000 × 100 × 10⁻⁶ = 0.2 s
+Convert to milliseconds:
+τ = 0.2 s × 1000 = 200 ms
+
+**Step 5: Check the result for physical reasonableness.**
+Units: Ω × F = seconds, correct. A value of 200 ms is a reasonable, physically sensible time constant for such component values, and it is independent of the source voltage, as expected.
+
+FINAL ANSWER: τ = 200 ms",,,,,,,,,,,,
+B,21c94aebb977ed51,en,A capacitor C = 5 μF is fully charged by a battery V₀ = 15 V through R = 1000 Ω. Find the energy stored in the capacitor.,RC circuit: energy stored E = ½·C·V² | E = ½ · C · V₀²  [frozen gold answer: E = 562.5 μJ],,"# Solution
+
+## Step 1: Identify the object/system under study.
+The system is a capacitor (C = 5 μF) that has been fully charged by a battery through a resistor. We study the energy stored in this fully charged capacitor.
+
+## Step 2: Identify all the minimum required variables.
+- Capacitance: C = 5 μF = 5 × 10⁻⁶ F
+- Battery voltage (final capacitor voltage when fully charged): V₀ = 15 V
+- The resistor R = 1000 Ω only affects the charging *time*, not the final stored energy, so it is not needed for the energy calculation.
+
+## Step 3: State the causal relationship (which quantity causes which).
+When fully charged, the capacitor voltage equals the battery voltage V₀. The stored energy is caused by the accumulated charge at this voltage, given by:
+$$E = \frac{1}{2}CV_0^2$$
+The energy depends only on C and V₀ (not on R).
+
+## Step 4: Substitute the values and compute.
+$$E = \frac{1}{2}(5 \times 10^{-6}\,\text{F})(15\,\text{V})^2$$
+$$E = \frac{1}{2}(5 \times 10^{-6})(225)$$
+$$E = \frac{1}{2}(1.125 \times 10^{-3})$$
+$$E = 5.625 \times 10^{-4}\,\text{J}$$
+
+## Step 5: Check the result for physical reasonableness.
+The energy is about 0.56 mJ — a very small, sensible value for a microfarad capacitor charged to a modest 15 V. The units check out (F·V² = J), and the value is positive. Reasonable.
+
+FINAL ANSWER: E = 5.625 × 10⁻⁴ J",,,,,,,,,,,,
+B,788360ff216d12e2,en,An uncharged capacitor (C = 10 μF) is connected in series with R = 2000 Ω and battery V₀ = 6 V at t = 0. (a) Find the time constant τ. (b) Find the capacitor voltage two time constants after the switch is closed (t = 2τ).,"RC two-step: find τ, then V_C at t = 2τ | τ = R·C ;  V_C(2τ) = V₀·(1−e⁻²)  [frozen gold answer: V_C_at_2tau = 5.188 V]",,"# Solution
+
+## Step 1: Identify the object/system under study
+The system is an **RC charging circuit** consisting of a capacitor (C = 10 μF) in series with a resistor (R = 2000 Ω) and a battery (V₀ = 6 V), starting from an uncharged state at t = 0.
+
+## Step 2: Identify all the minimum required variables
+- Capacitance: C = 10 μF = 10 × 10⁻⁶ F
+- Resistance: R = 2000 Ω
+- Battery voltage: V₀ = 6 V
+- Time constant: τ = RC
+- Time of interest: t = 2τ
+- Capacitor voltage: V_C(t)
+
+## Step 3: State the causal relationship
+The resistance and capacitance together determine the charging rate (time constant): **τ = RC**.
+
+The battery voltage drives the charging, and the elapsed time (in units of τ) determines how fully the capacitor has charged:
+$$V_C(t) = V_0\left(1 - e^{-t/\tau}\right)$$
+
+The exponential factor causes the voltage to rise toward V₀.
+
+## Step 4: Substitute the values and compute
+
+**(a) Time constant:**
+$$\tau = RC = (2000\ \Omega)(10 \times 10^{-6}\ \text{F}) = 0.02\ \text{s} = 20\ \text{ms}$$
+
+**(b) Capacitor voltage at t = 2τ:**
+$$V_C(2\tau) = V_0\left(1 - e^{-2}\right)$$
+$$e^{-2} = 0.1353$$
+$$V_C(2\tau) = 6\,(1 - 0.1353) = 6\,(0.8647) = 5.19\ \text{V}$$
+
+## Step 5: Check the result for physical reasonableness
+- τ = 20 ms is a small, reasonable time for such a circuit. ✓
+- After 2τ, a capacitor should be about 86.5% charged, which matches the standard exponential charging curve. ✓
+- V_C = 5.19 V is less than V₀ = 6 V (never exceeds the source), as required. ✓
+
+All results are physically consistent.
+
+FINAL ANSWER: τ = 0.02 s; V_C(2τ) = 5.19 V",,,,,,,,,,,,
+B,c01d04232de5dd32,en,"RL circuit: R = 100 Ω, L = 1000 mH, V₀ = 10 V; ambient 33 °C, coil mass 17 g. (a) Find τ. (b) Find I_L at t = 2τ. Which data are irrelevant?","RL two-step: find τ, then I_L at t = 2τ | τ = L/R ;  I_L(2τ) = (V₀/R)·(1−e⁻²)  [frozen gold answer: I_L_at_2tau = 86.466 mA]",,"**1. Identify the object/system under study.**
+An RL series circuit (resistor R in series with inductor L) energized by a DC source V₀.
+
+**2. Identify all the minimum required variables.**
+- R = 100 Ω
+- L = 1000 mH = 1.000 H
+- V₀ = 10 V
+- Time t = 2τ
+- (Irrelevant: ambient temperature 33 °C, coil mass 17 g)
+
+**3. State the causal relationship (which quantity causes which).**
+- Time constant: τ = L / R (L and R determine how fast current rises).
+- Current growth: I_L(t) = (V₀/R)(1 − e^(−t/τ)); the source, resistance, and elapsed time determine the current.
+
+**4. Substitute the values and compute.**
+(a) τ = L/R = 1.000 H / 100 Ω = 0.010 s = 10 ms.
+
+(b) Final current I_max = V₀/R = 10 V / 100 Ω = 0.100 A.
+At t = 2τ: I_L = 0.100 × (1 − e^(−2)) = 0.100 × (1 − 0.13534) = 0.100 × 0.86466 = 0.08647 A ≈ 86.5 mA.
+
+**5. Check the result for physical reasonableness.**
+τ = 10 ms is a typical value for these components. At 2τ the current reaches ≈86.5% of its maximum (0.1 A), which matches the standard exponential-charging behavior (63% at 1τ, 86% at 2τ). Values are physically sensible. The ambient temperature and coil mass do not enter the ideal RL transient equations, so they are irrelevant.
+
+FINAL ANSWER: τ = 0.010 s; I_L(2τ) = 0.0865 A; irrelevant data = ambient temperature (33 °C) and coil mass (17 g)",,,,,,,,,,,,
+B,32582fd6b38d4a6f,en,"Two boxes (contact spring constant k = 500 N/m, surface kinetic friction coefficient μ_k = 0.04) are pushed together on a frictionless floor. A force of 14 N is applied to Box 2 (rear, 3 kg) from behind, pushing it into Box 1 (front, 4 kg), which is in contact with it. Find the system acceleration and contact force. Which data are irrelevant?",Two-body system: system acceleration + contact force | a = F / (m1+m2) ;  F_contact = m1 · a  [frozen gold answer: a = 2 m/s^2; F_contact = 8 N],,"# Solution
+
+## Step 1: Identify the object/system under study
+The system consists of two boxes in contact on a frictionless floor:
+- Box 1 (front, m₁ = 4 kg)
+- Box 2 (rear, m₂ = 3 kg)
+
+We analyze the combined system for acceleration, then isolate Box 1 for the contact force.
+
+## Step 2: Identify all the minimum required variables
+- Applied force: F = 14 N
+- Mass of Box 1: m₁ = 4 kg
+- Mass of Box 2: m₂ = 3 kg
+- Floor is frictionless (so μ_k = 0.04 is irrelevant)
+- Spring constant k = 500 N/m is irrelevant (boxes are rigid contact, not connected by a spring in motion; no compression displacement is asked)
+
+## Step 3: State the causal relationship
+The applied force F causes the entire system (both boxes) to accelerate:
+$$a = \frac{F}{m_1 + m_2}$$
+
+The acceleration then determines how much force must act on Box 1 alone (the front box) to accelerate it — this is the contact force between the boxes:
+$$F_{contact} = m_1 \cdot a$$
+
+## Step 4: Substitute the values and compute
+**System acceleration:**
+$$a = \frac{14 \text{ N}}{4 \text{ kg} + 3 \text{ kg}} = \frac{14}{7} = 2 \text{ m/s}^2$$
+
+**Contact force** (force accelerating Box 1):
+$$F_{contact} = m_1 \cdot a = 4 \text{ kg} \times 2 \text{ m/s}^2 = 8 \text{ N}$$
+
+**Verification with Box 2:**
+$$F - F_{contact} = m_2 \cdot a$$
+$$14 - 8 = 3 \times 2 = 6 \text{ N} ✓$$
+
+## Step 5: Check the result for physical reasonableness
+- The acceleration (2 m/s²) is positive and modest for a 14 N push on 7 kg total — reasonable.
+- The contact force (8 N) is less than the applied force (14 N), which is expected since the contact force only needs to push the front box, not the whole system.
+- Newton's third law is satisfied and both free-body analyses agree.
+- **Irrelevant data:** The spring constant k = 500 N/m and friction coefficient μ_k = 0.04 (floor is frictionless) play no role in the answer.
+
+FINAL ANSWER: acceleration = 2 m/s²; contact force = 8 N",,,,,,,,,,,,
+B,3c3db9b81524dbf3,en,"Two orbital rings (conduit torsional stiffness k_t = 250 N·m/rad, coupling friction coefficient μ_k = 0.04) are coupled by a shared frictionless conduit. A driving torque of 15 N·m is applied to Ring 2 (rear, I = 1 kg·m²), which drives Ring 1 (front, I = 4 kg·m²) through the coupling. Find system α and coupling torque. Which data are irrelevant?",Two-disc system: system α + coupling torque | α = τ / (I1+I2) ;  τ_coupling = I1 · α  [frozen gold answer: alpha = 3 rad/s^2; tau_coupling = 12 N·m],,"# Solution
+
+## Step 1: Identify the object/system under study.
+The system consists of two coupled orbital rings: Ring 2 (rear, I₂ = 1 kg·m²) driven directly by an applied torque, and Ring 1 (front, I₁ = 4 kg·m²) driven through a rigid coupling. Since they are coupled and move together, they form a single rotating system.
+
+## Step 2: Identify all the minimum required variables.
+- Applied driving torque: τ = 15 N·m
+- Moment of inertia of Ring 1: I₁ = 4 kg·m²
+- Moment of inertia of Ring 2: I₂ = 1 kg·m²
+- Angular acceleration of system: α (unknown)
+- Coupling torque: τ_c (unknown)
+
+Irrelevant data: torsional stiffness k_t = 250 N·m/rad, friction coefficient μ_k = 0.04 (conduit is stated frictionless), since the coupling is treated as rigid and frictionless for finding the common angular acceleration.
+
+## Step 3: State the causal relationship (which quantity causes which).
+The applied torque τ causes the entire coupled system (I₁ + I₂) to accelerate:
+$$\tau = (I_1 + I_2)\,\alpha$$
+
+The coupling torque τ_c is what accelerates Ring 1 alone:
+$$\tau_c = I_1 \,\alpha$$
+
+## Step 4: Substitute the values and compute.
+System angular acceleration:
+$$\alpha = \frac{\tau}{I_1 + I_2} = \frac{15}{4 + 1} = \frac{15}{5} = 3\ \text{rad/s}^2$$
+
+Coupling torque (torque transmitted to accelerate Ring 1):
+$$\tau_c = I_1\,\alpha = 4 \times 3 = 12\ \text{N·m}$$
+
+## Step 5: Check the result for physical reasonableness.
+The coupling torque (12 N·m) is less than the applied torque (15 N·m); the difference (3 N·m) accelerates Ring 2 itself (I₂·α = 1×3 = 3 N·m ✓). The larger inertia (Ring 1) receives the larger torque share, which is consistent. All values are positive and physically sensible. The stiffness and friction coefficient are indeed irrelevant since the coupling is rigid and frictionless.
+
+FINAL ANSWER: α = 3 rad/s²; τ_c = 12 N·m; irrelevant data = k_t (250 N·m/rad) and μ_k (0.04)",,,,,,,,,,,,
+B,4276deb0dd7aeec8,en,"RL circuit: R = 10 Ω, L = 200 mH, V₀ = 20 V; ambient 58 °C, coil mass 7 g. (a) Find τ. (b) Find I_L at t = 2τ. Which data are irrelevant?","RL two-step: find τ, then I_L at t = 2τ | τ = L/R ;  I_L(2τ) = (V₀/R)·(1−e⁻²)  [frozen gold answer: I_L_at_2tau = 1729.33 mA]",,"# RL Circuit Solution
+
+## Step 1: Identify the object/system under study
+The system is a series RL circuit consisting of a resistor (R = 10 Ω) and an inductor (L = 200 mH) connected to a DC source (V₀ = 20 V) during current buildup.
+
+## Step 2: Identify all the minimum required variables
+- Resistance: R = 10 Ω
+- Inductance: L = 200 mH = 0.200 H
+- Source voltage: V₀ = 20 V
+- Time constant: τ (to be found)
+- Current at t = 2τ: I_L (to be found)
+
+**Irrelevant data:** ambient temperature (58 °C) and coil mass (7 g) — these do not affect the electrical time constant or the current in an ideal RL circuit.
+
+## Step 3: State the causal relationship
+- The time constant is caused by the ratio of inductance to resistance: τ = L/R.
+- The rising current in an RL circuit is governed by: I_L(t) = (V₀/R)(1 − e^(−t/τ)).
+- The steady-state current (V₀/R) causes the maximum current, while τ causes the rate of approach.
+
+## Step 4: Substitute the values and compute
+**(a) Time constant:**
+$$\tau = \frac{L}{R} = \frac{0.200\ \text{H}}{10\ \Omega} = 0.020\ \text{s} = 20\ \text{ms}$$
+
+**(b) Current at t = 2τ:**
+$$I_{max} = \frac{V_0}{R} = \frac{20}{10} = 2\ \text{A}$$
+$$I_L(2\tau) = I_{max}(1 - e^{-2}) = 2(1 - 0.1353) = 2(0.8647)$$
+$$I_L(2\tau) = 1.729\ \text{A}$$
+
+## Step 5: Check the result for physical reasonableness
+- τ = 20 ms is a typical time scale for a small RL circuit — reasonable.
+- At t = 2τ, the current should reach about 86.5% of its maximum (2 A), giving ~1.73 A, which is less than the steady-state value of 2 A — consistent with exponential charging behavior.
+- Temperature and mass correctly excluded as irrelevant.
+
+FINAL ANSWER: τ = 0.020 s; I_L(2τ) = 1.73 A; irrelevant data = ambient temperature (58 °C) and coil mass (7 g)",,,,,,,,,,,,
+B,d80d054dd47148e2,en,"Two discs (shaft torsional spring constant k_t = 250 N·m/rad, coupling surface friction coefficient μ_k = 0.04) are coupled on a common frictionless shaft. A driving torque of 15 N·m is applied to Disc 2 (rear, I = 1 kg·m²), which drives Disc 1 (front, I = 4 kg·m²) through the coupling. Find system α and coupling torque. Which data are irrelevant?",Two-disc system: system α + coupling torque | α = τ / (I1+I2) ;  τ_coupling = I1 · α  [frozen gold answer: alpha = 3 rad/s^2; tau_coupling = 12 N·m],,"## Step 1: Identify the object/system under study
+
+The system is two discs coupled on a common frictionless shaft, rotating together as one rigid rotational system. Disc 2 (I₂ = 1 kg·m²) is driven directly, and it transmits torque through the coupling to Disc 1 (I₁ = 4 kg·m²).
+
+## Step 2: Identify all the minimum required variables
+
+- Applied driving torque: τ = 15 N·m
+- Moment of inertia of Disc 1: I₁ = 4 kg·m²
+- Moment of inertia of Disc 2: I₂ = 1 kg·m²
+- Total moment of inertia: I_total = I₁ + I₂ = 5 kg·m²
+- Angular acceleration: α (unknown)
+- Coupling torque: τ_c (unknown)
+
+Irrelevant data: torsional spring constant k_t = 250 N·m/rad (no torsional deflection dynamics requested; discs treated as rigidly coupled) and friction coefficient μ_k = 0.04 (shaft is frictionless, coupling transmits torque rigidly).
+
+## Step 3: State the causal relationship
+
+The applied torque τ causes the whole system to angularly accelerate: τ = I_total·α. The coupling torque is the torque required to accelerate Disc 1 alone (since the coupling is the only means by which Disc 1 receives torque): τ_c = I₁·α.
+
+## Step 4: Substitute the values and compute
+
+System angular acceleration:
+$$\alpha = \frac{\tau}{I_{total}} = \frac{15}{4+1} = \frac{15}{5} = 3 \ \text{rad/s}^2$$
+
+Coupling torque (torque transmitted to Disc 1):
+$$\tau_c = I_1 \cdot \alpha = 4 \times 3 = 12 \ \text{N·m}$$
+
+## Step 5: Check the result for physical reasonableness
+
+- α = 3 rad/s² is a reasonable, positive acceleration for a 15 N·m torque on a 5 kg·m² system.
+- Coupling torque (12 N·m) is less than the applied torque (15 N·m); the remaining 3 N·m accelerates Disc 2 (I₂·α = 1×3 = 3 N·m). Check: 12 + 3 = 15 N·m ✓
+- Since Disc 1 is more massive, it requires most of the transmitted torque — consistent.
+
+FINAL ANSWER: α = 3 rad/s²; τ_coupling = 12 N·m; irrelevant data = k_t (250 N·m/rad) and μ_k (0.04)",,,,,,,,,,,,
+B,a6b4156e041f456e,en,"Two boxes (contact spring constant k = 400 N/m, surface kinetic friction coefficient μ_k = 0.05) are pushed together on a frictionless floor. A force of 44 N is applied to Box 2 (rear, 6 kg) from behind, pushing it into Box 1 (front, 5 kg), which is in contact with it. Find the system acceleration and contact force. Which data are irrelevant?",Two-body system: system acceleration + contact force | a = F / (m1+m2) ;  F_contact = m1 · a  [frozen gold answer: a = 4 m/s^2; F_contact = 20 N],,"1. **Object/system under study:**
+The system of two boxes (Box 1: 5 kg front, Box 2: 6 kg rear) moving together on a frictionless floor. For the contact force, Box 1 alone is analyzed.
+
+2. **Minimum required variables:**
+- Applied force: F = 44 N
+- Mass of Box 1: m₁ = 5 kg
+- Mass of Box 2: m₂ = 6 kg
+- Total mass: M = m₁ + m₂ = 11 kg
+(Spring constant k and friction coefficient μ_k are given but the floor is frictionless, so friction is irrelevant; the boxes are rigid in contact, so k is irrelevant.)
+
+3. **Causal relationship:**
+The applied force F causes the whole system to accelerate: a = F / M.
+The contact force is the force required to accelerate the front box: N = m₁ · a.
+
+4. **Substitute and compute:**
+- System acceleration:
+a = F / M = 44 N / 11 kg = 4 m/s²
+- Contact force (force on Box 1 needed to accelerate it):
+N = m₁ · a = 5 kg × 4 m/s² = 20 N
+
+5. **Check for physical reasonableness:**
+The contact force (20 N) is less than the applied force (44 N), as expected, since part of F goes into accelerating the rear box itself. Check Box 2: F − N = 44 − 20 = 24 N = m₂·a = 6 × 4 = 24 N ✓. Consistent. The spring constant and friction coefficient play no role on a frictionless floor with rigid contact — they are the irrelevant data.
+
+FINAL ANSWER: acceleration = 4 m/s²; contact force = 20 N; irrelevant data = spring constant k and friction coefficient μ_k",,,,,,,,,,,,
+B,18a50743dfdf32af,en,"Two spacecraft modules (docking spring constant k = 400 N/m, coupling friction coefficient μ_k = 0.05) in frictionless space are pushed together. A thruster applies 44 N to Module 2 (rear, 6 kg) from behind, pushing it into Module 1 (front, 5 kg), which is docked with it. Find the system acceleration and docking force. Which data are irrelevant?",Two-body system: system acceleration + contact force | a = F / (m1+m2) ;  F_contact = m1 · a  [frozen gold answer: a = 4 m/s^2; F_contact = 20 N],,"# Solution
+
+## Step 1: Identify the object/system under study.
+The system is two docked spacecraft modules moving together: Module 2 (rear, 6 kg) and Module 1 (front, 5 kg), pushed by a thruster. I analyze the combined system for acceleration and Module 1 alone for the docking (contact) force.
+
+## Step 2: Identify all the minimum required variables.
+- Thruster force: F = 44 N
+- Module 2 (rear) mass: m₂ = 6 kg
+- Module 1 (front) mass: m₁ = 5 kg
+- Total mass: M = m₁ + m₂ = 11 kg
+
+(The spring constant k = 400 N/m and friction coefficient μ_k = 0.05 are not needed — see Step 5. In frictionless space there is no surface friction, and the modules move together rigidly, so no spring compression dynamics apply.)
+
+## Step 3: State the causal relationship (which quantity causes which).
+The thruster force causes the whole system to accelerate:
+- a = F / M (Newton's second law on the whole system)
+- The rear module pushes the front module. The net force on Module 1 must produce the same acceleration, so the docking (contact) force is the only force acting on Module 1:
+- F_dock = m₁ · a
+
+## Step 4: Substitute the values and compute.
+System acceleration:
+$$a = \frac{F}{M} = \frac{44\text{ N}}{11\text{ kg}} = 4.0\text{ m/s}^2$$
+
+Docking force (force Module 2 exerts on Module 1):
+$$F_{dock} = m_1 \cdot a = 5\text{ kg} \times 4.0\text{ m/s}^2 = 20\text{ N}$$
+
+## Step 5: Check the result for physical reasonableness.
+- Check Module 2: forces are F − F_dock = 44 − 20 = 24 N; acceleration = 24/6 = 4.0 m/s² ✓ (consistent).
+- The docking force (20 N) is less than the applied force (44 N), which makes sense since only part of the total mass is ""in front.""
+- Irrelevant data: k = 400 N/m and μ_k = 0.05. In frictionless space with the modules moving together as a rigid unit, neither the spring constant nor the coupling friction affects the steady acceleration or the contact force.
+
+FINAL ANSWER: a = 4.0 m/s²; F_dock = 20 N",,,,,,,,,,,,
+B,7c6b7ba89ae38651,en,"Stellar flux coil L = 100 mH, mesh 100 Ω, node 12 V, ambient 43 °C, coil mass 11 g. Find steady-state current. Which data are irrelevant?",RL circuit: steady-state current I_ss = V₀/R | I_ss = V₀ / R  [frozen gold answer: I_ss = 120 mA],,"# Solving for Steady-State Current
+
+## Step 1: Identify the object/system under study
+The system is a **DC circuit** consisting of an inductor (coil) with inductance L = 100 mH in series with a resistance R = 100 Ω, driven by a voltage source of V = 12 V, analyzed at **steady state**.
+
+## Step 2: Identify all the minimum required variables
+For steady-state current, the minimum required variables are:
+- Source voltage: V = 12 V
+- Resistance: R = 100 Ω
+
+**Irrelevant data:**
+- Inductance L = 100 mH (only affects transient behavior, not steady state)
+- Ambient temperature 43 °C (no temperature coefficient given)
+- Coil mass 11 g (thermal/mechanical, not electrical)
+- ""Stellar flux"" label (decorative, no physical role)
+
+## Step 3: State the causal relationship
+At steady state (DC), the inductor behaves as an ideal wire because the current is no longer changing (dI/dt = 0), so the induced EMF across the inductor is zero. The steady-state current is therefore governed purely by **Ohm's Law**:
+
+$$I = \frac{V}{R}$$
+
+The applied voltage causes a current limited only by the resistance.
+
+## Step 4: Substitute the values and compute
+$$I = \frac{12\ \text{V}}{100\ \Omega} = 0.12\ \text{A} = 120\ \text{mA}$$
+
+## Step 5: Check the result for physical reasonableness
+A current of 0.12 A through 100 Ω dissipates P = I²R = (0.12)²(100) = 1.44 W, a modest and reasonable value for such a circuit. The inductor correctly drops out of steady-state analysis, and the current magnitude is physically sensible for a 12 V / 100 Ω circuit.
+
+FINAL ANSWER: I = 0.12 A; irrelevant data = L (100 mH), ambient temperature (43 °C), coil mass (11 g)",,,,,,,,,,,,
+B,1f87bd8600c480a0,en,"Biopulse system: 100 μF cell, 2000 Ω conduit, 9 V core, ambient 15 °C, cell mass 19 g. (a) Find time constant. (b) Find stored voltage at t = 2τ. Which data are irrelevant?","RC two-step: find τ, then V_C at t = 2τ | τ = R·C ;  V_C(2τ) = V₀·(1−e⁻²)  [frozen gold answer: V_C_at_2tau = 7.782 V]",,"# Biopulse RC Circuit Problem
+
+## Step 1: Identify the object/system under study
+The system is an **RC charging circuit** consisting of a capacitor (100 μF ""cell"") charging through a resistor (2000 Ω ""conduit"") from a 9 V source (""core"").
+
+## Step 2: Identify all the minimum required variables
+- Capacitance: C = 100 μF = 100 × 10⁻⁶ F
+- Resistance: R = 2000 Ω
+- Source EMF: V₀ = 9 V
+- Time: t = 2τ
+
+**Irrelevant data:** ambient temperature (15 °C) and cell mass (19 g) — neither enters the RC charging equations.
+
+## Step 3: State the causal relationship
+- The **time constant** τ = RC is caused by the product of resistance and capacitance (larger R or C → slower charging).
+- The **capacitor voltage** during charging follows V(t) = V₀(1 − e^(−t/τ)), so the source voltage and elapsed time (relative to τ) determine the stored voltage.
+
+## Step 4: Substitute the values and compute
+
+**(a) Time constant:**
+$$\tau = RC = (2000)(100 \times 10^{-6}) = 0.2 \text{ s}$$
+
+**(b) Voltage at t = 2τ:**
+$$V(2\tau) = V_0\left(1 - e^{-2\tau/\tau}\right) = 9\left(1 - e^{-2}\right)$$
+$$e^{-2} = 0.1353$$
+$$V(2\tau) = 9(1 - 0.1353) = 9(0.8647) = 7.78 \text{ V}$$
+
+## Step 5: Check the result for physical reasonableness
+- τ = 0.2 s is a reasonable time constant for these component values. ✓
+- At t = 2τ, a charging capacitor should reach about 86.5% of full voltage; 7.78 V is 86.5% of 9 V, which is less than the source EMF as required. ✓
+- Both temperature and mass correctly did not affect the answer, confirming they are irrelevant. ✓
+
+FINAL ANSWER: τ = 0.2 s; V(2τ) = 7.78 V; irrelevant data = ambient temperature (15 °C) and cell mass (19 g)",,,,,,,,,,,,
+B,e74182b201865e84,en,"Two spacecraft modules (docking spring constant k = 500 N/m, coupling friction coefficient μ_k = 0.04) in frictionless space are pushed together. A thruster applies 14 N to Module 2 (rear, 3 kg) from behind, pushing it into Module 1 (front, 4 kg), which is docked with it. Find the system acceleration and docking force. Which data are irrelevant?",Two-body system: system acceleration + contact force | a = F / (m1+m2) ;  F_contact = m1 · a  [frozen gold answer: a = 2 m/s^2; F_contact = 8 N],,"# Solution
+
+## Step 1: Identify the object/system under study
+The system is two docked spacecraft modules moving together in frictionless space:
+- Module 1 (front, 4 kg)
+- Module 2 (rear, 3 kg)
+The thruster pushes Module 2 into Module 1, so they move as a combined system, and we analyze the contact (docking) force between them.
+
+## Step 2: Identify all the minimum required variables
+- Applied thruster force: F = 14 N
+- Mass of Module 1 (front): m₁ = 4 kg
+- Mass of Module 2 (rear): m₂ = 3 kg
+- Total mass: M = m₁ + m₂ = 7 kg
+
+Irrelevant data:
+- Spring constant k = 500 N/m (no compression/displacement asked; modules move rigidly together)
+- Coupling friction coefficient μ_k = 0.04 (space is frictionless; no normal force or surface for kinetic friction to act on the motion)
+
+## Step 3: State the causal relationship
+The thruster force F causes the whole system (mass M) to accelerate:
+$$a = \frac{F}{M}$$
+
+The docking (contact) force is what Module 2 must transmit to accelerate Module 1. Applying Newton's second law to Module 1 alone (only the docking force pushes it forward):
+$$F_{dock} = m_1 \cdot a$$
+
+## Step 4: Substitute the values and compute
+System acceleration:
+$$a = \frac{14\ \text{N}}{7\ \text{kg}} = 2\ \text{m/s}^2$$
+
+Docking force (force on Module 1):
+$$F_{dock} = m_1 \cdot a = 4\ \text{kg} \times 2\ \text{m/s}^2 = 8\ \text{N}$$
+
+Check via Module 2: F − F_dock = m₂·a → 14 − 8 = 6 = 3×2 ✓
+
+## Step 5: Check the result for physical reasonableness
+- Acceleration of 2 m/s² for 14 N on 7 kg is sensible.
+- The docking force (8 N) is less than the applied force (14 N), which is correct since part of the thrust accelerates Module 2 itself.
+- The consistency check between both modules confirms the result.
+- Ignoring k and μ_k is justified: no displacement/compression is requested, and space is frictionless.
+
+FINAL ANSWER: a = 2 m/s²; F_dock = 8 N; irrelevant data = k (500 N/m) and μ_k (0.04)",,,,,,,,,,,,
+B,08c417a26f384496,en,"Biopulse cell 100 μF pre-charged to 20 V, discharges through 2000 Ω conduit; ambient 63 °C, cell mass 11 g. Find stored voltage at t = τ = 200 ms. Which data are irrelevant?",RC discharging: V_C at t = τ | V_C(τ) = V₀ · e⁻¹  ≈  0.368 · V₀  [frozen gold answer: V_C_at_tau = 7.358 V],,"# Solution
+
+## Step 1: Identify the object/system under study
+The system is a charged capacitor (biopulse cell) discharging through a resistor (conduit) in an RC circuit. We study the voltage across the capacitor as it decays over time.
+
+## Step 2: Identify all the minimum required variables
+- Initial voltage: V₀ = 20 V
+- Capacitance: C = 100 μF = 100 × 10⁻⁶ F
+- Resistance: R = 2000 Ω
+- Time: t = 200 ms = 0.2 s
+- Time constant: τ = RC
+
+**Irrelevant data:** ambient temperature (63 °C) and cell mass (11 g) — these do not appear in the capacitor discharge equation.
+
+## Step 3: State the causal relationship
+In an RC discharge circuit, the stored charge (and hence voltage) decreases exponentially over time. The rate of decay is governed by the time constant τ = RC. The voltage at any time is caused by the exponential decay from the initial voltage:
+
+$$V(t) = V_0 \, e^{-t/\tau}$$
+
+First, confirm τ = RC = (2000 Ω)(100 × 10⁻⁶ F) = 0.2 s = 200 ms. This matches the given t = τ, so we evaluate at one time constant:
+
+$$V(\tau) = V_0 \, e^{-1}$$
+
+## Step 4: Substitute the values and compute
+$$V(\tau) = 20 \times e^{-1}$$
+$$V(\tau) = 20 \times 0.3679$$
+$$V(\tau) = 7.36 \text{ V}$$
+
+## Step 5: Check the result for physical reasonableness
+At one time constant, the voltage should always fall to about 36.8% of its initial value. Indeed, 7.36 V / 20 V = 0.368 ✓. The result is less than the initial voltage and positive, consistent with exponential decay. Physically reasonable.
+
+FINAL ANSWER: V(τ) = 7.36 V; irrelevant data = ambient temperature (63 °C) and cell mass (11 g)",,,,,,,,,,,,
+B,f945adb6a5f89b08,en,A biopulse storage cell (5 μF) is fully activated by energy core (15 V) through conduit (1000 Ω). Find the energy stored in the cell.,RC circuit: energy stored E = ½·C·V² | E = ½ · C · V₀²  [frozen gold answer: E = 562.5 μJ],,"**1. Identify the object/system under study.**
+The capacitor (biopulse storage cell) of capacitance 5 μF, charged fully by a 15 V source through a 1000 Ω resistor.
+
+**2. Identify all the minimum required variables.**
+- Capacitance: C = 5 μF = 5 × 10⁻⁶ F
+- Voltage (fully charged): V = 15 V
+- (Resistance R = 1000 Ω is irrelevant to final stored energy — it only affects charging time.)
+
+**3. State the causal relationship.**
+When fully charged, the capacitor voltage equals the source voltage. The energy stored is caused by the accumulated charge/voltage on the capacitor:
+E = ½ C V²
+
+**4. Substitute the values and compute.**
+E = ½ × (5 × 10⁻⁶ F) × (15 V)²
+E = ½ × (5 × 10⁻⁶) × 225
+E = ½ × 1.125 × 10⁻³
+E = 5.625 × 10⁻⁴ J
+
+**5. Check the result for physical reasonableness.**
+The energy (~0.56 mJ) is small, consistent with a small capacitance and moderate voltage. The resistor correctly does not affect the final stored energy. Result is physically reasonable.
+
+FINAL ANSWER: E = 5.625 × 10⁻⁴ J",,,,,,,,,,,,
+B,2a94bf266646d2d9,en,"Inductor L = 500 mH, I₀ = 240 mA, R = 50 Ω; ambient 43 °C, coil mass 17 g. Find I_L at t = τ = 10 ms. Which data are irrelevant?",RL discharging: I_L at t = τ | I_L(τ) = I₀·e⁻¹  ≈  0.368·I₀  [frozen gold answer: I_L_at_tau = 88.291 mA],,"# Solution
+
+## 1. Identify the object/system under study
+The system is an **RL circuit** with an inductor discharging (current decaying) through a resistor. We track the current through the inductor as it decays exponentially over time.
+
+## 2. Identify all the minimum required variables
+- Initial current: I₀ = 240 mA = 0.240 A
+- Time elapsed: t = τ (one time constant)
+- The decay follows: I(t) = I₀·e^(−t/τ)
+
+**Irrelevant data:** L = 500 mH and R = 50 Ω are not needed because we're told to evaluate at t = τ (the time constant itself), so the exponent is exactly 1 regardless of their individual values. The ambient temperature (43 °C) and coil mass (17 g) are thermal/mechanical data with no bearing on the current decay.
+
+## 3. State the causal relationship
+The time elapsed (in units of the time constant τ) **causes** the fraction of current remaining. At t = τ, the current decays to e⁻¹ of its initial value. The initial current I₀ sets the scale.
+
+$$I_L(t) = I_0 \, e^{-t/\tau}$$
+
+## 4. Substitute the values and compute
+At t = τ:
+
+$$I_L = I_0 \, e^{-\tau/\tau} = I_0 \, e^{-1}$$
+
+$$I_L = 0.240 \text{ A} \times 0.3679$$
+
+$$I_L = 0.0883 \text{ A} = 88.3 \text{ mA}$$
+
+## 5. Check the result for physical reasonableness
+After one time constant, the current should drop to about 36.8% of its initial value — this is the standard behavior of exponential decay. 88.3 mA is indeed 36.8% of 240 mA, and the value is positive and less than I₀, which is physically correct.
+
+FINAL ANSWER: I_L = 88.3 mA; irrelevant data = L, R, ambient temperature (43 °C), coil mass (17 g)",,,,,,,,,,,,
+B,dfa2137413676785,en,"Two boxes (contact spring constant k = 500 N/m, surface kinetic friction coefficient μ_k = 0.08) are pushed together on a frictionless floor. A force of 21 N is applied to Box 2 (rear, 5 kg) from behind, pushing it into Box 1 (front, 2 kg), which is in contact with it. Find the system acceleration and contact force. Which data are irrelevant?",Two-body system: system acceleration + contact force | a = F / (m1+m2) ;  F_contact = m1 · a  [frozen gold answer: a = 3 m/s^2; F_contact = 6 N],,"# Solution
+
+**Step 1: Identify the object/system under study.**
+
+The system consists of two boxes in contact: Box 2 (rear, 5 kg) and Box 1 (front, 2 kg), being pushed together on a frictionless floor. I'll analyze the combined system for acceleration, then isolate Box 1 for the contact force.
+
+**Step 2: Identify all the minimum required variables.**
+
+- Applied force: F = 21 N
+- Mass of Box 2 (rear): m₂ = 5 kg
+- Mass of Box 1 (front): m₁ = 2 kg
+- Total mass: M = m₁ + m₂ = 7 kg
+- System acceleration: a (unknown)
+- Contact force: N (unknown)
+
+Potentially irrelevant: spring constant k = 500 N/m, friction coefficient μ_k = 0.08.
+
+**Step 3: State the causal relationship (which quantity causes which).**
+
+The applied force F acting on the total mass M *causes* the system acceleration:
+$$a = \frac{F}{M} = \frac{F}{m_1 + m_2}$$
+
+The contact force arises because Box 2 must push Box 1 to accelerate it. Isolating Box 1, the only horizontal force on it is the contact push N, which *causes* Box 1's acceleration:
+$$N = m_1 \cdot a$$
+
+Since the floor is frictionless, μ_k is irrelevant (no friction force). The boxes are treated as rigid in contact (moving together), so the spring constant k does not determine the steady-state acceleration or contact force — it is irrelevant here.
+
+**Step 4: Substitute the values and compute.**
+
+System acceleration:
+$$a = \frac{21\text{ N}}{2\text{ kg} + 5\text{ kg}} = \frac{21}{7} = 3\text{ m/s}^2$$
+
+Contact force (on front box):
+$$N = m_1 \cdot a = 2\text{ kg} \times 3\text{ m/s}^2 = 6\text{ N}$$
+
+**Step 5: Check the result for physical reasonableness.**
+
+- Acceleration of 3 m/s² is reasonable for a 21 N force on 7 kg.
+- Contact force (6 N) is less than applied force (21 N), which makes sense: some force accelerates the rear box itself.
+- Check Box 2: net force = F − N = 21 − 6 = 15 N; a = 15/5 = 3 m/s² ✓ (consistent).
+- The spring constant and friction coefficient played no role — as expected for rigid contact on a frictionless floor.
+
+**Irrelevant data:** the spring constant (k = 500 N/m) and the kinetic friction coefficient (μ_k = 0.08).
+
+FINAL ANSWER: a = 3 m/s²; contact force = 6 N; irrelevant data = spring constant k (500 N/m) and friction coefficient μ_k (0.08)",,,,,,,,,,,,
+B,c3e296ba10f58af9,en,"Flux coil L = 200 mH, mesh 10 Ω, node 20 V; ambient 58 °C, coil mass 7 g. (a) Find time constant. (b) Find coil current at t = 2τ. Which data are irrelevant?","RL two-step: find τ, then I_L at t = 2τ | τ = L/R ;  I_L(2τ) = (V₀/R)·(1−e⁻²)  [frozen gold answer: I_L_at_2tau = 1729.33 mA]",,"# Solution
+
+## Step 1: Identify the object/system under study
+The system is an **RL circuit** consisting of an inductor (flux coil) with inductance L = 200 mH connected in series with a resistor R = 10 Ω, driven by a DC source (node voltage) V = 20 V.
+
+## Step 2: Identify all the minimum required variables
+Required variables:
+- Inductance: L = 200 mH = 0.200 H
+- Resistance: R = 10 Ω
+- Source voltage: V = 20 V
+
+**Irrelevant data:** ambient temperature (58 °C) and coil mass (7 g) — these are thermal/mechanical quantities that do not affect the electrical transient behavior of an ideal RL circuit.
+
+## Step 3: State the causal relationship
+- The **time constant** τ is caused by the ratio of inductance to resistance: τ = L/R. (Larger L slows current rise; larger R speeds it.)
+- The **current growth** is governed by i(t) = (V/R)(1 − e^(−t/τ)). The steady-state current I_max = V/R is caused by the source voltage divided by resistance; the exponential factor is caused by the elapsed time relative to τ.
+
+## Step 4: Substitute the values and compute
+
+**(a) Time constant:**
+$$\tau = \frac{L}{R} = \frac{0.200\text{ H}}{10\ \Omega} = 0.020\text{ s} = 20\text{ ms}$$
+
+**(b) Current at t = 2τ:**
+$$I_{max} = \frac{V}{R} = \frac{20}{10} = 2.0\text{ A}$$
+$$i(2\tau) = I_{max}\left(1 - e^{-2}\right) = 2.0\,(1 - 0.1353) = 2.0 \times 0.8647$$
+$$i(2\tau) \approx 1.73\text{ A}$$
+
+## Step 5: Check the result for physical reasonableness
+- τ = 20 ms is a typical, positive small value for a low-inductance, low-resistance circuit — reasonable.
+- At t = 2τ, the current should reach about 86.5% of its maximum (2.0 A), giving ≈1.73 A, which is between 0 and I_max — physically consistent with exponential charging behavior.
+
+FINAL ANSWER: τ = 0.020 s; i(2τ) = 1.73 A; irrelevant data = ambient temperature (58 °C) and coil mass (7 g)",,,,,,,,,,,,
+B,a40dcbc2a1d1b2f0,en,"Two orbital rings are coupled by a frictionless conduit. A driving torque of 15 N·m is applied to Ring 2 (rear, I = 1 kg·m²), which drives Ring 1 (front, I = 4 kg·m²) through the coupling. Find the system angular acceleration and coupling torque.",Two-disc system: system α + coupling torque | α = τ / (I1+I2) ;  τ_coupling = I1 · α  [frozen gold answer: alpha = 3 rad/s^2; tau_coupling = 12 N·m],,"# Solving the Coupled Orbital Rings Problem
+
+## Step 1: Identify the object/system under study
+The system consists of two orbital rings coupled by a frictionless conduit:
+- Ring 2 (rear, driving): I₂ = 1 kg·m²
+- Ring 1 (front, driven): I₁ = 4 kg·m²
+The conduit rigidly couples them, so they share the same angular acceleration.
+
+## Step 2: Identify all the minimum required variables
+- Driving torque applied to Ring 2: τ = 15 N·m
+- Moment of inertia of Ring 1: I₁ = 4 kg·m²
+- Moment of inertia of Ring 2: I₂ = 1 kg·m²
+- System angular acceleration: α (unknown)
+- Coupling torque transmitted to Ring 1: τ_c (unknown)
+
+## Step 3: State the causal relationship
+The applied torque τ causes angular acceleration of the entire coupled system:
+$$\tau = (I_1 + I_2)\,\alpha \quad \Rightarrow \quad \alpha = \frac{\tau}{I_1 + I_2}$$
+
+The coupling torque τ_c is the torque required to accelerate only Ring 1 (the driven ring):
+$$\tau_c = I_1\,\alpha$$
+
+## Step 4: Substitute the values and compute
+System angular acceleration:
+$$\alpha = \frac{15\ \text{N·m}}{(4 + 1)\ \text{kg·m}^2} = \frac{15}{5} = 3\ \text{rad/s}^2$$
+
+Coupling torque (torque driving Ring 1):
+$$\tau_c = I_1\,\alpha = 4\ \text{kg·m}^2 \times 3\ \text{rad/s}^2 = 12\ \text{N·m}$$
+
+## Step 5: Check the result for physical reasonableness
+- Verify Ring 2: net torque on Ring 2 = τ − τ_c = 15 − 12 = 3 N·m.
+  Check: I₂·α = 1 × 3 = 3 N·m ✓
+- The coupling torque (12 N·m) is less than the applied torque (15 N·m), as expected, since part of the driving torque accelerates Ring 2 itself.
+- The larger inertia ring receives the larger share of the torque, which is physically sensible. ✓
+
+FINAL ANSWER: α = 3 rad/s²; τ_c = 12 N·m",,,,,,,,,,,,
+B,cbeee0c2a5d24496,en,A 3 kg car with engine power P = 440 W and fuel load 42 kg accelerates from 6 m/s to 10 m/s in 2 s on a frictionless track. Find the net force. Which data are irrelevant?,Kinematics → net force (two-step) | a = Δv / Δt ;  F = m · a  [frozen gold answer: F = 6 N],,"# Solving for Net Force
+
+## Step 1: Identify the object/system under study.
+The system is the 3 kg car accelerating along a frictionless track.
+
+## Step 2: Identify all the minimum required variables.
+- Mass: m = 3 kg
+- Initial velocity: v₁ = 6 m/s
+- Final velocity: v₂ = 10 m/s
+- Time interval: t = 2 s
+
+Irrelevant data: engine power (P = 440 W) and fuel load (42 kg) are not needed, since the net force is determined entirely by the change in momentum (mass and velocity change over time).
+
+## Step 3: State the causal relationship.
+By Newton's second law, the net force causes the acceleration, which in turn causes the change in velocity over time:
+$$F_{net} = m \cdot a = m \cdot \frac{v_2 - v_1}{t}$$
+
+## Step 4: Substitute the values and compute.
+$$a = \frac{v_2 - v_1}{t} = \frac{10 - 6}{2} = \frac{4}{2} = 2 \text{ m/s}^2$$
+
+$$F_{net} = m \cdot a = 3 \times 2 = 6 \text{ N}$$
+
+## Step 5: Check the result for physical reasonableness.
+A modest net force of 6 N producing an acceleration of 2 m/s² on a 3 kg mass is physically reasonable. On a frictionless track, this net force equals the driving force. The power and fuel load correctly play no role in the momentum-based calculation.
+
+FINAL ANSWER: F_net = 6 N; irrelevant data = engine power (440 W) and fuel load (42 kg)",,,,,,,,,,,,
+B,4b7cd639949274fb,en,"Two boxes on a frictionless floor are pushed together. A force of 44 N is applied to Box 2 (rear, 6 kg) from behind, pushing it into Box 1 (front, 5 kg), which is in contact with it. Find the acceleration of the system and the contact force between the boxes.",Two-body system: system acceleration + contact force | a = F / (m1+m2) ;  F_contact = m1 · a  [frozen gold answer: a = 4 m/s^2; F_contact = 20 N],,"**1. Identify the object/system under study.**
+Two boxes in contact on a frictionless floor: Box 1 (front, 5 kg) and Box 2 (rear, 6 kg). Analyzed both as a combined system and individually.
+
+**2. Identify all the minimum required variables.**
+- Applied force: F = 44 N
+- Mass of Box 1: m₁ = 5 kg
+- Mass of Box 2: m₂ = 6 kg
+- Total mass: M = 11 kg
+- Unknowns: acceleration a, contact force F_c
+
+**3. State the causal relationship.**
+The applied force F causes the whole system to accelerate: a = F / (m₁ + m₂). The contact force is the force Box 2 exerts on Box 1 to accelerate it, so F_c = m₁ · a (Box 1's only horizontal force is the contact force).
+
+**4. Substitute the values and compute.**
+Acceleration:
+a = F / M = 44 / 11 = 4 m/s²
+
+Contact force (using Box 1):
+F_c = m₁ · a = 5 × 4 = 20 N
+
+(Check with Box 2: F − F_c = m₂·a → 44 − 20 = 24 = 6 × 4 ✓)
+
+**5. Check the result for physical reasonableness.**
+The acceleration is positive and moderate. The contact force (20 N) is less than the applied force (44 N), which makes sense because the contact force only needs to accelerate the lighter front box, not the whole system. Consistency across both boxes confirms correctness.
+
+FINAL ANSWER: a = 4 m/s²; F_c = 20 N",,,,,,,,,,,,

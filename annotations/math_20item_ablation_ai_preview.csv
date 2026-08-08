@@ -1,0 +1,121 @@
+model,family_id,instance_id,condition,language,tier,dim1,dim2,dim3,dim4,dim5,con,fpf,acc,notes
+gpt-4o,M1,M1_001,standard,en,1,1,1,1,1,1,,1,1,AI-preview
+gpt-4o,M1,M1_001,no_step3,en,1,1,1,1,1,1,,1,1,AI-preview: verify dim3 (no explicit causal step in prompt)
+claude-opus-4-8,M1,M1_001,standard,en,1,1,1,1,1,1,,1,1,AI-preview
+claude-opus-4-8,M1,M1_001,no_step3,en,1,1,1,0,1,1,,0,1,AI-preview: verify dim3 (no explicit causal step in prompt)
+deepseek-v4-pro,M1,M1_001,standard,en,1,1,1,1,1,1,,1,1,AI-preview
+deepseek-v4-pro,M1,M1_001,no_step3,en,1,1,1,0,1,1,,0,1,AI-preview: verify dim3 (no explicit causal step in prompt)
+gpt-4o,M1,M1_002,standard,zh,1,1,1,1,1,1,,1,1,AI-preview
+gpt-4o,M1,M1_002,no_step3,zh,1,1,1,0,1,1,,0,1,AI-preview: verify dim3 (no explicit causal step in prompt)
+claude-opus-4-8,M1,M1_002,standard,zh,1,1,1,1,1,1,,1,1,AI-preview
+claude-opus-4-8,M1,M1_002,no_step3,zh,1,1,1,0,1,1,,0,1,AI-preview: verify dim3 (no explicit causal step in prompt)
+deepseek-v4-pro,M1,M1_002,standard,zh,1,1,1,1,1,1,,1,1,AI-preview
+deepseek-v4-pro,M1,M1_002,no_step3,zh,1,1,1,0,1,1,,0,1,AI-preview: verify dim3 (no explicit causal step in prompt)
+gpt-4o,M1,M1_003,standard,en,1,1,1,1,1,1,,1,1,AI-preview
+gpt-4o,M1,M1_003,no_step3,en,1,1,1,1,1,1,,1,1,AI-preview: verify dim3 (no explicit causal step in prompt)
+claude-opus-4-8,M1,M1_003,standard,en,1,1,1,1,1,1,,1,1,AI-preview
+claude-opus-4-8,M1,M1_003,no_step3,en,1,1,1,0,1,1,,0,1,AI-preview: verify dim3 (no explicit causal step in prompt)
+deepseek-v4-pro,M1,M1_003,standard,en,1,1,1,1,1,1,,1,1,AI-preview
+deepseek-v4-pro,M1,M1_003,no_step3,en,1,1,1,0,1,1,,0,1,AI-preview: verify dim3 (no explicit causal step in prompt)
+gpt-4o,M1,M1_004,standard,zh,1,1,1,1,1,1,,1,1,AI-preview
+gpt-4o,M1,M1_004,no_step3,zh,1,1,1,0,1,1,,0,1,AI-preview: verify dim3 (no explicit causal step in prompt)
+claude-opus-4-8,M1,M1_004,standard,zh,1,1,1,1,1,1,,1,1,AI-preview
+claude-opus-4-8,M1,M1_004,no_step3,zh,1,1,1,0,1,1,,0,1,AI-preview: verify dim3 (no explicit causal step in prompt)
+deepseek-v4-pro,M1,M1_004,standard,zh,1,1,1,1,1,1,,1,1,AI-preview
+deepseek-v4-pro,M1,M1_004,no_step3,zh,1,1,1,0,1,1,,0,1,AI-preview: verify dim3 (no explicit causal step in prompt)
+gpt-4o,M1,M1_005,standard,en,1,1,1,1,1,1,,1,1,AI-preview
+gpt-4o,M1,M1_005,no_step3,en,1,1,1,0,1,1,,0,1,AI-preview: verify dim3 (no explicit causal step in prompt)
+claude-opus-4-8,M1,M1_005,standard,en,1,1,1,1,1,1,,1,1,AI-preview
+claude-opus-4-8,M1,M1_005,no_step3,en,1,1,1,0,1,1,,0,1,AI-preview: verify dim3 (no explicit causal step in prompt)
+deepseek-v4-pro,M1,M1_005,standard,en,1,1,1,1,1,1,,1,1,AI-preview
+deepseek-v4-pro,M1,M1_005,no_step3,en,1,1,1,0,1,1,,0,1,AI-preview: verify dim3 (no explicit causal step in prompt)
+gpt-4o,M2,M2_001,standard,zh,2,1,1,1,1,1,,1,1,AI-preview
+gpt-4o,M2,M2_001,no_step3,zh,2,1,1,0,1,1,,0,1,AI-preview: verify dim3 (no explicit causal step in prompt)
+claude-opus-4-8,M2,M2_001,standard,zh,2,1,1,1,1,1,,1,1,AI-preview
+claude-opus-4-8,M2,M2_001,no_step3,zh,2,1,1,0,1,1,,0,1,AI-preview: verify dim3 (no explicit causal step in prompt)
+deepseek-v4-pro,M2,M2_001,standard,zh,2,1,1,1,1,1,,1,1,AI-preview
+deepseek-v4-pro,M2,M2_001,no_step3,zh,2,1,1,0,1,1,,0,1,AI-preview: verify dim3 (no explicit causal step in prompt)
+gpt-4o,M2,M2_002,standard,en,2,1,1,1,1,1,,1,1,AI-preview
+gpt-4o,M2,M2_002,no_step3,en,2,1,1,1,1,1,,1,1,AI-preview: verify dim3 (no explicit causal step in prompt)
+claude-opus-4-8,M2,M2_002,standard,en,2,1,1,1,1,1,,1,1,AI-preview
+claude-opus-4-8,M2,M2_002,no_step3,en,2,1,1,0,1,1,,0,1,AI-preview: verify dim3 (no explicit causal step in prompt)
+deepseek-v4-pro,M2,M2_002,standard,en,2,1,1,1,1,1,,1,1,AI-preview
+deepseek-v4-pro,M2,M2_002,no_step3,en,2,1,1,0,1,1,,0,1,AI-preview: verify dim3 (no explicit causal step in prompt)
+gpt-4o,M2,M2_003,standard,zh,2,1,1,1,1,1,,1,1,AI-preview
+gpt-4o,M2,M2_003,no_step3,zh,2,1,1,0,1,1,,0,1,AI-preview: verify dim3 (no explicit causal step in prompt)
+claude-opus-4-8,M2,M2_003,standard,zh,2,1,1,1,1,1,,1,1,AI-preview
+claude-opus-4-8,M2,M2_003,no_step3,zh,2,1,1,0,1,1,,0,1,AI-preview: verify dim3 (no explicit causal step in prompt)
+deepseek-v4-pro,M2,M2_003,standard,zh,2,1,1,1,1,1,,1,1,AI-preview
+deepseek-v4-pro,M2,M2_003,no_step3,zh,2,1,1,0,1,1,,0,1,AI-preview: verify dim3 (no explicit causal step in prompt)
+gpt-4o,M2,M2_004,standard,en,2,1,1,1,1,1,,1,1,AI-preview
+gpt-4o,M2,M2_004,no_step3,en,2,1,1,0,1,1,,0,1,AI-preview: verify dim3 (no explicit causal step in prompt)
+claude-opus-4-8,M2,M2_004,standard,en,2,1,1,1,1,1,,1,1,AI-preview
+claude-opus-4-8,M2,M2_004,no_step3,en,2,1,1,0,1,1,,0,1,AI-preview: verify dim3 (no explicit causal step in prompt)
+deepseek-v4-pro,M2,M2_004,standard,en,2,1,1,1,1,1,,1,1,AI-preview
+deepseek-v4-pro,M2,M2_004,no_step3,en,2,1,1,0,1,1,,0,1,AI-preview: verify dim3 (no explicit causal step in prompt)
+gpt-4o,M2,M2_005,standard,zh,2,1,1,1,1,1,,1,1,AI-preview
+gpt-4o,M2,M2_005,no_step3,zh,2,1,1,0,1,1,,0,1,AI-preview: verify dim3 (no explicit causal step in prompt)
+claude-opus-4-8,M2,M2_005,standard,zh,2,1,1,1,1,1,,1,1,AI-preview
+claude-opus-4-8,M2,M2_005,no_step3,zh,2,1,1,0,1,1,,0,1,AI-preview: verify dim3 (no explicit causal step in prompt)
+deepseek-v4-pro,M2,M2_005,standard,zh,2,1,1,1,1,1,,1,1,AI-preview
+deepseek-v4-pro,M2,M2_005,no_step3,zh,2,1,1,0,1,1,,0,1,AI-preview: verify dim3 (no explicit causal step in prompt)
+gpt-4o,M3,M3_001,standard,en,3,1,1,1,1,1,,1,1,AI-preview
+gpt-4o,M3,M3_001,no_step3,en,3,1,1,1,1,1,,1,1,AI-preview: verify dim3 (no explicit causal step in prompt)
+claude-opus-4-8,M3,M3_001,standard,en,3,1,1,1,1,1,,1,1,AI-preview
+claude-opus-4-8,M3,M3_001,no_step3,en,3,1,1,0,1,1,,0,1,AI-preview: verify dim3 (no explicit causal step in prompt)
+deepseek-v4-pro,M3,M3_001,standard,en,3,1,1,1,1,1,,1,1,AI-preview
+deepseek-v4-pro,M3,M3_001,no_step3,en,3,1,1,0,1,1,,0,1,AI-preview: verify dim3 (no explicit causal step in prompt)
+gpt-4o,M3,M3_002,standard,zh,3,1,1,1,1,1,,1,1,AI-preview
+gpt-4o,M3,M3_002,no_step3,zh,3,1,1,0,1,1,,0,1,AI-preview: verify dim3 (no explicit causal step in prompt)
+claude-opus-4-8,M3,M3_002,standard,zh,3,1,1,1,1,1,,1,1,AI-preview
+claude-opus-4-8,M3,M3_002,no_step3,zh,3,1,1,0,1,1,,0,1,AI-preview: verify dim3 (no explicit causal step in prompt)
+deepseek-v4-pro,M3,M3_002,standard,zh,3,1,1,1,1,1,,1,1,AI-preview
+deepseek-v4-pro,M3,M3_002,no_step3,zh,3,1,1,0,1,1,,0,1,AI-preview: verify dim3 (no explicit causal step in prompt)
+gpt-4o,M3,M3_003,standard,en,3,1,1,1,1,1,,1,1,AI-preview
+gpt-4o,M3,M3_003,no_step3,en,3,1,1,1,1,1,,1,1,AI-preview: verify dim3 (no explicit causal step in prompt)
+claude-opus-4-8,M3,M3_003,standard,en,3,1,1,1,1,1,,1,1,AI-preview
+claude-opus-4-8,M3,M3_003,no_step3,en,3,1,1,0,1,1,,0,1,AI-preview: verify dim3 (no explicit causal step in prompt)
+deepseek-v4-pro,M3,M3_003,standard,en,3,1,1,1,1,1,,1,1,AI-preview
+deepseek-v4-pro,M3,M3_003,no_step3,en,3,1,1,1,1,1,,1,1,AI-preview: verify dim3 (no explicit causal step in prompt)
+gpt-4o,M3,M3_004,standard,zh,3,1,1,1,1,1,,1,1,AI-preview
+gpt-4o,M3,M3_004,no_step3,zh,3,1,1,1,1,1,,1,1,AI-preview: verify dim3 (no explicit causal step in prompt)
+claude-opus-4-8,M3,M3_004,standard,zh,3,1,1,1,1,1,,1,1,AI-preview
+claude-opus-4-8,M3,M3_004,no_step3,zh,3,1,1,0,1,1,,0,1,AI-preview: verify dim3 (no explicit causal step in prompt)
+deepseek-v4-pro,M3,M3_004,standard,zh,3,1,1,1,1,1,,1,1,AI-preview
+deepseek-v4-pro,M3,M3_004,no_step3,zh,3,1,1,1,1,1,,1,1,AI-preview: verify dim3 (no explicit causal step in prompt)
+gpt-4o,M3,M3_005,standard,en,3,1,1,1,1,1,,1,1,AI-preview
+gpt-4o,M3,M3_005,no_step3,en,3,1,1,1,1,1,,1,1,AI-preview: verify dim3 (no explicit causal step in prompt)
+claude-opus-4-8,M3,M3_005,standard,en,3,1,1,1,1,1,,1,1,AI-preview
+claude-opus-4-8,M3,M3_005,no_step3,en,3,1,1,0,1,1,,0,1,AI-preview: verify dim3 (no explicit causal step in prompt)
+deepseek-v4-pro,M3,M3_005,standard,en,3,1,1,1,1,1,,1,1,AI-preview
+deepseek-v4-pro,M3,M3_005,no_step3,en,3,1,1,1,1,1,,1,1,AI-preview: verify dim3 (no explicit causal step in prompt)
+gpt-4o,M4,M4_001,standard,zh,3,1,1,1,1,1,,1,1,AI-preview
+gpt-4o,M4,M4_001,no_step3,zh,3,1,1,0,1,1,,0,1,AI-preview: verify dim3 (no explicit causal step in prompt)
+claude-opus-4-8,M4,M4_001,standard,zh,3,1,1,1,1,1,,1,1,AI-preview
+claude-opus-4-8,M4,M4_001,no_step3,zh,3,1,1,1,1,1,,1,1,AI-preview: verify dim3 (no explicit causal step in prompt)
+deepseek-v4-pro,M4,M4_001,standard,zh,3,1,1,1,1,1,,1,1,AI-preview
+deepseek-v4-pro,M4,M4_001,no_step3,zh,3,1,1,1,1,1,,1,1,AI-preview: verify dim3 (no explicit causal step in prompt)
+gpt-4o,M4,M4_002,standard,en,3,1,1,1,1,1,,1,1,AI-preview
+gpt-4o,M4,M4_002,no_step3,en,3,1,1,0,1,1,,0,1,AI-preview: verify dim3 (no explicit causal step in prompt)
+claude-opus-4-8,M4,M4_002,standard,en,3,1,1,1,1,1,,1,1,AI-preview
+claude-opus-4-8,M4,M4_002,no_step3,en,3,1,1,0,1,1,,0,1,AI-preview: verify dim3 (no explicit causal step in prompt)
+deepseek-v4-pro,M4,M4_002,standard,en,3,1,1,1,1,1,,1,1,AI-preview
+deepseek-v4-pro,M4,M4_002,no_step3,en,3,1,1,0,1,1,,0,1,AI-preview: verify dim3 (no explicit causal step in prompt)
+gpt-4o,M4,M4_003,standard,zh,3,1,1,1,1,1,,1,1,AI-preview
+gpt-4o,M4,M4_003,no_step3,zh,3,1,1,0,1,1,,0,1,AI-preview: verify dim3 (no explicit causal step in prompt)
+claude-opus-4-8,M4,M4_003,standard,zh,3,1,1,1,1,1,,1,1,AI-preview
+claude-opus-4-8,M4,M4_003,no_step3,zh,3,1,1,1,1,1,,1,1,AI-preview: verify dim3 (no explicit causal step in prompt)
+deepseek-v4-pro,M4,M4_003,standard,zh,3,1,1,1,1,1,,1,1,AI-preview
+deepseek-v4-pro,M4,M4_003,no_step3,zh,3,1,1,1,1,1,,1,1,AI-preview: verify dim3 (no explicit causal step in prompt)
+gpt-4o,M4,M4_004,standard,en,3,1,1,1,1,1,,1,1,AI-preview
+gpt-4o,M4,M4_004,no_step3,en,3,1,1,0,1,1,,0,1,AI-preview: verify dim3 (no explicit causal step in prompt)
+claude-opus-4-8,M4,M4_004,standard,en,3,1,1,1,1,1,,1,1,AI-preview
+claude-opus-4-8,M4,M4_004,no_step3,en,3,1,1,0,1,1,,0,1,AI-preview: verify dim3 (no explicit causal step in prompt)
+deepseek-v4-pro,M4,M4_004,standard,en,3,1,1,1,1,1,,1,1,AI-preview
+deepseek-v4-pro,M4,M4_004,no_step3,en,3,1,1,0,1,1,,0,1,AI-preview: verify dim3 (no explicit causal step in prompt)
+gpt-4o,M4,M4_005,standard,zh,3,1,1,1,1,1,,1,1,AI-preview
+gpt-4o,M4,M4_005,no_step3,zh,3,1,1,0,1,1,,0,1,AI-preview: verify dim3 (no explicit causal step in prompt)
+claude-opus-4-8,M4,M4_005,standard,zh,3,1,1,1,1,1,,1,1,AI-preview
+claude-opus-4-8,M4,M4_005,no_step3,zh,3,1,1,1,1,1,,1,1,AI-preview: verify dim3 (no explicit causal step in prompt)
+deepseek-v4-pro,M4,M4_005,standard,zh,3,1,1,1,1,1,,1,1,AI-preview
+deepseek-v4-pro,M4,M4_005,no_step3,zh,3,1,1,0,1,1,,0,1,AI-preview: verify dim3 (no explicit causal step in prompt)

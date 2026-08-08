@@ -1,0 +1,38 @@
+{
+  "_comment": "Decoding parameters per model, substantiating Table 4 (paper §3.6). Values cross-checked against the recorded `temperature` field in the corpora: GPT-4o=0.0 (6912/6912 rows), Claude=null (API-rejected, 768/768), DeepSeek=0.0 (768/768). `max_tokens` is a request-time parameter and is not stored per-record; values below are from the experiment runner configuration.",
+  "repeat_index_used_for_all_reported_figures": 0,
+  "models": {
+    "gpt-4o": {
+      "api_identifier": "gpt-4o",
+      "provider": "OpenAI",
+      "temperature": 0,
+      "temperature_status": "requested and honored (recorded as 0.0 in every corpus row)",
+      "max_tokens": 1500,
+      "data_collection": "2026-06-25 to 2026-07-17",
+      "collection_note": "Corpus assembled and corrected iteratively across this range (three generator-defect fixes; see CHANGELOG_defects.md), not a single run.",
+      "corpus_file": "nltb_results_n3.jsonl"
+    },
+    "claude-opus-4-8": {
+      "api_identifier": "claude-opus-4-8",
+      "provider": "Anthropic",
+      "temperature": null,
+      "temperature_status": "temperature parameter rejected by the API (unsupported for this model); recorded as null. No decoding control or repeat-based stability check exists for this corpus as a result.",
+      "max_tokens": null,
+      "data_collection": "2026-07-11",
+      "corpus_file": "nltb_results_claude_full768.jsonl"
+    },
+    "deepseek-v4-pro": {
+      "api_identifier": "deepseek-v4-pro",
+      "provider": "DeepSeek AI",
+      "temperature": 0,
+      "temperature_status": "requested and honored (recorded as 0.0 in every corpus row)",
+      "max_tokens": 8000,
+      "max_tokens_note": "Raised from an initial 1500 after 12.1% of responses returned empty at the lower ceiling. Reported figures use the 8000-ceiling corpus (backfilled).",
+      "data_collection": "2026-07-12",
+      "corpus_file": "nltb_results_deepseek_full768_backfilled.jsonl"
+    }
+  },
+  "not_evaluated": {
+    "deepseek-v4-flash": "Collected but excluded from the paper; all deepseek_flash_* files are out of scope and are not part of this supplement."
+  }
+}

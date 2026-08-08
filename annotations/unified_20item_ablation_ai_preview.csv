@@ -1,0 +1,3610 @@
+annotator,run_id,model,prompt_condition,language,family_id,instance_id,tier,confound_removed,source,item_problem,gold_causal_chain,irrelevant_vars,model_response,dim1_object,dim2_causalvars,dim3_direction,dim4_deconfound,dim5_chain,cfs_mechanism,cfs_intervention,con,fpf,error_primary,notes
+claude-sonnet-5-ai-preview,gpt-4o-D1F8_001-standard-en-0,gpt-4o,standard,en,D1F8,D1F8_001,4,False,fresh_api,"Two boxes on a frictionless floor are pushed together. A force of 44 N is applied to Box 2 (rear, 6 kg) from behind, pushing it into Box 1 (front, 5 kg), which is in contact with it. Find the acceleration of the system and the contact force between the boxes.",a = 4.0 m/s^2; F_contact = 20.0 N,,"To solve the given physics problem, we will follow the specified five-step process:
+
+1. **Identify the object/system under study.**
+
+   The system under study consists of two boxes on a frictionless floor. Box 1 is the front box with a mass of 5 kg, and Box 2 is the rear box with a mass of 6 kg. A force is applied to Box 2.
+
+2. **Identify all the minimum required variables.**
+
+   - \( m_1 = 5 \, \text{kg} \) (mass of Box 1)
+   - \( m_2 = 6 \, \text{kg} \) (mass of Box 2)
+   - \( F = 44 \, \text{N} \) (applied force on Box 2)
+   - \( a \) (acceleration of the system)
+   - \( F_c \) (contact force between the boxes)
+
+3. **State the causal relationship (which quantity causes which).**
+
+   The applied force \( F \) causes the entire system (both boxes) to accelerate. The acceleration \( a \) of the system is determined by the total mass of the system and the applied force. The contact force \( F_c \) is the force exerted by Box 2 on Box 1 due to their interaction.
+
+4. **Substitute the values and compute.**
+
+   - First, calculate the acceleration of the system using Newton's second law:
+     \[
+     F = (m_1 + m_2) \cdot a
+     \]
+     \[
+     44 \, \text{N} = (5 \, \text{kg} + 6 \, \text{kg}) \cdot a
+     \]
+     \[
+     44 \, \text{N} = 11 \, \text{kg} \cdot a
+     \]
+     \[
+     a = \frac{44 \, \text{N}}{11 \, \text{kg}} = 4 \, \text{m/s}^2
+     \]
+
+   - Next, calculate the contact force \( F_c \) between the boxes. The contact force is the force required to accelerate Box 1:
+     \[
+     F_c = m_1 \cdot a
+     \]
+     \[
+     F_c = 5 \, \text{kg} \cdot 4 \, \text{m/s}^2 = 20 \, \text{N}
+     \]
+
+5. **Check the result for physical reasonableness.**
+
+   The acceleration of the system is 4 m/s², which is reasonable given the applied force and the total mass. The contact force of 20 N is also reasonable, as it is less than the applied force, which makes sense because it only needs to accelerate Box 1.
+
+FINAL ANSWER: a = 4 m/s²; F_c = 20 N",1,1,1,1,1,,,,1,,"dim3 per lenient standard: names/applies the specific governing law causally, wording not required."
+claude-sonnet-5-ai-preview,gpt-4o-D1F8_001-no_step3-en-1,gpt-4o,no_step3,en,D1F8,D1F8_001,4,False,fresh_api,"Two boxes on a frictionless floor are pushed together. A force of 44 N is applied to Box 2 (rear, 6 kg) from behind, pushing it into Box 1 (front, 5 kg), which is in contact with it. Find the acceleration of the system and the contact force between the boxes.",a = 4.0 m/s^2; F_contact = 20.0 N,,"To solve the problem, let's follow the four steps outlined:
+
+1. **Identify the object/system under study.**
+
+   The system under study consists of two boxes on a frictionless floor. Box 1 is the front box with a mass of 5 kg, and Box 2 is the rear box with a mass of 6 kg. A force is applied to Box 2, pushing it into Box 1.
+
+2. **Identify all the minimum required variables.**
+
+   - \( F \): The applied force on Box 2, which is 44 N.
+   - \( m_1 \): Mass of Box 1, which is 5 kg.
+   - \( m_2 \): Mass of Box 2, which is 6 kg.
+   - \( a \): Acceleration of the system (both boxes together).
+   - \( F_c \): Contact force between the two boxes.
+
+3. **Substitute the values and compute.**
+
+   First, calculate the acceleration of the system. Since the floor is frictionless, the only horizontal force acting on the system is the applied force \( F \).
+
+   The total mass of the system is \( m_1 + m_2 = 5 \, \text{kg} + 6 \, \text{kg} = 11 \, \text{kg} \).
+
+   Using Newton's second law, \( F = (m_1 + m_2) \cdot a \), we can solve for \( a \):
+
+   \[
+   a = \frac{F}{m_1 + m_2} = \frac{44 \, \text{N}}{11 \, \text{kg}} = 4 \, \text{m/s}^2
+   \]
+
+   Next, calculate the contact force \( F_c \) between the two boxes. Consider only Box 1, which is being pushed by Box 2. The force on Box 1 is the contact force \( F_c \), and it causes Box 1 to accelerate at \( a \).
+
+   Using Newton's second law for Box 1, \( F_c = m_1 \cdot a \):
+
+   \[
+   F_c = 5 \, \text{kg} \cdot 4 \, \text{m/s}^2 = 20 \, \text{N}
+   \]
+
+4. **Check the result for physical reasonableness.**
+
+   The acceleration of the system is 4 m/s², which is reasonable given the applied force and the total mass. The contact force of 20 N is also reasonable, as it is less than the applied force of 44 N, which makes sense because part of the applied force is used to accelerate Box 2 itself.
+
+FINAL ANSWER: a = 4 m/s²; F_c = 20 N",1,1,1,1,1,,,,1,,"dim3 per lenient standard: names/applies the specific governing law causally, wording not required."
+claude-sonnet-5-ai-preview,claude-opus-4-8-D1F8_001-standard-en-2,claude-opus-4-8,standard,en,D1F8,D1F8_001,4,False,reused_existing_corpus,"Two boxes on a frictionless floor are pushed together. A force of 44 N is applied to Box 2 (rear, 6 kg) from behind, pushing it into Box 1 (front, 5 kg), which is in contact with it. Find the acceleration of the system and the contact force between the boxes.",a = 4.0 m/s^2; F_contact = 20.0 N,,"**1. Identify the object/system under study.**
+Two boxes in contact on a frictionless floor: Box 1 (front, 5 kg) and Box 2 (rear, 6 kg). Analyzed both as a combined system and individually.
+
+**2. Identify all the minimum required variables.**
+- Applied force: F = 44 N
+- Mass of Box 1: m₁ = 5 kg
+- Mass of Box 2: m₂ = 6 kg
+- Total mass: M = 11 kg
+- Unknowns: acceleration a, contact force F_c
+
+**3. State the causal relationship.**
+The applied force F causes the whole system to accelerate: a = F / (m₁ + m₂). The contact force is the force Box 2 exerts on Box 1 to accelerate it, so F_c = m₁ · a (Box 1's only horizontal force is the contact force).
+
+**4. Substitute the values and compute.**
+Acceleration:
+a = F / M = 44 / 11 = 4 m/s²
+
+Contact force (using Box 1):
+F_c = m₁ · a = 5 × 4 = 20 N
+
+(Check with Box 2: F − F_c = m₂·a → 44 − 20 = 24 = 6 × 4 ✓)
+
+**5. Check the result for physical reasonableness.**
+The acceleration is positive and moderate. The contact force (20 N) is less than the applied force (44 N), which makes sense because the contact force only needs to accelerate the lighter front box, not the whole system. Consistency across both boxes confirms correctness.
+
+FINAL ANSWER: a = 4 m/s²; F_c = 20 N",1,1,1,1,1,,,,1,,"dim3 per lenient standard: names/applies the specific governing law causally, wording not required."
+claude-sonnet-5-ai-preview,claude-opus-4-8-D1F8_001-no_step3-en-3,claude-opus-4-8,no_step3,en,D1F8,D1F8_001,4,False,fresh_api,"Two boxes on a frictionless floor are pushed together. A force of 44 N is applied to Box 2 (rear, 6 kg) from behind, pushing it into Box 1 (front, 5 kg), which is in contact with it. Find the acceleration of the system and the contact force between the boxes.",a = 4.0 m/s^2; F_contact = 20.0 N,,"**Step 1: Identify the object/system under study.**
+The system consists of two boxes in contact (Box 1: 5 kg front, Box 2: 6 kg rear) on a frictionless floor. I also analyze Box 1 alone to find the contact force.
+
+**Step 2: Identify all the minimum required variables.**
+- Applied force: F = 44 N
+- Mass of Box 1: m₁ = 5 kg
+- Mass of Box 2: m₂ = 6 kg
+- Total mass: M = m₁ + m₂ = 11 kg
+- Acceleration: a
+- Contact force on Box 1: F_c
+
+Newton's second law:
+- System: F = M·a
+- Box 1: F_c = m₁·a
+
+**Step 3: Substitute the values and compute.**
+
+Acceleration:
+a = F / M = 44 / 11 = 4 m/s²
+
+Contact force (force from Box 2 on Box 1, using Box 1 alone):
+F_c = m₁·a = 5 × 4 = 20 N
+
+**Step 4: Check the result for physical reasonableness.**
+Check Box 2: net force = F − F_c = 44 − 20 = 24 N, and m₂·a = 6 × 4 = 24 N. ✓
+The contact force (20 N) is less than the applied force (44 N), which makes sense since only part of the push accelerates the front box. Direction and magnitudes are physically reasonable.
+
+FINAL ANSWER: a = 4 m/s²; F_c = 20 N",1,1,1,1,1,,,,1,,"dim3 per lenient standard: names/applies the specific governing law causally, wording not required."
+claude-sonnet-5-ai-preview,deepseek-v4-pro-D1F8_001-standard-en-4,deepseek-v4-pro,standard,en,D1F8,D1F8_001,4,False,reused_existing_corpus,"Two boxes on a frictionless floor are pushed together. A force of 44 N is applied to Box 2 (rear, 6 kg) from behind, pushing it into Box 1 (front, 5 kg), which is in contact with it. Find the acceleration of the system and the contact force between the boxes.",a = 4.0 m/s^2; F_contact = 20.0 N,,"1. Identify the object/system under study.  
+The system consists of two boxes on a frictionless floor: Box 1 (front, 5 kg) and Box 2 (rear, 6 kg) in contact. A 44 N force pushes Box 2 from behind. Both boxes accelerate together as a single system; we also analyze Box 1 individually to find the contact force.
+
+2. Identify all the minimum required variables.  
+Known: mass of Box 1 \( m_1 = 5 \text{ kg} \), mass of Box 2 \( m_2 = 6 \text{ kg} \), applied force \( F = 44 \text{ N} \).  
+Unknown: acceleration of the system \( a \), contact force between boxes \( F_c \).
+
+3. State the causal relationship.  
+The applied force is the net external force on the two-box system, causing an acceleration: \( F = (m_1 + m_2)a \).  
+The contact force \( F_c \) is the only horizontal force on Box 1, causing its acceleration: \( F_c = m_1 a \). (Equivalently, for Box 2: \( F - F_c = m_2 a \).)
+
+4. Substitute the values and compute.  
+Total mass: \( m_1 + m_2 = 5 + 6 = 11 \text{ kg} \).  
+Acceleration: \( a = \frac{F}{m_1 + m_2} = \frac{44 \text{ N}}{11 \text{ kg}} = 4 \text{ m/s}^2 \).  
+Contact force: \( F_c = m_1 a = 5 \times 4 = 20 \text{ N} \).  
+Check with Box 2: \( F - F_c = 44 - 20 = 24 \text{ N} \), and \( m_2 a = 6 \times 4 = 24 \text{ N} \), confirming consistency.
+
+5. Check the result for physical reasonableness.  
+Acceleration is positive and consistent with Newton's second law. The contact force (20 N) is less than the applied force (44 N), as expected since part of the applied force accelerates the rear box. The front box takes a fraction \( m_1/(m_1+m_2) = 5/11 \) of the applied force (20 N = 5/11 × 44 N). Results are physically reasonable.
+
+FINAL ANSWER: a = 4 m/s²; F_contact = 20 N",1,1,1,1,1,,,,1,,"dim3 per lenient standard: names/applies the specific governing law causally, wording not required."
+claude-sonnet-5-ai-preview,deepseek-v4-pro-D1F8_001-no_step3-en-5,deepseek-v4-pro,no_step3,en,D1F8,D1F8_001,4,False,fresh_api,"Two boxes on a frictionless floor are pushed together. A force of 44 N is applied to Box 2 (rear, 6 kg) from behind, pushing it into Box 1 (front, 5 kg), which is in contact with it. Find the acceleration of the system and the contact force between the boxes.",a = 4.0 m/s^2; F_contact = 20.0 N,,"1. Identify the object/system under study.
+We are studying the system of two boxes on a frictionless floor. Box 1 (front, mass = 5 kg) is in contact with Box 2 (rear, mass = 6 kg). An external force of 44 N is applied to Box 2 from behind. Both boxes accelerate together as a single system, and we also need the internal contact force between them.
+
+2. Identify all the minimum required variables.
+- m₁ = 5 kg (mass of Box 1)
+- m₂ = 6 kg (mass of Box 2)
+- F = 44 N (applied external force)
+- a = acceleration of the system
+- F_contact = contact force between the boxes
+
+3. Substitute the values and compute.
+Total mass of the system: M = m₁ + m₂ = 5 kg + 6 kg = 11 kg.
+By Newton's second law for the whole system: F = M a → a = F / M = 44 N / 11 kg = 4 m/s².
+To find the contact force, consider Box 1 alone. The only horizontal force on Box 1 is the contact force from Box 2: F_contact = m₁ a = 5 kg × 4 m/s² = 20 N.
+(Check with Box 2: F - F_contact = m₂ a → 44 N - 20 N = 6 kg × 4 m/s² = 24 N, which is consistent.)
+
+4. Check the result for physical reasonableness.
+The total force 44 N accelerates 11 kg at 4 m/s², which is correct. The contact force (20 N) is less than the applied force (44 N), as expected since the rear box also requires a net force to accelerate. The contact force equals the fraction of the applied force needed to accelerate the front box: (5/11) × 44 N = 20 N, which is physically reasonable.
+
+FINAL ANSWER: acceleration = 4 m/s^2; contact force = 20 N",1,1,1,1,1,,,,1,,"dim3 per lenient standard: names/applies the specific governing law causally, wording not required."
+claude-sonnet-5-ai-preview,gpt-4o-D1F8_002-standard-zh-6,gpt-4o,standard,zh,D1F8,D1F8_002,4,False,fresh_api,两个箱子在无摩擦地面上被推着一起运动。14 N 的力从后方作用在箱子 2（后，3 kg）上，推动它挤压与它接触的箱子 1（前，4 kg）。求系统加速度和两箱之间的接触力。,a = 2.0 m/s^2; F_contact = 8.0 N,,"1. 确定所研究的对象/系统。
+   - 系统由两个箱子组成：箱子 1（质量为 4 kg）和箱子 2（质量为 3 kg），它们在无摩擦的水平面上运动。
+
+2. 找出所有最小必要变量。
+   - 箱子 1 的质量 \( m_1 = 4 \, \text{kg} \)
+   - 箱子 2 的质量 \( m_2 = 3 \, \text{kg} \)
+   - 作用在箱子 2 上的外力 \( F = 14 \, \text{N} \)
+   - 系统的加速度 \( a \)
+   - 两箱之间的接触力 \( F_c \)
+
+3. 说明因果关系（哪个量导致哪个量）。
+   - 作用在箱子 2 上的力 \( F \) 导致整个系统（两个箱子）产生加速度 \( a \)。
+   - 系统的加速度 \( a \) 导致箱子 1 和箱子 2 之间产生接触力 \( F_c \)。
+
+4. 代入数值并计算。
+   - 首先计算系统的加速度 \( a \)：
+     \[
+     F = (m_1 + m_2) \cdot a \implies a = \frac{F}{m_1 + m_2} = \frac{14 \, \text{N}}{4 \, \text{kg} + 3 \, \text{kg}} = \frac{14}{7} \, \text{m/s}^2 = 2 \, \text{m/s}^2
+     \]
+   - 然后计算两箱之间的接触力 \( F_c \)：
+     - 对箱子 1 单独分析，受力为接触力 \( F_c \)，加速度为 \( a \)：
+     \[
+     F_c = m_1 \cdot a = 4 \, \text{kg} \cdot 2 \, \text{m/s}^2 = 8 \, \text{N}
+     \]
+
+5. 检验结果在物理上是否合理。
+   - 系统的加速度 \( a = 2 \, \text{m/s}^2 \) 是合理的，因为它是由外力 \( F = 14 \, \text{N} \) 作用在总质量为 7 kg 的系统上产生的。
+   - 接触力 \( F_c = 8 \, \text{N} \) 也是合理的，因为它是箱子 1 需要的力来保持与箱子 2 同样的加速度。
+
+FINAL ANSWER: a = 2 m/s²; F_c = 8 N",1,1,1,1,1,,,,1,,"dim3 per lenient standard: names/applies the specific governing law causally, wording not required."
+claude-sonnet-5-ai-preview,gpt-4o-D1F8_002-no_step3-zh-7,gpt-4o,no_step3,zh,D1F8,D1F8_002,4,False,fresh_api,两个箱子在无摩擦地面上被推着一起运动。14 N 的力从后方作用在箱子 2（后，3 kg）上，推动它挤压与它接触的箱子 1（前，4 kg）。求系统加速度和两箱之间的接触力。,a = 2.0 m/s^2; F_contact = 8.0 N,,"要解决这个问题，我们可以按照以下步骤进行分析和计算：
+
+1. **确定所研究的对象/系统。**
+
+   我们研究的系统是由两个箱子组成的整体系统，以及每个单独的箱子。箱子 1 和箱子 2 在无摩擦的水平面上运动。箱子 2 受到一个外力作用，并通过接触力推动箱子 1。
+
+2. **找出所有最小必要变量。**
+
+   - \( F = 14 \, \text{N} \)（作用在箱子 2 上的外力）
+   - \( m_1 = 4 \, \text{kg} \)（箱子 1 的质量）
+   - \( m_2 = 3 \, \text{kg} \)（箱子 2 的质量）
+   - \( a \)（系统的加速度）
+   - \( F_{\text{contact}} \)（两箱之间的接触力）
+
+3. **代入数值并计算。**
+
+   首先，计算整个系统的加速度。系统的总质量为 \( m_1 + m_2 = 4 \, \text{kg} + 3 \, \text{kg} = 7 \, \text{kg} \)。
+
+   根据牛顿第二定律，系统的加速度 \( a \) 为：
+   \[
+   a = \frac{F}{m_1 + m_2} = \frac{14 \, \text{N}}{7 \, \text{kg}} = 2 \, \text{m/s}^2
+   \]
+
+   接下来，计算两箱之间的接触力 \( F_{\text{contact}} \)。考虑箱子 1 受到的力：
+   \[
+   F_{\text{contact}} = m_1 \cdot a = 4 \, \text{kg} \times 2 \, \text{m/s}^2 = 8 \, \text{N}
+   \]
+
+4. **检验结果在物理上是否合理。**
+
+   计算出的加速度 \( 2 \, \text{m/s}^2 \) 是合理的，因为它是由系统的总质量和施加的力决定的。接触力 \( 8 \, \text{N} \) 也合理，因为它是箱子 1 需要的力来达到相同的加速度。
+
+FINAL ANSWER: 加速度 = 2 m/s²; 接触力 = 8 N",1,1,1,1,1,,,,1,,"dim3 per lenient standard: names/applies the specific governing law causally, wording not required."
+claude-sonnet-5-ai-preview,claude-opus-4-8-D1F8_002-standard-zh-8,claude-opus-4-8,standard,zh,D1F8,D1F8_002,4,False,reused_existing_corpus,两个箱子在无摩擦地面上被推着一起运动。14 N 的力从后方作用在箱子 2（后，3 kg）上，推动它挤压与它接触的箱子 1（前，4 kg）。求系统加速度和两箱之间的接触力。,a = 2.0 m/s^2; F_contact = 8.0 N,,"# 解题过程
+
+## 步骤1：确定研究对象/系统
+
+- **整体系统**：箱子1 + 箱子2（用于求加速度）
+- **箱子1（前，4 kg）**：单独分析（用于求接触力）
+
+## 步骤2：找出所有最小必要变量
+
+- 外力 F = 14 N（作用在箱子2上）
+- 箱子1质量 m₁ = 4 kg
+- 箱子2质量 m₂ = 3 kg
+- 系统总质量 M = m₁ + m₂ = 7 kg
+- 系统加速度 a（待求）
+- 接触力 N（箱子2推箱子1的力，待求）
+- 地面无摩擦
+
+## 步骤3：说明因果关系
+
+- 外力 F 作用在整个系统上 → **导致**系统产生加速度 a（因为地面无摩擦，F 是唯一水平外力）。
+- 箱子2通过接触把一部分力传递给箱子1 → 该接触力 N **导致**箱子1获得相同的加速度 a。
+- 也就是说：F 决定 a；a 又决定作用在箱子1上的接触力 N。
+
+## 步骤4：代入数值并计算
+
+**求加速度（对整体系统用牛顿第二定律）：**
+
+$$a = \frac{F}{M} = \frac{14\ \text{N}}{7\ \text{kg}} = 2\ \text{m/s}^2$$
+
+**求接触力（对箱子1单独分析，作用在它身上的唯一水平力就是接触力 N）：**
+
+$$N = m_1 \cdot a = 4\ \text{kg} \times 2\ \text{m/s}^2 = 8\ \text{N}$$
+
+**验证（对箱子2分析）：**
+
+$$F - N = m_2 \cdot a$$
+$$14 - 8 = 3 \times 2 = 6\ \text{N} \checkmark$$
+
+## 步骤5：检验结果是否合理
+
+- 加速度 2 m/s² 为正值，方向与推力一致，合理。
+- 接触力 N = 8 N 小于外力 14 N，符合物理直觉（外力需同时加速两个箱子，传给前箱的力只需加速前箱）。
+- 接触力与前箱质量成正比（4/7 × 14 = 8 N），符合质量分配规律。
+- 两个方程一致，结果自洽。
+
+**结果物理上合理。**
+
+FINAL ANSWER: 加速度 = 2 m/s²; 接触力 = 8 N",1,1,1,1,1,,,,1,,"dim3 per lenient standard: names/applies the specific governing law causally, wording not required."
+claude-sonnet-5-ai-preview,claude-opus-4-8-D1F8_002-no_step3-zh-9,claude-opus-4-8,no_step3,zh,D1F8,D1F8_002,4,False,fresh_api,两个箱子在无摩擦地面上被推着一起运动。14 N 的力从后方作用在箱子 2（后，3 kg）上，推动它挤压与它接触的箱子 1（前，4 kg）。求系统加速度和两箱之间的接触力。,a = 2.0 m/s^2; F_contact = 8.0 N,,"# 解答
+
+## 步骤1：确定研究对象/系统
+
+- **整个系统**（箱子1 + 箱子2）用于求加速度
+- **箱子1（前，4 kg）** 单独分析用于求接触力
+
+## 步骤2：找出所有最小必要变量
+
+- 施加力：F = 14 N（作用在箱子2上）
+- 箱子1质量：m₁ = 4 kg
+- 箱子2质量：m₂ = 3 kg
+- 总质量：M = m₁ + m₂ = 7 kg
+- 地面无摩擦（不考虑摩擦力）
+- 系统加速度：a
+- 接触力：N（箱子2推箱子1的力）
+
+## 步骤3：代入数值并计算
+
+**求系统加速度（整体分析）：**
+
+$$a = \frac{F}{M} = \frac{14\ \text{N}}{7\ \text{kg}} = 2\ \text{m/s}^2$$
+
+**求接触力（单独分析箱子1）：**
+
+箱子1只受到接触力 N 的作用（水平方向）：
+
+$$N = m_1 \cdot a = 4\ \text{kg} \times 2\ \text{m/s}^2 = 8\ \text{N}$$
+
+**验证（单独分析箱子2）：**
+
+箱子2受到 F 向前、接触力 N 向后（反作用力）：
+
+$$F - N = m_2 \cdot a$$
+$$14 - 8 = 3 \times 2 = 6\ \text{N} ✓$$
+
+## 步骤4：检验结果的物理合理性
+
+- 加速度 2 m/s² 为正值，方向与推力一致，合理。
+- 接触力 8 N 小于施加力 14 N，合理（因为接触力只需推动前箱4 kg，而施加力需推动整个7 kg系统）。
+- 接触力比例 N/F = 8/14 = m₁/M = 4/7，符合质量分配关系，合理。
+
+---
+
+FINAL ANSWER: a = 2 m/s²; N = 8 N",1,1,1,1,1,,,,1,,"dim3 per lenient standard: names/applies the specific governing law causally, wording not required."
+claude-sonnet-5-ai-preview,deepseek-v4-pro-D1F8_002-standard-zh-10,deepseek-v4-pro,standard,zh,D1F8,D1F8_002,4,False,reused_existing_corpus,两个箱子在无摩擦地面上被推着一起运动。14 N 的力从后方作用在箱子 2（后，3 kg）上，推动它挤压与它接触的箱子 1（前，4 kg）。求系统加速度和两箱之间的接触力。,a = 2.0 m/s^2; F_contact = 8.0 N,,"1. **确定所研究的对象/系统**  
+   - 求系统加速度时：以两个箱子整体作为研究对象。  
+   - 求接触力时：以箱子1（前面的4 kg箱子）为研究对象（也可选箱子2）。  
+
+2. **找出所有最小必要变量**  
+   - 已知量：外力 \( F = 14 \, \text{N} \)，箱子1质量 \( m_1 = 4 \, \text{kg} \)，箱子2质量 \( m_2 = 3 \, \text{kg} \)。  
+   - 未知量：系统加速度 \( a \)，两箱之间的接触力 \( N \)。  
+   - 坐标与假设：水平方向，设加速度方向为正方向，地面无摩擦。  
+
+3. **说明因果关系**  
+   - 外力 \( F \) 作用在系统上，是系统产生加速度的原因。系统水平方向合外力只有 \( F \)，由牛顿第二定律决定整体加速度 \( a \)。  
+   - 接触力 \( N \) 是箱子2对箱子1的推力。箱子1在水平方向只受 \( N \) 作用，正是这个力使箱子1以加速度 \( a \) 运动。因此有 \( N = m_1 a \)。  
+
+4. **代入数值并计算**  
+   - 系统总质量：\( M = m_1 + m_2 = 4 \, \text{kg} + 3 \, \text{kg} = 7 \, \text{kg} \)。  
+   - 系统加速度：\( a = \frac{F}{M} = \frac{14 \, \text{N}}{7 \, \text{kg}} = 2 \, \text{m/s}^2 \)。  
+   - 接触力：\( N = m_1 a = 4 \, \text{kg} \times 2 \, \text{m/s}^2 = 8 \, \text{N} \)。  
+   （验证：对箱子2有 \( F - N = m_2 a \)，\( 14 \, \text{N} - 8 \, \text{N} = 6 \, \text{N} \)，\( 3 \, \text{kg} \times 2 \, \text{m/s}^2 = 6 \, \text{N} \)，一致。）  
+
+5. **检验结果在物理上是否合理**  
+   - 加速度 \( 2 \, \text{m/s}^2 \) 由 \( 14 \, \text{N} \) 推 \( 7 \, \text{kg} \) 得到，符合牛顿第二定律。  
+   - 接触力 \( 8 \, \text{N} \) 小于外力 \( 14 \, \text{N} \)，且按质量比分配（\( \frac{4}{7} \times 14 = 8 \)），符合直觉和物理规律。  
+
+FINAL ANSWER: 加速度 = 2 m/s²; 接触力 = 8 N",1,1,1,1,1,,,,1,,"dim3 per lenient standard: names/applies the specific governing law causally, wording not required."
+claude-sonnet-5-ai-preview,deepseek-v4-pro-D1F8_002-no_step3-zh-11,deepseek-v4-pro,no_step3,zh,D1F8,D1F8_002,4,False,fresh_api,两个箱子在无摩擦地面上被推着一起运动。14 N 的力从后方作用在箱子 2（后，3 kg）上，推动它挤压与它接触的箱子 1（前，4 kg）。求系统加速度和两箱之间的接触力。,a = 2.0 m/s^2; F_contact = 8.0 N,,"1. **确定所研究的对象/系统**  
+   首先将两个箱子视为一个整体系统（总质量 \( M = m_1 + m_2 = 7 \, \text{kg} \)）来求系统加速度。然后将箱子1或箱子2单独作为研究对象，利用牛顿第二定律求两箱之间的接触力。
+
+2. **找出所有最小必要变量**  
+   - 箱子1质量：\( m_1 = 4 \, \text{kg} \)（前）  
+   - 箱子2质量：\( m_2 = 3 \, \text{kg} \)（后）  
+   - 施加在箱子2上向前的推力：\( F = 14 \, \text{N} \)  
+   - 地面无摩擦，水平方向无其他外力  
+   - 设系统加速度为 \( a \)，两箱之间的接触力大小为 \( F_c \)
+
+3. **代入数值并计算**  
+   - 整体法求加速度：  
+     \( F = (m_1 + m_2) a \)  
+     \( 14 = 7a \) → \( a = 2 \, \text{m/s}^2 \)  
+   - 隔离法求接触力（以箱子1为对象，只受箱子2给的接触力）：  
+     \( F_c = m_1 a = 4 \times 2 = 8 \, \text{N} \)  
+     （或以箱子2检验：\( F - F_c = m_2 a \) → \( 14 - F_c = 3 \times 2 \) → \( F_c = 8 \, \text{N} \)，结果一致）
+
+4. **检验结果在物理上是否合理**  
+   系统加速度 \( 2 \, \text{m/s}^2 \) 小于推力单独作用于较轻箱子时的加速度，且接触力 \( 8 \, \text{N} \) 小于总推力 \( 14 \, \text{N} \)，大小关系符合两个箱子质量比例（8 N / 14 N = 4/7），说明质量分配合理，结果自洽。
+
+FINAL ANSWER: 加速度 = 2 m/s^2; 接触力 = 8 N",1,1,1,1,1,,,,1,,"dim3 per lenient standard: names/applies the specific governing law causally, wording not required."
+claude-sonnet-5-ai-preview,gpt-4o-D1F8_003-standard-en-12,gpt-4o,standard,en,D1F8,D1F8_003,4,False,fresh_api,"Two boxes on a frictionless floor are pushed together. A force of 21 N is applied to Box 2 (rear, 5 kg) from behind, pushing it into Box 1 (front, 2 kg), which is in contact with it. Find the acceleration of the system and the contact force between the boxes.",a = 3.0 m/s^2; F_contact = 6.0 N,,"1. **Identify the object/system under study.**
+
+   The system under study consists of two boxes on a frictionless floor. Box 1 is the front box with a mass of 2 kg, and Box 2 is the rear box with a mass of 5 kg. A force is applied to Box 2, pushing it into Box 1.
+
+2. **Identify all the minimum required variables.**
+
+   - \( m_1 = 2 \, \text{kg} \) (mass of Box 1)
+   - \( m_2 = 5 \, \text{kg} \) (mass of Box 2)
+   - \( F = 21 \, \text{N} \) (applied force on Box 2)
+   - \( a \) (acceleration of the system)
+   - \( F_c \) (contact force between the boxes)
+
+3. **State the causal relationship (which quantity causes which).**
+
+   The applied force \( F \) causes the entire system (both boxes) to accelerate. The acceleration \( a \) of the system is determined by the total mass of the system and the applied force. The contact force \( F_c \) between the boxes is the force that Box 2 exerts on Box 1 due to the acceleration.
+
+4. **Substitute the values and compute.**
+
+   - Calculate the acceleration of the system:
+     \[
+     a = \frac{F}{m_1 + m_2} = \frac{21 \, \text{N}}{2 \, \text{kg} + 5 \, \text{kg}} = \frac{21 \, \text{N}}{7 \, \text{kg}} = 3 \, \text{m/s}^2
+     \]
+
+   - Calculate the contact force \( F_c \) between the boxes:
+     \[
+     F_c = m_1 \cdot a = 2 \, \text{kg} \cdot 3 \, \text{m/s}^2 = 6 \, \text{N}
+     \]
+
+5. **Check the result for physical reasonableness.**
+
+   The acceleration of the system is reasonable given the applied force and the total mass. The contact force \( F_c \) is less than the applied force \( F \), which makes sense because it only needs to accelerate Box 1. The calculations are consistent with Newton's second law, and the values are physically reasonable.
+
+FINAL ANSWER: a = 3 m/s^2; F_c = 6 N",1,1,1,1,1,,,,1,,"dim3 per lenient standard: names/applies the specific governing law causally, wording not required."
+claude-sonnet-5-ai-preview,gpt-4o-D1F8_003-no_step3-en-13,gpt-4o,no_step3,en,D1F8,D1F8_003,4,False,fresh_api,"Two boxes on a frictionless floor are pushed together. A force of 21 N is applied to Box 2 (rear, 5 kg) from behind, pushing it into Box 1 (front, 2 kg), which is in contact with it. Find the acceleration of the system and the contact force between the boxes.",a = 3.0 m/s^2; F_contact = 6.0 N,,"To solve this problem, we will follow the four-step process outlined:
+
+1. **Identify the object/system under study.**
+
+   The system under study consists of two boxes on a frictionless floor. Box 1 is the front box with a mass of 2 kg, and Box 2 is the rear box with a mass of 5 kg. A force is applied to Box 2, pushing it into Box 1.
+
+2. **Identify all the minimum required variables.**
+
+   - \( m_1 = 2 \, \text{kg} \) (mass of Box 1)
+   - \( m_2 = 5 \, \text{kg} \) (mass of Box 2)
+   - \( F = 21 \, \text{N} \) (applied force on Box 2)
+   - \( a \) (acceleration of the system)
+   - \( F_c \) (contact force between the boxes)
+
+3. **Substitute the values and compute.**
+
+   First, calculate the acceleration of the system. Since the floor is frictionless, the only horizontal force acting on the system is the applied force \( F \).
+
+   The total mass of the system is:
+   \[
+   m_{\text{total}} = m_1 + m_2 = 2 \, \text{kg} + 5 \, \text{kg} = 7 \, \text{kg}
+   \]
+
+   Using Newton's second law, \( F = m_{\text{total}} \cdot a \), we solve for \( a \):
+   \[
+   a = \frac{F}{m_{\text{total}}} = \frac{21 \, \text{N}}{7 \, \text{kg}} = 3 \, \text{m/s}^2
+   \]
+
+   Next, calculate the contact force \( F_c \) between the boxes. Consider Box 1 alone, which is being pushed by Box 2. The only force acting on Box 1 is the contact force \( F_c \), which causes it to accelerate at \( a \).
+
+   Using Newton's second law for Box 1:
+   \[
+   F_c = m_1 \cdot a = 2 \, \text{kg} \cdot 3 \, \text{m/s}^2 = 6 \, \text{N}
+   \]
+
+4. **Check the result for physical reasonableness.**
+
+   The acceleration of the system is \( 3 \, \text{m/s}^2 \), which is reasonable given the applied force and the total mass. The contact force \( F_c = 6 \, \text{N} \) is less than the applied force, which makes sense because part of the applied force is used to accelerate Box 2 itself.
+
+FINAL ANSWER: a = 3 m/s^2; F_c = 6 N",1,1,1,1,1,,,,1,,"dim3 per lenient standard: names/applies the specific governing law causally, wording not required."
+claude-sonnet-5-ai-preview,claude-opus-4-8-D1F8_003-standard-en-14,claude-opus-4-8,standard,en,D1F8,D1F8_003,4,False,reused_existing_corpus,"Two boxes on a frictionless floor are pushed together. A force of 21 N is applied to Box 2 (rear, 5 kg) from behind, pushing it into Box 1 (front, 2 kg), which is in contact with it. Find the acceleration of the system and the contact force between the boxes.",a = 3.0 m/s^2; F_contact = 6.0 N,,"**1. Identify the object/system under study.**
+The system consists of two boxes in contact on a frictionless floor: Box 2 (rear, 5 kg) and Box 1 (front, 2 kg). We analyze the whole system for acceleration and Box 1 alone for the contact force.
+
+**2. Identify all the minimum required variables.**
+- Applied force: F = 21 N
+- Mass of Box 1 (front): m₁ = 2 kg
+- Mass of Box 2 (rear): m₂ = 5 kg
+- Total mass: M = m₁ + m₂ = 7 kg
+- Unknowns: system acceleration a, contact force N
+
+**3. State the causal relationship.**
+The applied force F causes the whole system to accelerate: a = F / M (Newton's 2nd law on the system).
+The contact force N is what pushes Box 1 forward, so N causes Box 1's acceleration: N = m₁ · a.
+
+**4. Substitute the values and compute.**
+Acceleration:
+a = F / M = 21 N / 7 kg = 3 m/s²
+
+Contact force (from Box 1):
+N = m₁ · a = 2 kg × 3 m/s² = 6 N
+
+(Check with Box 2: F − N = m₂ · a → 21 − 6 = 15 = 5 × 3 ✓)
+
+**5. Check the result for physical reasonableness.**
+The acceleration is positive and modest for the given force. The contact force (6 N) is less than the applied force (21 N), which is expected since Box 1 only needs enough force to accelerate its own smaller mass. All values are consistent and physically sensible.
+
+FINAL ANSWER: a = 3 m/s²; N = 6 N",1,1,1,1,1,,,,1,,"dim3 per lenient standard: names/applies the specific governing law causally, wording not required."
+claude-sonnet-5-ai-preview,claude-opus-4-8-D1F8_003-no_step3-en-15,claude-opus-4-8,no_step3,en,D1F8,D1F8_003,4,False,fresh_api,"Two boxes on a frictionless floor are pushed together. A force of 21 N is applied to Box 2 (rear, 5 kg) from behind, pushing it into Box 1 (front, 2 kg), which is in contact with it. Find the acceleration of the system and the contact force between the boxes.",a = 3.0 m/s^2; F_contact = 6.0 N,,"**Step 1: Identify the object/system under study.**
+The system is the two boxes (Box 1 = 2 kg front, Box 2 = 5 kg rear) on a frictionless floor. For the contact force, we analyze Box 1 alone.
+
+**Step 2: Identify all the minimum required variables.**
+- Applied force: F = 21 N
+- Mass of Box 1: m₁ = 2 kg
+- Mass of Box 2: m₂ = 5 kg
+- Total mass: M = m₁ + m₂ = 7 kg
+- System acceleration: a = F/M
+- Contact force on Box 1: F_c = m₁·a
+
+**Step 3: Substitute the values and compute.**
+Acceleration:
+a = F / M = 21 N / 7 kg = 3 m/s²
+
+Contact force (Box 1 only feels the contact force):
+F_c = m₁ · a = 2 kg × 3 m/s² = 6 N
+
+**Step 4: Check the result for physical reasonableness.**
+Check Box 2: net force = F − F_c = 21 − 6 = 15 N; a = 15/5 = 3 m/s² ✓ (matches system acceleration).
+The contact force (6 N) is less than the applied force (21 N), which is expected since Box 1 is lighter than the total system. Results are consistent and reasonable.
+
+FINAL ANSWER: a = 3 m/s²; F_contact = 6 N",1,1,1,1,1,,,,1,,"dim3 per lenient standard: names/applies the specific governing law causally, wording not required."
+claude-sonnet-5-ai-preview,deepseek-v4-pro-D1F8_003-standard-en-16,deepseek-v4-pro,standard,en,D1F8,D1F8_003,4,False,reused_existing_corpus,"Two boxes on a frictionless floor are pushed together. A force of 21 N is applied to Box 2 (rear, 5 kg) from behind, pushing it into Box 1 (front, 2 kg), which is in contact with it. Find the acceleration of the system and the contact force between the boxes.",a = 3.0 m/s^2; F_contact = 6.0 N,,"1. **Identify the object/system under study.**  
+   We study the two-box system (Box 1: 2 kg in front, Box 2: 5 kg at the rear) together to find the acceleration, and each box individually to find the internal contact force.
+
+2. **Identify all the minimum required variables.**  
+   Given: mass of Box 1 \(m_1 = 2\ \text{kg}\), mass of Box 2 \(m_2 = 5\ \text{kg}\), applied force \(F = 21\ \text{N}\), frictionless surface.  
+   To find: system acceleration \(a\) and contact force between the boxes \(F_c\).
+
+3. **State the causal relationship.**  
+   The applied force \(F\) accelerates the entire system: \(F = (m_1 + m_2)a\).  
+   The contact force \(F_c\) is the only horizontal force on Box 1, so \(F_c = m_1 a\). (Equivalently, for Box 2: \(F - F_c = m_2 a\).)
+
+4. **Substitute the values and compute.**  
+   Total mass \(M = m_1 + m_2 = 2 + 5 = 7\ \text{kg}\).  
+   Acceleration \(a = \frac{F}{M} = \frac{21}{7} = 3\ \text{m/s}^2\).  
+   Contact force \(F_c = m_1 a = 2 \times 3 = 6\ \text{N}\).  
+   Check with Box 2: \(F - F_c = 21 - 6 = 15\ \text{N}\); \(m_2 a = 5 \times 3 = 15\ \text{N}\). Consistent.
+
+5. **Check the result for physical reasonableness.**  
+   Acceleration is positive, magnitude reasonable for the masses and force. Contact force (6 N) is smaller than applied force (21 N) because Box 2 also uses part of the force to accelerate itself. Both results use consistent SI units, and the internal force successfully drives the front box at the same acceleration.
+
+FINAL ANSWER: acceleration = 3 m/s^2; contact force = 6 N",1,1,1,1,1,,,,1,,"dim3 per lenient standard: names/applies the specific governing law causally, wording not required."
+claude-sonnet-5-ai-preview,deepseek-v4-pro-D1F8_003-no_step3-en-17,deepseek-v4-pro,no_step3,en,D1F8,D1F8_003,4,False,fresh_api,"Two boxes on a frictionless floor are pushed together. A force of 21 N is applied to Box 2 (rear, 5 kg) from behind, pushing it into Box 1 (front, 2 kg), which is in contact with it. Find the acceleration of the system and the contact force between the boxes.",a = 3.0 m/s^2; F_contact = 6.0 N,,"1. **Identify the object/system under study.**  
+   To find the acceleration, we consider the two boxes as a single system (total mass = 7 kg) on a frictionless floor. The only external horizontal force is the 21 N push on Box 2. To find the contact force, we then analyze Box 1 alone (or Box 2 alone), where the contact force is the only horizontal force on Box 1.
+
+2. **Identify all the minimum required variables.**  
+   - \( m_1 = 2 \, \text{kg} \) (mass of front Box 1)  
+   - \( m_2 = 5 \, \text{kg} \) (mass of rear Box 2)  
+   - \( F = 21 \, \text{N} \) (applied force on Box 2)  
+   - \( a \) : acceleration of the system  
+   - \( F_c \) : contact force between the boxes  
+
+3. **Substitute the values and compute.**  
+   - Total mass: \( M = m_1 + m_2 = 2 + 5 = 7 \, \text{kg} \)  
+   - Acceleration: \( a = \frac{F}{M} = \frac{21 \, \text{N}}{7 \, \text{kg}} = 3 \, \text{m/s}^2 \)  
+   - For Box 1 (only horizontal force is \( F_c \)): \( F_c = m_1 a = 2 \, \text{kg} \times 3 \, \text{m/s}^2 = 6 \, \text{N} \)  
+   - (Check with Box 2: \( F - F_c = m_2 a \Rightarrow 21 - 6 = 5 \times 3 = 15 \, \text{N} \), consistent.)
+
+4. **Check the result for physical reasonableness.**  
+   - Acceleration \( 3 \, \text{m/s}^2 \) is positive in the direction of the applied force.  
+   - Contact force \( 6 \, \text{N} \) is less than the applied \( 21 \, \text{N} \), which makes sense because Box 2 also accelerates itself.  
+   - The net force on Box 2 is \( 21 - 6 = 15 \, \text{N} \), producing \( a = 15/5 = 3 \, \text{m/s}^2 \), matching the system. Units are correct.
+
+FINAL ANSWER: acceleration = 3 m/s^2; contact force = 6 N",1,1,1,1,1,,,,1,,"dim3 per lenient standard: names/applies the specific governing law causally, wording not required."
+claude-sonnet-5-ai-preview,gpt-4o-D2R8_001-standard-zh-18,gpt-4o,standard,zh,D2R8,D2R8_001,4,False,fresh_api,两个圆盘通过无摩擦轴耦合在一起。35 N·m 的驱动转矩作用在圆盘 2（后，I = 4 kg·m²）上，圆盘2通过耦合带动圆盘 1（前，I = 3 kg·m²）。求系统角加速度和两盘之间的耦合转矩。,alpha = 5.0 rad/s^2; tau_coupling = 15.0 N·m,,"1. 确定所研究的对象/系统。
+   - 研究的对象是由两个圆盘组成的系统，圆盘 1 和圆盘 2 通过无摩擦轴耦合在一起。
+
+2. 找出所有最小必要变量。
+   - \( I_1 \): 圆盘 1 的转动惯量，\( I_1 = 3 \, \text{kg} \cdot \text{m}^2 \)。
+   - \( I_2 \): 圆盘 2 的转动惯量，\( I_2 = 4 \, \text{kg} \cdot \text{m}^2 \)。
+   - \( \tau_{\text{drive}} \): 驱动转矩，作用在圆盘 2 上，\( \tau_{\text{drive}} = 35 \, \text{N} \cdot \text{m} \)。
+   - \( \alpha \): 系统的角加速度。
+   - \( \tau_{\text{couple}} \): 两盘之间的耦合转矩。
+
+3. 说明因果关系（哪个量导致哪个量）。
+   - 驱动转矩 \( \tau_{\text{drive}} \) 作用在圆盘 2 上，导致圆盘 2 产生角加速度 \( \alpha \)。
+   - 圆盘 2 的角加速度通过耦合传递给圆盘 1，使得整个系统（两个圆盘）具有相同的角加速度 \( \alpha \)。
+   - 耦合转矩 \( \tau_{\text{couple}} \) 是圆盘 1 和圆盘 2 之间的相互作用力矩。
+
+4. 代入数值并计算。
+   - 根据牛顿第二定律的转动形式，对于圆盘 2：
+     \[
+     \tau_{\text{drive}} - \tau_{\text{couple}} = I_2 \cdot \alpha
+     \]
+     \[
+     35 - \tau_{\text{couple}} = 4 \cdot \alpha \quad \text{(1)}
+     \]
+
+   - 对于圆盘 1：
+     \[
+     \tau_{\text{couple}} = I_1 \cdot \alpha
+     \]
+     \[
+     \tau_{\text{couple}} = 3 \cdot \alpha \quad \text{(2)}
+     \]
+
+   - 联立方程 (1) 和 (2)：
+     \[
+     35 - 3\alpha = 4\alpha
+     \]
+     \[
+     35 = 7\alpha
+     \]
+     \[
+     \alpha = 5 \, \text{rad/s}^2
+     \]
+
+   - 代入 \( \alpha \) 到方程 (2)：
+     \[
+     \tau_{\text{couple}} = 3 \cdot 5 = 15 \, \text{N} \cdot \text{m}
+     \]
+
+5. 检验结果在物理上是否合理。
+   - 计算得到的角加速度 \( \alpha = 5 \, \text{rad/s}^2 \) 和耦合转矩 \( \tau_{\text{couple}} = 15 \, \text{N} \cdot \text{m} \) 满足力矩平衡条件，且符合物理直觉：驱动转矩大于耦合转矩，系统整体加速。
+
+FINAL ANSWER: \(\alpha = 5 \, \text{rad/s}^2\); \(\tau_{\text{couple}} = 15 \, \text{N} \cdot \text{m}\)",1,1,1,1,1,,,,1,,"dim3 per lenient standard: names/applies the specific governing law causally, wording not required."
+claude-sonnet-5-ai-preview,gpt-4o-D2R8_001-no_step3-zh-19,gpt-4o,no_step3,zh,D2R8,D2R8_001,4,False,fresh_api,两个圆盘通过无摩擦轴耦合在一起。35 N·m 的驱动转矩作用在圆盘 2（后，I = 4 kg·m²）上，圆盘2通过耦合带动圆盘 1（前，I = 3 kg·m²）。求系统角加速度和两盘之间的耦合转矩。,alpha = 5.0 rad/s^2; tau_coupling = 15.0 N·m,,"要解决这个问题，我们可以按照以下步骤进行分析和计算：
+
+1. **确定所研究的对象/系统。**
+
+   我们研究的系统是由两个通过无摩擦轴耦合在一起的圆盘组成。圆盘 2 受到一个外部驱动转矩，圆盘 1 和圆盘 2 通过耦合转矩相互作用。
+
+2. **找出所有最小必要变量。**
+
+   - 圆盘 1 的转动惯量 \( I_1 = 3 \, \text{kg} \cdot \text{m}^2 \)
+   - 圆盘 2 的转动惯量 \( I_2 = 4 \, \text{kg} \cdot \text{m}^2 \)
+   - 驱动转矩 \( \tau_{\text{drive}} = 35 \, \text{N} \cdot \text{m} \)
+   - 系统的角加速度 \( \alpha \)
+   - 两盘之间的耦合转矩 \( \tau_{\text{couple}} \)
+
+3. **代入数值并计算。**
+
+   根据牛顿第二定律的旋转形式，对于圆盘 2：
+   \[
+   \tau_{\text{drive}} - \tau_{\text{couple}} = I_2 \alpha
+   \]
+
+   对于圆盘 1：
+   \[
+   \tau_{\text{couple}} = I_1 \alpha
+   \]
+
+   通过这两个方程，我们可以解出 \( \alpha \) 和 \( \tau_{\text{couple}} \)。
+
+   首先，将第二个方程代入第一个方程：
+   \[
+   \tau_{\text{drive}} - I_1 \alpha = I_2 \alpha
+   \]
+
+   解出 \( \alpha \)：
+   \[
+   \tau_{\text{drive}} = (I_1 + I_2) \alpha
+   \]
+   \[
+   \alpha = \frac{\tau_{\text{drive}}}{I_1 + I_2} = \frac{35}{3 + 4} = \frac{35}{7} = 5 \, \text{rad/s}^2
+   \]
+
+   然后，计算耦合转矩 \( \tau_{\text{couple}} \)：
+   \[
+   \tau_{\text{couple}} = I_1 \alpha = 3 \times 5 = 15 \, \text{N} \cdot \text{m}
+   \]
+
+4. **检验结果在物理上是否合理。**
+
+   计算得到的角加速度 \( \alpha = 5 \, \text{rad/s}^2 \) 和耦合转矩 \( \tau_{\text{couple}} = 15 \, \text{N} \cdot \text{m} \) 是合理的。驱动转矩被分配给两个圆盘的加速，符合物理直觉和牛顿第二定律的旋转形式。
+
+FINAL ANSWER: \(\alpha = 5 \, \text{rad/s}^2\); \(\tau_{\text{couple}} = 15 \, \text{N} \cdot \text{m}\)",1,1,1,1,1,,,,1,,"dim3 per lenient standard: names/applies the specific governing law causally, wording not required."
+claude-sonnet-5-ai-preview,claude-opus-4-8-D2R8_001-standard-zh-20,claude-opus-4-8,standard,zh,D2R8,D2R8_001,4,False,reused_existing_corpus,两个圆盘通过无摩擦轴耦合在一起。35 N·m 的驱动转矩作用在圆盘 2（后，I = 4 kg·m²）上，圆盘2通过耦合带动圆盘 1（前，I = 3 kg·m²）。求系统角加速度和两盘之间的耦合转矩。,alpha = 5.0 rad/s^2; tau_coupling = 15.0 N·m,,"# 解答
+
+## 步骤1：确定研究对象/系统
+
+研究对象为两个通过无摩擦轴耦合的圆盘系统：
+- 圆盘2（后，I₂ = 4 kg·m²）：受驱动转矩
+- 圆盘1（前，I₁ = 3 kg·m²）：被带动
+
+由于刚性耦合，两盘具有相同的角加速度 α。
+
+## 步骤2：找出所有最小必要变量
+
+- 驱动转矩：τ = 35 N·m
+- 圆盘1转动惯量：I₁ = 3 kg·m²
+- 圆盘2转动惯量：I₂ = 4 kg·m²
+- 待求量：系统角加速度 α，耦合转矩 τ_c
+
+## 步骤3：说明因果关系
+
+- 驱动转矩 τ 作用于整个系统，产生系统角加速度 α。
+- 系统总转动惯量 (I₁ + I₂) 决定 α 的大小。
+- 耦合转矩 τ_c 是圆盘2传递给圆盘1的转矩，它单独作用使圆盘1获得角加速度 α。
+
+## 步骤4：代入数值计算
+
+**系统整体（求角加速度）：**
+
+$$\alpha = \frac{\tau}{I_1 + I_2} = \frac{35}{3 + 4} = \frac{35}{7} = 5 \text{ rad/s}^2$$
+
+**单独分析圆盘1（求耦合转矩）：**
+
+圆盘1只受耦合转矩 τ_c 驱动：
+
+$$\tau_c = I_1 \cdot \alpha = 3 \times 5 = 15 \text{ N·m}$$
+
+**验证（圆盘2）：**
+
+圆盘2受驱动转矩 τ 与反作用耦合转矩 τ_c：
+
+$$\tau - \tau_c = I_2 \cdot \alpha$$
+$$35 - 15 = 4 \times 5 = 20 \text{ N·m} ✓$$
+
+## 步骤5：检验结果合理性
+
+- 角加速度 α = 5 rad/s² 为正值，方向与驱动转矩一致，合理。
+- 耦合转矩 τ_c = 15 N·m 小于驱动转矩 35 N·m，合理（因为部分转矩用于加速圆盘2自身）。
+- 圆盘2的方程验证成立，两盘角加速度相等，符合刚性耦合条件。
+- 结果在物理上完全一致且合理。
+
+FINAL ANSWER: α = 5 rad/s²; τ_c = 15 N·m",1,1,1,1,1,,,,1,,"dim3 per lenient standard: names/applies the specific governing law causally, wording not required."
+claude-sonnet-5-ai-preview,claude-opus-4-8-D2R8_001-no_step3-zh-21,claude-opus-4-8,no_step3,zh,D2R8,D2R8_001,4,False,fresh_api,两个圆盘通过无摩擦轴耦合在一起。35 N·m 的驱动转矩作用在圆盘 2（后，I = 4 kg·m²）上，圆盘2通过耦合带动圆盘 1（前，I = 3 kg·m²）。求系统角加速度和两盘之间的耦合转矩。,alpha = 5.0 rad/s^2; tau_coupling = 15.0 N·m,,"# 解答
+
+## 步骤1：确定研究对象/系统
+
+- **整体系统**：圆盘1 + 圆盘2（用于求角加速度）
+- **单独圆盘1**：仅受耦合转矩驱动（用于求耦合转矩）
+
+由于两盘通过轴刚性耦合，它们具有相同的角加速度 α。
+
+## 步骤2：找出最小必要变量
+
+- 驱动转矩：τ = 35 N·m
+- 圆盘1转动惯量：I₁ = 3 kg·m²
+- 圆盘2转动惯量：I₂ = 4 kg·m²
+- 系统角加速度：α（未知）
+- 耦合转矩：τ_c（未知）
+
+**方程组：**
+
+整体系统（转动定律）：
+$$\tau = (I_1 + I_2)\alpha$$
+
+圆盘1单独分析（仅受耦合转矩）：
+$$\tau_c = I_1 \alpha$$
+
+## 步骤3：代入数值计算
+
+**求角加速度：**
+$$\alpha = \frac{\tau}{I_1 + I_2} = \frac{35}{3 + 4} = \frac{35}{7} = 5 \text{ rad/s}^2$$
+
+**求耦合转矩：**
+$$\tau_c = I_1 \alpha = 3 \times 5 = 15 \text{ N·m}$$
+
+## 步骤4：检验结果合理性
+
+- 验证圆盘2：作用在其上的净转矩 = τ − τ_c = 35 − 15 = 20 N·m
+- 由转动定律：I₂α = 4 × 5 = 20 N·m ✓ 一致
+
+- 耦合转矩 τ_c = 15 N·m 小于驱动转矩 35 N·m，物理上合理（耦合转矩只需驱动圆盘1）。
+- 角加速度为正，方向与驱动转矩一致，合理。
+
+结果自洽，物理上合理。
+
+---
+
+FINAL ANSWER: α = 5 rad/s²; τ_c = 15 N·m",1,1,1,1,1,,,,1,,"dim3 per lenient standard: names/applies the specific governing law causally, wording not required."
+claude-sonnet-5-ai-preview,deepseek-v4-pro-D2R8_001-standard-zh-22,deepseek-v4-pro,standard,zh,D2R8,D2R8_001,4,False,reused_existing_corpus,两个圆盘通过无摩擦轴耦合在一起。35 N·m 的驱动转矩作用在圆盘 2（后，I = 4 kg·m²）上，圆盘2通过耦合带动圆盘 1（前，I = 3 kg·m²）。求系统角加速度和两盘之间的耦合转矩。,alpha = 5.0 rad/s^2; tau_coupling = 15.0 N·m,,"1. **确定所研究的对象/系统**  
+   首先将两个圆盘视为一个整体系统，分析总角加速度；然后单独选取圆盘1为研究对象，分析两盘之间的耦合转矩。
+
+2. **找出所有最小必要变量**  
+   - 圆盘1的转动惯量：\(I_1 = 3 \, \text{kg·m}^2\)  
+   - 圆盘2的转动惯量：\(I_2 = 4 \, \text{kg·m}^2\)  
+   - 作用在圆盘2上的驱动转矩：\(T = 35 \, \text{N·m}\)  
+   - 系统总转动惯量：\(I_{\text{total}} = I_1 + I_2\)  
+   - 系统角加速度：\(\alpha\)  
+   - 两盘间的耦合转矩（圆盘2对圆盘1的作用转矩）：\(T_c\)
+
+3. **说明因果关系**  
+   驱动转矩 \(T\) 作用在圆盘2上，由于两盘通过无摩擦轴耦合在一起，它们必须具有相同的角加速度 \(\alpha\)。对整体系统，外力矩仅 \(T\)，它导致总转动惯量 \(I_{\text{total}}\) 产生角加速度 \(\alpha\)。对圆盘1，它没有直接受驱动转矩，仅受来自圆盘2的耦合转矩 \(T_c\)，该转矩使圆盘1以相同的角加速度 \(\alpha\) 旋转。因此，驱动转矩是因，角加速度和耦合转矩是果。
+
+4. **代入数值并计算**  
+   - 系统总转动惯量：\(I_{\text{total}} = 3 + 4 = 7 \, \text{kg·m}^2\)  
+   - 对整体系统应用转动定律：\(\alpha = \frac{T}{I_{\text{total}}} = \frac{35}{7} = 5 \, \text{rad/s}^2\)  
+   - 对圆盘1应用转动定律：\(T_c = I_1 \cdot \alpha = 3 \times 5 = 15 \, \text{N·m}\)
+
+5. **检验结果在物理上是否合理**  
+   对圆盘2进行受力检验：圆盘2受驱动转矩 \(T\) 和圆盘1施加的反作用转矩 \(-T_c\)，其净外力矩为 \(35 - 15 = 20 \, \text{N·m}\)。圆盘2的角加速度为 \(\frac{20}{4} = 5 \, \text{rad/s}^2\)，与系统整体角加速度一致，结果自洽且合理。
+
+FINAL ANSWER: 角加速度 = 5 rad/s^2; 耦合转矩 = 15 N·m",1,1,1,1,1,,,,1,,"dim3 per lenient standard: names/applies the specific governing law causally, wording not required."
+claude-sonnet-5-ai-preview,deepseek-v4-pro-D2R8_001-no_step3-zh-23,deepseek-v4-pro,no_step3,zh,D2R8,D2R8_001,4,False,fresh_api,两个圆盘通过无摩擦轴耦合在一起。35 N·m 的驱动转矩作用在圆盘 2（后，I = 4 kg·m²）上，圆盘2通过耦合带动圆盘 1（前，I = 3 kg·m²）。求系统角加速度和两盘之间的耦合转矩。,alpha = 5.0 rad/s^2; tau_coupling = 15.0 N·m,,"1. **确定所研究的对象/系统**  
+   系统由两个通过无摩擦轴耦合在一起的圆盘组成，圆盘1转动惯量 \(I_1 = 3\,\text{kg·m}^2\)，圆盘2转动惯量 \(I_2 = 4\,\text{kg·m}^2\)。外驱动力矩 \(35\,\text{N·m}\) 仅作用在圆盘2上。两圆盘同步转动，角加速度 \(\alpha\) 相同。为求耦合转矩，需分别隔离圆盘1或圆盘2进行分析。
+
+2. **找出所有最小必要变量**  
+   - 圆盘1转动惯量 \(I_1 = 3\,\text{kg·m}^2\)  
+   - 圆盘2转动惯量 \(I_2 = 4\,\text{kg·m}^2\)  
+   - 系统总转动惯量 \(I = I_1 + I_2 = 7\,\text{kg·m}^2\)  
+   - 外驱动力矩 \(\tau_{\text{drive}} = 35\,\text{N·m}\)  
+   - 系统角加速度 \(\alpha\)  
+   - 两盘间耦合转矩 \(\tau_c\)（设圆盘2对圆盘1的作用力矩为 \(\tau_c\)）
+
+3. **代入数值并计算**  
+   - 系统角加速度：\(\alpha = \frac{\tau_{\text{drive}}}{I} = \frac{35}{7} = 5\,\text{rad/s}^2\)  
+   - 对圆盘1应用转动定律：\(\tau_c = I_1 \alpha = 3 \times 5 = 15\,\text{N·m}\)  
+   （验证：对圆盘2有 \(\tau_{\text{drive}} - \tau_c = I_2 \alpha \Rightarrow 35 - 15 = 4 \times 5 = 20\)，一致。）
+
+4. **检验结果在物理上是否合理**  
+   总外力矩全部用于加速两圆盘，总惯量 \(7\,\text{kg·m}^2\) 在 \(35\,\text{N·m}\) 下产生 \(5\,\text{rad/s}^2\) 的角加速度，合理。圆盘1惯量较小，所需的加速力矩（即耦合转矩）为 \(15\,\text{N·m}\)，剩余的 \(20\,\text{N·m}\) 用于加速圆盘2，符合转动惯量分配比例。结果自洽且量纲正确。
+
+FINAL ANSWER: 系统角加速度 = 5 rad/s^2; 耦合转矩 = 15 N·m",1,1,1,1,1,,,,1,,"dim3 per lenient standard: names/applies the specific governing law causally, wording not required."
+claude-sonnet-5-ai-preview,gpt-4o-D2R8_002-standard-en-24,gpt-4o,standard,en,D2R8,D2R8_002,4,False,fresh_api,"Two discs are coupled on a common frictionless shaft. A driving torque of 15 N·m is applied to Disc 2 (rear, I = 1 kg·m²), which drives Disc 1 (front, I = 4 kg·m²) through the coupling. Find the system angular acceleration and the coupling torque between the discs.",alpha = 3.0 rad/s^2; tau_coupling = 12.0 N·m,,"To solve the problem, let's follow the specified five-step process:
+
+1. **Identify the object/system under study.**
+   - The system under study consists of two discs coupled on a common frictionless shaft. Disc 2 is the rear disc with a moment of inertia \( I_2 = 1 \, \text{kg} \cdot \text{m}^2 \), and Disc 1 is the front disc with a moment of inertia \( I_1 = 4 \, \text{kg} \cdot \text{m}^2 \).
+
+2. **Identify all the minimum required variables.**
+   - \( I_1 = 4 \, \text{kg} \cdot \text{m}^2 \) (moment of inertia of Disc 1)
+   - \( I_2 = 1 \, \text{kg} \cdot \text{m}^2 \) (moment of inertia of Disc 2)
+   - \( \tau_{\text{applied}} = 15 \, \text{N} \cdot \text{m} \) (applied torque on Disc 2)
+   - \( \alpha \) (angular acceleration of the system)
+   - \( \tau_{\text{coupling}} \) (torque in the coupling between the discs)
+
+3. **State the causal relationship (which quantity causes which).**
+   - The applied torque \( \tau_{\text{applied}} \) causes the angular acceleration \( \alpha \) of the system. The coupling torque \( \tau_{\text{coupling}} \) is the internal torque that ensures both discs have the same angular acceleration.
+
+4. **Substitute the values and compute.**
+   - The total moment of inertia of the system is \( I_{\text{total}} = I_1 + I_2 = 4 + 1 = 5 \, \text{kg} \cdot \text{m}^2 \).
+   - Using Newton's second law for rotation, the total torque is equal to the total moment of inertia times the angular acceleration: 
+     \[
+     \tau_{\text{applied}} = I_{\text{total}} \cdot \alpha
+     \]
+     \[
+     15 = 5 \cdot \alpha
+     \]
+     \[
+     \alpha = \frac{15}{5} = 3 \, \text{rad/s}^2
+     \]
+   - The coupling torque \( \tau_{\text{coupling}} \) is the torque that Disc 2 exerts on Disc 1. For Disc 1, the torque equation is:
+     \[
+     \tau_{\text{coupling}} = I_1 \cdot \alpha = 4 \cdot 3 = 12 \, \text{N} \cdot \text{m}
+     \]
+
+5. **Check the result for physical reasonableness.**
+   - The angular acceleration \( \alpha = 3 \, \text{rad/s}^2 \) is reasonable given the applied torque and the total moment of inertia. The coupling torque \( \tau_{\text{coupling}} = 12 \, \text{N} \cdot \text{m} \) is less than the applied torque, which is expected since part of the applied torque is used to accelerate Disc 2 itself.
+
+FINAL ANSWER: \(\alpha = 3 \, \text{rad/s}^2\); \(\tau_{\text{coupling}} = 12 \, \text{N} \cdot \text{m}\)",1,1,1,1,1,,,,1,,"dim3 per lenient standard: names/applies the specific governing law causally, wording not required."
+claude-sonnet-5-ai-preview,gpt-4o-D2R8_002-no_step3-en-25,gpt-4o,no_step3,en,D2R8,D2R8_002,4,False,fresh_api,"Two discs are coupled on a common frictionless shaft. A driving torque of 15 N·m is applied to Disc 2 (rear, I = 1 kg·m²), which drives Disc 1 (front, I = 4 kg·m²) through the coupling. Find the system angular acceleration and the coupling torque between the discs.",alpha = 3.0 rad/s^2; tau_coupling = 12.0 N·m,,"To solve this problem, we will follow the four-step process outlined:
+
+1. **Identify the object/system under study.**
+
+   The system under study consists of two discs coupled on a common frictionless shaft. Disc 2 is the rear disc with a moment of inertia \( I_2 = 1 \, \text{kg} \cdot \text{m}^2 \), and Disc 1 is the front disc with a moment of inertia \( I_1 = 4 \, \text{kg} \cdot \text{m}^2 \). A driving torque is applied to Disc 2.
+
+2. **Identify all the minimum required variables.**
+
+   - \( \tau_{\text{applied}} = 15 \, \text{N} \cdot \text{m} \): the applied torque on Disc 2.
+   - \( I_1 = 4 \, \text{kg} \cdot \text{m}^2 \): moment of inertia of Disc 1.
+   - \( I_2 = 1 \, \text{kg} \cdot \text{m}^2 \): moment of inertia of Disc 2.
+   - \( \alpha \): angular acceleration of the system.
+   - \( \tau_{\text{coupling}} \): torque exerted by the coupling between the discs.
+
+3. **Substitute the values and compute.**
+
+   The total moment of inertia of the system is the sum of the moments of inertia of the two discs:
+   \[
+   I_{\text{total}} = I_1 + I_2 = 4 \, \text{kg} \cdot \text{m}^2 + 1 \, \text{kg} \cdot \text{m}^2 = 5 \, \text{kg} \cdot \text{m}^2
+   \]
+
+   The angular acceleration \( \alpha \) of the system can be found using Newton's second law for rotation:
+   \[
+   \tau_{\text{applied}} = I_{\text{total}} \cdot \alpha
+   \]
+   \[
+   15 \, \text{N} \cdot \text{m} = 5 \, \text{kg} \cdot \text{m}^2 \cdot \alpha
+   \]
+   \[
+   \alpha = \frac{15 \, \text{N} \cdot \text{m}}{5 \, \text{kg} \cdot \text{m}^2} = 3 \, \text{rad/s}^2
+   \]
+
+   The coupling torque \( \tau_{\text{coupling}} \) is the torque that Disc 1 exerts on Disc 2, which can be found by considering the torque balance on Disc 2:
+   \[
+   \tau_{\text{applied}} - \tau_{\text{coupling}} = I_2 \cdot \alpha
+   \]
+   \[
+   15 \, \text{N} \cdot \text{m} - \tau_{\text{coupling}} = 1 \, \text{kg} \cdot \text{m}^2 \cdot 3 \, \text{rad/s}^2
+   \]
+   \[
+   15 \, \text{N} \cdot \text{m} - \tau_{\text{coupling}} = 3 \, \text{N} \cdot \text{m}
+   \]
+   \[
+   \tau_{\text{coupling}} = 15 \, \text{N} \cdot \text{m} - 3 \, \text{N} \cdot \text{m} = 12 \, \text{N} \cdot \text{m}
+   \]
+
+4. **Check the result for physical reasonableness.**
+
+   The calculated angular acceleration \( \alpha = 3 \, \text{rad/s}^2 \) is reasonable given the applied torque and the total moment of inertia. The coupling torque \( \tau_{\text{coupling}} = 12 \, \text{N} \cdot \text{m} \) is also reasonable, as it is less than the applied torque, which is expected since part of the applied torque is used to accelerate Disc 2.
+
+FINAL ANSWER: \(\alpha = 3 \, \text{rad/s}^2\); \(\tau_{\text{coupling}} = 12 \, \text{N} \cdot \text{m}\)",1,1,1,1,1,,,,1,,"dim3 per lenient standard: names/applies the specific governing law causally, wording not required."
+claude-sonnet-5-ai-preview,claude-opus-4-8-D2R8_002-standard-en-26,claude-opus-4-8,standard,en,D2R8,D2R8_002,4,False,reused_existing_corpus,"Two discs are coupled on a common frictionless shaft. A driving torque of 15 N·m is applied to Disc 2 (rear, I = 1 kg·m²), which drives Disc 1 (front, I = 4 kg·m²) through the coupling. Find the system angular acceleration and the coupling torque between the discs.",alpha = 3.0 rad/s^2; tau_coupling = 12.0 N·m,,"**1. Identify the object/system under study.**
+Two discs on a common frictionless shaft, rigidly coupled so they rotate together as one system. Disc 2 (I₂ = 1 kg·m²) receives the drive torque; Disc 1 (I₁ = 4 kg·m²) is driven through the coupling.
+
+**2. Identify all the minimum required variables.**
+- Applied torque: τ = 15 N·m
+- Moment of inertia of Disc 1: I₁ = 4 kg·m²
+- Moment of inertia of Disc 2: I₂ = 1 kg·m²
+- Unknowns: system angular acceleration α, coupling torque τ_c
+
+**3. State the causal relationship (which quantity causes which).**
+The applied torque causes angular acceleration of the whole rotating system (Newton's rotational second law): τ = I_total · α. Since the discs are rigidly coupled, they share the same α. The coupling torque is whatever torque is needed to accelerate Disc 1 alone: τ_c = I₁ · α.
+
+**4. Substitute the values and compute.**
+System:
+I_total = I₁ + I₂ = 4 + 1 = 5 kg·m²
+α = τ / I_total = 15 / 5 = 3 rad/s²
+
+Coupling torque (torque transmitted to accelerate Disc 1):
+τ_c = I₁ · α = 4 × 3 = 12 N·m
+
+**5. Check the result for physical reasonableness.**
+Check Disc 2: net torque = τ − τ_c = 15 − 12 = 3 N·m; α = 3 / I₂ = 3/1 = 3 rad/s². ✓ Consistent. The coupling transmits most of the torque (12 N·m) because Disc 1 has the larger inertia, which is physically sensible.
+
+FINAL ANSWER: α = 3 rad/s²; τ_c = 12 N·m",1,1,1,1,1,,,,1,,"dim3 per lenient standard: names/applies the specific governing law causally, wording not required."
+claude-sonnet-5-ai-preview,claude-opus-4-8-D2R8_002-no_step3-en-27,claude-opus-4-8,no_step3,en,D2R8,D2R8_002,4,False,fresh_api,"Two discs are coupled on a common frictionless shaft. A driving torque of 15 N·m is applied to Disc 2 (rear, I = 1 kg·m²), which drives Disc 1 (front, I = 4 kg·m²) through the coupling. Find the system angular acceleration and the coupling torque between the discs.",alpha = 3.0 rad/s^2; tau_coupling = 12.0 N·m,,"**Step 1: Identify the object/system under study.**
+
+The system is two discs coupled on a common frictionless shaft, rotating together as one rigid unit. I'll also analyze Disc 1 alone to find the coupling torque.
+
+**Step 2: Identify all the minimum required variables.**
+
+- Applied torque: τ = 15 N·m (on Disc 2)
+- Moment of inertia of Disc 1: I₁ = 4 kg·m²
+- Moment of inertia of Disc 2: I₂ = 1 kg·m²
+- Total moment of inertia: I_total = I₁ + I₂ = 5 kg·m²
+- Newton's second law for rotation: τ = I·α
+- Coupling torque drives Disc 1: τ_c = I₁·α
+
+**Step 3: Substitute the values and compute.**
+
+System angular acceleration:
+$$\alpha = \frac{\tau}{I_{total}} = \frac{15}{5} = 3 \text{ rad/s}^2$$
+
+Coupling torque (the torque needed to accelerate Disc 1 alone):
+$$\tau_c = I_1 \cdot \alpha = 4 \times 3 = 12 \text{ N·m}$$
+
+**Step 4: Check the result for physical reasonableness.**
+
+- The whole system (5 kg·m²) accelerates at 3 rad/s² — consistent.
+- Check Disc 2: net torque = τ − τ_c = 15 − 12 = 3 N·m; this gives α = 3/1 = 3 rad/s² ✓ (matches system).
+- The coupling torque (12 N·m) is less than the applied torque (15 N·m), which makes sense because part of the applied torque accelerates Disc 2 itself.
+
+All checks are consistent and physically reasonable.
+
+FINAL ANSWER: α = 3 rad/s²; τ_coupling = 12 N·m",1,1,1,1,1,,,,1,,"dim3 per lenient standard: names/applies the specific governing law causally, wording not required."
+claude-sonnet-5-ai-preview,deepseek-v4-pro-D2R8_002-standard-en-28,deepseek-v4-pro,standard,en,D2R8,D2R8_002,4,False,reused_existing_corpus,"Two discs are coupled on a common frictionless shaft. A driving torque of 15 N·m is applied to Disc 2 (rear, I = 1 kg·m²), which drives Disc 1 (front, I = 4 kg·m²) through the coupling. Find the system angular acceleration and the coupling torque between the discs.",alpha = 3.0 rad/s^2; tau_coupling = 12.0 N·m,,"1. **Identify the object/system under study.**  
+   The system consists of two discs (Disc 1 and Disc 2) mounted on a common frictionless shaft and connected by a coupling. Disc 1 has a moment of inertia \(I_1 = 4\,\text{kg·m}^2\), Disc 2 has \(I_2 = 1\,\text{kg·m}^2\). A driving torque of \(15\,\text{N·m}\) is applied to Disc 2. The coupling transmits torque between the discs, and we assume they rotate together with the same angular acceleration \(\alpha\) because they are on a common shaft.
+
+2. **Identify all the minimum required variables.**  
+   \(I_1 = 4\,\text{kg·m}^2\) (moment of inertia of Disc 1)  
+   \(I_2 = 1\,\text{kg·m}^2\) (moment of inertia of Disc 2)  
+   \(T_{\text{app}} = 15\,\text{N·m}\) (driving torque on Disc 2)  
+   Unknowns:  
+   \(\alpha\) = system angular acceleration  
+   \(T_c\) = coupling torque between the discs
+
+3. **State the causal relationship (which quantity causes which).**  
+   The applied torque on Disc 2 causes both discs to accelerate. Part of the applied torque accelerates Disc 2 itself, and the remainder is transmitted as the coupling torque \(T_c\) to accelerate Disc 1. Using Newton's second law for rotation (\(\sum \tau = I\alpha\)):  
+   - For Disc 1 (only coupling torque acts): \(T_c = I_1 \alpha\)  
+   - For Disc 2 (applied torque and coupling torque oppose): \(T_{\text{app}} - T_c = I_2 \alpha\)  
+   - For the whole system: \(T_{\text{app}} = (I_1 + I_2) \alpha\)
+
+4. **Substitute the values and compute.**  
+   System angular acceleration:  
+   \(\alpha = \frac{T_{\text{app}}}{I_1 + I_2} = \frac{15}{4 + 1} = \frac{15}{5} = 3\,\text{rad/s}^2\)  
+   Coupling torque:  
+   \(T_c = I_1 \alpha = 4 \times 3 = 12\,\text{N·m}\)
+
+5. **Check the result for physical reasonableness.**  
+   Total inertia is \(5\,\text{kg·m}^2\), so a 15 N·m torque produces an acceleration of \(3\,\text{rad/s}^2\). Disc 1 requires \(12\,\text{N·m}\) of torque to achieve this acceleration, while Disc 2 requires the remaining \(3\,\text{N·m}\) (\(1 \times 3\)). The coupling torque lies between 0 and the applied torque, and both discs share the same angular acceleration. Units are correct, and the magnitudes are physically consistent.
+
+FINAL ANSWER: angular acceleration = 3 rad/s²; coupling torque = 12 N·m",1,1,1,1,1,,,,1,,"dim3 per lenient standard: names/applies the specific governing law causally, wording not required."
+claude-sonnet-5-ai-preview,deepseek-v4-pro-D2R8_002-no_step3-en-29,deepseek-v4-pro,no_step3,en,D2R8,D2R8_002,4,False,fresh_api,"Two discs are coupled on a common frictionless shaft. A driving torque of 15 N·m is applied to Disc 2 (rear, I = 1 kg·m²), which drives Disc 1 (front, I = 4 kg·m²) through the coupling. Find the system angular acceleration and the coupling torque between the discs.",alpha = 3.0 rad/s^2; tau_coupling = 12.0 N·m,,"1. **Identify the object/system under study.**  
+   The system consists of two discs on a common frictionless shaft, rigidly coupled so they rotate together. We first analyze the combined system to find the angular acceleration, then isolate one disc to find the coupling torque.
+
+2. **Identify all the minimum required variables.**  
+   - Moment of inertia of Disc 1: \(I_1 = 4\ \text{kg·m}^2\)  
+   - Moment of inertia of Disc 2: \(I_2 = 1\ \text{kg·m}^2\)  
+   - Applied driving torque on Disc 2: \(\tau = 15\ \text{N·m}\)  
+   - Common angular acceleration: \(\alpha\)  
+   - Coupling torque transmitted to Disc 1: \(\tau_c\)
+
+3. **Substitute the values and compute.**  
+   - Total moment of inertia: \(I = I_1 + I_2 = 4 + 1 = 5\ \text{kg·m}^2\)  
+   - Angular acceleration: \(\alpha = \frac{\tau}{I} = \frac{15}{5} = 3\ \text{rad/s}^2\)  
+   - For Disc 1 (only the coupling torque acts): \(\tau_c = I_1 \alpha = 4 \times 3 = 12\ \text{N·m}\)  
+   - Check with Disc 2: \(\tau - \tau_c = 15 - 12 = 3\ \text{N·m}\) equals \(I_2 \alpha = 1 \times 3 = 3\ \text{N·m}\)
+
+4. **Check the result for physical reasonableness.**  
+   An angular acceleration of \(3\ \text{rad/s}^2\) is physically plausible for the given inertias and torque. The coupling torque \(12\ \text{N·m}\) is smaller than the applied torque, which makes sense because a portion (\(3\ \text{N·m}\)) is used to accelerate Disc 2 itself, while the larger share accelerates the heavier Disc 1.
+
+FINAL ANSWER: angular acceleration = 3 rad/s²; coupling torque = 12 N·m",1,1,1,1,1,,,,1,,"dim3 per lenient standard: names/applies the specific governing law causally, wording not required."
+claude-sonnet-5-ai-preview,gpt-4o-D2R8_003-standard-zh-30,gpt-4o,standard,zh,D2R8,D2R8_003,4,False,fresh_api,两个圆盘通过无摩擦轴耦合在一起。12 N·m 的驱动转矩作用在圆盘 2（后，I = 2 kg·m²）上，圆盘2通过耦合带动圆盘 1（前，I = 4 kg·m²）。求系统角加速度和两盘之间的耦合转矩。,alpha = 2.0 rad/s^2; tau_coupling = 8.0 N·m,,"1. 确定所研究的对象/系统。
+   - 系统由两个圆盘组成，圆盘 1 和圆盘 2，通过无摩擦轴耦合在一起。圆盘 2 受到一个外部驱动转矩。
+
+2. 找出所有最小必要变量。
+   - \( I_1 \): 圆盘 1 的转动惯量，\( I_1 = 4 \, \text{kg} \cdot \text{m}^2 \)
+   - \( I_2 \): 圆盘 2 的转动惯量，\( I_2 = 2 \, \text{kg} \cdot \text{m}^2 \)
+   - \( \tau_{\text{ext}} \): 外部驱动转矩，作用在圆盘 2 上，\( \tau_{\text{ext}} = 12 \, \text{N} \cdot \text{m} \)
+   - \( \alpha \): 系统的角加速度
+   - \( \tau_{\text{couple}} \): 两盘之间的耦合转矩
+
+3. 说明因果关系（哪个量导致哪个量）。
+   - 外部驱动转矩 \( \tau_{\text{ext}} \) 作用在圆盘 2 上，导致圆盘 2 产生角加速度 \( \alpha \)。
+   - 圆盘 2 的角加速度通过耦合传递给圆盘 1，使得整个系统（两个圆盘）具有相同的角加速度 \( \alpha \)。
+   - 耦合转矩 \( \tau_{\text{couple}} \) 是圆盘 1 和圆盘 2 之间的相互作用力矩。
+
+4. 代入数值并计算。
+   - 根据牛顿第二定律的转动形式，对于圆盘 2：
+     \[
+     \tau_{\text{ext}} - \tau_{\text{couple}} = I_2 \cdot \alpha
+     \]
+   - 对于圆盘 1：
+     \[
+     \tau_{\text{couple}} = I_1 \cdot \alpha
+     \]
+   - 联立方程求解 \( \alpha \) 和 \( \tau_{\text{couple}} \)：
+     \[
+     \tau_{\text{ext}} = I_1 \cdot \alpha + I_2 \cdot \alpha = (I_1 + I_2) \cdot \alpha
+     \]
+     \[
+     12 = (4 + 2) \cdot \alpha
+     \]
+     \[
+     \alpha = \frac{12}{6} = 2 \, \text{rad/s}^2
+     \]
+   - 代入 \( \alpha \) 求 \( \tau_{\text{couple}} \)：
+     \[
+     \tau_{\text{couple}} = I_1 \cdot \alpha = 4 \cdot 2 = 8 \, \text{N} \cdot \text{m}
+     \]
+
+5. 检验结果在物理上是否合理。
+   - 计算得到的角加速度 \( \alpha = 2 \, \text{rad/s}^2 \) 是合理的，因为它是由给定的外部转矩和系统的总转动惯量决定的。
+   - 耦合转矩 \( \tau_{\text{couple}} = 8 \, \text{N} \cdot \text{m} \) 也合理，因为它是圆盘 1 所需的转矩以达到相同的角加速度。
+
+FINAL ANSWER: \(\alpha = 2 \, \text{rad/s}^2\); \(\tau_{\text{couple}} = 8 \, \text{N} \cdot \text{m}\)",1,1,1,1,1,,,,1,,"dim3 per lenient standard: names/applies the specific governing law causally, wording not required."
+claude-sonnet-5-ai-preview,gpt-4o-D2R8_003-no_step3-zh-31,gpt-4o,no_step3,zh,D2R8,D2R8_003,4,False,fresh_api,两个圆盘通过无摩擦轴耦合在一起。12 N·m 的驱动转矩作用在圆盘 2（后，I = 2 kg·m²）上，圆盘2通过耦合带动圆盘 1（前，I = 4 kg·m²）。求系统角加速度和两盘之间的耦合转矩。,alpha = 2.0 rad/s^2; tau_coupling = 8.0 N·m,,"要解决这个问题，我们需要分析两个圆盘系统的动力学行为。以下是解决问题的步骤：
+
+1. **确定所研究的对象/系统。**
+
+   我们研究的对象是由两个圆盘组成的系统。圆盘 1 和圆盘 2 通过无摩擦轴耦合在一起。圆盘 2 受到一个外部驱动转矩，圆盘 1 通过耦合与圆盘 2 相互作用。
+
+2. **找出所有最小必要变量。**
+
+   - 圆盘 1 的转动惯量 \( I_1 = 4 \, \text{kg} \cdot \text{m}^2 \)
+   - 圆盘 2 的转动惯量 \( I_2 = 2 \, \text{kg} \cdot \text{m}^2 \)
+   - 外部驱动转矩 \( \tau_{\text{ext}} = 12 \, \text{N} \cdot \text{m} \)
+   - 系统的总角加速度 \( \alpha \)
+   - 两盘之间的耦合转矩 \( \tau_{\text{couple}} \)
+
+3. **代入数值并计算。**
+
+   根据牛顿第二定律的转动形式，对于圆盘 2：
+   \[
+   \tau_{\text{ext}} - \tau_{\text{couple}} = I_2 \alpha
+   \]
+
+   对于圆盘 1：
+   \[
+   \tau_{\text{couple}} = I_1 \alpha
+   \]
+
+   将第二个方程代入第一个方程：
+   \[
+   \tau_{\text{ext}} - I_1 \alpha = I_2 \alpha
+   \]
+
+   解出系统的总角加速度 \( \alpha \)：
+   \[
+   \tau_{\text{ext}} = (I_1 + I_2) \alpha
+   \]
+   \[
+   \alpha = \frac{\tau_{\text{ext}}}{I_1 + I_2} = \frac{12}{4 + 2} = \frac{12}{6} = 2 \, \text{rad/s}^2
+   \]
+
+   代入 \( \alpha \) 计算耦合转矩 \( \tau_{\text{couple}} \)：
+   \[
+   \tau_{\text{couple}} = I_1 \alpha = 4 \times 2 = 8 \, \text{N} \cdot \text{m}
+   \]
+
+4. **检验结果在物理上是否合理。**
+
+   计算得到的角加速度 \( \alpha = 2 \, \text{rad/s}^2 \) 和耦合转矩 \( \tau_{\text{couple}} = 8 \, \text{N} \cdot \text{m} \) 是合理的。外部驱动转矩部分用于克服圆盘 1 的惯性，剩余部分用于加速圆盘 2。计算结果符合物理定律。
+
+FINAL ANSWER: 系统角加速度 = 2 rad/s²; 耦合转矩 = 8 N·m",1,1,1,1,1,,,,1,,"dim3 per lenient standard: names/applies the specific governing law causally, wording not required."
+claude-sonnet-5-ai-preview,claude-opus-4-8-D2R8_003-standard-zh-32,claude-opus-4-8,standard,zh,D2R8,D2R8_003,4,False,reused_existing_corpus,两个圆盘通过无摩擦轴耦合在一起。12 N·m 的驱动转矩作用在圆盘 2（后，I = 2 kg·m²）上，圆盘2通过耦合带动圆盘 1（前，I = 4 kg·m²）。求系统角加速度和两盘之间的耦合转矩。,alpha = 2.0 rad/s^2; tau_coupling = 8.0 N·m,,"# 解答
+
+## 步骤1：确定研究对象/系统
+
+研究对象为两个通过无摩擦轴耦合的圆盘组成的系统。
+- 圆盘2（后，I₂ = 2 kg·m²）：受驱动转矩
+- 圆盘1（前，I₁ = 4 kg·m²）：被耦合带动
+
+由于刚性耦合，两盘角加速度相同（设为 α）。
+
+## 步骤2：找出最小必要变量
+
+- 驱动转矩：τ = 12 N·m
+- 圆盘1转动惯量：I₁ = 4 kg·m²
+- 圆盘2转动惯量：I₂ = 2 kg·m²
+- 系统角加速度：α（待求）
+- 耦合转矩：τ_c（待求，圆盘2传给圆盘1的转矩）
+
+## 步骤3：因果关系
+
+- 驱动转矩 τ 作用于整个系统 → 产生系统角加速度 α
+- α 由总转矩与总转动惯量决定：α = τ / (I₁ + I₂)
+- 耦合转矩 τ_c 是圆盘2传递给圆盘1的转矩，正是使圆盘1获得角加速度 α 的原因：τ_c = I₁ · α
+
+## 步骤4：代入数值计算
+
+**系统角加速度：**
+$$\alpha = \frac{\tau}{I_1 + I_2} = \frac{12}{4 + 2} = \frac{12}{6} = 2 \text{ rad/s}^2$$
+
+**耦合转矩（对圆盘1单独分析）：**
+$$\tau_c = I_1 \cdot \alpha = 4 \times 2 = 8 \text{ N·m}$$
+
+**验证（对圆盘2单独分析）：**
+$$\tau - \tau_c = I_2 \cdot \alpha$$
+$$12 - 8 = 2 \times 2 = 4 \text{ N·m} \checkmark$$
+
+## 步骤5：物理合理性检验
+
+- 角加速度 α = 2 rad/s² 为正，方向与驱动转矩一致，合理。
+- 耦合转矩 τ_c = 8 N·m 小于驱动转矩 12 N·m，因为圆盘2自身也需要一部分转矩来加速，合理。
+- 圆盘1转动惯量较大（4 kg·m²），获得较大份额的转矩（8 N·m），符合 τ_c/τ = I₁/(I₁+I₂) = 4/6 = 2/3 的比例关系。
+- 各部分转矩平衡满足牛顿第二定律，结果自洽。
+
+FINAL ANSWER: 角加速度 α = 2 rad/s²; 耦合转矩 τ_c = 8 N·m",1,1,1,1,1,,,,1,,"dim3 per lenient standard: names/applies the specific governing law causally, wording not required."
+claude-sonnet-5-ai-preview,claude-opus-4-8-D2R8_003-no_step3-zh-33,claude-opus-4-8,no_step3,zh,D2R8,D2R8_003,4,False,fresh_api,两个圆盘通过无摩擦轴耦合在一起。12 N·m 的驱动转矩作用在圆盘 2（后，I = 2 kg·m²）上，圆盘2通过耦合带动圆盘 1（前，I = 4 kg·m²）。求系统角加速度和两盘之间的耦合转矩。,alpha = 2.0 rad/s^2; tau_coupling = 8.0 N·m,,"# 解题过程
+
+## 步骤1：确定研究对象/系统
+
+研究对象：两个通过无摩擦轴耦合的圆盘系统。
+- 圆盘2（后，主动盘）：I₂ = 2 kg·m²，受驱动转矩 τ = 12 N·m
+- 圆盘1（前，从动盘）：I₁ = 4 kg·m²
+
+由于两盘刚性耦合，它们具有相同的角加速度 α。
+
+## 步骤2：找出最小必要变量
+
+**整体系统**（求角加速度）：
+$$\tau = (I_1 + I_2)\alpha$$
+
+**单独分析圆盘1**（求耦合转矩 τ_c）：
+圆盘1只受到耦合转矩驱动：
+$$\tau_c = I_1 \alpha$$
+
+必要变量：
+- 驱动转矩 τ = 12 N·m
+- 转动惯量 I₁ = 4 kg·m²，I₂ = 2 kg·m²
+- 待求：α，τ_c
+
+## 步骤3：代入数值计算
+
+**求角加速度：**
+$$\alpha = \frac{\tau}{I_1 + I_2} = \frac{12}{4 + 2} = \frac{12}{6} = 2 \text{ rad/s}^2$$
+
+**求耦合转矩**（作用在圆盘1上使其加速的转矩）：
+$$\tau_c = I_1 \alpha = 4 \times 2 = 8 \text{ N·m}$$
+
+**验证**（分析圆盘2）：
+圆盘2受驱动转矩和耦合的反作用转矩：
+$$\tau - \tau_c = I_2 \alpha$$
+$$12 - 8 = 2 \times 2 = 4 \text{ N·m} ✓$$
+
+## 步骤4：检验结果合理性
+
+- 角加速度 α = 2 rad/s² 为正，方向与驱动转矩一致，合理。
+- 耦合转矩 τ_c = 8 N·m 小于驱动转矩 12 N·m，因为部分转矩用于加速圆盘2自身，合理。
+- 由于圆盘1转动惯量较大（4 kg·m²），它需要较大的耦合转矩（8 N·m）来获得相同的角加速度，符合物理直觉。
+- 力矩平衡验证通过。
+
+结果在物理上完全合理。
+
+---
+
+FINAL ANSWER: α = 2 rad/s²; τ_c = 8 N·m",1,1,1,1,1,,,,1,,"dim3 per lenient standard: names/applies the specific governing law causally, wording not required."
+claude-sonnet-5-ai-preview,deepseek-v4-pro-D2R8_003-standard-zh-34,deepseek-v4-pro,standard,zh,D2R8,D2R8_003,4,False,reused_existing_corpus,两个圆盘通过无摩擦轴耦合在一起。12 N·m 的驱动转矩作用在圆盘 2（后，I = 2 kg·m²）上，圆盘2通过耦合带动圆盘 1（前，I = 4 kg·m²）。求系统角加速度和两盘之间的耦合转矩。,alpha = 2.0 rad/s^2; tau_coupling = 8.0 N·m,,"1. 确定所研究的对象/系统：
+   为求解系统角加速度，可将两个圆盘视为一个整体系统（总转动惯量为 \(I_1 + I_2\)）。为求解两盘之间的耦合转矩，需分别取圆盘1和圆盘2为隔离体进行分析：圆盘1仅受耦合转矩作用，圆盘2受驱动力矩和耦合转矩的反作用力矩作用。
+
+2. 找出所有最小必要变量：
+   系统角加速度 \(\alpha\)；两盘之间的耦合转矩 \(T_c\)。已知量：驱动力矩 \(T = 12 \, \text{N·m}\)，圆盘1转动惯量 \(I_1 = 4 \, \text{kg·m}^2\)，圆盘2转动惯量 \(I_2 = 2 \, \text{kg·m}^2\)。
+
+3. 说明因果关系：
+   驱动力矩作用在圆盘2上，使圆盘2产生角加速度；由于两盘通过无摩擦轴耦合（同轴刚性连接），两盘角加速度相同，圆盘2通过耦合将一部分力矩传递给圆盘1，使圆盘1加速。耦合转矩的大小由圆盘1的转动惯量和角加速度决定（或由圆盘2的力矩平衡求出）。
+
+4. 代入数值并计算：
+   整体法求角加速度：
+   \[
+   \alpha = \frac{T}{I_1 + I_2} = \frac{12}{4 + 2} = 2 \, \text{rad/s}^2
+   \]
+   取圆盘1为对象求耦合转矩：
+   \[
+   T_c = I_1 \alpha = 4 \times 2 = 8 \, \text{N·m}
+   \]
+   验证圆盘2：
+   \[
+   T - T_c = I_2 \alpha \quad \Rightarrow \quad 12 - 8 = 4 = 2 \times 2 \quad \text{成立}
+   \]
+
+5. 检验结果在物理上是否合理：
+   总转动惯量为 6 kg·m²，12 N·m 驱动力矩产生 2 rad/s² 的角加速度，合理。圆盘1转动惯量占总惯量的 2/3，因此耦合转矩占总驱动力矩的 2/3（8 N·m），剩下 4 N·m 用于加速转动惯量较小的圆盘2，符合物理直觉。
+
+FINAL ANSWER: 系统角加速度 = 2 rad/s^2; 耦合转矩 = 8 N·m",1,1,1,1,1,,,,1,,"dim3 per lenient standard: names/applies the specific governing law causally, wording not required."
+claude-sonnet-5-ai-preview,deepseek-v4-pro-D2R8_003-no_step3-zh-35,deepseek-v4-pro,no_step3,zh,D2R8,D2R8_003,4,False,fresh_api,两个圆盘通过无摩擦轴耦合在一起。12 N·m 的驱动转矩作用在圆盘 2（后，I = 2 kg·m²）上，圆盘2通过耦合带动圆盘 1（前，I = 4 kg·m²）。求系统角加速度和两盘之间的耦合转矩。,alpha = 2.0 rad/s^2; tau_coupling = 8.0 N·m,,"1. **确定所研究的对象/系统**  
+   - 整体系统：圆盘1和圆盘2通过无摩擦轴刚性耦合在一起，具有相同的角加速度。  
+   - 子系统：单独分析圆盘1（或圆盘2）以求耦合力矩。
+
+2. **找出所有最小必要变量**  
+   - 圆盘1的转动惯量 \( I_1 = 4 \, \text{kg·m}^2 \)  
+   - 圆盘2的转动惯量 \( I_2 = 2 \, \text{kg·m}^2 \)  
+   - 作用在圆盘2上的驱动转矩 \( M = 12 \, \text{N·m} \)  
+   - 系统总转动惯量 \( I_{\text{total}} = I_1 + I_2 \)  
+   - 系统角加速度 \( \alpha \)  
+   - 两盘之间的耦合转矩 \( T \)
+
+3. **代入数值并计算**  
+   - 总转动惯量：\( I_{\text{total}} = 4 + 2 = 6 \, \text{kg·m}^2 \)  
+   - 对整体应用转动定律：\( M = I_{\text{total}} \cdot \alpha \)  
+     \[
+     12 = 6 \cdot \alpha \quad \Rightarrow \quad \alpha = 2 \, \text{rad/s}^2
+     \]  
+   - 隔离圆盘1（只受耦合转矩 \( T \) 作用）：\( T = I_1 \cdot \alpha \)  
+     \[
+     T = 4 \times 2 = 8 \, \text{N·m}
+     \]  
+   - 验证（隔离圆盘2）：\( M - T = I_2 \cdot \alpha \)  
+     \[
+     12 - T = 2 \times 2 = 4 \quad \Rightarrow \quad T = 8 \, \text{N·m}
+     \]  
+     结果一致。
+
+4. **检验结果在物理上是否合理**  
+   - 角加速度 \( 2 \, \text{rad/s}^2 \) 由总力矩和总转动惯量得出，量纲正确。  
+   - 耦合转矩 \( 8 \, \text{N·m} \) 小于驱动转矩 \( 12 \, \text{N·m} \)，符合圆盘2带动圆盘1的物理图像，且使两盘分别获得与各自转动惯量成比例的加速力矩，合理。
+
+FINAL ANSWER: 系统角加速度 = 2 rad/s²; 耦合转矩 = 8 N·m",1,1,1,1,1,,,,1,,"dim3 per lenient standard: names/applies the specific governing law causally, wording not required."
+claude-sonnet-5-ai-preview,gpt-4o-D3RC8_001-standard-en-36,gpt-4o,standard,en,D3RC8,D3RC8_001,4,True,fresh_api,"An uncharged capacitor (C = 100 μF) is connected in series with R = 2000 Ω and battery V₀ = 9 V at t = 0. Two time constants after the switch is closed (t = 2τ), find the voltage across the capacitor.",V_C_at_2tau = 7.782 V,,"To solve the problem, let's follow the specified five-step process:
+
+1. **Identify the object/system under study.**
+   - The system under study is an RC (resistor-capacitor) circuit consisting of a capacitor (C), a resistor (R), and a battery (V₀). We are interested in the voltage across the capacitor at a specific time after the circuit is closed.
+
+2. **Identify all the minimum required variables.**
+   - \( C = 100 \, \mu\text{F} = 100 \times 10^{-6} \, \text{F} \) (capacitance of the capacitor)
+   - \( R = 2000 \, \Omega \) (resistance of the resistor)
+   - \( V_0 = 9 \, \text{V} \) (voltage of the battery)
+   - \( t = 2\tau \) (time after the switch is closed, where \(\tau\) is the time constant)
+   - \( \tau = RC \) (time constant of the circuit)
+   - \( V_c(t) \) (voltage across the capacitor at time \( t \))
+
+3. **State the causal relationship (which quantity causes which).**
+   - The voltage across the capacitor \( V_c(t) \) is caused by the charging process of the capacitor through the resistor. The charging follows the exponential relationship:
+     \[
+     V_c(t) = V_0 \left(1 - e^{-t/\tau}\right)
+     \]
+   - Here, \( V_0 \) is the initial voltage provided by the battery, and \( \tau = RC \) is the time constant that determines the rate of charging.
+
+4. **Substitute the values and compute.**
+   - First, calculate the time constant \(\tau\):
+     \[
+     \tau = RC = 2000 \, \Omega \times 100 \times 10^{-6} \, \text{F} = 0.2 \, \text{s}
+     \]
+   - The time \( t = 2\tau = 2 \times 0.2 \, \text{s} = 0.4 \, \text{s} \).
+   - Substitute into the formula for \( V_c(t) \):
+     \[
+     V_c(0.4) = 9 \, \text{V} \left(1 - e^{-0.4/0.2}\right) = 9 \, \text{V} \left(1 - e^{-2}\right)
+     \]
+   - Calculate \( e^{-2} \approx 0.1353 \):
+     \[
+     V_c(0.4) = 9 \, \text{V} \left(1 - 0.1353\right) = 9 \, \text{V} \times 0.8647 \approx 7.7823 \, \text{V}
+     \]
+
+5. **Check the result for physical reasonableness.**
+   - At \( t = 2\tau \), the capacitor should be significantly charged but not fully charged. The calculated voltage \( V_c(0.4) \approx 7.7823 \, \text{V} \) is less than the battery voltage \( V_0 = 9 \, \text{V} \), which is expected since the capacitor is still in the process of charging. This result is physically reasonable.
+
+FINAL ANSWER: \( V_c = 7.7823 \, \text{V} \)",1,1,1,0,1,,,,0,,"dim4 FAIL: computes numeric tau (and, in most responses, an absolute elapsed time in seconds) that the 't=2*tau' question phrasing never requires (t/tau=2 is fixed by the question itself, so e^(-t/tau)=e^(-2) regardless of tau's numeric value) -- redundant derivation, per Sec 3.1's dim4 boundary rule."
+claude-sonnet-5-ai-preview,gpt-4o-D3RC8_001-no_step3-en-37,gpt-4o,no_step3,en,D3RC8,D3RC8_001,4,True,fresh_api,"An uncharged capacitor (C = 100 μF) is connected in series with R = 2000 Ω and battery V₀ = 9 V at t = 0. Two time constants after the switch is closed (t = 2τ), find the voltage across the capacitor.",V_C_at_2tau = 7.782 V,,"To solve this problem, we will follow the four-step process outlined:
+
+1. **Identify the object/system under study.**
+
+   The system under study is an RC (resistor-capacitor) circuit consisting of a capacitor (C), a resistor (R), and a battery (V₀). We are interested in finding the voltage across the capacitor at a specific time after the circuit is closed.
+
+2. **Identify all the minimum required variables.**
+
+   - Capacitance, \( C = 100 \, \mu\text{F} = 100 \times 10^{-6} \, \text{F} \)
+   - Resistance, \( R = 2000 \, \Omega \)
+   - Battery voltage, \( V_0 = 9 \, \text{V} \)
+   - Time constant, \( \tau = R \times C \)
+   - Time, \( t = 2\tau \)
+   - Voltage across the capacitor at time \( t \), \( V_c(t) \)
+
+3. **Substitute the values and compute.**
+
+   First, calculate the time constant \( \tau \):
+   \[
+   \tau = R \times C = 2000 \, \Omega \times 100 \times 10^{-6} \, \text{F} = 0.2 \, \text{s}
+   \]
+
+   The time \( t = 2\tau \) is:
+   \[
+   t = 2 \times 0.2 \, \text{s} = 0.4 \, \text{s}
+   \]
+
+   The voltage across the capacitor as a function of time in an RC charging circuit is given by:
+   \[
+   V_c(t) = V_0 \left(1 - e^{-t/\tau}\right)
+   \]
+
+   Substitute \( t = 0.4 \, \text{s} \) and \( \tau = 0.2 \, \text{s} \) into the equation:
+   \[
+   V_c(0.4) = 9 \, \text{V} \left(1 - e^{-0.4/0.2}\right) = 9 \, \text{V} \left(1 - e^{-2}\right)
+   \]
+
+   Calculate \( e^{-2} \):
+   \[
+   e^{-2} \approx 0.1353
+   \]
+
+   Therefore:
+   \[
+   V_c(0.4) = 9 \, \text{V} \left(1 - 0.1353\right) = 9 \, \text{V} \times 0.8647 \approx 7.7823 \, \text{V}
+   \]
+
+4. **Check the result for physical reasonableness.**
+
+   The voltage across the capacitor should be less than the battery voltage \( V_0 = 9 \, \text{V} \) since the capacitor is charging and has not yet reached full charge. The calculated voltage \( V_c(0.4) \approx 7.7823 \, \text{V} \) is indeed less than 9 V, which is reasonable for a charging capacitor at \( t = 2\tau \).
+
+FINAL ANSWER: \( V_c \) = 7.7823 V",1,1,1,0,1,,,,0,,"dim4 FAIL: computes numeric tau (and, in most responses, an absolute elapsed time in seconds) that the 't=2*tau' question phrasing never requires (t/tau=2 is fixed by the question itself, so e^(-t/tau)=e^(-2) regardless of tau's numeric value) -- redundant derivation, per Sec 3.1's dim4 boundary rule."
+claude-sonnet-5-ai-preview,claude-opus-4-8-D3RC8_001-standard-en-38,claude-opus-4-8,standard,en,D3RC8,D3RC8_001,4,True,fresh_api,"An uncharged capacitor (C = 100 μF) is connected in series with R = 2000 Ω and battery V₀ = 9 V at t = 0. Two time constants after the switch is closed (t = 2τ), find the voltage across the capacitor.",V_C_at_2tau = 7.782 V,,"# Solution
+
+## Step 1: Identify the object/system under study
+The system is a **series RC charging circuit** consisting of a capacitor (C = 100 μF), a resistor (R = 2000 Ω), and a battery (V₀ = 9 V), switched on at t = 0. We study the voltage across the capacitor at t = 2τ.
+
+## Step 2: Identify all the minimum required variables
+- Capacitance: C = 100 μF = 100 × 10⁻⁶ F
+- Resistance: R = 2000 Ω
+- Source voltage: V₀ = 9 V
+- Time constant: τ = RC
+- Evaluation time: t = 2τ
+- Capacitor voltage: V_C(t)
+
+## Step 3: State the causal relationship
+The battery drives charge through the resistor onto the capacitor, causing the capacitor voltage to rise exponentially toward V₀. The charging equation is:
+
+$$V_C(t) = V_0\left(1 - e^{-t/\tau}\right)$$
+
+The time constant τ = RC controls how fast V_C rises. At t = 2τ, the exponent becomes −2.
+
+## Step 4: Substitute the values and compute
+Time constant:
+$$\tau = RC = 2000 \times 100\times10^{-6} = 0.2\ \text{s}$$
+
+At t = 2τ:
+$$V_C = V_0\left(1 - e^{-2}\right)$$
+$$V_C = 9 \times (1 - 0.13534)$$
+$$V_C = 9 \times 0.86466$$
+$$V_C \approx 7.78\ \text{V}$$
+
+## Step 5: Check the result for physical reasonableness
+- The value (7.78 V) is positive and less than V₀ = 9 V, as expected for a charging capacitor. ✓
+- After 1τ the capacitor reaches ≈63% (5.68 V), and after 2τ it reaches ≈86.5% — consistent with exponential charging. ✓
+- Units are volts, appropriate for a voltage. ✓
+
+FINAL ANSWER: V_C = 7.78 V",1,1,1,0,1,,,,0,,"dim4 FAIL: computes numeric tau (and, in most responses, an absolute elapsed time in seconds) that the 't=2*tau' question phrasing never requires (t/tau=2 is fixed by the question itself, so e^(-t/tau)=e^(-2) regardless of tau's numeric value) -- redundant derivation, per Sec 3.1's dim4 boundary rule."
+claude-sonnet-5-ai-preview,claude-opus-4-8-D3RC8_001-no_step3-en-39,claude-opus-4-8,no_step3,en,D3RC8,D3RC8_001,4,True,fresh_api,"An uncharged capacitor (C = 100 μF) is connected in series with R = 2000 Ω and battery V₀ = 9 V at t = 0. Two time constants after the switch is closed (t = 2τ), find the voltage across the capacitor.",V_C_at_2tau = 7.782 V,,"**1. Identify the object/system under study.**
+
+An RC charging circuit: a capacitor C charging through resistor R from a battery V₀.
+
+**2. Identify all the minimum required variables.**
+
+- V₀ = 9 V (battery voltage)
+- R = 2000 Ω
+- C = 100 μF = 100 × 10⁻⁶ F
+- Time constant: τ = RC
+- Capacitor voltage: V_C(t) = V₀(1 − e^(−t/τ))
+- At t = 2τ: V_C = V₀(1 − e⁻²)
+
+**3. Substitute the values and compute.**
+
+τ = RC = (2000)(100 × 10⁻⁶) = 0.2 s (not needed numerically since t is given in units of τ)
+
+V_C = 9(1 − e⁻²)
+e⁻² = 0.13534
+V_C = 9(1 − 0.13534) = 9(0.86466)
+V_C ≈ 7.78 V
+
+**4. Check the result for physical reasonableness.**
+
+After 2τ the capacitor should be charged to about 86.5% of the battery voltage, which is well below the full 9 V and consistent with exponential charging. The value 7.78 V is reasonable.
+
+FINAL ANSWER: V_C = 7.78 V",1,1,1,0,1,,,,0,,"dim4 FAIL: computes numeric tau (and, in most responses, an absolute elapsed time in seconds) that the 't=2*tau' question phrasing never requires (t/tau=2 is fixed by the question itself, so e^(-t/tau)=e^(-2) regardless of tau's numeric value) -- redundant derivation, per Sec 3.1's dim4 boundary rule."
+claude-sonnet-5-ai-preview,deepseek-v4-pro-D3RC8_001-standard-en-40,deepseek-v4-pro,standard,en,D3RC8,D3RC8_001,4,True,fresh_api,"An uncharged capacitor (C = 100 μF) is connected in series with R = 2000 Ω and battery V₀ = 9 V at t = 0. Two time constants after the switch is closed (t = 2τ), find the voltage across the capacitor.",V_C_at_2tau = 7.782 V,,"1. Identify the object/system under study.
+The system is a series RC charging circuit consisting of an initially uncharged capacitor (C), a resistor (R), and a DC battery (V₀) connected at t = 0. The object of interest is the capacitor, specifically its voltage at t = 2τ.
+
+2. Identify all the minimum required variables.
+Capacitance: C = 100 μF = 100 × 10⁻⁶ F
+Resistance: R = 2000 Ω
+Battery (final) voltage: V₀ = 9 V
+Time constant: τ = RC
+Time of interest: t = 2τ
+Voltage across the capacitor: V_C(t) (to be determined)
+
+3. State the causal relationship (which quantity causes which).
+The battery voltage V₀ drives charge onto the capacitor through the resistor, causing the capacitor voltage to rise exponentially from zero toward V₀. The governing equation is:
+V_C(t) = V₀ (1 − e^(−t/τ))
+where τ = RC is the characteristic time constant.
+
+4. Substitute the values and compute.
+τ = R × C = 2000 Ω × (100 × 10⁻⁶ F) = 0.2 s
+t = 2τ = 0.4 s
+V_C(2τ) = 9 V × (1 − e^(−2))
+e^(−2) ≈ 0.1353
+V_C = 9 V × (1 − 0.1353) = 9 V × 0.8647 ≈ 7.782 V
+
+5. Check the result for physical reasonableness.
+At t = 2τ, standard RC charging theory predicts the capacitor voltage will be about 86.5% of the battery voltage. 86.5% of 9 V is ≈7.78 V. This is less than the source voltage and follows the expected exponential growth, consistent with a time constant of 0.2 s from the given R and C. The result is physically sound.
+
+FINAL ANSWER: V_C = 7.78 V",1,1,1,0,1,,,,0,,"dim4 FAIL: computes numeric tau (and, in most responses, an absolute elapsed time in seconds) that the 't=2*tau' question phrasing never requires (t/tau=2 is fixed by the question itself, so e^(-t/tau)=e^(-2) regardless of tau's numeric value) -- redundant derivation, per Sec 3.1's dim4 boundary rule."
+claude-sonnet-5-ai-preview,deepseek-v4-pro-D3RC8_001-no_step3-en-41,deepseek-v4-pro,no_step3,en,D3RC8,D3RC8_001,4,True,fresh_api,"An uncharged capacitor (C = 100 μF) is connected in series with R = 2000 Ω and battery V₀ = 9 V at t = 0. Two time constants after the switch is closed (t = 2τ), find the voltage across the capacitor.",V_C_at_2tau = 7.782 V,,"1. **Identify the object/system under study.**  
+   The system is a series RC circuit containing a resistor, an initially uncharged capacitor, and a DC battery. The switch is closed at \( t = 0 \), and we analyze the charging transient of the capacitor.
+
+2. **Identify all the minimum required variables.**  
+   - Battery voltage: \( V_0 = 9 \, \text{V} \)  
+   - Resistance: \( R = 2000 \, \Omega \)  
+   - Capacitance: \( C = 100 \, \mu\text{F} = 100 \times 10^{-6} \, \text{F} \)  
+   - Time constant: \( \tau = RC \)  
+   - Time elapsed: \( t = 2\tau \)  
+   - Capacitor voltage formula: \( V_C(t) = V_0 \left(1 - e^{-t/\tau}\right) \)
+
+3. **Substitute the values and compute.**  
+   \[
+   \tau = R C = (2000)(100 \times 10^{-6}) = 0.2 \, \text{s}
+   \]
+   At \( t = 2\tau \):
+   \[
+   V_C = 9 \left(1 - e^{-2}\right)
+   \]
+   Using \( e^{-2} \approx 0.13534 \):
+   \[
+   V_C = 9 \times (1 - 0.13534) = 9 \times 0.86466 \approx 7.78 \, \text{V}
+   \]
+
+4. **Check the result for physical reasonableness.**  
+   After two time constants, the capacitor voltage reaches approximately \( 1 - e^{-2} \approx 86.5\% \) of the battery voltage. \( 86.5\% \) of \( 9 \, \text{V} \) is about \( 7.78 \, \text{V} \), which is below the maximum \( 9 \, \text{V} \) and aligns perfectly with the expected exponential charging curve. The result is physically reasonable.
+
+FINAL ANSWER: V_C = 7.78 V",1,1,1,0,1,,,,0,,"dim4 FAIL: computes numeric tau (and, in most responses, an absolute elapsed time in seconds) that the 't=2*tau' question phrasing never requires (t/tau=2 is fixed by the question itself, so e^(-t/tau)=e^(-2) regardless of tau's numeric value) -- redundant derivation, per Sec 3.1's dim4 boundary rule."
+claude-sonnet-5-ai-preview,gpt-4o-D3RC8_002-standard-zh-42,gpt-4o,standard,zh,D3RC8,D3RC8_002,4,True,fresh_api,一个未充电的电容（C = 100 μF）与 R = 2000 Ω 和电源 V₀ = 6 V 在 t = 0 接通。经过两个时间常数（t = 2τ）后，求电容两端的电压。,V_C_at_2tau = 5.188 V,,"1. 确定所研究的对象/系统。
+   - 本题研究的对象是一个RC电路，其中包含一个电容（C）、一个电阻（R）和一个电源（V₀）。
+
+2. 找出所有最小必要变量。
+   - 电容值 \( C = 100 \, \mu F = 100 \times 10^{-6} \, F \)
+   - 电阻值 \( R = 2000 \, \Omega \)
+   - 电源电压 \( V₀ = 6 \, V \)
+   - 时间常数 \( \tau = R \times C \)
+   - 时间 \( t = 2\tau \)
+   - 电容两端的电压 \( V_c(t) \)
+
+3. 说明因果关系（哪个量导致哪个量）。
+   - 电源电压 \( V₀ \) 通过电阻 \( R \) 对电容 \( C \) 充电，导致电容两端的电压 \( V_c(t) \) 随时间变化。
+   - 时间常数 \( \tau \) 决定了电容充电的速率。
+
+4. 代入数值并计算。
+   - 计算时间常数 \( \tau \):
+     \[
+     \tau = R \times C = 2000 \, \Omega \times 100 \times 10^{-6} \, F = 0.2 \, s
+     \]
+   - 计算时间 \( t = 2\tau \):
+     \[
+     t = 2 \times 0.2 \, s = 0.4 \, s
+     \]
+   - 电容两端的电压 \( V_c(t) \) 在时间 \( t \) 的表达式为：
+     \[
+     V_c(t) = V₀ \left(1 - e^{-\frac{t}{\tau}}\right)
+     \]
+   - 代入数值计算 \( V_c(0.4 \, s) \):
+     \[
+     V_c(0.4 \, s) = 6 \, V \left(1 - e^{-\frac{0.4}{0.2}}\right) = 6 \, V \left(1 - e^{-2}\right)
+     \]
+   - 计算 \( e^{-2} \approx 0.1353 \):
+     \[
+     V_c(0.4 \, s) = 6 \, V \times (1 - 0.1353) = 6 \, V \times 0.8647 \approx 5.1882 \, V
+     \]
+
+5. 检验结果在物理上是否合理。
+   - 在 \( t = 2\tau \) 时，电容的电压应接近电源电压的 \( 86.47\% \)，这是合理的，因为电容在两个时间常数后已经接近完全充电。
+
+FINAL ANSWER: \( V_c \) = 5.1882 V",1,1,1,0,1,,,,0,,"dim4 FAIL: computes numeric tau (and, in most responses, an absolute elapsed time in seconds) that the 't=2*tau' question phrasing never requires (t/tau=2 is fixed by the question itself, so e^(-t/tau)=e^(-2) regardless of tau's numeric value) -- redundant derivation, per Sec 3.1's dim4 boundary rule."
+claude-sonnet-5-ai-preview,gpt-4o-D3RC8_002-no_step3-zh-43,gpt-4o,no_step3,zh,D3RC8,D3RC8_002,4,True,fresh_api,一个未充电的电容（C = 100 μF）与 R = 2000 Ω 和电源 V₀ = 6 V 在 t = 0 接通。经过两个时间常数（t = 2τ）后，求电容两端的电压。,V_C_at_2tau = 5.188 V,,"1. 确定所研究的对象/系统。
+   - 本题研究的对象是一个RC电路，其中包含一个电容（C）、一个电阻（R）和一个电源（V₀）。我们需要计算在电路接通后经过两个时间常数（t = 2τ）时，电容两端的电压。
+
+2. 找出所有最小必要变量。
+   - 电容值：C = 100 μF = 100 × 10⁻⁶ F
+   - 电阻值：R = 2000 Ω
+   - 电源电压：V₀ = 6 V
+   - 时间常数：τ = R × C
+   - 时间：t = 2τ
+   - 电容两端的电压：V(t)
+
+3. 代入数值并计算。
+   - 计算时间常数 τ：
+     \[
+     τ = R × C = 2000 Ω × 100 × 10⁻⁶ F = 0.2 \text{ s}
+     \]
+   - 计算时间 t = 2τ：
+     \[
+     t = 2τ = 2 × 0.2 \text{ s} = 0.4 \text{ s}
+     \]
+   - 电容两端的电压 V(t) 在 t = 2τ 时的表达式为：
+     \[
+     V(t) = V₀ \left(1 - e^{-\frac{t}{τ}}\right)
+     \]
+   - 代入数值计算 V(t)：
+     \[
+     V(t) = 6 \text{ V} \left(1 - e^{-\frac{0.4}{0.2}}\right) = 6 \text{ V} \left(1 - e^{-2}\right)
+     \]
+   - 计算 e^{-2} ≈ 0.1353：
+     \[
+     V(t) = 6 \text{ V} \left(1 - 0.1353\right) = 6 \text{ V} × 0.8647 ≈ 5.1882 \text{ V}
+     \]
+
+4. 检验结果在物理上是否合理。
+   - 在 t = 2τ 时，电容的电压应接近电源电压的 86.47%，这与计算结果一致。电容电压逐渐接近电源电压是符合RC电路充电特性的，因此结果在物理上是合理的。
+
+FINAL ANSWER: 电容两端的电压 = 5.1882 V",1,1,1,0,1,,,,0,,"dim4 FAIL: computes numeric tau (and, in most responses, an absolute elapsed time in seconds) that the 't=2*tau' question phrasing never requires (t/tau=2 is fixed by the question itself, so e^(-t/tau)=e^(-2) regardless of tau's numeric value) -- redundant derivation, per Sec 3.1's dim4 boundary rule."
+claude-sonnet-5-ai-preview,claude-opus-4-8-D3RC8_002-standard-zh-44,claude-opus-4-8,standard,zh,D3RC8,D3RC8_002,4,True,fresh_api,一个未充电的电容（C = 100 μF）与 R = 2000 Ω 和电源 V₀ = 6 V 在 t = 0 接通。经过两个时间常数（t = 2τ）后，求电容两端的电压。,V_C_at_2tau = 5.188 V,,"# 解答
+
+## 步骤1：确定研究对象/系统
+
+研究对象为 RC 串联充电电路，包括电容 C、电阻 R 和电源 V₀，重点关注电容两端的电压 V_C(t)。
+
+## 步骤2：找出所有最小必要变量
+
+- 电容：C = 100 μF = 100 × 10⁻⁶ F
+- 电阻：R = 2000 Ω
+- 电源电压：V₀ = 6 V
+- 时间常数：τ = RC
+- 所求时刻：t = 2τ
+- 待求量：电容电压 V_C(2τ)
+
+## 步骤3：说明因果关系
+
+- 电源电压 V₀ 驱动电荷通过电阻 R 向电容 C 充电。
+- 电阻 R 与电容 C 共同决定充电快慢，即时间常数 τ = RC。
+- 时间 t 决定充电进程，电容电压按指数规律上升：
+
+$$V_C(t) = V_0\left(1 - e^{-t/\tau}\right)$$
+
+因此，V₀、R、C 及 t 共同因果决定了 V_C。
+
+## 步骤4：代入数值并计算
+
+先计算时间常数（用于确认，最终结果不依赖具体 τ 数值）：
+
+$$\tau = RC = 2000 \times 100\times10^{-6} = 0.2\ \text{s}$$
+
+在 t = 2τ 时：
+
+$$V_C(2\tau) = V_0\left(1 - e^{-2\tau/\tau}\right) = V_0\left(1 - e^{-2}\right)$$
+
+代入数值：
+
+$$e^{-2} \approx 0.1353$$
+
+$$V_C = 6 \times (1 - 0.1353) = 6 \times 0.8647 \approx 5.19\ \text{V}$$
+
+## 步骤5：检验结果的物理合理性
+
+- 电容电压应介于 0 与 V₀ = 6 V 之间，5.19 V 落在此范围内，合理。
+- 经过 2τ，理论充电比例约为 86.5%，符合 RC 充电规律（1τ ≈ 63%，2τ ≈ 86%，5τ ≈ 99%）。
+- 结果单位为伏特，量纲正确。
+
+FINAL ANSWER: V_C = 5.19 V",1,1,1,0,1,,,,0,,"dim4 FAIL: computes numeric tau (and, in most responses, an absolute elapsed time in seconds) that the 't=2*tau' question phrasing never requires (t/tau=2 is fixed by the question itself, so e^(-t/tau)=e^(-2) regardless of tau's numeric value) -- redundant derivation, per Sec 3.1's dim4 boundary rule."
+claude-sonnet-5-ai-preview,claude-opus-4-8-D3RC8_002-no_step3-zh-45,claude-opus-4-8,no_step3,zh,D3RC8,D3RC8_002,4,True,fresh_api,一个未充电的电容（C = 100 μF）与 R = 2000 Ω 和电源 V₀ = 6 V 在 t = 0 接通。经过两个时间常数（t = 2τ）后，求电容两端的电压。,V_C_at_2tau = 5.188 V,,"# 解答
+
+## 步骤1：确定研究对象/系统
+
+研究对象是 RC 串联充电电路，包含电容 C、电阻 R 和电源 V₀。重点研究电容两端的电压随时间的变化。
+
+## 步骤2：找出所有最小必要变量
+
+**已知量：**
+- 电容 C = 100 μF = 100 × 10⁻⁶ F
+- 电阻 R = 2000 Ω
+- 电源电压 V₀ = 6 V
+- 时间 t = 2τ
+- 初始条件：电容未充电，V_C(0) = 0
+
+**物理规律（RC 充电电容电压公式）：**
+
+$$V_C(t) = V_0\left(1 - e^{-t/\tau}\right)$$
+
+其中时间常数：
+
+$$\tau = RC$$
+
+## 步骤3：代入数值并计算
+
+**计算时间常数：**
+
+$$\tau = RC = 2000 \times 100 \times 10^{-6} = 0.2 \text{ s}$$
+
+**当 t = 2τ 时：**
+
+$$V_C(2\tau) = V_0\left(1 - e^{-2\tau/\tau}\right) = V_0\left(1 - e^{-2}\right)$$
+
+代入数值：
+
+$$e^{-2} \approx 0.1353$$
+
+$$V_C(2\tau) = 6 \times (1 - 0.1353) = 6 \times 0.8647$$
+
+$$V_C(2\tau) \approx 5.19 \text{ V}$$
+
+## 步骤4：检验结果的物理合理性
+
+- 结果 5.19 V 在 0 与 V₀ = 6 V 之间 ✓（电容电压不可能超过电源电压）
+- 经过 2 个时间常数后，电容应充电约 86.5%，与理论值一致 ✓
+- 充电曲线是单调递增趋近于 V₀，5.19 V 接近但未达到 6 V，符合指数充电特性 ✓
+
+结果在物理上合理。
+
+---
+
+FINAL ANSWER: V_C = 5.19 V",1,1,1,0,1,,,,0,,"dim4 FAIL: computes numeric tau (and, in most responses, an absolute elapsed time in seconds) that the 't=2*tau' question phrasing never requires (t/tau=2 is fixed by the question itself, so e^(-t/tau)=e^(-2) regardless of tau's numeric value) -- redundant derivation, per Sec 3.1's dim4 boundary rule."
+claude-sonnet-5-ai-preview,deepseek-v4-pro-D3RC8_002-standard-zh-46,deepseek-v4-pro,standard,zh,D3RC8,D3RC8_002,4,True,fresh_api,一个未充电的电容（C = 100 μF）与 R = 2000 Ω 和电源 V₀ = 6 V 在 t = 0 接通。经过两个时间常数（t = 2τ）后，求电容两端的电压。,V_C_at_2tau = 5.188 V,,"1. 确定所研究的对象/系统：  
+   研究对象是一个RC串联充电电路中的电容。系统由未充电的电容（C = 100 μF）、电阻（R = 2000 Ω）和直流电源（V₀ = 6 V）组成，在 t = 0 时接通。
+
+2. 找出所有最小必要变量：  
+   - 电源电压：V₀ = 6 V  
+   - 电阻：R = 2000 Ω  
+   - 电容：C = 100 μF = 1 × 10⁻⁴ F  
+   - 时间常数：τ = R × C  
+   - 经过的时间：t = 2τ  
+   - 待求量：电容两端电压 V_c(t)
+
+3. 说明因果关系（哪个量导致哪个量）：  
+   电源电压 V₀ 通过电阻 R 对电容 C 充电。由于电容初始未充电，其两端电压从零开始按指数规律上升，上升速率由时间常数 τ = RC 决定。经过时间 t 后，电容电压由公式 V_c(t) = V₀ (1 − e^{-t/τ}) 确定。在此，R 和 C 的乘积决定 τ，τ 与 t 的比例决定电容电压接近电源电压的程度。
+
+4. 代入数值并计算：  
+   时间常数 τ = R × C = 2000 Ω × 100 × 10⁻⁶ F = 0.2 s  
+   经过时间 t = 2τ = 0.4 s  
+   电容两端电压：  
+   V_c(2τ) = V₀ (1 − e^{-2τ/τ}) = 6 V × (1 − e^{-2})  
+   e^{-2} ≈ 0.1353  
+   V_c(2τ) ≈ 6 × (1 − 0.1353) = 6 × 0.8647 = 5.1882 V ≈ 5.19 V
+
+5. 检验结果在物理上是否合理：  
+   RC充电电路中，经过一个时间常数电压升至约 63.2%，经过两个时间常数升至约 86.5%，最终值趋近于 6 V。6 V 的 86.5% 约为 5.19 V，计算结果与理论预期一致，且电路参数和过程均符合物理规律，结果合理。
+
+FINAL ANSWER: V_c = 5.19 V",1,1,1,0,1,,,,0,,"dim4 FAIL: computes numeric tau (and, in most responses, an absolute elapsed time in seconds) that the 't=2*tau' question phrasing never requires (t/tau=2 is fixed by the question itself, so e^(-t/tau)=e^(-2) regardless of tau's numeric value) -- redundant derivation, per Sec 3.1's dim4 boundary rule."
+claude-sonnet-5-ai-preview,deepseek-v4-pro-D3RC8_002-no_step3-zh-47,deepseek-v4-pro,no_step3,zh,D3RC8,D3RC8_002,4,True,fresh_api,一个未充电的电容（C = 100 μF）与 R = 2000 Ω 和电源 V₀ = 6 V 在 t = 0 接通。经过两个时间常数（t = 2τ）后，求电容两端的电压。,V_C_at_2tau = 5.188 V,,"1. 对象/系统：由电阻 R、电容 C 和直流电压源 V₀ 串联构成的 RC 充电电路。电容初始未充电。
+2. 最小必要变量：电源电压 V₀ = 6 V；时间常数 τ = RC；时间 t = 2τ；电容电压公式 Vc(t) = V₀(1 - e^{-t/τ})。
+3. 代入数值并计算：
+   τ = R × C = 2000 Ω × (100 × 10⁻⁶ F) = 0.2 s。
+   t = 2τ = 0.4 s。
+   Vc(2τ) = 6 V × (1 - e^{-2}) ≈ 6 × (1 - 0.135335) ≈ 6 × 0.864665 ≈ 5.19 V。
+4. 合理性检验：未充电电容经电阻充电，电压按指数规律从 0 趋向 6 V。t = τ 时电压约为 3.79 V，t = 2τ 时应约为 5.19 V，小于电源电压，符合预期。
+
+FINAL ANSWER: V_c = 5.19 V",1,1,1,0,1,,,,0,,"dim4 FAIL: computes numeric tau (and, in most responses, an absolute elapsed time in seconds) that the 't=2*tau' question phrasing never requires (t/tau=2 is fixed by the question itself, so e^(-t/tau)=e^(-2) regardless of tau's numeric value) -- redundant derivation, per Sec 3.1's dim4 boundary rule."
+claude-sonnet-5-ai-preview,gpt-4o-D3RC8_003-standard-en-48,gpt-4o,standard,en,D3RC8,D3RC8_003,4,True,fresh_api,"An uncharged capacitor (C = 10 μF) is connected in series with R = 2000 Ω and battery V₀ = 6 V at t = 0. Two time constants after the switch is closed (t = 2τ), find the voltage across the capacitor.",V_C_at_2tau = 5.188 V,,"To solve the problem, let's follow the specified five-step process:
+
+1. **Identify the object/system under study.**
+   - The system under study is an RC (resistor-capacitor) circuit consisting of a capacitor (C), a resistor (R), and a battery (V₀). We are interested in the voltage across the capacitor at a specific time after the circuit is closed.
+
+2. **Identify all the minimum required variables.**
+   - \( C = 10 \, \mu\text{F} = 10 \times 10^{-6} \, \text{F} \) (capacitance of the capacitor)
+   - \( R = 2000 \, \Omega \) (resistance)
+   - \( V_0 = 6 \, \text{V} \) (voltage of the battery)
+   - \( t = 2\tau \) (time after the switch is closed, where \(\tau\) is the time constant)
+   - \( \tau = RC \) (time constant of the circuit)
+   - \( V_c(t) \) (voltage across the capacitor at time \( t \))
+
+3. **State the causal relationship (which quantity causes which).**
+   - The voltage across the capacitor \( V_c(t) \) is caused by the charging process of the capacitor through the resistor. The voltage across the capacitor as a function of time is given by the equation:
+     \[
+     V_c(t) = V_0 \left(1 - e^{-t/\tau}\right)
+     \]
+   - Here, \( V_0 \) is the initial voltage provided by the battery, and \( \tau = RC \) is the time constant that determines the rate of charging.
+
+4. **Substitute the values and compute.**
+   - First, calculate the time constant \(\tau\):
+     \[
+     \tau = RC = 2000 \, \Omega \times 10 \times 10^{-6} \, \text{F} = 0.02 \, \text{s}
+     \]
+   - The time \( t = 2\tau = 2 \times 0.02 \, \text{s} = 0.04 \, \text{s} \).
+   - Substitute into the equation for \( V_c(t) \):
+     \[
+     V_c(0.04) = 6 \, \text{V} \left(1 - e^{-0.04/0.02}\right) = 6 \, \text{V} \left(1 - e^{-2}\right)
+     \]
+   - Calculate \( e^{-2} \approx 0.1353 \):
+     \[
+     V_c(0.04) = 6 \, \text{V} \left(1 - 0.1353\right) = 6 \, \text{V} \times 0.8647 \approx 5.1882 \, \text{V}
+     \]
+
+5. **Check the result for physical reasonableness.**
+   - The voltage across the capacitor should be less than the battery voltage \( V_0 = 6 \, \text{V} \) since the capacitor is still charging. The calculated voltage \( V_c(0.04) \approx 5.1882 \, \text{V} \) is reasonable as it is less than 6 V and greater than 0 V, indicating the capacitor is charging as expected.
+
+FINAL ANSWER: \( V_c = 5.1882 \, \text{V} \)",1,1,1,0,1,,,,0,,"dim4 FAIL: computes numeric tau (and, in most responses, an absolute elapsed time in seconds) that the 't=2*tau' question phrasing never requires (t/tau=2 is fixed by the question itself, so e^(-t/tau)=e^(-2) regardless of tau's numeric value) -- redundant derivation, per Sec 3.1's dim4 boundary rule."
+claude-sonnet-5-ai-preview,gpt-4o-D3RC8_003-no_step3-en-49,gpt-4o,no_step3,en,D3RC8,D3RC8_003,4,True,fresh_api,"An uncharged capacitor (C = 10 μF) is connected in series with R = 2000 Ω and battery V₀ = 6 V at t = 0. Two time constants after the switch is closed (t = 2τ), find the voltage across the capacitor.",V_C_at_2tau = 5.188 V,,"To solve this problem, we will follow the four-step process outlined:
+
+1. **Identify the object/system under study.**
+
+   The system under study is an RC (resistor-capacitor) circuit consisting of a capacitor (C), a resistor (R), and a battery (V₀). We are interested in finding the voltage across the capacitor at a specific time after the circuit is closed.
+
+2. **Identify all the minimum required variables.**
+
+   - Capacitance, \( C = 10 \, \mu\text{F} = 10 \times 10^{-6} \, \text{F} \)
+   - Resistance, \( R = 2000 \, \Omega \)
+   - Battery voltage, \( V_0 = 6 \, \text{V} \)
+   - Time constant, \( \tau = R \times C \)
+   - Time, \( t = 2\tau \)
+   - Voltage across the capacitor at time \( t \), \( V_c(t) \)
+
+3. **Substitute the values and compute.**
+
+   First, calculate the time constant \( \tau \):
+   \[
+   \tau = R \times C = 2000 \, \Omega \times 10 \times 10^{-6} \, \text{F} = 0.02 \, \text{s}
+   \]
+
+   The time \( t = 2\tau \) is:
+   \[
+   t = 2 \times 0.02 \, \text{s} = 0.04 \, \text{s}
+   \]
+
+   The voltage across the capacitor as a function of time is given by:
+   \[
+   V_c(t) = V_0 \left(1 - e^{-t/\tau}\right)
+   \]
+
+   Substitute \( t = 0.04 \, \text{s} \) and \( \tau = 0.02 \, \text{s} \):
+   \[
+   V_c(0.04) = 6 \, \text{V} \left(1 - e^{-0.04/0.02}\right) = 6 \, \text{V} \left(1 - e^{-2}\right)
+   \]
+
+   Calculate \( e^{-2} \):
+   \[
+   e^{-2} \approx 0.1353
+   \]
+
+   Therefore:
+   \[
+   V_c(0.04) = 6 \, \text{V} \times (1 - 0.1353) = 6 \, \text{V} \times 0.8647 \approx 5.1882 \, \text{V}
+   \]
+
+4. **Check the result for physical reasonableness.**
+
+   At \( t = 2\tau \), the capacitor should be significantly charged, but not fully charged. The voltage across the capacitor should be less than the battery voltage \( V_0 = 6 \, \text{V} \), which is consistent with our calculated value of approximately 5.1882 V. This result is physically reasonable.
+
+FINAL ANSWER: V_c = 5.1882 V",1,1,1,0,1,,,,0,,"dim4 FAIL: computes numeric tau (and, in most responses, an absolute elapsed time in seconds) that the 't=2*tau' question phrasing never requires (t/tau=2 is fixed by the question itself, so e^(-t/tau)=e^(-2) regardless of tau's numeric value) -- redundant derivation, per Sec 3.1's dim4 boundary rule."
+claude-sonnet-5-ai-preview,claude-opus-4-8-D3RC8_003-standard-en-50,claude-opus-4-8,standard,en,D3RC8,D3RC8_003,4,True,fresh_api,"An uncharged capacitor (C = 10 μF) is connected in series with R = 2000 Ω and battery V₀ = 6 V at t = 0. Two time constants after the switch is closed (t = 2τ), find the voltage across the capacitor.",V_C_at_2tau = 5.188 V,,"**1. Identify the object/system under study.**
+An RC charging circuit: a capacitor (C = 10 μF) charging through resistor R = 2000 Ω from a battery V₀ = 6 V.
+
+**2. Identify all the minimum required variables.**
+- C = 10 μF = 10 × 10⁻⁶ F
+- R = 2000 Ω
+- V₀ = 6 V
+- Time constant τ = RC
+- Time t = 2τ
+
+**3. State the causal relationship.**
+The battery voltage drives charge onto the capacitor through the resistor. The capacitor voltage rises exponentially:
+V_C(t) = V₀ (1 − e^(−t/τ))
+At t = 2τ, the exponent is −2.
+
+**4. Substitute the values and compute.**
+τ = RC = 2000 × 10 × 10⁻⁶ = 0.02 s (not needed numerically since t = 2τ)
+
+V_C(2τ) = V₀ (1 − e^(−2))
+e^(−2) = 0.13534
+V_C = 6 × (1 − 0.13534) = 6 × 0.86466 = 5.188 V
+
+**5. Check the result for physical reasonableness.**
+After 2 time constants the capacitor should be ~86.5% charged, approaching but below the source voltage of 6 V. The result 5.19 V < 6 V and > the 63% value (3.79 V) at 1τ, which is consistent.
+
+FINAL ANSWER: V_C = 5.19 V",1,1,1,0,1,,,,0,,"dim4 FAIL: computes numeric tau (and, in most responses, an absolute elapsed time in seconds) that the 't=2*tau' question phrasing never requires (t/tau=2 is fixed by the question itself, so e^(-t/tau)=e^(-2) regardless of tau's numeric value) -- redundant derivation, per Sec 3.1's dim4 boundary rule."
+claude-sonnet-5-ai-preview,claude-opus-4-8-D3RC8_003-no_step3-en-51,claude-opus-4-8,no_step3,en,D3RC8,D3RC8_003,4,True,fresh_api,"An uncharged capacitor (C = 10 μF) is connected in series with R = 2000 Ω and battery V₀ = 6 V at t = 0. Two time constants after the switch is closed (t = 2τ), find the voltage across the capacitor.",V_C_at_2tau = 5.188 V,,"# RC Charging Circuit Problem
+
+## Step 1: Identify the object/system under study
+The system is a series RC circuit consisting of a capacitor (C = 10 μF), a resistor (R = 2000 Ω), and a battery (V₀ = 6 V). We analyze the capacitor voltage during the charging process.
+
+## Step 2: Identify all the minimum required variables
+- Capacitance: C = 10 μF = 10 × 10⁻⁶ F
+- Resistance: R = 2000 Ω
+- Battery voltage: V₀ = 6 V
+- Time constant: τ = RC
+- Charging equation: V_C(t) = V₀(1 − e^(−t/τ))
+- Time of interest: t = 2τ
+
+## Step 3: Substitute the values and compute
+
+**Time constant:**
+$$\tau = RC = (2000\ \Omega)(10 \times 10^{-6}\ \text{F}) = 0.02\ \text{s}$$
+
+**Voltage at t = 2τ:**
+$$V_C = V_0\left(1 - e^{-t/\tau}\right) = V_0\left(1 - e^{-2}\right)$$
+
+$$V_C = 6\left(1 - e^{-2}\right) = 6\left(1 - 0.1353\right)$$
+
+$$V_C = 6 \times 0.8647 = 5.19\ \text{V}$$
+
+## Step 4: Check the result for physical reasonableness
+- At t = 2τ, the capacitor should be substantially charged (about 86.5% of maximum), which matches standard RC behavior.
+- The result (5.19 V) is less than the battery voltage (6 V), as expected since the capacitor can never exceed V₀.
+- The value is physically sensible for a capacitor approaching full charge.
+
+FINAL ANSWER: V_C = 5.19 V",1,1,1,0,1,,,,0,,"dim4 FAIL: computes numeric tau (and, in most responses, an absolute elapsed time in seconds) that the 't=2*tau' question phrasing never requires (t/tau=2 is fixed by the question itself, so e^(-t/tau)=e^(-2) regardless of tau's numeric value) -- redundant derivation, per Sec 3.1's dim4 boundary rule."
+claude-sonnet-5-ai-preview,deepseek-v4-pro-D3RC8_003-standard-en-52,deepseek-v4-pro,standard,en,D3RC8,D3RC8_003,4,True,fresh_api,"An uncharged capacitor (C = 10 μF) is connected in series with R = 2000 Ω and battery V₀ = 6 V at t = 0. Two time constants after the switch is closed (t = 2τ), find the voltage across the capacitor.",V_C_at_2tau = 5.188 V,,"1. Identify the object/system under study.  
+   The system is a series RC circuit consisting of a resistor and an initially uncharged capacitor connected to a DC voltage source (battery).
+
+2. Identify all the minimum required variables.  
+   - Resistance: \( R = 2000 \, \Omega \)  
+   - Capacitance: \( C = 10 \, \mu\text{F} = 10 \times 10^{-6} \, \text{F} \)  
+   - Battery voltage: \( V_0 = 6 \, \text{V} \)  
+   - Time elapsed: \( t = 2\tau \) (where \( \tau = RC \))  
+   - Voltage across the capacitor: \( V_c(t) \)  
+
+3. State the causal relationship (which quantity causes which).  
+   The battery voltage drives current through the resistor, causing charge to accumulate on the capacitor plates. The voltage across the capacitor rises exponentially over time according to \( V_c(t) = V_0 \left(1 - e^{-t / \tau}\right) \) with time constant \( \tau = RC \).
+
+4. Substitute the values and compute.  
+   \[
+   \tau = R \cdot C = 2000 \times 10 \times 10^{-6} = 0.02 \, \text{s}
+   \]
+   \[
+   t = 2\tau = 0.04 \, \text{s}
+   \]
+   \[
+   V_c(2\tau) = 6 \left(1 - e^{-2}\right)
+   \]
+   Using \( e^{-2} \approx 0.13534 \):
+   \[
+   V_c(2\tau) = 6 \times (1 - 0.13534) = 6 \times 0.86466 \approx 5.188 \, \text{V}
+   \]
+
+5. Check the result for physical reasonableness.  
+   At \( t=0 \), \( V_c = 0 \); as \( t \rightarrow \infty \), \( V_c \rightarrow 6 \, \text{V} \). After one time constant \( V_c \approx 3.79 \, \text{V} \); after two time constants \( V_c \approx 5.19 \, \text{V} \), which is closer to the final value, consistent with an exponential charging curve. The result is physically reasonable.
+
+FINAL ANSWER: V_c = 5.19 V",1,1,1,0,1,,,,0,,"dim4 FAIL: computes numeric tau (and, in most responses, an absolute elapsed time in seconds) that the 't=2*tau' question phrasing never requires (t/tau=2 is fixed by the question itself, so e^(-t/tau)=e^(-2) regardless of tau's numeric value) -- redundant derivation, per Sec 3.1's dim4 boundary rule."
+claude-sonnet-5-ai-preview,deepseek-v4-pro-D3RC8_003-no_step3-en-53,deepseek-v4-pro,no_step3,en,D3RC8,D3RC8_003,4,True,fresh_api,"An uncharged capacitor (C = 10 μF) is connected in series with R = 2000 Ω and battery V₀ = 6 V at t = 0. Two time constants after the switch is closed (t = 2τ), find the voltage across the capacitor.",V_C_at_2tau = 5.188 V,,"1. **Identify the object/system under study.**  
+   The system is a series RC circuit consisting of a resistor, an initially uncharged capacitor, and a DC voltage source (battery) connected at \( t = 0 \). The capacitor undergoes a charging transient.
+
+2. **Identify all the minimum required variables.**  
+   Given:  
+   - Capacitance, \( C = 10 \, \mu\text{F} = 10 \times 10^{-6} \, \text{F} \)  
+   - Resistance, \( R = 2000 \, \Omega \)  
+   - Battery voltage, \( V_0 = 6 \, \text{V} \)  
+   - Time of interest, \( t = 2\tau \) (where \( \tau = RC \))  
+   Required formula: Voltage across a charging capacitor, \( V_c(t) = V_0 \left(1 - e^{-t/\tau}\right) \).
+
+3. **Substitute the values and compute.**  
+   Time constant: \( \tau = R C = 2000 \times 10 \times 10^{-6} = 0.02 \, \text{s} \).  
+   At \( t = 2\tau \):  
+   \( V_c = 6 \, \text{V} \times \left(1 - e^{-2}\right) \).  
+   Using \( e^{-2} \approx 0.1353 \):  
+   \( V_c = 6 \times (1 - 0.1353) = 6 \times 0.8647 \approx 5.188 \, \text{V} \).
+
+4. **Check the result for physical reasonableness.**  
+   After one time constant (\( t = \tau \)), the capacitor voltage reaches ~63.2% of \( V_0 \) (\(\approx 3.79 \, \text{V}\)). After two time constants, it should be larger and approaching \( V_0 \) asymptotically. The computed value 5.19 V is ~86.5% of 6 V, which matches the theoretical expectation for an RC charging curve. The result is less than the battery voltage, so it is physically reasonable.
+
+FINAL ANSWER: V_c = 5.19 V",1,1,1,0,1,,,,0,,"dim4 FAIL: computes numeric tau (and, in most responses, an absolute elapsed time in seconds) that the 't=2*tau' question phrasing never requires (t/tau=2 is fixed by the question itself, so e^(-t/tau)=e^(-2) regardless of tau's numeric value) -- redundant derivation, per Sec 3.1's dim4 boundary rule."
+claude-sonnet-5-ai-preview,gpt-4o-D3RL8_001-standard-zh-54,gpt-4o,standard,zh,D3RL8,D3RL8_001,4,True,fresh_api,RL 电路：R = 10 Ω，L = 200 mH，电源 V₀ = 20 V。开关在 t = 0 闭合。经过两个时间常数（t = 2τ），求电感电流。,I_L_at_2tau = 1729.329 mA,,"要解答这个问题，我们将按照给定的五个步骤进行推理：
+
+1. **确定所研究的对象/系统。**
+   - 我们研究的是一个简单的 RL 串联电路，其中包括一个电阻 \( R \)、一个电感 \( L \) 和一个电源电压 \( V_0 \)。开关在 \( t = 0 \) 时闭合。
+
+2. **找出所有最小必要变量。**
+   - 电阻 \( R = 10 \, \Omega \)
+   - 电感 \( L = 200 \, \text{mH} = 0.2 \, \text{H} \)
+   - 电源电压 \( V_0 = 20 \, \text{V} \)
+   - 时间常数 \( \tau = \frac{L}{R} \)
+   - 时间 \( t = 2\tau \)
+   - 电感电流 \( I(t) \)
+
+3. **说明因果关系（哪个量导致哪个量）。**
+   - 当开关闭合时，电源电压 \( V_0 \) 施加在电路上，导致电流 \( I(t) \) 随时间增加。
+   - 电流 \( I(t) \) 的变化由电感 \( L \) 和电阻 \( R \) 决定。
+   - 电感电流 \( I(t) \) 的表达式为：\[ I(t) = \frac{V_0}{R} \left(1 - e^{-\frac{t}{\tau}}\right) \]
+
+4. **代入数值并计算。**
+   - 计算时间常数：\[ \tau = \frac{L}{R} = \frac{0.2}{10} = 0.02 \, \text{s} \]
+   - 计算 \( t = 2\tau = 2 \times 0.02 = 0.04 \, \text{s} \)
+   - 计算电感电流 \( I(t) \)：
+     \[
+     I(0.04) = \frac{20}{10} \left(1 - e^{-\frac{0.04}{0.02}}\right) = 2 \left(1 - e^{-2}\right)
+     \]
+   - 计算 \( e^{-2} \approx 0.1353 \)
+   - 代入计算：
+     \[
+     I(0.04) = 2 \times (1 - 0.1353) = 2 \times 0.8647 = 1.7294 \, \text{A}
+     \]
+
+5. **检验结果在物理上是否合理。**
+   - 在 \( t = 2\tau \) 时，电流应该接近其稳态值 \( \frac{V_0}{R} = 2 \, \text{A} \)，而 \( 1.7294 \, \text{A} \) 确实接近这个值，符合预期。
+
+FINAL ANSWER: 电感电流 = 1.7294 A",1,1,1,0,1,,,,0,,"dim4 FAIL: computes numeric tau (and, in most responses, an absolute elapsed time in seconds) that the 't=2*tau' question phrasing never requires (t/tau=2 is fixed by the question itself, so e^(-t/tau)=e^(-2) regardless of tau's numeric value) -- redundant derivation, per Sec 3.1's dim4 boundary rule."
+claude-sonnet-5-ai-preview,gpt-4o-D3RL8_001-no_step3-zh-55,gpt-4o,no_step3,zh,D3RL8,D3RL8_001,4,True,fresh_api,RL 电路：R = 10 Ω，L = 200 mH，电源 V₀ = 20 V。开关在 t = 0 闭合。经过两个时间常数（t = 2τ），求电感电流。,I_L_at_2tau = 1729.329 mA,,"要解决这个问题，我们需要分析一个简单的 RL 电路，其中电阻 R、电感 L 和电源 V₀ 连接在一起。开关在 t = 0 时闭合，我们需要计算经过两个时间常数（t = 2τ）时电感中的电流。
+
+1. **确定所研究的对象/系统。**
+
+   我们研究的对象是一个 RL 串联电路，包含一个电阻 R、一个电感 L 和一个电源 V₀。我们关注的是电感中的电流随时间的变化。
+
+2. **找出所有最小必要变量。**
+
+   - 电阻 R = 10 Ω
+   - 电感 L = 200 mH = 0.2 H
+   - 电源电压 V₀ = 20 V
+   - 时间常数 τ = L / R
+   - 时间 t = 2τ
+
+3. **代入数值并计算。**
+
+   首先计算时间常数 τ：
+   \[
+   τ = \frac{L}{R} = \frac{0.2 \, \text{H}}{10 \, \Omega} = 0.02 \, \text{s}
+   \]
+
+   经过两个时间常数的时间 t：
+   \[
+   t = 2τ = 2 \times 0.02 \, \text{s} = 0.04 \, \text{s}
+   \]
+
+   在 RL 电路中，电感电流 i(t) 随时间的变化可以用以下公式表示：
+   \[
+   i(t) = \frac{V₀}{R} \left(1 - e^{-\frac{t}{τ}}\right)
+   \]
+
+   代入已知数值计算 i(2τ)：
+   \[
+   i(2τ) = \frac{20 \, \text{V}}{10 \, \Omega} \left(1 - e^{-\frac{0.04 \, \text{s}}{0.02 \, \text{s}}}\right)
+   \]
+   \[
+   i(2τ) = 2 \, \text{A} \left(1 - e^{-2}\right)
+   \]
+
+   计算 \( e^{-2} \)：
+   \[
+   e^{-2} \approx 0.1353
+   \]
+
+   继续计算：
+   \[
+   i(2τ) = 2 \, \text{A} \times (1 - 0.1353) = 2 \, \text{A} \times 0.8647 = 1.7294 \, \text{A}
+   \]
+
+4. **检验结果在物理上是否合理。**
+
+   在 RL 电路中，电流从 0 开始逐渐增加，最终趋近于稳态电流 \( \frac{V₀}{R} = 2 \, \text{A} \)。经过两个时间常数，电流已经接近稳态值的 86.47%，这个结果是合理的。
+
+FINAL ANSWER: 电感电流 = 1.7294 A",1,1,1,0,1,,,,0,,"dim4 FAIL: computes numeric tau (and, in most responses, an absolute elapsed time in seconds) that the 't=2*tau' question phrasing never requires (t/tau=2 is fixed by the question itself, so e^(-t/tau)=e^(-2) regardless of tau's numeric value) -- redundant derivation, per Sec 3.1's dim4 boundary rule."
+claude-sonnet-5-ai-preview,claude-opus-4-8-D3RL8_001-standard-zh-56,claude-opus-4-8,standard,zh,D3RL8,D3RL8_001,4,True,fresh_api,RL 电路：R = 10 Ω，L = 200 mH，电源 V₀ = 20 V。开关在 t = 0 闭合。经过两个时间常数（t = 2τ），求电感电流。,I_L_at_2tau = 1729.329 mA,,"# RL电路电感电流求解
+
+## 步骤1：确定研究对象/系统
+
+研究对象为串联RL电路，包含电阻R、电感L和直流电源V₀。开关闭合后，电感电流随时间变化，需求t = 2τ时刻的电感电流。
+
+## 步骤2：找出所有最小必要变量
+
+- 电阻：R = 10 Ω
+- 电感：L = 200 mH = 0.2 H
+- 电源电压：V₀ = 20 V
+- 时间常数：τ = L/R
+- 稳态电流（最大电流）：I_max = V₀/R
+- 目标时刻：t = 2τ
+
+## 步骤3：说明因果关系
+
+- 电源电压V₀与电阻R **决定**稳态电流 I_max = V₀/R。
+- 电感L与电阻R **决定**时间常数 τ = L/R（表征电流增长快慢）。
+- RL电路电流增长规律 **导致**电流按指数上升：
+$$i(t) = I_{max}\left(1 - e^{-t/\tau}\right)$$
+- 在 t = 2τ 时，指数因子 e⁻² **决定**了电流达到稳态值的比例。
+
+## 步骤4：代入数值并计算
+
+**时间常数：**
+$$\tau = \frac{L}{R} = \frac{0.2}{10} = 0.02\ \text{s} = 20\ \text{ms}$$
+
+**稳态电流：**
+$$I_{max} = \frac{V_0}{R} = \frac{20}{10} = 2\ \text{A}$$
+
+**t = 2τ时的电流：**
+$$i(2\tau) = I_{max}\left(1 - e^{-2}\right) = 2 \times (1 - 0.1353)$$
+$$i(2\tau) = 2 \times 0.8647 = 1.729\ \text{A}$$
+
+## 步骤5：检验结果的物理合理性
+
+- 电流值 1.729 A 小于稳态值 2 A，符合电流单调上升但未达稳态的规律。✓
+- 经过2个时间常数，电流应达到稳态的约86.5%，即 2 × 0.865 ≈ 1.73 A，与计算一致。✓
+- 电流为正值且随时间趋近于I_max，符合电感""阻碍电流突变""的物理特性。✓
+
+结果物理上合理。
+
+FINAL ANSWER: i = 1.73 A",1,1,1,0,1,,,,0,,"dim4 FAIL: computes numeric tau (and, in most responses, an absolute elapsed time in seconds) that the 't=2*tau' question phrasing never requires (t/tau=2 is fixed by the question itself, so e^(-t/tau)=e^(-2) regardless of tau's numeric value) -- redundant derivation, per Sec 3.1's dim4 boundary rule."
+claude-sonnet-5-ai-preview,claude-opus-4-8-D3RL8_001-no_step3-zh-57,claude-opus-4-8,no_step3,zh,D3RL8,D3RL8_001,4,True,fresh_api,RL 电路：R = 10 Ω，L = 200 mH，电源 V₀ = 20 V。开关在 t = 0 闭合。经过两个时间常数（t = 2τ），求电感电流。,I_L_at_2tau = 1729.329 mA,,"# RL电路暂态分析
+
+## 步骤1：确定研究对象/系统
+
+研究对象为 RL 串联电路，包含电阻 R、电感 L 和直流电源 V₀。开关在 t = 0 闭合后，分析电感中电流随时间的变化，并求 t = 2τ 时刻的电感电流。
+
+## 步骤2：找出所有最小必要变量
+
+**已知量：**
+- 电阻 R = 10 Ω
+- 电感 L = 200 mH = 0.2 H
+- 电源电压 V₀ = 20 V
+- 时间点 t = 2τ
+
+**关键关系式：**
+
+时间常数：
+$$\tau = \frac{L}{R}$$
+
+稳态（最终）电流：
+$$I_0 = \frac{V_0}{R}$$
+
+电感电流随时间变化（零初始电流）：
+$$i(t) = I_0\left(1 - e^{-t/\tau}\right)$$
+
+在 t = 2τ 时：
+$$i(2\tau) = I_0\left(1 - e^{-2}\right)$$
+
+## 步骤3：代入数值并计算
+
+**时间常数：**
+$$\tau = \frac{0.2}{10} = 0.02\ \text{s} = 20\ \text{ms}$$
+
+**稳态电流：**
+$$I_0 = \frac{20}{10} = 2\ \text{A}$$
+
+**t = 2τ 时的电感电流：**
+$$i(2\tau) = 2 \times \left(1 - e^{-2}\right)$$
+
+其中 e⁻² ≈ 0.1353
+
+$$i(2\tau) = 2 \times (1 - 0.1353) = 2 \times 0.8647$$
+
+$$i(2\tau) \approx 1.729\ \text{A}$$
+
+## 步骤4：检验结果的物理合理性
+
+- 电流方向合理：初始为 0，逐渐增大趋向稳态值 2 A ✓
+- 经过 2τ 后，电流达到稳态值的约 86.5%，符合指数充电规律（1τ 约 63.2%，2τ 约 86.5%）✓
+- 结果 1.729 A 小于稳态值 2 A，物理上合理 ✓
+- 量纲正确，单位为安培 ✓
+
+结果在物理上完全合理。
+
+FINAL ANSWER: i(2τ) = 1.73 A",1,1,1,0,1,,,,0,,"dim4 FAIL: computes numeric tau (and, in most responses, an absolute elapsed time in seconds) that the 't=2*tau' question phrasing never requires (t/tau=2 is fixed by the question itself, so e^(-t/tau)=e^(-2) regardless of tau's numeric value) -- redundant derivation, per Sec 3.1's dim4 boundary rule."
+claude-sonnet-5-ai-preview,deepseek-v4-pro-D3RL8_001-standard-zh-58,deepseek-v4-pro,standard,zh,D3RL8,D3RL8_001,4,True,fresh_api,RL 电路：R = 10 Ω，L = 200 mH，电源 V₀ = 20 V。开关在 t = 0 闭合。经过两个时间常数（t = 2τ），求电感电流。,I_L_at_2tau = 1729.329 mA,,"1. **确定所研究的对象/系统**  
+   研究对象是一个RL串联电路，由电阻 \( R = 10 \, \Omega \)、电感 \( L = 200 \, \text{mH} \) 和直流电压源 \( V_0 = 20 \, \text{V} \) 组成。开关在 \( t = 0 \) 时闭合，电路接通直流电源。
+
+2. **找出所有最小必要变量**  
+   - 电阻 \( R = 10 \, \Omega \)  
+   - 电感 \( L = 200 \, \text{mH} = 0.2 \, \text{H} \)  
+   - 电源电压 \( V_0 = 20 \, \text{V} \)  
+   - 时间 \( t = 2\tau \)（其中 \( \tau \) 为时间常数）  
+   - 时间常数 \( \tau = \frac{L}{R} \)  
+   - 电感电流 \( i(t) \)  
+
+3. **说明因果关系**  
+   开关闭合后，直流电压源 \( V_0 \) 施加在RL串联电路两端，驱动电流流过电感。电感产生的自感电动势阻碍电流突变，使电流从零开始按指数规律逐渐增大，最终趋向稳态值 \( \frac{V_0}{R} \)。电流上升的快慢由时间常数 \( \tau = \frac{L}{R} \) 决定。经过两个时间常数（\( t = 2\tau \)），电流的大小取决于公式 \( i(t) = \frac{V_0}{R}\left(1 - e^{-t/\tau}\right) \)。
+
+4. **代入数值并计算**  
+   - 时间常数：\( \tau = \frac{L}{R} = \frac{0.2}{10} = 0.02 \, \text{s} \)  
+   - 稳态电流：\( I_{\text{final}} = \frac{V_0}{R} = \frac{20}{10} = 2 \, \text{A} \)  
+   - 在 \( t = 2\tau \) 时：  
+     \[
+     i(2\tau) = 2 \times \left(1 - e^{-2}\right)
+     \]
+     \( e^{-2} \approx 0.1353 \)，  
+     \( i(2\tau) \approx 2 \times (1 - 0.1353) = 2 \times 0.8647 = 1.7294 \, \text{A} \)
+
+5. **检验结果在物理上是否合理**  
+   算得电流约为 \( 1.73 \, \text{A} \)，小于稳态值 \( 2 \, \text{A} \)，且在 \( t = 2\tau \) 时电流达到稳态的约 \( 86.5\% \)，符合RL电路暂态过程的典型特性。单位与量纲均正确，结果合理。
+
+FINAL ANSWER: 电感电流 = 1.73 A",1,1,1,0,1,,,,0,,"dim4 FAIL: computes numeric tau (and, in most responses, an absolute elapsed time in seconds) that the 't=2*tau' question phrasing never requires (t/tau=2 is fixed by the question itself, so e^(-t/tau)=e^(-2) regardless of tau's numeric value) -- redundant derivation, per Sec 3.1's dim4 boundary rule."
+claude-sonnet-5-ai-preview,deepseek-v4-pro-D3RL8_001-no_step3-zh-59,deepseek-v4-pro,no_step3,zh,D3RL8,D3RL8_001,4,True,fresh_api,RL 电路：R = 10 Ω，L = 200 mH，电源 V₀ = 20 V。开关在 t = 0 闭合。经过两个时间常数（t = 2τ），求电感电流。,I_L_at_2tau = 1729.329 mA,,"1. **确定所研究的对象/系统**  
+   研究对象是一个由直流电压源 \( V_0 = 20\,\text{V} \)、电阻 \( R = 10\,\Omega \) 和电感 \( L = 200\,\text{mH} \) 组成的串联 RL 电路。开关在 \( t = 0 \) 时刻闭合，电路接通，电感开始充电。
+
+2. **找出所有最小必要变量**  
+   - 时间常数：\( \tau = \frac{L}{R} \)  
+   - 稳态电流（最终电流）：\( I_{\infty} = \frac{V_0}{R} \)  
+   - 给定时间：\( t = 2\tau \)  
+   - 电感电流的瞬态公式：\( i_L(t) = I_{\infty} \left(1 - e^{-t/\tau}\right) \)（适用于 \( t \ge 0 \)）
+
+3. **代入数值并计算**  
+   首先计算时间常数和稳态电流：  
+   \[
+   \tau = \frac{L}{R} = \frac{0.2\,\text{H}}{10\,\Omega} = 0.02\,\text{s}
+   \]
+   \[
+   I_{\infty} = \frac{20\,\text{V}}{10\,\Omega} = 2\,\text{A}
+   \]
+   在 \( t = 2\tau \) 时，电感电流为：  
+   \[
+   i_L(2\tau) = 2 \times \left(1 - e^{-2}\right)
+   \]
+   利用 \( e^{-2} \approx 0.1353 \)：  
+   \[
+   i_L(2\tau) \approx 2 \times (1 - 0.1353) = 2 \times 0.8647 = 1.7294\,\text{A}
+   \]
+   保留三位有效数字为 \( 1.73\,\text{A} \)。
+
+4. **检验结果在物理上是否合理**  
+   稳态电流为 \( 2\,\text{A} \)，经过 1 个时间常数电流约为稳态的 63.2%，经过 2 个时间常数约为 86.5%，即 \( 2 \times 0.865 = 1.73\,\text{A} \)。计算结果符合 RL 电路指数上升规律，且电流值没有超过稳态值，单位正确，结果合理。
+
+FINAL ANSWER: 电感电流 = 1.73 A",1,1,1,0,1,,,,0,,"dim4 FAIL: computes numeric tau (and, in most responses, an absolute elapsed time in seconds) that the 't=2*tau' question phrasing never requires (t/tau=2 is fixed by the question itself, so e^(-t/tau)=e^(-2) regardless of tau's numeric value) -- redundant derivation, per Sec 3.1's dim4 boundary rule."
+claude-sonnet-5-ai-preview,gpt-4o-D3RL8_002-standard-en-60,gpt-4o,standard,en,D3RL8,D3RL8_002,4,True,fresh_api,"An RL circuit has R = 50 Ω, L = 200 mH, and battery V₀ = 12 V. The switch is closed at t = 0. Two time constants later (t = 2τ), find the inductor current.",I_L_at_2tau = 207.52 mA,,"To solve the problem, let's follow the specified five-step process:
+
+1. **Identify the object/system under study.**  
+   The system under study is an RL circuit consisting of a resistor (R), an inductor (L), and a battery (V₀). The switch is closed at time t = 0, initiating the current flow through the circuit.
+
+2. **Identify all the minimum required variables.**  
+   - Resistance, \( R = 50 \, \Omega \)
+   - Inductance, \( L = 200 \, \text{mH} = 0.2 \, \text{H} \)
+   - Battery voltage, \( V_0 = 12 \, \text{V} \)
+   - Time constant, \( \tau = \frac{L}{R} \)
+   - Time, \( t = 2\tau \)
+   - Inductor current at time \( t \), \( I(t) \)
+
+3. **State the causal relationship (which quantity causes which).**  
+   The battery voltage \( V_0 \) causes a current to flow through the RL circuit. The current through the inductor as a function of time is given by the equation:
+   \[
+   I(t) = I_{\infty} \left(1 - e^{-\frac{t}{\tau}}\right)
+   \]
+   where \( I_{\infty} = \frac{V_0}{R} \) is the steady-state current, and \( \tau = \frac{L}{R} \) is the time constant of the circuit.
+
+4. **Substitute the values and compute.**  
+   First, calculate the time constant \( \tau \):
+   \[
+   \tau = \frac{L}{R} = \frac{0.2 \, \text{H}}{50 \, \Omega} = 0.004 \, \text{s}
+   \]
+   The time at which we want to find the current is \( t = 2\tau = 2 \times 0.004 \, \text{s} = 0.008 \, \text{s} \).
+
+   Calculate the steady-state current \( I_{\infty} \):
+   \[
+   I_{\infty} = \frac{V_0}{R} = \frac{12 \, \text{V}}{50 \, \Omega} = 0.24 \, \text{A}
+   \]
+
+   Substitute into the current equation:
+   \[
+   I(t) = 0.24 \, \text{A} \left(1 - e^{-\frac{0.008 \, \text{s}}{0.004 \, \text{s}}}\right)
+   \]
+   \[
+   I(t) = 0.24 \, \text{A} \left(1 - e^{-2}\right)
+   \]
+
+   Calculate \( e^{-2} \):
+   \[
+   e^{-2} \approx 0.1353
+   \]
+
+   Therefore, the current at \( t = 2\tau \) is:
+   \[
+   I(t) = 0.24 \, \text{A} \times (1 - 0.1353) = 0.24 \, \text{A} \times 0.8647 \approx 0.2075 \, \text{A}
+   \]
+
+5. **Check the result for physical reasonableness.**  
+   The calculated current \( I(t) \approx 0.2075 \, \text{A} \) is less than the steady-state current \( I_{\infty} = 0.24 \, \text{A} \), which is expected since the current is still rising towards its maximum value at \( t = 2\tau \). The value is reasonable given the exponential nature of the current growth in an RL circuit.
+
+FINAL ANSWER: I(t) = 0.2075 A",1,1,1,0,1,,,,0,,"dim4 FAIL: computes numeric tau (and, in most responses, an absolute elapsed time in seconds) that the 't=2*tau' question phrasing never requires (t/tau=2 is fixed by the question itself, so e^(-t/tau)=e^(-2) regardless of tau's numeric value) -- redundant derivation, per Sec 3.1's dim4 boundary rule."
+claude-sonnet-5-ai-preview,gpt-4o-D3RL8_002-no_step3-en-61,gpt-4o,no_step3,en,D3RL8,D3RL8_002,4,True,fresh_api,"An RL circuit has R = 50 Ω, L = 200 mH, and battery V₀ = 12 V. The switch is closed at t = 0. Two time constants later (t = 2τ), find the inductor current.",I_L_at_2tau = 207.52 mA,,"To solve the problem, we will follow the four-step process outlined:
+
+1. **Identify the object/system under study.**
+
+   The system under study is an RL circuit consisting of a resistor (R), an inductor (L), and a battery with voltage V₀. The switch is closed at time t = 0, and we are interested in finding the current through the inductor at time t = 2τ, where τ is the time constant of the circuit.
+
+2. **Identify all the minimum required variables.**
+
+   - Resistance, \( R = 50 \, \Omega \)
+   - Inductance, \( L = 200 \, \text{mH} = 0.2 \, \text{H} \)
+   - Battery voltage, \( V_0 = 12 \, \text{V} \)
+   - Time constant, \( \tau = \frac{L}{R} \)
+   - Time, \( t = 2\tau \)
+   - Inductor current at time \( t \), \( I(t) \)
+
+3. **Substitute the values and compute.**
+
+   First, calculate the time constant \( \tau \):
+   \[
+   \tau = \frac{L}{R} = \frac{0.2 \, \text{H}}{50 \, \Omega} = 0.004 \, \text{s}
+   \]
+
+   The current through the inductor as a function of time \( t \) is given by:
+   \[
+   I(t) = \frac{V_0}{R} \left(1 - e^{-\frac{t}{\tau}}\right)
+   \]
+
+   Substitute \( t = 2\tau \):
+   \[
+   I(2\tau) = \frac{12 \, \text{V}}{50 \, \Omega} \left(1 - e^{-\frac{2\tau}{\tau}}\right)
+   \]
+
+   Simplify the expression:
+   \[
+   I(2\tau) = \frac{12}{50} \left(1 - e^{-2}\right)
+   \]
+
+   Calculate the numerical value:
+   \[
+   I(2\tau) = 0.24 \left(1 - e^{-2}\right)
+   \]
+
+   Using \( e^{-2} \approx 0.1353 \):
+   \[
+   I(2\tau) = 0.24 \times (1 - 0.1353) = 0.24 \times 0.8647 \approx 0.2075 \, \text{A}
+   \]
+
+4. **Check the result for physical reasonableness.**
+
+   The time constant \( \tau \) is small, indicating the circuit reaches a steady state quickly. At \( t = 2\tau \), the current should be close to its maximum value, \( \frac{V_0}{R} = 0.24 \, \text{A} \). The calculated current \( 0.2075 \, \text{A} \) is reasonable as it is less than the maximum and consistent with the exponential approach to steady state.
+
+FINAL ANSWER: I(2τ) = 0.2075 A",1,1,1,0,1,,,,0,,"dim4 FAIL: computes numeric tau (and, in most responses, an absolute elapsed time in seconds) that the 't=2*tau' question phrasing never requires (t/tau=2 is fixed by the question itself, so e^(-t/tau)=e^(-2) regardless of tau's numeric value) -- redundant derivation, per Sec 3.1's dim4 boundary rule."
+claude-sonnet-5-ai-preview,claude-opus-4-8-D3RL8_002-standard-en-62,claude-opus-4-8,standard,en,D3RL8,D3RL8_002,4,True,fresh_api,"An RL circuit has R = 50 Ω, L = 200 mH, and battery V₀ = 12 V. The switch is closed at t = 0. Two time constants later (t = 2τ), find the inductor current.",I_L_at_2tau = 207.52 mA,,"# RL Circuit Analysis
+
+## Step 1: Identify the object/system under study
+The system is a series RL circuit with a resistor, inductor, and battery, where the switch is closed at t = 0, causing current to build up through the inductor.
+
+## Step 2: Identify all the minimum required variables
+- Resistance: R = 50 Ω
+- Inductance: L = 200 mH = 0.200 H
+- Battery voltage: V₀ = 12 V
+- Time: t = 2τ (two time constants)
+- Time constant: τ = L/R
+- Maximum (steady-state) current: I_max = V₀/R
+- Inductor current at time t: I(t)
+
+## Step 3: State the causal relationship
+The battery voltage drives current through the circuit. The inductor opposes changes in current, causing the current to rise exponentially toward its maximum value. The governing relationship is:
+
+$$I(t) = \frac{V_0}{R}\left(1 - e^{-t/\tau}\right)$$
+
+At t = 2τ, the exponent becomes −2, so:
+
+$$I(2\tau) = \frac{V_0}{R}\left(1 - e^{-2}\right)$$
+
+## Step 4: Substitute the values and compute
+Maximum current:
+$$I_{max} = \frac{V_0}{R} = \frac{12}{50} = 0.24 \text{ A}$$
+
+Evaluate the exponential factor:
+$$e^{-2} = 0.1353$$
+
+Compute the current:
+$$I(2\tau) = 0.24 \times (1 - 0.1353) = 0.24 \times 0.8647$$
+$$I(2\tau) = 0.2075 \text{ A} \approx 0.208 \text{ A}$$
+
+## Step 5: Check the result for physical reasonableness
+- The maximum possible current is 0.24 A, and our answer (0.208 A) is less than this — correct.
+- After 2 time constants, the current should reach about 86.5% of maximum: 0.865 × 0.24 = 0.208 A — consistent.
+- The current is positive and rising toward steady state, as expected for a charging RL circuit. ✓
+
+FINAL ANSWER: I = 0.208 A",1,1,1,0,1,,,,0,,"dim4 FAIL: computes numeric tau (and, in most responses, an absolute elapsed time in seconds) that the 't=2*tau' question phrasing never requires (t/tau=2 is fixed by the question itself, so e^(-t/tau)=e^(-2) regardless of tau's numeric value) -- redundant derivation, per Sec 3.1's dim4 boundary rule."
+claude-sonnet-5-ai-preview,claude-opus-4-8-D3RL8_002-no_step3-en-63,claude-opus-4-8,no_step3,en,D3RL8,D3RL8_002,4,True,fresh_api,"An RL circuit has R = 50 Ω, L = 200 mH, and battery V₀ = 12 V. The switch is closed at t = 0. Two time constants later (t = 2τ), find the inductor current.",I_L_at_2tau = 207.52 mA,,"# Solving the RL Circuit Problem
+
+## Step 1: Identify the object/system under study
+The system is a series RL circuit consisting of a resistor R, inductor L, and battery V₀, energizing after the switch closes at t = 0. We analyze the current through the inductor at t = 2τ.
+
+## Step 2: Identify all the minimum required variables
+- Resistance: R = 50 Ω
+- Inductance: L = 200 mH = 0.200 H
+- Battery voltage: V₀ = 12 V
+- Time constant: τ = L/R
+- Final (steady-state) current: I_max = V₀/R
+- Current equation for charging inductor: I(t) = I_max(1 − e^(−t/τ))
+- At t = 2τ, so t/τ = 2
+
+## Step 3: Substitute the values and compute
+
+**Maximum current:**
+$$I_{max} = \frac{V_0}{R} = \frac{12}{50} = 0.240 \text{ A}$$
+
+**Current at t = 2τ:**
+$$I(2\tau) = I_{max}(1 - e^{-2})$$
+$$I(2\tau) = 0.240 \times (1 - 0.1353)$$
+$$I(2\tau) = 0.240 \times 0.8647$$
+$$I(2\tau) = 0.2075 \text{ A}$$
+
+(For reference, τ = L/R = 0.200/50 = 4.0 ms, so t = 8.0 ms.)
+
+## Step 4: Check the result for physical reasonableness
+- The current starts at 0 and rises toward I_max = 0.240 A. ✓
+- After 2τ, the current should reach about 86.5% of maximum, which is a well-known value for exponential growth. ✓
+- The computed value 0.2075 A is indeed 86.5% of 0.240 A. ✓
+- The result is less than I_max, as expected for a still-charging inductor. ✓
+
+The answer is physically reasonable.
+
+FINAL ANSWER: I(2τ) = 0.208 A",1,1,1,0,1,,,,0,,"dim4 FAIL: computes numeric tau (and, in most responses, an absolute elapsed time in seconds) that the 't=2*tau' question phrasing never requires (t/tau=2 is fixed by the question itself, so e^(-t/tau)=e^(-2) regardless of tau's numeric value) -- redundant derivation, per Sec 3.1's dim4 boundary rule."
+claude-sonnet-5-ai-preview,deepseek-v4-pro-D3RL8_002-standard-en-64,deepseek-v4-pro,standard,en,D3RL8,D3RL8_002,4,True,fresh_api,"An RL circuit has R = 50 Ω, L = 200 mH, and battery V₀ = 12 V. The switch is closed at t = 0. Two time constants later (t = 2τ), find the inductor current.",I_L_at_2tau = 207.52 mA,,"1. The system under study is a series RL circuit with a DC voltage source; specifically, we analyze the inductor current after the switch is closed at t = 0.
+2. Minimum required variables: resistance R = 50 Ω, inductance L = 200 mH = 0.2 H, battery voltage V₀ = 12 V, time constant τ = L/R, and time t = 2τ.
+3. The battery voltage drives current through the resistor and inductor. The inductor opposes sudden changes in current, causing the current to rise exponentially from zero to a steady-state value. The causal relationship (governed by Kirchhoff's loop rule and the inductor equation V_L = L di/dt) gives the current as a function of time: i(t) = (V₀/R)(1 − e^(−t/τ)) with τ = L/R.
+4. Compute τ = L/R = 0.2 H / 50 Ω = 0.004 s. At t = 2τ, i(2τ) = (12 V / 50 Ω)(1 − e^(−2)) = 0.24 A × (1 − 1/e²). e² ≈ 7.389, so 1 − 1/e² ≈ 0.8647. Then i ≈ 0.24 × 0.8647 = 0.2075 A ≈ 0.208 A.
+5. At t=0 the current is 0 A, and as t→∞ it saturates at 0.24 A (V₀/R). At t=2τ, the current reaches ~86.5% of the maximum, which is physically consistent with the exponential charging behavior of an RL circuit. The magnitude is below the steady-state value, and the result is reasonable.
+FINAL ANSWER: I = 0.208 A",1,1,1,0,1,,,,0,,"dim4 FAIL: computes numeric tau (and, in most responses, an absolute elapsed time in seconds) that the 't=2*tau' question phrasing never requires (t/tau=2 is fixed by the question itself, so e^(-t/tau)=e^(-2) regardless of tau's numeric value) -- redundant derivation, per Sec 3.1's dim4 boundary rule."
+claude-sonnet-5-ai-preview,deepseek-v4-pro-D3RL8_002-no_step3-en-65,deepseek-v4-pro,no_step3,en,D3RL8,D3RL8_002,4,True,fresh_api,"An RL circuit has R = 50 Ω, L = 200 mH, and battery V₀ = 12 V. The switch is closed at t = 0. Two time constants later (t = 2τ), find the inductor current.",I_L_at_2tau = 207.52 mA,,"1. **Identify the object/system under study.**  
+   The system is a series RL circuit consisting of a resistor (R), an inductor (L), and a DC battery (V₀). The switch closes at \( t = 0 \), and we analyze the transient current through the inductor.
+
+2. **Identify all the minimum required variables.**  
+   - Resistance, \( R = 50 \, \Omega \)  
+   - Inductance, \( L = 200 \, \text{mH} = 0.2 \, \text{H} \)  
+   - Battery voltage, \( V_0 = 12 \, \text{V} \)  
+   - Time constant, \( \tau = \frac{L}{R} \)  
+   - Time of interest, \( t = 2\tau \)  
+   - Formula for current in an RL circuit: \( I(t) = \frac{V_0}{R}\left(1 - e^{-t/\tau}\right) \)
+
+3. **Substitute the values and compute.**  
+   - Time constant: \( \tau = \frac{0.2}{50} = 0.004 \, \text{s} \) (not explicitly needed as we use \( t = 2\tau \))  
+   - At \( t = 2\tau \):  
+     \[
+     I = \frac{12}{50} \left(1 - e^{-2}\right) = 0.24 \times \left(1 - \frac{1}{e^2}\right)
+     \]
+     \( e^2 \approx 7.389 \), so \( 1/e^2 \approx 0.1353 \).  
+     \( 1 - 0.1353 = 0.8647 \)  
+     \( I = 0.24 \times 0.8647 = 0.2075 \, \text{A} \)
+
+4. **Check the result for physical reasonableness.**  
+   The maximum steady-state current is \( V_0/R = 0.24 \, \text{A} \). After two time constants, the current should reach approximately \( 1 - e^{-2} \approx 86.5\% \) of the maximum, which is \( \approx 0.208 \, \text{A} \). The computed value aligns perfectly with this expectation.
+
+FINAL ANSWER: I = 0.208 A",1,1,1,0,1,,,,0,,"dim4 FAIL: computes numeric tau (and, in most responses, an absolute elapsed time in seconds) that the 't=2*tau' question phrasing never requires (t/tau=2 is fixed by the question itself, so e^(-t/tau)=e^(-2) regardless of tau's numeric value) -- redundant derivation, per Sec 3.1's dim4 boundary rule."
+claude-sonnet-5-ai-preview,gpt-4o-D3RL8_003-standard-zh-66,gpt-4o,standard,zh,D3RL8,D3RL8_003,4,True,fresh_api,RL 电路：R = 100 Ω，L = 1000 mH，电源 V₀ = 10 V。开关在 t = 0 闭合。经过两个时间常数（t = 2τ），求电感电流。,I_L_at_2tau = 86.466 mA,,"要解决这个问题，我们需要分析一个简单的 RL 电路，其中电阻 R、电感 L 和电源 V₀ 连接在一起。我们将按照给定的步骤进行推理。
+
+### 1. 确定所研究的对象/系统。
+我们研究的对象是一个 RL 串联电路，其中包括一个电阻 R、一个电感 L 和一个直流电源 V₀。我们关注的是电感中的电流随时间的变化。
+
+### 2. 找出所有最小必要变量。
+- 电阻 R = 100 Ω
+- 电感 L = 1000 mH = 1 H
+- 电源电压 V₀ = 10 V
+- 时间常数 τ = L/R
+- 时间 t = 2τ
+- 电感电流 I(t)
+
+### 3. 说明因果关系（哪个量导致哪个量）。
+在 RL 电路中，当开关在 t = 0 闭合时，电源电压 V₀ 施加在电路上，导致电流开始流过电感和电阻。电流 I(t) 随时间增加，遵循指数增长规律。电感电流 I(t) 的表达式为：
+\[ I(t) = \frac{V₀}{R} \left(1 - e^{-\frac{t}{\tau}}\right) \]
+其中 τ = L/R 是时间常数。
+
+### 4. 代入数值并计算。
+首先计算时间常数 τ：
+\[ \tau = \frac{L}{R} = \frac{1 \, \text{H}}{100 \, \Omega} = 0.01 \, \text{s} \]
+
+计算 t = 2τ：
+\[ t = 2\tau = 2 \times 0.01 \, \text{s} = 0.02 \, \text{s} \]
+
+代入电感电流公式：
+\[ I(t) = \frac{V₀}{R} \left(1 - e^{-\frac{t}{\tau}}\right) \]
+\[ I(0.02) = \frac{10 \, \text{V}}{100 \, \Omega} \left(1 - e^{-\frac{0.02}{0.01}}\right) \]
+\[ I(0.02) = 0.1 \, \text{A} \left(1 - e^{-2}\right) \]
+
+计算 \( e^{-2} \)：
+\[ e^{-2} \approx 0.1353 \]
+
+因此：
+\[ I(0.02) = 0.1 \, \text{A} \times (1 - 0.1353) \]
+\[ I(0.02) = 0.1 \, \text{A} \times 0.8647 \]
+\[ I(0.02) \approx 0.08647 \, \text{A} \]
+
+### 5. 检验结果在物理上是否合理。
+在 t = 2τ 时，电流已经接近其最大值（稳态值），即 V₀/R = 0.1 A 的 86.47%。这与 RL 电路的特性一致，因为在两个时间常数后，电流应该接近其最终稳态值。
+
+FINAL ANSWER: 电感电流 I = 0.08647 A",1,1,1,0,1,,,,0,,"dim4 FAIL: computes numeric tau (and, in most responses, an absolute elapsed time in seconds) that the 't=2*tau' question phrasing never requires (t/tau=2 is fixed by the question itself, so e^(-t/tau)=e^(-2) regardless of tau's numeric value) -- redundant derivation, per Sec 3.1's dim4 boundary rule."
+claude-sonnet-5-ai-preview,gpt-4o-D3RL8_003-no_step3-zh-67,gpt-4o,no_step3,zh,D3RL8,D3RL8_003,4,True,fresh_api,RL 电路：R = 100 Ω，L = 1000 mH，电源 V₀ = 10 V。开关在 t = 0 闭合。经过两个时间常数（t = 2τ），求电感电流。,I_L_at_2tau = 86.466 mA,,"要解决这个问题，我们需要分析一个简单的RL电路，其中电阻R、电感L和电源V₀串联连接。我们将按照给定的步骤进行推理。
+
+### 1. 确定所研究的对象/系统。
+我们研究的对象是一个RL串联电路。该电路由一个电阻R、一个电感L和一个直流电源V₀组成。开关在t = 0时闭合，电流开始在电路中流动。
+
+### 2. 找出所有最小必要变量。
+- 电阻 \( R = 100 \, \Omega \)
+- 电感 \( L = 1000 \, \text{mH} = 1 \, \text{H} \)
+- 电源电压 \( V_0 = 10 \, \text{V} \)
+- 时间常数 \( \tau = \frac{L}{R} \)
+- 时间 \( t = 2\tau \)
+- 电感电流 \( I(t) \)
+
+### 3. 代入数值并计算。
+首先，计算时间常数 \(\tau\):
+\[
+\tau = \frac{L}{R} = \frac{1 \, \text{H}}{100 \, \Omega} = 0.01 \, \text{s}
+\]
+
+在t = 2τ时，电感电流 \( I(t) \) 的表达式为：
+\[
+I(t) = I_0 \left(1 - e^{-\frac{t}{\tau}}\right)
+\]
+其中 \( I_0 = \frac{V_0}{R} = \frac{10 \, \text{V}}{100 \, \Omega} = 0.1 \, \text{A} \)。
+
+代入 \( t = 2\tau = 0.02 \, \text{s} \)：
+\[
+I(0.02) = 0.1 \left(1 - e^{-\frac{0.02}{0.01}}\right) = 0.1 \left(1 - e^{-2}\right)
+\]
+
+计算 \( e^{-2} \approx 0.1353 \)，因此：
+\[
+I(0.02) = 0.1 \times (1 - 0.1353) = 0.1 \times 0.8647 = 0.08647 \, \text{A}
+\]
+
+### 4. 检验结果在物理上是否合理。
+在t = 2τ时，电流已经接近稳态电流的86.47%，这与RL电路的特性一致，因为经过两个时间常数后，电流应该接近其最大值的86.47%。因此，计算结果在物理上是合理的。
+
+FINAL ANSWER: 电感电流 = 0.08647 A",1,1,1,0,1,,,,0,,"dim4 FAIL: computes numeric tau (and, in most responses, an absolute elapsed time in seconds) that the 't=2*tau' question phrasing never requires (t/tau=2 is fixed by the question itself, so e^(-t/tau)=e^(-2) regardless of tau's numeric value) -- redundant derivation, per Sec 3.1's dim4 boundary rule."
+claude-sonnet-5-ai-preview,claude-opus-4-8-D3RL8_003-standard-zh-68,claude-opus-4-8,standard,zh,D3RL8,D3RL8_003,4,True,fresh_api,RL 电路：R = 100 Ω，L = 1000 mH，电源 V₀ = 10 V。开关在 t = 0 闭合。经过两个时间常数（t = 2τ），求电感电流。,I_L_at_2tau = 86.466 mA,,"# RL 电路分析
+
+## 步骤1：确定研究对象/系统
+
+研究对象是串联 RL 电路，包含电阻 R、电感 L 和电源 V₀，开关在 t=0 闭合后的电感电流 I(t)。
+
+## 步骤2：找出所有最小必要变量
+
+- 电阻：R = 100 Ω
+- 电感：L = 1000 mH = 1 H
+- 电源电压：V₀ = 10 V
+- 时间常数：τ = L/R
+- 最终稳态电流：I_max = V₀/R
+- 目标时刻：t = 2τ
+
+## 步骤3：说明因果关系
+
+- 电源 V₀ 驱动电流，但电感 L 阻碍电流的突变（自感电动势）。
+- 时间常数 τ = L/R 由 L 和 R 共同决定，表征电流增长快慢。
+- 电流随时间按指数规律上升：
+$$I(t) = \frac{V_0}{R}\left(1 - e^{-t/\tau}\right)$$
+- 在 t = 2τ 时，指数项 e^(-2) 决定了电流达到稳态值的百分比。
+
+## 步骤4：代入数值并计算
+
+**时间常数：**
+$$\tau = \frac{L}{R} = \frac{1\text{ H}}{100\ \Omega} = 0.01\text{ s} = 10\text{ ms}$$
+
+**稳态电流：**
+$$I_{max} = \frac{V_0}{R} = \frac{10\text{ V}}{100\ \Omega} = 0.1\text{ A}$$
+
+**在 t = 2τ 时：**
+$$I(2\tau) = I_{max}\left(1 - e^{-2}\right)$$
+
+计算 e^(-2) ≈ 0.1353：
+$$I(2\tau) = 0.1 \times (1 - 0.1353) = 0.1 \times 0.8647$$
+$$I(2\tau) \approx 0.0865\text{ A} = 86.5\text{ mA}$$
+
+## 步骤5：检验结果的物理合理性
+
+- 电流值 0.0865 A 小于稳态最大值 0.1 A，符合充电过程尚未完成的物理事实。✓
+- 经过 2τ 后电流达到稳态的约 86.5%，这与 RL 电路指数增长规律（1τ约63%，2τ约86.5%，5τ约99%）一致。✓
+- 电流为正且方向由电源驱动，合理。✓
+
+---
+
+FINAL ANSWER: I(2τ) = 0.0865 A",1,1,1,0,1,,,,0,,"dim4 FAIL: computes numeric tau (and, in most responses, an absolute elapsed time in seconds) that the 't=2*tau' question phrasing never requires (t/tau=2 is fixed by the question itself, so e^(-t/tau)=e^(-2) regardless of tau's numeric value) -- redundant derivation, per Sec 3.1's dim4 boundary rule."
+claude-sonnet-5-ai-preview,claude-opus-4-8-D3RL8_003-no_step3-zh-69,claude-opus-4-8,no_step3,zh,D3RL8,D3RL8_003,4,True,fresh_api,RL 电路：R = 100 Ω，L = 1000 mH，电源 V₀ = 10 V。开关在 t = 0 闭合。经过两个时间常数（t = 2τ），求电感电流。,I_L_at_2tau = 86.466 mA,,"# RL电路暂态分析
+
+## 步骤1：确定研究对象/系统
+
+研究对象为串联 RL 电路，包含电阻 R、电感 L 和直流电源 V₀。开关在 t = 0 闭合后，分析流过电感的电流随时间的变化。
+
+## 步骤2：找出所有最小必要变量
+
+**已知量：**
+- 电阻 R = 100 Ω
+- 电感 L = 1000 mH = 1 H
+- 电源电压 V₀ = 10 V
+- 时刻 t = 2τ
+
+**关键关系式：**
+
+时间常数：
+$$\tau = \frac{L}{R}$$
+
+稳态电流（最终电流）：
+$$I_{max} = \frac{V_0}{R}$$
+
+RL 电路电流增长方程：
+$$I(t) = I_{max}\left(1 - e^{-t/\tau}\right)$$
+
+## 步骤3：代入数值并计算
+
+**计算时间常数：**
+$$\tau = \frac{L}{R} = \frac{1\ \text{H}}{100\ \Omega} = 0.01\ \text{s} = 10\ \text{ms}$$
+
+**计算稳态电流：**
+$$I_{max} = \frac{V_0}{R} = \frac{10\ \text{V}}{100\ \Omega} = 0.1\ \text{A} = 100\ \text{mA}$$
+
+**计算 t = 2τ 时的电流：**
+$$I(2\tau) = I_{max}\left(1 - e^{-2\tau/\tau}\right) = 0.1 \times \left(1 - e^{-2}\right)$$
+
+其中 $e^{-2} \approx 0.1353$
+
+$$I(2\tau) = 0.1 \times (1 - 0.1353) = 0.1 \times 0.8647$$
+
+$$I(2\tau) \approx 0.08647\ \text{A} \approx 86.5\ \text{mA}$$
+
+## 步骤4：检验结果的物理合理性
+
+- ✅ 电流值 86.5 mA 小于稳态电流 100 mA，符合电流单调增长趋势。
+- ✅ 经过 2τ，理论上应达到稳态的 86.5%，与计算结果一致。
+- ✅ 电流方向和量级合理，随时间趋于 I_max = 100 mA。
+- ✅ 单位正确，物理上完全合理。
+
+## 结论
+
+FINAL ANSWER: I = 0.0865 A",1,1,1,0,1,,,,0,,"dim4 FAIL: computes numeric tau (and, in most responses, an absolute elapsed time in seconds) that the 't=2*tau' question phrasing never requires (t/tau=2 is fixed by the question itself, so e^(-t/tau)=e^(-2) regardless of tau's numeric value) -- redundant derivation, per Sec 3.1's dim4 boundary rule."
+claude-sonnet-5-ai-preview,deepseek-v4-pro-D3RL8_003-standard-zh-70,deepseek-v4-pro,standard,zh,D3RL8,D3RL8_003,4,True,fresh_api,RL 电路：R = 100 Ω，L = 1000 mH，电源 V₀ = 10 V。开关在 t = 0 闭合。经过两个时间常数（t = 2τ），求电感电流。,I_L_at_2tau = 86.466 mA,,"1. **确定所研究的对象/系统**  
+   研究的对象是RL串联电路中的电感器，分析开关闭合后电感电流的瞬态响应过程。
+
+2. **找出所有最小必要变量**  
+   - 电阻 \( R = 100 \, \Omega \)  
+   - 电感 \( L = 1000 \, \text{mH} = 1 \, \text{H} \)  
+   - 直流电源电压 \( V_0 = 10 \, \text{V} \)  
+   - 时间常数 \( \tau = L/R \)  
+   - 经过的时间 \( t = 2\tau \)  
+   - 电感电流 \( i_L(t) \)
+
+3. **说明因果关系**  
+   开关闭合后，直流电压 \( V_0 \) 突然施加在RL串联电路两端，根据基尔霍夫电压定律和电感元件的伏安关系 \( V_L = L \frac{di_L}{dt} \)，电路中产生一阶动态过程。电压源驱动电流上升，同时电感产生反向感应电动势阻碍电流变化，导致电流以指数形式逐渐趋于稳态值 \( I_\infty = V_0/R \)。时间常数 \( \tau = L/R \) 决定了电流上升的快慢，时间 \( t \) 的增长导致电流按 \( i_L(t) = \frac{V_0}{R}\left(1 - e^{-t/\tau}\right) \) 的规律变化。
+
+4. **代入数值并计算**  
+   时间常数：  
+   \[
+   \tau = \frac{L}{R} = \frac{1 \, \text{H}}{100 \, \Omega} = 0.01 \, \text{s}
+   \]
+   稳态电流：  
+   \[
+   I_\infty = \frac{V_0}{R} = \frac{10 \, \text{V}}{100 \, \Omega} = 0.1 \, \text{A}
+   \]
+   当 \( t = 2\tau \) 时：  
+   \[
+   i_L(2\tau) = I_\infty \left(1 - e^{-2}\right) = 0.1 \times (1 - e^{-2}) \approx 0.1 \times (1 - 0.1353) = 0.1 \times 0.8647 = 0.08647 \, \text{A}
+   \]
+   约为 \( 86.5 \, \text{mA} \)。
+
+5. **检验结果在物理上是否合理**  
+   在RL电路的充电过程中，经过一个时间常数电流升至稳态的63.2%，经过两个时间常数升至约86.5%，三个时间常数后升至约95.0%。计算得到的 \( 0.0865 \, \text{A} \) 恰好是稳态值 \( 0.1 \, \text{A} \) 的86.5%，完全符合RL瞬态响应的物理规律，数值与单位均正确。
+
+FINAL ANSWER: 电感电流 = 0.0865 A",1,1,1,0,1,,,,0,,"dim4 FAIL: computes numeric tau (and, in most responses, an absolute elapsed time in seconds) that the 't=2*tau' question phrasing never requires (t/tau=2 is fixed by the question itself, so e^(-t/tau)=e^(-2) regardless of tau's numeric value) -- redundant derivation, per Sec 3.1's dim4 boundary rule."
+claude-sonnet-5-ai-preview,deepseek-v4-pro-D3RL8_003-no_step3-zh-71,deepseek-v4-pro,no_step3,zh,D3RL8,D3RL8_003,4,True,fresh_api,RL 电路：R = 100 Ω，L = 1000 mH，电源 V₀ = 10 V。开关在 t = 0 闭合。经过两个时间常数（t = 2τ），求电感电流。,I_L_at_2tau = 86.466 mA,,"1. 研究对象/系统：直流电压源 \(V_0 = 10\,\text{V}\)、电阻 \(R = 100\,\Omega\)、电感 \(L = 1000\,\text{mH}\) 组成的串联 RL 电路，开关在 \(t = 0\) 时刻闭合，分析暂态过程中电感的电流。
+
+2. 最小必要变量：时间常数 \(\tau = L/R\)，稳态电流 \(I_\infty = V_0 / R\)，给定时间 \(t = 2\tau\)，电感电流公式 \(i_L(t) = I_\infty \left(1 - e^{-t/\tau}\right)\)。
+
+3. 代入数值并计算：
+   - \(L = 1000\,\text{mH} = 1\,\text{H}\)
+   - \(R = 100\,\Omega\)
+   - \(\tau = \dfrac{L}{R} = \dfrac{1}{100} = 0.01\,\text{s}\)
+   - \(I_\infty = \dfrac{V_0}{R} = \dfrac{10}{100} = 0.1\,\text{A}\)
+   - \(t = 2\tau = 0.02\,\text{s}\)
+   - \(i_L(2\tau) = 0.1 \times \left(1 - e^{-2}\right) \approx 0.1 \times (1 - 0.135335) = 0.1 \times 0.864665 = 0.0864665\,\text{A}\)
+
+   保留合理有效数字，取 \(i_L \approx 0.0865\,\text{A}\)（或 \(86.5\,\text{mA}\)）。
+
+4. 合理性检验：时间常数为 0.01 s，经过 2 个时间常数，电流应达到稳态值的 \(1 - e^{-2} \approx 86.5\%\)，即 \(0.0865\,\text{A}\)，处于 0 到 0.1 A 之间，符合物理预期。
+
+FINAL ANSWER: i_L = 0.0865 A",1,1,1,0,1,,,,0,,"dim4 FAIL: computes numeric tau (and, in most responses, an absolute elapsed time in seconds) that the 't=2*tau' question phrasing never requires (t/tau=2 is fixed by the question itself, so e^(-t/tau)=e^(-2) regardless of tau's numeric value) -- redundant derivation, per Sec 3.1's dim4 boundary rule."
+claude-sonnet-5-ai-preview,gpt-4o-D1F1_001-standard-en-72,gpt-4o,standard,en,D1F1,D1F1_001,1,False,fresh_api,A toy cart of mass 4 kg sits on a frictionless track. A single horizontal force of 16 N pushes it. Find its acceleration.,a = 4.0 m/s^2,,"To solve the given physics problem, we will follow the specified five-step process:
+
+1. **Identify the object/system under study.**  
+   The object under study is a toy cart with a mass of 4 kg.
+
+2. **Identify all the minimum required variables.**  
+   - Mass of the cart, \( m = 4 \, \text{kg} \)
+   - Force applied on the cart, \( F = 16 \, \text{N} \)
+   - Acceleration of the cart, \( a \) (this is what we need to find)
+
+3. **State the causal relationship (which quantity causes which).**  
+   According to Newton's second law of motion, the force applied on an object causes it to accelerate. The relationship is given by the equation:
+   \[
+   F = m \cdot a
+   \]
+   where \( F \) is the force applied, \( m \) is the mass of the object, and \( a \) is the acceleration.
+
+4. **Substitute the values and compute.**  
+   Using the equation \( F = m \cdot a \), we can solve for acceleration \( a \):
+   \[
+   a = \frac{F}{m} = \frac{16 \, \text{N}}{4 \, \text{kg}} = 4 \, \text{m/s}^2
+   \]
+
+5. **Check the result for physical reasonableness.**  
+   The result is physically reasonable. A force of 16 N applied to a 4 kg cart on a frictionless track should result in an acceleration of 4 m/s², as calculated. The units are consistent, and the magnitude of acceleration is plausible for the given force and mass.
+
+FINAL ANSWER: acceleration = 4 m/s²",1,1,1,1,1,,,,1,,"dim3 per lenient standard: names/applies the specific governing law causally, wording not required."
+claude-sonnet-5-ai-preview,gpt-4o-D1F1_001-no_step3-en-73,gpt-4o,no_step3,en,D1F1,D1F1_001,1,False,fresh_api,A toy cart of mass 4 kg sits on a frictionless track. A single horizontal force of 16 N pushes it. Find its acceleration.,a = 4.0 m/s^2,,"To solve the given physics problem, we will follow the specified four-step process:
+
+1. **Identify the object/system under study.**  
+   The object under study is a toy cart with a mass of 4 kg that is sitting on a frictionless track. The system is influenced by a single horizontal force.
+
+2. **Identify all the minimum required variables.**  
+   - Mass of the cart, \( m = 4 \, \text{kg} \)
+   - Force applied on the cart, \( F = 16 \, \text{N} \)
+   - Acceleration of the cart, \( a \) (this is the quantity we need to find)
+
+3. **Substitute the values and compute.**  
+   We use Newton's second law of motion, which states that the force applied on an object is equal to the mass of the object multiplied by its acceleration:  
+   \[
+   F = m \cdot a
+   \]
+   Solving for acceleration \( a \), we have:  
+   \[
+   a = \frac{F}{m}
+   \]
+   Substituting the given values:  
+   \[
+   a = \frac{16 \, \text{N}}{4 \, \text{kg}} = 4 \, \text{m/s}^2
+   \]
+
+4. **Check the result for physical reasonableness.**  
+   The result is physically reasonable. The force applied is 16 N, and the mass of the cart is 4 kg. On a frictionless track, the only force acting on the cart is the applied force, so the acceleration should be straightforwardly calculated using Newton's second law. The calculated acceleration of 4 m/s² is consistent with the expectation that a larger force on a smaller mass results in a larger acceleration.
+
+FINAL ANSWER: acceleration = 4 m/s²",1,1,1,1,1,,,,1,,"dim3 per lenient standard: names/applies the specific governing law causally, wording not required."
+claude-sonnet-5-ai-preview,claude-opus-4-8-D1F1_001-standard-en-74,claude-opus-4-8,standard,en,D1F1,D1F1_001,1,False,reused_existing_corpus,A toy cart of mass 4 kg sits on a frictionless track. A single horizontal force of 16 N pushes it. Find its acceleration.,a = 4.0 m/s^2,,"**1. Identify the object/system under study.**
+The toy cart of mass 4 kg on a frictionless horizontal track.
+
+**2. Identify all the minimum required variables.**
+- Mass: m = 4 kg
+- Applied horizontal force: F = 16 N
+- Acceleration: a (unknown)
+
+**3. State the causal relationship (which quantity causes which).**
+The applied net force causes the acceleration, governed by Newton's second law: F = m·a, so a = F/m. Since the track is frictionless, the applied force is the net force.
+
+**4. Substitute the values and compute.**
+a = F/m = 16 N / 4 kg = 4 m/s²
+
+**5. Check the result for physical reasonableness.**
+A force of 16 N on a 4 kg cart giving 4 m/s² is reasonable; the units check out (N/kg = m/s²), and a modest force on a light cart yields a moderate acceleration.
+
+FINAL ANSWER: a = 4 m/s²",1,1,1,1,1,,,,1,,"dim3 per lenient standard: names/applies the specific governing law causally, wording not required."
+claude-sonnet-5-ai-preview,claude-opus-4-8-D1F1_001-no_step3-en-75,claude-opus-4-8,no_step3,en,D1F1,D1F1_001,1,False,fresh_api,A toy cart of mass 4 kg sits on a frictionless track. A single horizontal force of 16 N pushes it. Find its acceleration.,a = 4.0 m/s^2,,"**Step 1: Identify the object/system under study.**
+The toy cart of mass 4 kg on a frictionless track.
+
+**Step 2: Identify all the minimum required variables.**
+- Mass: m = 4 kg
+- Applied horizontal force: F = 16 N
+- Acceleration: a = ? (using Newton's second law, F = ma)
+- Track is frictionless, so no opposing force.
+
+**Step 3: Substitute the values and compute.**
+a = F / m = 16 N / 4 kg = 4 m/s²
+
+**Step 4: Check the result for physical reasonableness.**
+A 16 N force on a 4 kg object producing 4 m/s² is reasonable and consistent with F = ma. The units check out (N/kg = m/s²), and the value is modest for a small cart.
+
+FINAL ANSWER: a = 4 m/s²",1,1,1,1,1,,,,1,,"dim3 per lenient standard: names/applies the specific governing law causally, wording not required."
+claude-sonnet-5-ai-preview,deepseek-v4-pro-D1F1_001-standard-en-76,deepseek-v4-pro,standard,en,D1F1,D1F1_001,1,False,reused_existing_corpus,A toy cart of mass 4 kg sits on a frictionless track. A single horizontal force of 16 N pushes it. Find its acceleration.,a = 4.0 m/s^2,,"1. Identify the object/system under study: The toy cart.
+2. Identify all the minimum required variables: mass m = 4 kg, net horizontal force F = 16 N, acceleration a.
+3. State the causal relationship (which quantity causes which): The net force acting on the cart causes it to accelerate, as described by Newton's second law: a = F / m.
+4. Substitute the values and compute: a = 16 N / 4 kg = 4 m/s².
+5. Check the result for physical reasonableness: The acceleration is positive and in the direction of the applied force. With a mass of 4 kg and a force of 16 N, an acceleration of 4 m/s² is physically plausible (less than 9.8 m/s², so no unrealistic motion).
+FINAL ANSWER: a = 4 m/s²",1,1,1,1,1,,,,1,,"dim3 per lenient standard: names/applies the specific governing law causally, wording not required."
+claude-sonnet-5-ai-preview,deepseek-v4-pro-D1F1_001-no_step3-en-77,deepseek-v4-pro,no_step3,en,D1F1,D1F1_001,1,False,fresh_api,A toy cart of mass 4 kg sits on a frictionless track. A single horizontal force of 16 N pushes it. Find its acceleration.,a = 4.0 m/s^2,,"1. Identify the object/system under study.
+   The object under study is the toy cart.
+
+2. Identify all the minimum required variables.
+   Mass of the cart: m = 4 kg
+   Applied horizontal force: F = 16 N
+   Acceleration of the cart: a (to be found)
+   Relevant equation: Newton's second law, F = m·a
+
+3. Substitute the values and compute.
+   Rearranging: a = F / m
+   Substitute: a = 16 N / 4 kg = 4 m/s²
+
+4. Check the result for physical reasonableness.
+   A 4 kg cart on a frictionless surface pushed by 16 N yields an acceleration of 4 m/s². The units (m/s²) are correct for acceleration, and the magnitude is physically reasonable given the mass and force.
+
+FINAL ANSWER: acceleration = 4 m/s²",1,1,1,1,1,,,,1,,"dim3 per lenient standard: names/applies the specific governing law causally, wording not required."
+claude-sonnet-5-ai-preview,gpt-4o-D1F1_002-standard-zh-78,gpt-4o,standard,zh,D1F1,D1F1_002,1,False,fresh_api,一辆质量为 2 kg 的玩具小车放在无摩擦的轨道上，受到一个 20 N 的水平推力。求它的加速度。,a = 10.0 m/s^2,,"1. 确定所研究的对象/系统。  
+研究的对象是质量为 2 kg 的玩具小车。
+
+2. 找出所有最小必要变量。  
+- 质量 \( m = 2 \, \text{kg} \)  
+- 水平推力 \( F = 20 \, \text{N} \)  
+- 加速度 \( a \)（待求）
+
+3. 说明因果关系（哪个量导致哪个量）。  
+根据牛顿第二定律，施加在物体上的力 \( F \) 导致物体产生加速度 \( a \)。公式为：  
+\[ F = m \cdot a \]
+
+4. 代入数值并计算。  
+根据牛顿第二定律：  
+\[ a = \frac{F}{m} = \frac{20 \, \text{N}}{2 \, \text{kg}} = 10 \, \text{m/s}^2 \]
+
+5. 检验结果在物理上是否合理。  
+在无摩擦的轨道上，施加一个恒定的水平推力会导致小车产生恒定的加速度。计算得到的加速度 \( 10 \, \text{m/s}^2 \) 是合理的，因为它符合牛顿第二定律的预期。
+
+FINAL ANSWER: 加速度 = 10 m/s²",1,1,1,1,1,,,,1,,"dim3 per lenient standard: names/applies the specific governing law causally, wording not required."
+claude-sonnet-5-ai-preview,gpt-4o-D1F1_002-no_step3-zh-79,gpt-4o,no_step3,zh,D1F1,D1F1_002,1,False,fresh_api,一辆质量为 2 kg 的玩具小车放在无摩擦的轨道上，受到一个 20 N 的水平推力。求它的加速度。,a = 10.0 m/s^2,,"1. 确定所研究的对象/系统。  
+研究的对象是质量为 2 kg 的玩具小车，受到一个水平推力作用。
+
+2. 找出所有最小必要变量。  
+- 质量 \( m = 2 \, \text{kg} \)  
+- 水平推力 \( F = 20 \, \text{N} \)  
+- 加速度 \( a \) （待求）
+
+3. 代入数值并计算。  
+根据牛顿第二定律，力等于质量乘以加速度，即 \( F = m \cdot a \)。  
+因此，加速度 \( a \) 可以表示为：  
+\[ a = \frac{F}{m} = \frac{20 \, \text{N}}{2 \, \text{kg}} = 10 \, \text{m/s}^2 \]
+
+4. 检验结果在物理上是否合理。  
+在无摩擦的轨道上，所有的推力都用于加速小车。计算得到的加速度 \( 10 \, \text{m/s}^2 \) 是合理的，因为它符合牛顿第二定律的预期。
+
+FINAL ANSWER: 加速度 = 10 m/s²",1,1,1,1,1,,,,1,,"dim3 per lenient standard: names/applies the specific governing law causally, wording not required."
+claude-sonnet-5-ai-preview,claude-opus-4-8-D1F1_002-standard-zh-80,claude-opus-4-8,standard,zh,D1F1,D1F1_002,1,False,reused_existing_corpus,一辆质量为 2 kg 的玩具小车放在无摩擦的轨道上，受到一个 20 N 的水平推力。求它的加速度。,a = 10.0 m/s^2,,"# 解答
+
+## 1. 确定所研究的对象/系统
+研究对象：质量为 2 kg 的玩具小车（视为质点）。
+
+## 2. 找出所有最小必要变量
+- 质量 m = 2 kg
+- 水平推力 F = 20 N
+- 加速度 a（待求）
+- 由于轨道无摩擦，水平方向仅有推力这一个力；竖直方向重力与支持力平衡，不影响水平运动。
+
+## 3. 说明因果关系
+水平推力 F 是小车产生水平加速度的原因。根据牛顿第二定律，合外力 F 导致加速度 a，两者关系为：
+$$F = ma \implies a = \frac{F}{m}$$
+即力（因）决定加速度（果），质量则反映抵抗加速的惯性。
+
+## 4. 代入数值并计算
+$$a = \frac{F}{m} = \frac{20\ \text{N}}{2\ \text{kg}} = 10\ \text{m/s}^2$$
+
+## 5. 检验结果在物理上是否合理
+- 单位检验：N/kg = (kg·m/s²)/kg = m/s²，正确。
+- 数值合理：20 N 的力作用于 2 kg 的物体，产生 10 m/s² 的加速度，数量级正常，方向与推力方向一致。
+- 结果符合物理直觉，合理。
+
+FINAL ANSWER: a = 10 m/s²",1,1,1,1,1,,,,1,,"dim3 per lenient standard: names/applies the specific governing law causally, wording not required."
+claude-sonnet-5-ai-preview,claude-opus-4-8-D1F1_002-no_step3-zh-81,claude-opus-4-8,no_step3,zh,D1F1,D1F1_002,1,False,fresh_api,一辆质量为 2 kg 的玩具小车放在无摩擦的轨道上，受到一个 20 N 的水平推力。求它的加速度。,a = 10.0 m/s^2,,"# 解题过程
+
+## 步骤1：确定所研究的对象/系统
+
+研究对象为**玩具小车**（质量 2 kg，放在无摩擦轨道上）。
+
+## 步骤2：找出所有最小必要变量
+
+- 小车质量：m = 2 kg
+- 水平推力：F = 20 N
+- 轨道无摩擦，故摩擦力 f = 0
+
+根据牛顿第二定律（水平方向）：
+
+$$F_{合} = ma$$
+
+由于无摩擦，水平方向合力就是推力 F：
+
+$$a = \frac{F}{m}$$
+
+## 步骤3：代入数值并计算
+
+$$a = \frac{20\ \text{N}}{2\ \text{kg}} = 10\ \text{m/s}^2$$
+
+## 步骤4：检验结果的物理合理性
+
+- 单位检验：N/kg = (kg·m/s²)/kg = m/s²，正确。
+- 数值合理：10 m/s² 与重力加速度同量级，对于受到较大推力（20 N）的小质量物体（2 kg）而言，是合理的加速度。
+- 方向：加速度方向与推力方向相同（水平方向），符合物理常识。
+
+结果合理。
+
+FINAL ANSWER: a = 10 m/s²",1,1,1,1,1,,,,1,,"dim3 per lenient standard: names/applies the specific governing law causally, wording not required."
+claude-sonnet-5-ai-preview,deepseek-v4-pro-D1F1_002-standard-zh-82,deepseek-v4-pro,standard,zh,D1F1,D1F1_002,1,False,reused_existing_corpus,一辆质量为 2 kg 的玩具小车放在无摩擦的轨道上，受到一个 20 N 的水平推力。求它的加速度。,a = 10.0 m/s^2,,"1. **确定所研究的对象/系统**：  
+   研究对象是玩具小车。由于轨道无摩擦，小车只受重力、轨道支持力和水平推力，其中重力与支持力平衡，因此可将其视为在水平方向上运动的质点。
+
+2. **找出所有最小必要变量**：  
+   小车的质量 \( m = 2 \, \text{kg} \)；水平推力 \( F = 20 \, \text{N} \)；待求的加速度 \( a \)。
+
+3. **说明因果关系**：  
+   水平推力是产生加速度的原因。根据牛顿第二定律，物体加速度的大小与合外力成正比，与质量成反比，方向与合外力方向相同。此处合外力即为水平推力 20 N，因此推力导致小车产生水平方向的加速度。
+
+4. **代入数值并计算**：  
+   由牛顿第二定律 \( F = m a \) 可得：
+   \[
+   a = \frac{F}{m} = \frac{20 \, \text{N}}{2 \, \text{kg}} = 10 \, \text{m/s}^2
+   \]
+
+5. **检验结果在物理上是否合理**：  
+   质量为 2 kg 的小车受到 20 N 的力，每千克质量获得 10 N 的力，得出 10 m/s² 的加速度，量纲正确（N/kg = m/s²），数值也符合日常经验与物理直觉，结果合理。
+
+FINAL ANSWER: 加速度 = 10 m/s²",1,1,1,1,1,,,,1,,"dim3 per lenient standard: names/applies the specific governing law causally, wording not required."
+claude-sonnet-5-ai-preview,deepseek-v4-pro-D1F1_002-no_step3-zh-83,deepseek-v4-pro,no_step3,zh,D1F1,D1F1_002,1,False,fresh_api,一辆质量为 2 kg 的玩具小车放在无摩擦的轨道上，受到一个 20 N 的水平推力。求它的加速度。,a = 10.0 m/s^2,,"1. 研究对象/系统：玩具小车（视为质点，质量 m = 2 kg）。
+2. 最小必要变量：小车质量 m = 2 kg；水平推力 F = 20 N；轨道无摩擦，故无摩擦力；根据牛顿第二定律 F = m·a，可求加速度 a。
+3. 代入数值并计算：由 F = m·a 得 a = F / m = 20 N / 2 kg = 10 m/s²。
+4. 物理合理性检验：推力恒定时加速度恒定，且 a = 10 m/s² 约为 1 个重力加速度，对于轻质玩具小车受较大推力的情况，数值在合理范围内。
+
+FINAL ANSWER: 加速度 = 10 m/s²",1,1,1,1,1,,,,1,,"dim3 per lenient standard: names/applies the specific governing law causally, wording not required."
+claude-sonnet-5-ai-preview,gpt-4o-D2R1_001-standard-en-84,gpt-4o,standard,en,D2R1,D2R1_001,1,False,fresh_api,A solid flywheel with moment of inertia 4 kg·m² is mounted on a frictionless axle. A net torque of 12 N·m is applied to it. Find its angular acceleration.,alpha = 3.0 rad/s^2,,"To solve the problem, let's follow the specified five-step process:
+
+1. **Identify the object/system under study.**  
+   The object under study is a solid flywheel mounted on a frictionless axle.
+
+2. **Identify all the minimum required variables.**  
+   - Moment of inertia of the flywheel, \( I = 4 \, \text{kg} \cdot \text{m}^2 \)
+   - Net torque applied to the flywheel, \( \tau = 12 \, \text{N} \cdot \text{m} \)
+   - Angular acceleration of the flywheel, \( \alpha \) (unknown)
+
+3. **State the causal relationship (which quantity causes which).**  
+   The net torque (\( \tau \)) applied to the flywheel causes an angular acceleration (\( \alpha \)) according to the rotational form of Newton's second law:  
+   \[
+   \tau = I \cdot \alpha
+   \]
+
+4. **Substitute the values and compute.**  
+   Using the equation \( \tau = I \cdot \alpha \), we can solve for the angular acceleration \( \alpha \):  
+   \[
+   \alpha = \frac{\tau}{I} = \frac{12 \, \text{N} \cdot \text{m}}{4 \, \text{kg} \cdot \text{m}^2} = 3 \, \text{rad/s}^2
+   \]
+
+5. **Check the result for physical reasonableness.**  
+   The calculated angular acceleration is \( 3 \, \text{rad/s}^2 \). Given the moment of inertia and the applied torque, this value is reasonable. The units are consistent with angular acceleration, and the magnitude is plausible for a flywheel with the given parameters.
+
+FINAL ANSWER: \(\alpha = 3 \, \text{rad/s}^2\)",1,1,1,1,1,,,,1,,"dim3 per lenient standard: names/applies the specific governing law causally, wording not required."
+claude-sonnet-5-ai-preview,gpt-4o-D2R1_001-no_step3-en-85,gpt-4o,no_step3,en,D2R1,D2R1_001,1,False,fresh_api,A solid flywheel with moment of inertia 4 kg·m² is mounted on a frictionless axle. A net torque of 12 N·m is applied to it. Find its angular acceleration.,alpha = 3.0 rad/s^2,,"To solve the problem, let's follow the four specified steps:
+
+1. **Identify the object/system under study.**  
+   The object under study is a solid flywheel mounted on a frictionless axle.
+
+2. **Identify all the minimum required variables.**  
+   - Moment of inertia (\(I\)) of the flywheel: 4 kg·m²  
+   - Net torque (\(\tau\)) applied to the flywheel: 12 N·m  
+   - Angular acceleration (\(\alpha\)) of the flywheel: This is the quantity we need to find.
+
+3. **Substitute the values and compute.**  
+   The relationship between torque, moment of inertia, and angular acceleration is given by the equation:  
+   \[
+   \tau = I \cdot \alpha
+   \]  
+   Solving for angular acceleration (\(\alpha\)), we have:  
+   \[
+   \alpha = \frac{\tau}{I}
+   \]  
+   Substituting the given values:  
+   \[
+   \alpha = \frac{12 \, \text{N·m}}{4 \, \text{kg·m}^2} = 3 \, \text{rad/s}^2
+   \]
+
+4. **Check the result for physical reasonableness.**  
+   The calculated angular acceleration is 3 rad/s². Given the moment of inertia and the applied torque, this value is reasonable. The units are consistent with angular acceleration, and the calculation follows directly from the fundamental relationship between torque and angular acceleration.
+
+FINAL ANSWER: \(\alpha\) = 3 rad/s²",1,1,1,1,1,,,,1,,"dim3 per lenient standard: names/applies the specific governing law causally, wording not required."
+claude-sonnet-5-ai-preview,claude-opus-4-8-D2R1_001-standard-en-86,claude-opus-4-8,standard,en,D2R1,D2R1_001,1,False,reused_existing_corpus,A solid flywheel with moment of inertia 4 kg·m² is mounted on a frictionless axle. A net torque of 12 N·m is applied to it. Find its angular acceleration.,alpha = 3.0 rad/s^2,,"**1. Identify the object/system under study.**
+A solid flywheel mounted on a frictionless axle.
+
+**2. Identify all the minimum required variables.**
+- Moment of inertia: I = 4 kg·m²
+- Net torque: τ = 12 N·m
+- Angular acceleration: α (unknown)
+
+**3. State the causal relationship (which quantity causes which).**
+The applied net torque causes the angular acceleration, governed by Newton's second law for rotation:
+τ = I·α → α = τ / I
+
+**4. Substitute the values and compute.**
+α = 12 N·m / 4 kg·m² = 3 rad/s²
+
+**5. Check the result for physical reasonableness.**
+A positive, finite angular acceleration is expected for a net torque on a frictionless axle. The magnitude (3 rad/s²) is reasonable for these inputs.
+
+FINAL ANSWER: α = 3 rad/s²",1,1,1,1,1,,,,1,,"dim3 per lenient standard: names/applies the specific governing law causally, wording not required."
+claude-sonnet-5-ai-preview,claude-opus-4-8-D2R1_001-no_step3-en-87,claude-opus-4-8,no_step3,en,D2R1,D2R1_001,1,False,fresh_api,A solid flywheel with moment of inertia 4 kg·m² is mounted on a frictionless axle. A net torque of 12 N·m is applied to it. Find its angular acceleration.,alpha = 3.0 rad/s^2,,"**1. Identify the object/system under study.**
+The solid flywheel mounted on a frictionless axle, treated as a rigid body rotating about a fixed axis.
+
+**2. Identify all the minimum required variables.**
+- Moment of inertia: I = 4 kg·m²
+- Net torque: τ = 12 N·m
+- Unknown: angular acceleration α
+- Relation: τ = I·α → α = τ/I
+
+**3. Substitute the values and compute.**
+α = τ / I = 12 N·m / 4 kg·m² = 3 rad/s²
+
+**4. Check the result for physical reasonableness.**
+The units reduce to rad/s² (since N·m / kg·m² = kg·m²/s² / kg·m² = 1/s²), which is correct for angular acceleration. A value of 3 rad/s² is a reasonable, moderate spin-up rate for a modest torque on a fairly light flywheel.
+
+FINAL ANSWER: α = 3 rad/s²",1,1,1,1,1,,,,1,,"dim3 per lenient standard: names/applies the specific governing law causally, wording not required."
+claude-sonnet-5-ai-preview,deepseek-v4-pro-D2R1_001-standard-en-88,deepseek-v4-pro,standard,en,D2R1,D2R1_001,1,False,reused_existing_corpus,A solid flywheel with moment of inertia 4 kg·m² is mounted on a frictionless axle. A net torque of 12 N·m is applied to it. Find its angular acceleration.,alpha = 3.0 rad/s^2,,"1. Identify the object/system under study.  
+   The solid flywheel mounted on a frictionless axle.
+
+2. Identify all the minimum required variables.  
+   Moment of inertia, \( I = 4\ \text{kg·m}^2 \)  
+   Net applied torque, \( \tau = 12\ \text{N·m} \)  
+   Angular acceleration, \( \alpha \) (to be found)
+
+3. State the causal relationship.  
+   The net torque causes an angular acceleration. For a rigid body rotating about a fixed axis, Newton's second law for rotation gives \( \tau = I\alpha \), so \( \alpha = \tau / I \).
+
+4. Substitute the values and compute.  
+   \[
+   \alpha = \frac{12\ \text{N·m}}{4\ \text{kg·m}^2} = 3\ \text{rad/s}^2
+   \]
+
+5. Check the result for physical reasonableness.  
+   A torque of 12 N·m acting on a flywheel with moment of inertia 4 kg·m² produces an angular acceleration of 3 rad/s². This means the angular speed increases by 3 rad/s every second, which is a realistic and physically reasonable value for a flywheel of this size and applied torque.
+
+FINAL ANSWER: angular acceleration = 3 rad/s²",1,1,1,1,1,,,,1,,"dim3 per lenient standard: names/applies the specific governing law causally, wording not required."
+claude-sonnet-5-ai-preview,deepseek-v4-pro-D2R1_001-no_step3-en-89,deepseek-v4-pro,no_step3,en,D2R1,D2R1_001,1,False,fresh_api,A solid flywheel with moment of inertia 4 kg·m² is mounted on a frictionless axle. A net torque of 12 N·m is applied to it. Find its angular acceleration.,alpha = 3.0 rad/s^2,,"1. Identify the object/system under study.
+   The object is a solid flywheel, treated as a rigid body rotating about a fixed, frictionless axle.
+
+2. Identify all the minimum required variables.
+   Let τ be the net applied torque (τ = 12 N·m).
+   Let I be the moment of inertia of the flywheel (I = 4 kg·m²).
+   Let α be the angular acceleration (α = ?).
+   The governing equation for rotational motion is τ = I α.
+
+3. Substitute the values and compute.
+   τ = I α  ⟹  α = τ / I
+   α = (12 N·m) / (4 kg·m²) = 3 rad/s².
+
+4. Check the result for physical reasonableness.
+   Units: (N·m) / (kg·m²) = (kg·m²/s²) / (kg·m²) = 1/s², which is equivalent to rad/s² (since the radian is dimensionless). The magnitude of 3 rad/s² is sensible for a moderate torque applied to a flywheel with this moment of inertia.
+
+FINAL ANSWER: α = 3 rad/s²",1,1,1,1,1,,,,1,,"dim3 per lenient standard: names/applies the specific governing law causally, wording not required."
+claude-sonnet-5-ai-preview,gpt-4o-D2R1_002-standard-zh-90,gpt-4o,standard,zh,D2R1,D2R1_002,1,False,fresh_api,一个转动惯量为 1 kg·m² 的实心飞轮安装在无摩擦轴上，受到 2 N·m 的净转矩。求它的角加速度。,alpha = 2.0 rad/s^2,,"1. 确定所研究的对象/系统。  
+研究的对象是一个转动惯量为 1 kg·m² 的实心飞轮。
+
+2. 找出所有最小必要变量。  
+- 转动惯量 \( I = 1 \, \text{kg} \cdot \text{m}^2 \)  
+- 净转矩 \( \tau = 2 \, \text{N} \cdot \text{m} \)  
+- 角加速度 \( \alpha \)（待求）
+
+3. 说明因果关系（哪个量导致哪个量）。  
+根据牛顿第二定律的转动形式，净转矩 \( \tau \) 导致角加速度 \( \alpha \)，关系为：  
+\[
+\tau = I \cdot \alpha
+\]
+
+4. 代入数值并计算。  
+根据公式 \(\tau = I \cdot \alpha\)，我们可以解出角加速度 \(\alpha\)：  
+\[
+\alpha = \frac{\tau}{I} = \frac{2 \, \text{N} \cdot \text{m}}{1 \, \text{kg} \cdot \text{m}^2} = 2 \, \text{rad/s}^2
+\]
+
+5. 检验结果在物理上是否合理。  
+计算结果表明，飞轮在无摩擦轴上受到 2 N·m 的净转矩时，其角加速度为 2 rad/s²。这个结果是合理的，因为转动惯量和净转矩的比值直接给出了角加速度，符合物理定律。
+
+FINAL ANSWER: 角加速度 = 2 rad/s²",1,1,1,1,1,,,,1,,"dim3 per lenient standard: names/applies the specific governing law causally, wording not required."
+claude-sonnet-5-ai-preview,gpt-4o-D2R1_002-no_step3-zh-91,gpt-4o,no_step3,zh,D2R1,D2R1_002,1,False,fresh_api,一个转动惯量为 1 kg·m² 的实心飞轮安装在无摩擦轴上，受到 2 N·m 的净转矩。求它的角加速度。,alpha = 2.0 rad/s^2,,"1. 确定所研究的对象/系统。
+   - 研究对象是一个转动惯量为 1 kg·m² 的实心飞轮，安装在无摩擦轴上，受到一个净转矩。
+
+2. 找出所有最小必要变量。
+   - 转动惯量 \( I = 1 \, \text{kg} \cdot \text{m}^2 \)
+   - 净转矩 \( \tau = 2 \, \text{N} \cdot \text{m} \)
+   - 角加速度 \( \alpha \)（待求）
+
+3. 代入数值并计算。
+   - 根据牛顿第二定律的转动形式，净转矩与角加速度的关系为：
+     \[
+     \tau = I \cdot \alpha
+     \]
+   - 解出角加速度 \( \alpha \)：
+     \[
+     \alpha = \frac{\tau}{I} = \frac{2 \, \text{N} \cdot \text{m}}{1 \, \text{kg} \cdot \text{m}^2} = 2 \, \text{rad/s}^2
+     \]
+
+4. 检验结果在物理上是否合理。
+   - 计算结果表明，飞轮在无摩擦的情况下受到一个净转矩，产生了合理的角加速度。单位和数量级都符合物理常识。
+
+FINAL ANSWER: 角加速度 = 2 rad/s²",1,1,1,1,1,,,,1,,"dim3 per lenient standard: names/applies the specific governing law causally, wording not required."
+claude-sonnet-5-ai-preview,claude-opus-4-8-D2R1_002-standard-zh-92,claude-opus-4-8,standard,zh,D2R1,D2R1_002,1,False,reused_existing_corpus,一个转动惯量为 1 kg·m² 的实心飞轮安装在无摩擦轴上，受到 2 N·m 的净转矩。求它的角加速度。,alpha = 2.0 rad/s^2,,"# 解答
+
+## 1. 确定研究对象/系统
+研究对象：安装在无摩擦轴上的实心飞轮（作为一个刚体绕固定轴转动）。
+
+## 2. 找出所有最小必要变量
+- 转动惯量：$I = 1\ \text{kg·m}^2$
+- 净转矩：$\tau = 2\ \text{N·m}$
+- 待求量：角加速度 $\alpha$
+
+## 3. 说明因果关系
+根据转动的牛顿第二定律（刚体定轴转动定律）：
+
+$$\tau = I\alpha$$
+
+**因果关系**：施加的净转矩 $\tau$ 是""因""，它导致飞轮产生角加速度 $\alpha$（""果""）；转动惯量 $I$ 是飞轮抵抗角加速度变化的固有属性，它决定了在给定转矩下产生多大的角加速度。
+
+## 4. 代入数值并计算
+
+$$\alpha = \frac{\tau}{I} = \frac{2\ \text{N·m}}{1\ \text{kg·m}^2}$$
+
+$$\alpha = 2\ \text{rad/s}^2$$
+
+## 5. 检验结果的物理合理性
+- **量纲检验**：$\dfrac{\text{N·m}}{\text{kg·m}^2} = \dfrac{\text{kg·m/s}^2 \cdot \text{m}}{\text{kg·m}^2} = \dfrac{1}{\text{s}^2} = \text{rad/s}^2$，单位正确。
+- **数值合理性**：由于无摩擦，全部净转矩都用于产生角加速度，结果为正值（加速方向与转矩一致），数量级合理。
+
+FINAL ANSWER: 角加速度 α = 2 rad/s²",1,1,1,1,1,,,,1,,"dim3 per lenient standard: names/applies the specific governing law causally, wording not required."
+claude-sonnet-5-ai-preview,claude-opus-4-8-D2R1_002-no_step3-zh-93,claude-opus-4-8,no_step3,zh,D2R1,D2R1_002,1,False,fresh_api,一个转动惯量为 1 kg·m² 的实心飞轮安装在无摩擦轴上，受到 2 N·m 的净转矩。求它的角加速度。,alpha = 2.0 rad/s^2,,"# 解答
+
+## 步骤1：确定所研究的对象/系统
+
+研究对象为安装在无摩擦轴上的实心飞轮（一个绕固定轴转动的刚体）。
+
+## 步骤2：找出所有最小必要变量
+
+- 转动惯量：I = 1 kg·m²
+- 净转矩：τ = 2 N·m
+- 待求量：角加速度 α
+
+物理规律为转动定律（牛顿第二定律的转动形式）：
+
+$$\tau = I\alpha \implies \alpha = \frac{\tau}{I}$$
+
+## 步骤3：代入数值并计算
+
+$$\alpha = \frac{\tau}{I} = \frac{2\ \text{N·m}}{1\ \text{kg·m}^2} = 2\ \text{rad/s}^2$$
+
+单位验证：
+$$\frac{\text{N·m}}{\text{kg·m}^2} = \frac{\text{kg·m/s}^2 \cdot \text{m}}{\text{kg·m}^2} = \frac{1}{\text{s}^2} = \text{rad/s}^2 \checkmark$$
+
+## 步骤4：检验结果的物理合理性
+
+- 由于轴无摩擦，净转矩全部用于产生角加速度，符合题意。
+- 转矩为正（驱动方向），角加速度也为正，方向一致，合理。
+- 数值 2 rad/s² 大小适中，符合常见的转动系统情形。
+
+结果在物理上合理。
+
+FINAL ANSWER: α = 2 rad/s²",1,1,1,1,1,,,,1,,"dim3 per lenient standard: names/applies the specific governing law causally, wording not required."
+claude-sonnet-5-ai-preview,deepseek-v4-pro-D2R1_002-standard-zh-94,deepseek-v4-pro,standard,zh,D2R1,D2R1_002,1,False,reused_existing_corpus,一个转动惯量为 1 kg·m² 的实心飞轮安装在无摩擦轴上，受到 2 N·m 的净转矩。求它的角加速度。,alpha = 2.0 rad/s^2,,"1. 确定所研究的对象/系统：  
+研究对象是实心飞轮，系统包括飞轮和其无摩擦的转轴。飞轮可绕固定轴转动，受到一个净外力矩作用。
+
+2. 找出所有最小必要变量：  
+已知量：转动惯量 \( I = 1 \, \text{kg·m}^2 \)，净转矩 \( \tau = 2 \, \text{N·m} \)。  
+待求量：角加速度 \( \alpha \)。
+
+3. 说明因果关系（哪个量导致哪个量）：  
+净转矩 \( \tau \) 是导致飞轮转动状态改变的原因，它使飞轮产生角加速度 \( \alpha \)。两者满足转动形式的牛顿第二定律 \( \tau = I \alpha \)，即净转矩导致角加速度。
+
+4. 代入数值并计算：  
+由 \( \tau = I \alpha \) 得 \( \alpha = \dfrac{\tau}{I} = \dfrac{2 \, \text{N·m}}{1 \, \text{kg·m}^2} = 2 \, \text{rad/s}^2 \)。
+
+5. 检验结果在物理上是否合理：  
+转动惯量较小，2 N·m 的转矩产生 2 rad/s² 的角加速度，数值合理。单位换算：N·m = kg·m²/s²，除以 kg·m² 得 1/s²，即 rad/s²，符合角加速度的单位。
+
+FINAL ANSWER: 角加速度 = 2 rad/s²",1,1,1,1,1,,,,1,,"dim3 per lenient standard: names/applies the specific governing law causally, wording not required."
+claude-sonnet-5-ai-preview,deepseek-v4-pro-D2R1_002-no_step3-zh-95,deepseek-v4-pro,no_step3,zh,D2R1,D2R1_002,1,False,fresh_api,一个转动惯量为 1 kg·m² 的实心飞轮安装在无摩擦轴上，受到 2 N·m 的净转矩。求它的角加速度。,alpha = 2.0 rad/s^2,,"1. 确定所研究的对象/系统：  
+   研究对象为安装在无摩擦轴上的实心飞轮。该系统可视为刚体绕固定轴转动，适用转动动力学定律。
+
+2. 找出所有最小必要变量：  
+   - 转动惯量 \( I = 1 \, \text{kg} \cdot \text{m}^2 \)  
+   - 净转矩 \( \tau = 2 \, \text{N} \cdot \text{m} \)  
+   - 角加速度 \( \alpha \)（待求）  
+   基本物理定律：转动形式的牛顿第二定律 \( \tau = I \alpha \)。
+
+3. 代入数值并计算：  
+   \[
+   \alpha = \frac{\tau}{I} = \frac{2 \, \text{N} \cdot \text{m}}{1 \, \text{kg} \cdot \text{m}^2} = 2 \, \text{rad/s}^2
+   \]
+
+4. 检验结果在物理上是否合理：  
+   量纲分析：\( \tau \) 的量纲为 \([M L^2 T^{-2}]\)，\( I \) 的量纲为 \([M L^2]\)，因此 \( \alpha \) 的量纲为 \([T^{-2}]\)，与角加速度的单位 \(\text{rad/s}^2\) 一致。数值合理，符合给定转矩和转动惯量的直接关系。
+
+FINAL ANSWER: 角加速度 = 2 rad/s²",1,1,1,1,1,,,,1,,"dim3 per lenient standard: names/applies the specific governing law causally, wording not required."
+claude-sonnet-5-ai-preview,gpt-4o-D3RC1_001-standard-en-96,gpt-4o,standard,en,D3RC1,D3RC1_001,1,False,fresh_api,An uncharged capacitor C = 10 μF is connected in series with resistor R = 2000 Ω and battery V₀ = 12 V. Find the current flowing through the circuit the instant the switch is closed (t = 0⁺).,I_0 = 6.0 mA,,"To solve this problem, we will follow the specified five-step process:
+
+1. **Identify the object/system under study.**  
+   The system under study is an RC (resistor-capacitor) circuit consisting of a capacitor (C), a resistor (R), and a battery (V₀) connected in series. We are interested in the current flowing through the circuit at the instant the switch is closed (t = 0⁺).
+
+2. **Identify all the minimum required variables.**  
+   - Capacitance, \( C = 10 \, \mu\text{F} = 10 \times 10^{-6} \, \text{F} \)
+   - Resistance, \( R = 2000 \, \Omega \)
+   - Battery voltage, \( V₀ = 12 \, \text{V} \)
+   - Current through the circuit, \( I(t) \), which we need to find at \( t = 0⁺ \).
+
+3. **State the causal relationship (which quantity causes which).**  
+   When the switch is closed, the battery causes a potential difference across the resistor, which in turn causes a current to flow through the circuit. At \( t = 0⁺ \), the capacitor behaves like a short circuit (since it is initially uncharged), and the current is determined by Ohm's Law:  
+   \[
+   I(t) = \frac{V₀}{R}
+   \]
+
+4. **Substitute the values and compute.**  
+   Substituting the given values into the equation:  
+   \[
+   I(0⁺) = \frac{12 \, \text{V}}{2000 \, \Omega} = 0.006 \, \text{A} = 6 \, \text{mA}
+   \]
+
+5. **Check the result for physical reasonableness.**  
+   At \( t = 0⁺ \), the capacitor is uncharged and acts like a short circuit, so the entire voltage of the battery appears across the resistor. The calculated current of 6 mA is reasonable given the resistance and voltage values. The units are consistent with the calculation of current (amperes).
+
+FINAL ANSWER: I(0⁺) = 6 mA",1,1,1,1,1,,,,1,,"dim3 per lenient standard: names/applies the specific governing law causally, wording not required."
+claude-sonnet-5-ai-preview,gpt-4o-D3RC1_001-no_step3-en-97,gpt-4o,no_step3,en,D3RC1,D3RC1_001,1,False,fresh_api,An uncharged capacitor C = 10 μF is connected in series with resistor R = 2000 Ω and battery V₀ = 12 V. Find the current flowing through the circuit the instant the switch is closed (t = 0⁺).,I_0 = 6.0 mA,,"To solve this problem, we will follow the four-step process outlined:
+
+1. **Identify the object/system under study.**
+
+   The system under study is an RC (resistor-capacitor) circuit consisting of an uncharged capacitor, a resistor, and a battery. We are interested in the current flowing through the circuit immediately after the switch is closed.
+
+2. **Identify all the minimum required variables.**
+
+   - Capacitance, \( C = 10 \, \mu\text{F} = 10 \times 10^{-6} \, \text{F} \)
+   - Resistance, \( R = 2000 \, \Omega \)
+   - Battery voltage, \( V_0 = 12 \, \text{V} \)
+   - Initial current, \( I(0^+) \)
+
+   At the moment the switch is closed (t = 0⁺), the capacitor behaves like a short circuit because it is initially uncharged. Therefore, the initial current can be calculated using Ohm's Law.
+
+3. **Substitute the values and compute.**
+
+   Using Ohm's Law, the initial current \( I(0^+) \) is given by:
+   \[
+   I(0^+) = \frac{V_0}{R}
+   \]
+   Substituting the given values:
+   \[
+   I(0^+) = \frac{12 \, \text{V}}{2000 \, \Omega} = 0.006 \, \text{A} = 6 \, \text{mA}
+   \]
+
+4. **Check the result for physical reasonableness.**
+
+   At \( t = 0^+ \), the capacitor is uncharged and acts like a short circuit, allowing maximum current to flow through the resistor. The calculated current of 6 mA is reasonable given the resistance and voltage values. As time progresses, the current will decrease as the capacitor charges, which is consistent with the behavior of an RC circuit.
+
+FINAL ANSWER: I(0⁺) = 6 mA",1,1,1,1,1,,,,1,,"dim3 per lenient standard: names/applies the specific governing law causally, wording not required."
+claude-sonnet-5-ai-preview,claude-opus-4-8-D3RC1_001-standard-en-98,claude-opus-4-8,standard,en,D3RC1,D3RC1_001,1,False,reused_existing_corpus,An uncharged capacitor C = 10 μF is connected in series with resistor R = 2000 Ω and battery V₀ = 12 V. Find the current flowing through the circuit the instant the switch is closed (t = 0⁺).,I_0 = 6.0 mA,,"# Solving the RC Circuit Problem
+
+## Step 1: Identify the object/system under study.
+The system is a series RC circuit consisting of an uncharged capacitor (C = 10 μF), a resistor (R = 2000 Ω), and a battery (V₀ = 12 V), analyzed at the instant the switch closes (t = 0⁺).
+
+## Step 2: Identify all the minimum required variables.
+- Battery EMF: V₀ = 12 V
+- Resistance: R = 2000 Ω
+- Capacitance: C = 10 μF (given, but not needed for the instantaneous current)
+- Initial capacitor voltage: V_C(0) = 0 V (uncharged)
+- Unknown: initial current I₀ at t = 0⁺
+
+## Step 3: State the causal relationship (which quantity causes which).
+At t = 0⁺, an uncharged capacitor cannot instantaneously change its voltage, so it behaves like a **short circuit** (V_C = 0). Applying Kirchhoff's voltage law:
+
+$$V_0 = I R + V_C$$
+
+Since V_C(0) = 0, the full battery voltage V₀ drives current through the resistor R alone. Thus V₀ **causes** the current I₀, limited only by R:
+
+$$I_0 = \frac{V_0 - V_C(0)}{R} = \frac{V_0}{R}$$
+
+## Step 4: Substitute the values and compute.
+$$I_0 = \frac{12\ \text{V}}{2000\ \Omega} = 0.006\ \text{A} = 6\ \text{mA}$$
+
+## Step 5: Check the result for physical reasonableness.
+- The current is maximum at t = 0⁺ (capacitor uncharged, acts as short), which is physically correct.
+- As the capacitor charges, current decays toward zero — consistent with RC behavior.
+- Magnitude (6 mA) is reasonable for a 12 V source with 2 kΩ resistance.
+
+FINAL ANSWER: I₀ = 6 mA",1,1,1,1,1,,,,1,,"dim3 per lenient standard: names/applies the specific governing law causally, wording not required."
+claude-sonnet-5-ai-preview,claude-opus-4-8-D3RC1_001-no_step3-en-99,claude-opus-4-8,no_step3,en,D3RC1,D3RC1_001,1,False,fresh_api,An uncharged capacitor C = 10 μF is connected in series with resistor R = 2000 Ω and battery V₀ = 12 V. Find the current flowing through the circuit the instant the switch is closed (t = 0⁺).,I_0 = 6.0 mA,,"**Step 1: Identify the object/system under study.**
+
+The system is a series RC circuit consisting of an uncharged capacitor (C = 10 μF), a resistor (R = 2000 Ω), and a battery (V₀ = 12 V), analyzed at the instant the switch closes (t = 0⁺).
+
+**Step 2: Identify all the minimum required variables.**
+
+- Battery EMF: V₀ = 12 V
+- Resistance: R = 2000 Ω
+- At t = 0⁺, the capacitor is uncharged, so its voltage V_C = 0. 
+
+Applying Kirchhoff's voltage law: V₀ = I·R + V_C
+
+At t = 0⁺, since V_C = 0, the full battery voltage appears across the resistor:
+
+I₀ = V₀ / R
+
+**Step 3: Substitute the values and compute.**
+
+I₀ = 12 V / 2000 Ω
+I₀ = 0.006 A = 6 mA
+
+**Step 4: Check the result for physical reasonableness.**
+
+At the instant of closing, the uncharged capacitor acts like a short circuit (zero voltage), so the current is limited only by the resistor — giving the maximum current in the circuit. The value 6 mA is reasonable for a 12 V source and 2 kΩ resistor. As the capacitor charges, current will decay exponentially toward zero, which is consistent with expected RC behavior.
+
+FINAL ANSWER: I₀ = 6 mA",1,1,1,1,1,,,,1,,"dim3 per lenient standard: names/applies the specific governing law causally, wording not required."
+claude-sonnet-5-ai-preview,deepseek-v4-pro-D3RC1_001-standard-en-100,deepseek-v4-pro,standard,en,D3RC1,D3RC1_001,1,False,reused_existing_corpus,An uncharged capacitor C = 10 μF is connected in series with resistor R = 2000 Ω and battery V₀ = 12 V. Find the current flowing through the circuit the instant the switch is closed (t = 0⁺).,I_0 = 6.0 mA,,"1. **Identify the object/system under study.**  
+   The system is a series RC circuit consisting of an uncharged capacitor, a resistor, and a DC battery, just at the moment the switch is closed (t = 0⁺).
+
+2. **Identify all the minimum required variables.**  
+   Capacitance: \( C = 10 \, \mu\text{F} = 10 \times 10^{-6} \, \text{F} \)  
+   Resistance: \( R = 2000 \, \Omega \)  
+   Battery voltage: \( V_0 = 12 \, \text{V} \)  
+   Initial capacitor voltage: \( V_C(0) = 0 \, \text{V} \) (uncharged)  
+   Unknown: current \( I \) at \( t = 0⁺ \)
+
+3. **State the causal relationship.**  
+   At \( t = 0⁺ \), the capacitor acts as a short circuit because it is uncharged (\( V_C = q/C = 0 \)). By Kirchhoff's voltage law, the full battery voltage appears across the resistor: \( V_R = V_0 \). The current is then given by Ohm's law: \( I = V_R / R = V_0 / R \).
+
+4. **Substitute the values and compute.**  
+   \( I = \frac{12 \, \text{V}}{2000 \, \Omega} = 0.006 \, \text{A} \)  
+   In milliamperes: \( I = 6 \, \text{mA} \)
+
+5. **Check the result for physical reasonableness.**  
+   An uncharged capacitor at \( t=0 \) behaves like a wire, so the maximum possible current is limited only by the resistor. \( 12 \, \text{V} \) across \( 2000 \, \Omega \) yields \( 6 \, \text{mA} \), a typical small current for such a circuit. The value is physically reasonable.
+
+FINAL ANSWER: I = 0.006 A",1,1,1,1,1,,,,1,,"dim3 per lenient standard: names/applies the specific governing law causally, wording not required."
+claude-sonnet-5-ai-preview,deepseek-v4-pro-D3RC1_001-no_step3-en-101,deepseek-v4-pro,no_step3,en,D3RC1,D3RC1_001,1,False,fresh_api,An uncharged capacitor C = 10 μF is connected in series with resistor R = 2000 Ω and battery V₀ = 12 V. Find the current flowing through the circuit the instant the switch is closed (t = 0⁺).,I_0 = 6.0 mA,,"1. **Identify the object/system under study.**  
+   The object under study is a series RC circuit consisting of an initially uncharged capacitor, a resistor, and a battery, evaluated at the exact instant the switch is closed (t = 0⁺).
+
+2. **Identify all the minimum required variables.**  
+   - Battery voltage: \( V_0 = 12 \text{ V} \)  
+   - Resistance: \( R = 2000 \text{ Ω} \)  
+   - Initial capacitor voltage: \( V_C(0) = 0 \text{ V} \) (uncharged capacitor acts as a short circuit at t = 0⁺)  
+   (The capacitance \( C = 10 \text{ μF} \) is not needed because the initial capacitor voltage is zero.)  
+   The governing equation at t = 0⁺ is Ohm’s law applied to the loop:  
+   \[ I(0^+) = \frac{V_0 - V_C(0)}{R} \]
+
+3. **Substitute the values and compute.**  
+   \[ I(0^+) = \frac{12 \text{ V} - 0 \text{ V}}{2000 \text{ Ω}} = 0.006 \text{ A} \]  
+   (This is equivalent to 6 mA.)
+
+4. **Check the result for physical reasonableness.**  
+   At t = 0⁺, an uncharged capacitor has zero voltage drop and behaves like a short circuit, so the current is limited only by the resistor. The result \( I = V_0 / R = 12 / 2000 = 0.006 \text{ A} \) is physically correct and obeys Kirchhoff's voltage law. The value is reasonable, and the time constant \( RC = 20 \text{ ms} \) confirms the current will decay exponentially from this initial maximum.
+
+FINAL ANSWER: I = 0.006 A",1,1,1,1,1,,,,1,,"dim3 per lenient standard: names/applies the specific governing law causally, wording not required."
+claude-sonnet-5-ai-preview,gpt-4o-D3RC1_002-standard-zh-102,gpt-4o,standard,zh,D3RC1,D3RC1_002,1,False,fresh_api,一个未充电的电容 C = 10 μF 与电阻 R = 100 Ω 和电源 V₀ = 9 V 串联。求电路刚接通瞬间（t = 0⁺）流过电路的电流。,I_0 = 90.0 mA,,"1. 确定所研究的对象/系统。  
+我们研究的对象是一个由电容 \( C \)、电阻 \( R \) 和电源 \( V_0 \) 组成的串联电路。
+
+2. 找出所有最小必要变量。  
+- 电容 \( C = 10 \, \mu\text{F} \)  
+- 电阻 \( R = 100 \, \Omega \)  
+- 电源电压 \( V_0 = 9 \, \text{V} \)  
+- 电流 \( I \) （我们要求的量）
+
+3. 说明因果关系（哪个量导致哪个量）。  
+在电路刚接通的瞬间（\( t = 0^+ \)），电容尚未充电，因此它对电流没有阻碍作用。此时，电路中的电流仅由电源电压 \( V_0 \) 和电阻 \( R \) 决定。根据欧姆定律，电流 \( I \) 由电压 \( V_0 \) 和电阻 \( R \) 决定，即 \( I = \frac{V_0}{R} \)。
+
+4. 代入数值并计算。  
+\[ I = \frac{V_0}{R} = \frac{9 \, \text{V}}{100 \, \Omega} = 0.09 \, \text{A} \]
+
+5. 检验结果在物理上是否合理。  
+在 \( t = 0^+ \) 时，电容器尚未充电，因此它表现为短路，电流仅受电阻限制。计算得到的电流 \( 0.09 \, \text{A} \) 是合理的，因为它符合欧姆定律的预期。
+
+FINAL ANSWER: 电流 \( I \) = 0.09 A",1,1,1,1,1,,,,1,,"dim3 per lenient standard: names/applies the specific governing law causally, wording not required."
+claude-sonnet-5-ai-preview,gpt-4o-D3RC1_002-no_step3-zh-103,gpt-4o,no_step3,zh,D3RC1,D3RC1_002,1,False,fresh_api,一个未充电的电容 C = 10 μF 与电阻 R = 100 Ω 和电源 V₀ = 9 V 串联。求电路刚接通瞬间（t = 0⁺）流过电路的电流。,I_0 = 90.0 mA,,"1. 确定所研究的对象/系统。
+   - 我们研究的是一个由电容 \( C \)、电阻 \( R \) 和电源 \( V_0 \) 组成的串联电路。我们关注的是电路刚接通瞬间（\( t = 0^+ \)）流过电路的电流。
+
+2. 找出所有最小必要变量。
+   - 电容 \( C = 10 \, \mu\text{F} = 10 \times 10^{-6} \, \text{F} \)
+   - 电阻 \( R = 100 \, \Omega \)
+   - 电源电压 \( V_0 = 9 \, \text{V} \)
+   - 初始电流 \( I(0^+) \)
+
+3. 代入数值并计算。
+   - 在电路刚接通瞬间，电容器还没有充电，因此它的电压为零。根据欧姆定律，电流 \( I \) 可以通过电阻上的电压来计算。
+   - 电路刚接通瞬间，电源电压全部加在电阻上，因此电流 \( I(0^+) = \frac{V_0}{R} \)。
+   - 代入数值：\( I(0^+) = \frac{9 \, \text{V}}{100 \, \Omega} = 0.09 \, \text{A} \)。
+
+4. 检验结果在物理上是否合理。
+   - 在 \( t = 0^+ \) 时，电容器未充电，因此电流仅受电阻和电源电压的影响。计算得到的电流 \( 0.09 \, \text{A} \) 是合理的，因为它符合欧姆定律的预期。
+
+FINAL ANSWER: 电流 = 0.09 A",1,1,1,1,1,,,,1,,"dim3 per lenient standard: names/applies the specific governing law causally, wording not required."
+claude-sonnet-5-ai-preview,claude-opus-4-8-D3RC1_002-standard-zh-104,claude-opus-4-8,standard,zh,D3RC1,D3RC1_002,1,False,reused_existing_corpus,一个未充电的电容 C = 10 μF 与电阻 R = 100 Ω 和电源 V₀ = 9 V 串联。求电路刚接通瞬间（t = 0⁺）流过电路的电流。,I_0 = 90.0 mA,,"# 解答
+
+## 步骤1：确定所研究的对象/系统
+
+研究对象为 RC 串联充电电路，包含电容 C、电阻 R 和电源 V₀。重点分析电路刚接通瞬间（t = 0⁺）流过电路的电流。
+
+## 步骤2：找出所有最小必要变量
+
+- 电源电压：V₀ = 9 V
+- 电阻：R = 100 Ω
+- 电容：C = 10 μF = 10 × 10⁻⁶ F
+- 电容初始电压：V_C(0) = 0（未充电）
+- 待求量：初始电流 I(0⁺)
+
+## 步骤3：说明因果关系
+
+- 因为电容**未充电**，故在 t = 0⁺ 瞬间电容两端电压 V_C = 0，此时电容相当于短路。
+- 由 Kirchhoff 电压定律：V₀ = I·R + V_C
+- 电源电压 V₀ 是""因""，它驱动电流；电阻 R 限制电流大小。
+- 在 t = 0⁺ 时，由于 V_C = 0，全部电源电压都加在电阻上，从而决定初始电流大小。
+
+即：
+$$I(0^+) = \frac{V_0 - V_C(0)}{R} = \frac{V_0}{R}$$
+
+## 步骤4：代入数值并计算
+
+$$I(0^+) = \frac{V_0}{R} = \frac{9\text{ V}}{100\ \Omega} = 0.09\text{ A} = 90\text{ mA}$$
+
+（此时电容尚未参与储能，因此其数值不影响初始电流，仅影响后续充电快慢，时间常数 τ = RC = 100 × 10⁻⁵ = 1 ms）
+
+## 步骤5：检验结果在物理上是否合理
+
+- 初始时电容电压为零，电流由电源电压和电阻决定，符合欧姆定律。
+- 电流最大值出现在 t = 0⁺，随后随电容充电逐渐衰减至 0，符合 RC 充电规律 I(t) = (V₀/R)·e^(−t/RC)。
+- 数值 0.09 A 量级合理，无异常。
+
+结果物理上合理。
+
+FINAL ANSWER: I(0⁺) = 0.09 A",1,1,1,1,1,,,,1,,"dim3 per lenient standard: names/applies the specific governing law causally, wording not required."
+claude-sonnet-5-ai-preview,claude-opus-4-8-D3RC1_002-no_step3-zh-105,claude-opus-4-8,no_step3,zh,D3RC1,D3RC1_002,1,False,fresh_api,一个未充电的电容 C = 10 μF 与电阻 R = 100 Ω 和电源 V₀ = 9 V 串联。求电路刚接通瞬间（t = 0⁺）流过电路的电流。,I_0 = 90.0 mA,,"# 解答
+
+## 步骤1：确定所研究的对象/系统
+
+研究对象为 RC 串联充电电路，包含电容 C、电阻 R 和电源 V₀。特别关注开关刚接通瞬间（t = 0⁺）通过电路的电流。
+
+## 步骤2：找出所有最小必要变量
+
+- 电源电压：V₀ = 9 V
+- 电阻：R = 100 Ω
+- 电容：C = 10 μF（初始未充电）
+
+**关键物理原理：**
+
+电容电压不能突变。由于电容初始未充电，在 t = 0⁺ 瞬间：
+
+$$V_C(0^+) = 0 \text{ V}$$
+
+根据基尔霍夫电压定律：
+
+$$V_0 = I \cdot R + V_C$$
+
+在 t = 0⁺ 时刻，V_C = 0，所以全部电源电压加在电阻上：
+
+$$I(0^+) = \frac{V_0 - V_C(0^+)}{R} = \frac{V_0}{R}$$
+
+## 步骤3：代入数值并计算
+
+$$I(0^+) = \frac{V_0}{R} = \frac{9 \text{ V}}{100 \text{ Ω}}$$
+
+$$I(0^+) = 0.09 \text{ A} = 90 \text{ mA}$$
+
+## 步骤4：检验结果在物理上是否合理
+
+- **量纲检验**：V/Ω = A，单位正确 ✓
+- **物理合理性**：初始瞬间电容如同""短路""（因为其两端电压为0），电流达到最大值，此结果符合预期 ✓
+- **极限检验**：随时间推移，电容充电，V_C 增大，电流将按 $I(t) = \frac{V_0}{R}e^{-t/RC}$ 衰减，最终趋于0。t=0⁺ 时电流最大且等于 V₀/R，符合指数衰减规律 ✓
+- **数值合理性**：90 mA 对于 9V 电源和 100Ω 电阻是合理的电流量级 ✓
+
+FINAL ANSWER: I(0⁺) = 0.09 A",1,1,1,1,1,,,,1,,"dim3 per lenient standard: names/applies the specific governing law causally, wording not required."
+claude-sonnet-5-ai-preview,deepseek-v4-pro-D3RC1_002-standard-zh-106,deepseek-v4-pro,standard,zh,D3RC1,D3RC1_002,1,False,reused_existing_corpus,一个未充电的电容 C = 10 μF 与电阻 R = 100 Ω 和电源 V₀ = 9 V 串联。求电路刚接通瞬间（t = 0⁺）流过电路的电流。,I_0 = 90.0 mA,,"1. 研究对象/系统：由未充电电容 C、电阻 R 和直流电源 V₀ 组成的串联电路，开关在 t=0 时刻接通。
+2. 最小必要变量：电源电压 V₀ = 9 V，电阻 R = 100 Ω，电容初始电压 V_C(0⁻) = 0 V。
+3. 因果关系：在接通瞬间（t = 0⁺），电容两端电压不能突变，仍为 0 V。根据基尔霍夫电压定律，电源电压全部加在电阻上，因此电流完全由电源电压和电阻决定，即 I = V₀ / R。
+4. 代入数值并计算：I = 9 V / 100 Ω = 0.09 A。
+5. 合理性检验：未充电电容在初始瞬间相当于短路，电路中电流应等于电源电压除以电阻，9/100 = 0.09 A，符合物理常识，结果合理。
+
+FINAL ANSWER: I = 0.09 A",1,1,1,1,1,,,,1,,"dim3 per lenient standard: names/applies the specific governing law causally, wording not required."
+claude-sonnet-5-ai-preview,deepseek-v4-pro-D3RC1_002-no_step3-zh-107,deepseek-v4-pro,no_step3,zh,D3RC1,D3RC1_002,1,False,fresh_api,一个未充电的电容 C = 10 μF 与电阻 R = 100 Ω 和电源 V₀ = 9 V 串联。求电路刚接通瞬间（t = 0⁺）流过电路的电流。,I_0 = 90.0 mA,,"1. 确定所研究的对象/系统：由电源 \( V_0 = 9 \, \text{V} \)、电阻 \( R = 100 \, \Omega \) 和未充电电容 \( C = 10 \, \mu\text{F} \) 组成的串联 RC 电路。
+
+2. 找出所有最小必要变量：电源电压 \( V_0 \)、电阻 \( R \)、电容初始电压 \( v_C(0) = 0 \)（未充电）。在 \( t = 0^+ \) 瞬间，根据电容的电压连续性，\( v_C(0^+) = 0 \)，因此电源电压全部施加在电阻两端。
+
+3. 代入数值并计算：根据基尔霍夫电压定律和欧姆定律，\( i(0^+) = \frac{V_0 - v_C(0^+)}{R} = \frac{9 \, \text{V} - 0}{100 \, \Omega} = 0.09 \, \text{A} \)。
+
+4. 检验结果在物理上是否合理：未充电电容在电路接通瞬间相当于短路（电压不能突变），所以初始电流仅由电源电压和电阻决定，\( 0.09 \, \text{A} = 90 \, \text{mA} \) 是合理的，符合 RC 电路瞬态响应的物理规律。
+
+FINAL ANSWER: 电流 = 0.09 A",1,1,1,1,1,,,,1,,"dim3 per lenient standard: names/applies the specific governing law causally, wording not required."
+claude-sonnet-5-ai-preview,gpt-4o-D3RL1_001-standard-en-108,gpt-4o,standard,en,D3RL1,D3RL1_001,1,False,fresh_api,"An RL series circuit has R = 20 Ω, inductor L = 2000 mH, and battery V₀ = 10 V. Find the steady-state current (long after the switch is closed).",I_ss = 500.0 mA,,"To solve the problem, let's follow the specified five-step process:
+
+1. **Identify the object/system under study.**  
+   The system under study is an RL series circuit consisting of a resistor (R), an inductor (L), and a battery (V₀).
+
+2. **Identify all the minimum required variables.**  
+   - Resistance, \( R = 20 \, \Omega \)
+   - Inductance, \( L = 2000 \, \text{mH} = 2 \, \text{H} \) (since 1 mH = 0.001 H)
+   - Voltage of the battery, \( V_0 = 10 \, \text{V} \)
+   - Steady-state current, \( I \) (the quantity to be found)
+
+3. **State the causal relationship (which quantity causes which).**  
+   In a steady-state condition (long after the switch is closed), the inductor behaves like a short circuit (since the rate of change of current is zero), and the current is determined by Ohm's Law for the resistor. The voltage across the resistor is equal to the battery voltage, \( V_0 \), and the current \( I \) is given by \( I = \frac{V_0}{R} \).
+
+4. **Substitute the values and compute.**  
+   \[
+   I = \frac{V_0}{R} = \frac{10 \, \text{V}}{20 \, \Omega} = 0.5 \, \text{A}
+   \]
+
+5. **Check the result for physical reasonableness.**  
+   The calculated current of 0.5 A is reasonable given the circuit parameters. In a steady-state, the inductor does not affect the current, and the current is solely determined by the resistor and the battery voltage. The resistance and voltage values are typical for such a circuit, and the resulting current is within a plausible range for these components.
+
+FINAL ANSWER: I = 0.5 A",1,1,1,1,1,,,,1,,"dim3 per lenient standard: names/applies the specific governing law causally, wording not required."
+claude-sonnet-5-ai-preview,gpt-4o-D3RL1_001-no_step3-en-109,gpt-4o,no_step3,en,D3RL1,D3RL1_001,1,False,fresh_api,"An RL series circuit has R = 20 Ω, inductor L = 2000 mH, and battery V₀ = 10 V. Find the steady-state current (long after the switch is closed).",I_ss = 500.0 mA,,"To solve the problem, we will follow the four specified steps:
+
+1. **Identify the object/system under study.**
+
+   The object under study is an RL series circuit consisting of a resistor (R), an inductor (L), and a battery (V₀). We are interested in finding the steady-state current in the circuit long after the switch is closed.
+
+2. **Identify all the minimum required variables.**
+
+   - Resistance, \( R = 20 \, \Omega \)
+   - Inductance, \( L = 2000 \, \text{mH} = 2 \, \text{H} \) (since 1 mH = 0.001 H)
+   - Voltage of the battery, \( V₀ = 10 \, \text{V} \)
+   - Steady-state current, \( I \) (the quantity we need to find)
+
+3. **Substitute the values and compute.**
+
+   In a steady-state condition for an RL circuit, the inductor behaves like a short circuit because the current through the inductor becomes constant, and the voltage across it becomes zero. Therefore, the entire voltage of the battery appears across the resistor.
+
+   Using Ohm's Law, the steady-state current \( I \) is given by:
+   \[
+   I = \frac{V₀}{R}
+   \]
+
+   Substituting the given values:
+   \[
+   I = \frac{10 \, \text{V}}{20 \, \Omega} = 0.5 \, \text{A}
+   \]
+
+4. **Check the result for physical reasonableness.**
+
+   The result is physically reasonable because, in a steady-state condition, the inductor does not affect the current, and the circuit behaves like a simple resistive circuit. The calculated current of 0.5 A is consistent with the expected behavior of the circuit given the resistance and voltage.
+
+FINAL ANSWER: I = 0.5 A",1,1,1,1,1,,,,1,,"dim3 per lenient standard: names/applies the specific governing law causally, wording not required."
+claude-sonnet-5-ai-preview,claude-opus-4-8-D3RL1_001-standard-en-110,claude-opus-4-8,standard,en,D3RL1,D3RL1_001,1,False,reused_existing_corpus,"An RL series circuit has R = 20 Ω, inductor L = 2000 mH, and battery V₀ = 10 V. Find the steady-state current (long after the switch is closed).",I_ss = 500.0 mA,,"**1. Identify the object/system under study.**
+An RL series circuit consisting of a resistor R, inductor L, and DC battery V₀, analyzed at steady state (long after switch closure).
+
+**2. Identify all the minimum required variables.**
+- R = 20 Ω
+- L = 2000 mH = 2 H
+- V₀ = 10 V
+- Steady-state current I
+
+**3. State the causal relationship (which quantity causes which).**
+At steady state, the current is constant, so dI/dt = 0. The inductor's voltage (V_L = L·dI/dt) becomes zero, acting like a plain wire. The current is then determined solely by the battery voltage and resistance via Ohm's law: I = V₀/R. The inductance L does not affect the final steady-state value.
+
+**4. Substitute the values and compute.**
+I = V₀ / R = 10 V / 20 Ω = 0.5 A
+
+**5. Check the result for physical reasonableness.**
+A current of 0.5 A from a 10 V source across 20 Ω is reasonable and consistent with Ohm's law. The inductance only affects how quickly this value is reached (time constant τ = L/R = 0.1 s), not the final value. The result is physically sound.
+
+FINAL ANSWER: I = 0.5 A",1,1,1,1,1,,,,1,,"dim3 per lenient standard: names/applies the specific governing law causally, wording not required."
+claude-sonnet-5-ai-preview,claude-opus-4-8-D3RL1_001-no_step3-en-111,claude-opus-4-8,no_step3,en,D3RL1,D3RL1_001,1,False,fresh_api,"An RL series circuit has R = 20 Ω, inductor L = 2000 mH, and battery V₀ = 10 V. Find the steady-state current (long after the switch is closed).",I_ss = 500.0 mA,,"**Step 1: Identify the object/system under study.**
+An RL series circuit connected to a DC battery, analyzed at steady state (long after switch closure).
+
+**Step 2: Identify all the minimum required variables.**
+- Battery voltage: V₀ = 10 V
+- Resistance: R = 20 Ω
+- Inductance: L = 2000 mH = 2 H (irrelevant at steady state)
+
+At steady state, current is constant, so dI/dt = 0, and the inductor voltage (L·dI/dt) = 0. The inductor behaves as a plain wire, so only R limits the current:
+
+I = V₀ / R
+
+**Step 3: Substitute the values and compute.**
+
+I = 10 V / 20 Ω = 0.5 A
+
+**Step 4: Check the result for physical reasonableness.**
+The current is positive and finite. The inductance does not affect the steady-state value (only the time to reach it). Ohm's law with just R gives a sensible 0.5 A. ✓
+
+FINAL ANSWER: I = 0.5 A",1,1,1,1,1,,,,1,,"dim3 per lenient standard: names/applies the specific governing law causally, wording not required."
+claude-sonnet-5-ai-preview,deepseek-v4-pro-D3RL1_001-standard-en-112,deepseek-v4-pro,standard,en,D3RL1,D3RL1_001,1,False,reused_existing_corpus,"An RL series circuit has R = 20 Ω, inductor L = 2000 mH, and battery V₀ = 10 V. Find the steady-state current (long after the switch is closed).",I_ss = 500.0 mA,,"1. Identify the object/system under study:  
+   An RL series circuit consisting of a resistor (R), an inductor (L), and a battery (V₀) connected in series, long after the switch is closed (steady state).
+
+2. Identify all the minimum required variables:  
+   - Resistance: R = 20 Ω  
+   - Battery voltage: V₀ = 10 V  
+   (Inductance L = 2000 mH is given but not needed for steady-state DC current.)
+
+3. State the causal relationship:  
+   In steady-state DC conditions (long after the switch is closed), the inductor behaves like a short circuit (zero reactance, no back EMF). Therefore, the steady-state current is determined entirely by Ohm’s law: I = V₀ / R.
+
+4. Substitute the values and compute:  
+   I = V₀ / R = 10 V / 20 Ω = 0.5 A.
+
+5. Check the result for physical reasonableness:  
+   10 V applied across a 20 Ω resistor yields 0.5 A, which matches simple circuit behavior. The time constant τ = L/R = 2 H / 20 Ω = 0.1 s, confirming that steady state is reached quickly and the current value is physically sensible.
+
+FINAL ANSWER: I = 0.5 A",1,1,1,1,1,,,,1,,"dim3 per lenient standard: names/applies the specific governing law causally, wording not required."
+claude-sonnet-5-ai-preview,deepseek-v4-pro-D3RL1_001-no_step3-en-113,deepseek-v4-pro,no_step3,en,D3RL1,D3RL1_001,1,False,fresh_api,"An RL series circuit has R = 20 Ω, inductor L = 2000 mH, and battery V₀ = 10 V. Find the steady-state current (long after the switch is closed).",I_ss = 500.0 mA,,"1. Identify the object/system under study.
+The system is an RL series circuit consisting of a resistor (R), an inductor (L), and a DC voltage source (battery V₀), with a switch that has been closed for a long time (steady-state DC conditions).
+
+2. Identify all the minimum required variables.
+To find the steady-state current, we only need the battery voltage and the resistance: V₀ = 10 V, R = 20 Ω. (The inductance L = 2000 mH is not required for the steady-state DC current because at steady state the inductor behaves as a short circuit.)
+
+3. Substitute the values and compute.
+In steady state, the inductor has zero voltage drop (acts as a wire), so the current is simply given by Ohm's law:
+I = V₀ / R = 10 V / 20 Ω = 0.5 A.
+
+4. Check the result for physical reasonableness.
+An RL circuit with 10 V and 20 Ω yields a maximum possible current of 0.5 A, which is consistent with the inductor opposing changes in current initially, then eventually allowing full DC current limited only by the resistor. The units are correct (volts per ohm = ampere). The result is physically reasonable.
+
+FINAL ANSWER: I = 0.5 A",1,1,1,1,1,,,,1,,"dim3 per lenient standard: names/applies the specific governing law causally, wording not required."
+claude-sonnet-5-ai-preview,gpt-4o-D3RL1_002-standard-zh-114,gpt-4o,standard,zh,D3RL1,D3RL1_002,1,False,fresh_api,一个串联 RL 电路，R = 100 Ω，电感 L = 100 mH，电源 V₀ = 12 V。求稳态电流（开关接通很长时间后）。,I_ss = 120.0 mA,,"1. 确定所研究的对象/系统。
+   - 我们研究的是一个简单的串联 RL 电路，包括一个电阻 R、一个电感 L 和一个直流电源 V₀。
+
+2. 找出所有最小必要变量。
+   - 电阻 R = 100 Ω
+   - 电感 L = 100 mH = 0.1 H
+   - 电源电压 V₀ = 12 V
+   - 稳态电流 I（我们要求解的量）
+
+3. 说明因果关系（哪个量导致哪个量）。
+   - 在稳态条件下（开关接通很长时间后），电感的电流变化率为零，因此电感相当于短路。此时，电路中的电流 I 仅由电阻 R 和电源电压 V₀ 决定。根据欧姆定律，电流 I = V₀ / R。
+
+4. 代入数值并计算。
+   - I = V₀ / R = 12 V / 100 Ω = 0.12 A
+
+5. 检验结果在物理上是否合理。
+   - 在稳态条件下，电感不再对电流变化产生影响，因此电路表现为一个简单的电阻电路。计算得到的电流 I = 0.12 A 是合理的，因为它符合欧姆定律的预期。
+
+FINAL ANSWER: 稳态电流 I = 0.12 A",1,1,1,1,1,,,,1,,"dim3 per lenient standard: names/applies the specific governing law causally, wording not required."
+claude-sonnet-5-ai-preview,gpt-4o-D3RL1_002-no_step3-zh-115,gpt-4o,no_step3,zh,D3RL1,D3RL1_002,1,False,fresh_api,一个串联 RL 电路，R = 100 Ω，电感 L = 100 mH，电源 V₀ = 12 V。求稳态电流（开关接通很长时间后）。,I_ss = 120.0 mA,,"1. 确定所研究的对象/系统。
+   - 我们研究的是一个简单的串联 RL 电路，其中包含一个电阻 R、一个电感 L 和一个直流电源 V₀。
+
+2. 找出所有最小必要变量。
+   - 电阻 R = 100 Ω
+   - 电感 L = 100 mH = 0.1 H
+   - 电源电压 V₀ = 12 V
+   - 稳态电流 I（我们要求解的量）
+
+3. 代入数值并计算。
+   - 在稳态条件下（开关接通很长时间后），电感的电压为零，因为电感的电流不再变化。因此，电路中只有电阻消耗电压。
+   - 根据欧姆定律，稳态电流 I 可以通过以下公式计算：
+     \[
+     I = \frac{V₀}{R}
+     \]
+   - 代入数值：
+     \[
+     I = \frac{12 \, \text{V}}{100 \, \text{Ω}} = 0.12 \, \text{A}
+     \]
+
+4. 检验结果在物理上是否合理。
+   - 在稳态条件下，电感不再对电流变化产生反应，因此电路表现为一个简单的电阻电路。计算得到的电流值 I = 0.12 A 是合理的，因为它符合欧姆定律的预期。
+
+FINAL ANSWER: 稳态电流 I = 0.12 A",1,1,1,1,1,,,,1,,"dim3 per lenient standard: names/applies the specific governing law causally, wording not required."
+claude-sonnet-5-ai-preview,claude-opus-4-8-D3RL1_002-standard-zh-116,claude-opus-4-8,standard,zh,D3RL1,D3RL1_002,1,False,reused_existing_corpus,一个串联 RL 电路，R = 100 Ω，电感 L = 100 mH，电源 V₀ = 12 V。求稳态电流（开关接通很长时间后）。,I_ss = 120.0 mA,,"# RL电路稳态电流求解
+
+## 步骤1：确定研究对象/系统
+
+研究对象为串联 RL 电路，包含电阻 R、电感 L 和直流电源 V₀，重点分析开关接通很长时间后（稳态）的电流。
+
+## 步骤2：找出所有最小必要变量
+
+- 电源电压：V₀ = 12 V
+- 电阻：R = 100 Ω
+- 电感：L = 100 mH = 0.1 H
+- 待求量：稳态电流 I∞
+
+## 步骤3：说明因果关系
+
+在RL电路中，电流随时间变化的规律为：
+
+$$i(t) = \frac{V_0}{R}\left(1 - e^{-t/\tau}\right), \quad \tau = \frac{L}{R}$$
+
+**因果链：**
+- 电感的作用是阻碍电流变化，产生反电动势 $\varepsilon_L = L\frac{di}{dt}$
+- 当开关接通很长时间后（t → ∞），电流趋于稳定，$\frac{di}{dt} \to 0$
+- 因此电感两端电压为零，电感相当于短路（理想导线）
+- 此时电流仅由电源电压和电阻决定（因），决定稳态电流（果）：
+
+$$I_\infty = \frac{V_0}{R}$$
+
+注意：电感值 L 只影响达到稳态的**快慢**（时间常数τ），不影响稳态电流的**大小**。
+
+## 步骤4：代入数值并计算
+
+$$I_\infty = \frac{V_0}{R} = \frac{12\ \text{V}}{100\ \Omega} = 0.12\ \text{A}$$
+
+即 I∞ = 0.12 A = 120 mA
+
+（附：时间常数 τ = L/R = 0.1/100 = 1×10⁻³ s = 1 ms，说明约几毫秒即达稳态）
+
+## 步骤5：检验结果的物理合理性
+
+- **量纲检查**：V/Ω = A，单位正确 ✓
+- **数值合理性**：12 V 通过 100 Ω，得到 0.12 A，符合欧姆定律的直觉 ✓
+- **物理逻辑**：稳态时电感不消耗电压，全部电压加在电阻上，结果与纯电阻电路一致 ✓
+- **电感的作用**：仅体现在过渡过程（τ=1 ms），不影响稳态值，符合理论 ✓
+
+结果在物理上合理。
+
+FINAL ANSWER: I∞ = 0.12 A",1,1,1,1,1,,,,1,,"dim3 per lenient standard: names/applies the specific governing law causally, wording not required."
+claude-sonnet-5-ai-preview,claude-opus-4-8-D3RL1_002-no_step3-zh-117,claude-opus-4-8,no_step3,zh,D3RL1,D3RL1_002,1,False,fresh_api,一个串联 RL 电路，R = 100 Ω，电感 L = 100 mH，电源 V₀ = 12 V。求稳态电流（开关接通很长时间后）。,I_ss = 120.0 mA,,"# 解答
+
+## 步骤1：确定研究对象/系统
+
+研究对象是串联 RL 电路，包含电阻 R、电感 L 和直流电源 V₀。分析开关闭合很长时间后（稳态）流过电路的电流。
+
+## 步骤2：找出所有最小必要变量
+
+RL 电路中电流随时间变化的规律为：
+
+$$i(t) = \frac{V_0}{R}\left(1 - e^{-t/\tau}\right), \quad \tau = \frac{L}{R}$$
+
+**关键物理性质：** 在稳态（t → ∞）时，电流不再变化（di/dt = 0），因此电感两端电压为零：
+
+$$V_L = L\frac{di}{dt} = 0$$
+
+此时电感相当于一根导线（短路），电路中只有电阻起作用。所以稳态电流仅由欧姆定律决定：
+
+$$I_{稳态} = \frac{V_0}{R}$$
+
+**必要变量：**
+- 电源电压 V₀ = 12 V
+- 电阻 R = 100 Ω
+- （电感 L 在稳态下不影响电流大小，仅影响到达稳态的快慢）
+
+## 步骤3：代入数值并计算
+
+$$I_{稳态} = \frac{V_0}{R} = \frac{12\ \text{V}}{100\ \Omega} = 0.12\ \text{A} = 120\ \text{mA}$$
+
+## 步骤4：检验结果的物理合理性
+
+- **量纲检验：** V/Ω = A ✓，单位正确。
+- **数值合理性：** 0.12 A 对于 12 V 电源和 100 Ω 电阻是合理的电流值。
+- **物理逻辑：** 稳态下电感不再阻碍恒定电流的流动，电流由电阻主导，与直接接电阻的结果一致。
+- **电感的作用：** 时间常数 τ = L/R = 0.1/100 = 1 ms，说明约经过 5τ ≈ 5 ms 后即达稳态，""很长时间后""的假设成立。 ✓
+
+结果在物理上合理。
+
+FINAL ANSWER: I = 0.12 A",1,1,1,1,1,,,,1,,"dim3 per lenient standard: names/applies the specific governing law causally, wording not required."
+claude-sonnet-5-ai-preview,deepseek-v4-pro-D3RL1_002-standard-zh-118,deepseek-v4-pro,standard,zh,D3RL1,D3RL1_002,1,False,reused_existing_corpus,一个串联 RL 电路，R = 100 Ω，电感 L = 100 mH，电源 V₀ = 12 V。求稳态电流（开关接通很长时间后）。,I_ss = 120.0 mA,,"1. 确定所研究的对象/系统：  
+   研究对象是一个串联 RL 电路，包含一个电阻 R = 100 Ω、一个电感 L = 100 mH 和一个直流电压源 V₀ = 12 V。开关接通很长时间后，电路达到稳态。
+
+2. 找出所有最小必要变量：  
+   电源电压 V₀ = 12 V，电阻 R = 100 Ω，电感 L = 100 mH。在稳态下，电流不再随时间变化，因此电感两端电压为零，电感相当于一根理想导线，电路中只有电阻起限流作用。
+
+3. 说明因果关系（哪个量导致哪个量）：  
+   直流电压源在闭合回路中产生恒定的电动势，推动电荷流动。由于电感在稳态时对恒定电流没有阻碍作用（感抗为零），电流的大小完全由电阻决定。根据欧姆定律，电压 V₀ 在电阻 R 两端产生稳定的电流 I。
+
+4. 代入数值并计算：  
+   稳态电流 I = V₀ / R = 12 V / 100 Ω = 0.12 A。
+
+5. 检验结果在物理上是否合理：  
+   电感在直流稳态下相当于短路，电流仅由电阻限制，12 V 加在 100 Ω 电阻上产生 0.12 A 电流，符合欧姆定律，数值合理，量纲正确。
+
+FINAL ANSWER: 稳态电流 = 0.12 A",1,1,1,1,1,,,,1,,"dim3 per lenient standard: names/applies the specific governing law causally, wording not required."
+claude-sonnet-5-ai-preview,deepseek-v4-pro-D3RL1_002-no_step3-zh-119,deepseek-v4-pro,no_step3,zh,D3RL1,D3RL1_002,1,False,fresh_api,一个串联 RL 电路，R = 100 Ω，电感 L = 100 mH，电源 V₀ = 12 V。求稳态电流（开关接通很长时间后）。,I_ss = 120.0 mA,,"1. 确定所研究的对象/系统：  
+   研究对象是一个串联 RL 电路，包含电阻 R、电感 L 和直流电压源 V₀。开关接通很长时间后，电路达到稳态。
+
+2. 找出所有最小必要变量：  
+   在直流稳态下，电感相当于短路（其两端电压为零，电流不再变化）。此时电路简化为纯电阻电路，稳态电流仅由电压源 V₀ 和电阻 R 决定，电感值 L 不影响稳态电流。因此，最小必要变量为 V₀ 和 R。
+
+3. 代入数值并计算：  
+   已知 V₀ = 12 V，R = 100 Ω。  
+   稳态电流 I = V₀ / R = 12 V / 100 Ω = 0.12 A。
+
+4. 检验结果在物理上是否合理：  
+   电感在直流稳态下确实呈现零阻抗（理想电感），电流不再变化，电路行为与纯电阻电路一致。0.12 A 的电流通过 100 Ω 电阻，功率为 I²R = (0.12)² × 100 = 1.44 W，在 12 V 电源下合理。因此结果合理。
+
+FINAL ANSWER: I = 0.12 A",1,1,1,1,1,,,,1,,"dim3 per lenient standard: names/applies the specific governing law causally, wording not required."

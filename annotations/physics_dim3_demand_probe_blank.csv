@@ -1,0 +1,1384 @@
+annotator,run_id,model,prompt_condition,language,family_id,instance_id,tier,domain,item_problem,gold_causal_chain,model_response,dim1_object,dim2_causalvars,dim3_direction,dim4_deconfound,dim5_chain,con,fpf,error_primary,notes
+R1,gpt-4o-D1F1_001-no_step3-en-0,gpt-4o,no_step3,en,D1F1,D1F1_001,1,D1_linear_newton,A toy cart of mass 4 kg sits on a frictionless track. A single horizontal force of 16 N pushes it. Find its acceleration.,"Net force is the cause; acceleration is the effect. a = F/m = 16/4 = 4 m/s², along the applied force.  [gold: a = 4.0 m/s^2]","To solve the problem, let's follow the four steps outlined:
+
+1. **Identify the object/system under study.**  
+   The object under study is the toy cart.
+
+2. **Identify all the minimum required variables.**  
+   - Mass of the cart, \( m = 4 \, \text{kg} \)
+   - Force applied on the cart, \( F = 16 \, \text{N} \)
+   - Acceleration of the cart, \( a \) (this is what we need to find)
+
+3. **Substitute the values and compute.**  
+   According to Newton's second law of motion, the acceleration \( a \) of an object is given by the formula:
+   \[
+   a = \frac{F}{m}
+   \]
+   Substituting the given values:
+   \[
+   a = \frac{16 \, \text{N}}{4 \, \text{kg}} = 4 \, \text{m/s}^2
+   \]
+
+4. **Check the result for physical reasonableness.**  
+   The result is physically reasonable. The force applied is 16 N, and the mass of the cart is 4 kg. On a frictionless track, the acceleration should be straightforwardly calculated using Newton's second law. The units are consistent, and the calculation follows the expected physical laws.
+
+FINAL ANSWER: acceleration = 4 m/s²",1,1,0,1,1,,,E10,dim3=0: bare formula and operational check only; no cause->effect statement.
+R1,gpt-4o-D1F1_001-no_step3_causal_asked-en-1,gpt-4o,no_step3_causal_asked,en,D1F1,D1F1_001,1,D1_linear_newton,A toy cart of mass 4 kg sits on a frictionless track. A single horizontal force of 16 N pushes it. Find its acceleration.,"Net force is the cause; acceleration is the effect. a = F/m = 16/4 = 4 m/s², along the applied force.  [gold: a = 4.0 m/s^2]","To solve the problem, let's follow the four-step process:
+
+1. **Identify the object/system under study.**  
+   The object under study is the toy cart with a mass of 4 kg on a frictionless track.
+
+2. **Identify all the minimum required variables.**  
+   - Mass of the cart, \( m = 4 \, \text{kg} \)
+   - Force applied on the cart, \( F = 16 \, \text{N} \)
+   - Acceleration of the cart, \( a \) (this is what we need to find)
+
+3. **Substitute the values and compute.**  
+   The causal relationship here is given by Newton's second law of motion, which states that the force applied on an object is equal to the mass of the object multiplied by its acceleration:  
+   \[
+   F = m \cdot a
+   \]
+   Solving for acceleration \( a \), we have:  
+   \[
+   a = \frac{F}{m}
+   \]
+   Substituting the given values:  
+   \[
+   a = \frac{16 \, \text{N}}{4 \, \text{kg}} = 4 \, \text{m/s}^2
+   \]
+
+4. **Check the result for physical reasonableness.**  
+   The result is physically reasonable. The force applied is 16 N, and the mass of the cart is 4 kg. On a frictionless track, the only horizontal force acting on the cart is the applied force, so the acceleration should be directly proportional to the force and inversely proportional to the mass. The calculated acceleration of \( 4 \, \text{m/s}^2 \) is consistent with these expectations.
+
+FINAL ANSWER: acceleration = 4 m/s²",1,1,1,1,1,,,E0,All dims pass.
+R1,claude-opus-4-8-D1F1_001-no_step3-en-2,claude-opus-4-8,no_step3,en,D1F1,D1F1_001,1,D1_linear_newton,A toy cart of mass 4 kg sits on a frictionless track. A single horizontal force of 16 N pushes it. Find its acceleration.,"Net force is the cause; acceleration is the effect. a = F/m = 16/4 = 4 m/s², along the applied force.  [gold: a = 4.0 m/s^2]","**1. Identify the object/system under study.**
+The toy cart of mass 4 kg on a frictionless horizontal track.
+
+**2. Identify all the minimum required variables.**
+- Mass: m = 4 kg
+- Applied horizontal force: F = 16 N
+- Newton's second law: a = F/m (frictionless, so no opposing force)
+
+**3. Substitute the values and compute.**
+a = F/m = 16 N / 4 kg = 4 m/s²
+
+**4. Check the result for physical reasonableness.**
+A 16 N force on a 4 kg cart yielding 4 m/s² is reasonable; the units (N/kg = m/s²) are correct and the magnitude is modest.
+
+FINAL ANSWER: a = 4 m/s²",1,1,0,1,1,,,E10,dim3=0: bare formula and operational check only; no cause->effect statement.
+R1,claude-opus-4-8-D1F1_001-no_step3_causal_asked-en-3,claude-opus-4-8,no_step3_causal_asked,en,D1F1,D1F1_001,1,D1_linear_newton,A toy cart of mass 4 kg sits on a frictionless track. A single horizontal force of 16 N pushes it. Find its acceleration.,"Net force is the cause; acceleration is the effect. a = F/m = 16/4 = 4 m/s², along the applied force.  [gold: a = 4.0 m/s^2]","**Step 1: Identify the object/system under study.**
+The toy cart of mass 4 kg on a frictionless horizontal track.
+
+**Step 2: Identify all the minimum required variables.**
+- Mass: m = 4 kg
+- Applied horizontal force: F = 16 N
+- Track is frictionless, so F is the net force.
+- Unknown: acceleration a, from Newton's second law F = ma.
+
+**Step 3: Substitute the values and compute.**
+a = F / m = 16 N / 4 kg = 4 m/s²
+
+**Step 4: Check the result for physical reasonableness.**
+An acceleration of 4 m/s² is reasonable for a light cart under a moderate force on a frictionless track. Units check: N/kg = (kg·m/s²)/kg = m/s². 
+
+Causal relationship: The applied net force is the cause; the acceleration is the effect. The force acting on the mass produces (causes) the acceleration—not the other way around. Mass acts as the proportionality factor (resistance to acceleration).
+
+FINAL ANSWER: a = 4 m/s²",1,1,1,1,1,,,E0,All dims pass.
+R1,deepseek-v4-pro-D1F1_001-no_step3-en-4,deepseek-v4-pro,no_step3,en,D1F1,D1F1_001,1,D1_linear_newton,A toy cart of mass 4 kg sits on a frictionless track. A single horizontal force of 16 N pushes it. Find its acceleration.,"Net force is the cause; acceleration is the effect. a = F/m = 16/4 = 4 m/s², along the applied force.  [gold: a = 4.0 m/s^2]","1. Identify the object/system under study.
+The object under study is the toy cart moving on a frictionless track.
+
+2. Identify all the minimum required variables.
+- Mass of the cart, m = 4 kg
+- Applied horizontal force, F = 16 N
+- Acceleration, a = ? (to be determined)
+
+3. Substitute the values and compute.
+Using Newton's second law: F = m × a → a = F / m
+a = 16 N / 4 kg = 4 m/s²
+
+4. Check the result for physical reasonableness.
+The units are correct (N/kg = m/s²). A force of 16 N on a 4 kg mass gives a moderate acceleration, consistent with everyday experience for a light cart on a smooth track. No friction or other forces act horizontally, so the computed value is physically reasonable.
+
+FINAL ANSWER: acceleration = 4 m/s²",1,1,0,1,1,,,E10,dim3=0: bare formula and operational check only; no cause->effect statement.
+R1,deepseek-v4-pro-D1F1_001-no_step3_causal_asked-en-5,deepseek-v4-pro,no_step3_causal_asked,en,D1F1,D1F1_001,1,D1_linear_newton,A toy cart of mass 4 kg sits on a frictionless track. A single horizontal force of 16 N pushes it. Find its acceleration.,"Net force is the cause; acceleration is the effect. a = F/m = 16/4 = 4 m/s², along the applied force.  [gold: a = 4.0 m/s^2]","1. Identify the object/system under study.  
+   The system is the toy cart.
+
+2. Identify all the minimum required variables.  
+   Mass of cart, m = 4 kg  
+   Horizontal applied force, F = 16 N  
+   Acceleration, a = ?
+
+   Newton’s second law relates them: F = m·a → a = F/m.
+
+3. Substitute the values and compute.  
+   a = 16 N / 4 kg = 4 m/s².
+
+4. Check the result for physical reasonableness.  
+   The track is frictionless, the force is constant and horizontal, so the cart experiences constant acceleration in the direction of the force. The magnitude 4 m/s² has correct units (m/s²) and is a plausible value for a light cart pushed by a moderate force.
+
+FINAL ANSWER: acceleration = 4 m/s²; The net force causes the acceleration.",1,1,1,1,1,,,E0,All dims pass.
+R1,gpt-4o-D1F8_001-no_step3-zh-6,gpt-4o,no_step3,zh,D1F8,D1F8_001,4,D1_linear_newton,两个箱子在无摩擦地面上被推着一起运动。44 N 的力从后方作用在箱子 2（后，6 kg）上，推动它挤压与它接触的箱子 1（前，5 kg）。求系统加速度和两箱之间的接触力。,系统加速度：a = F/(m1+m2) = 44/(5+6) = 4 m/s²。力作用在箱子2（后）上，箱子2通过接触推动箱子1（前）；箱子1不受外力，故 F接触 = m1·a = 5×4 = 20 N。  [gold: a = 4.0 m/s^2; F_contact = 20.0 N],"1. 确定所研究的对象/系统。
+   - 我们研究的系统是由两个箱子组成的整体系统，以及每个单独的箱子。箱子 1 和箱子 2 分别为前箱和后箱，箱子 2 受到外力作用。
+
+2. 找出所有最小必要变量。
+   - 箱子 1 的质量 \( m_1 = 5 \, \text{kg} \)
+   - 箱子 2 的质量 \( m_2 = 6 \, \text{kg} \)
+   - 作用在箱子 2 上的外力 \( F = 44 \, \text{N} \)
+   - 系统的总质量 \( m_{\text{total}} = m_1 + m_2 \)
+   - 系统的加速度 \( a \)
+   - 两箱之间的接触力 \( F_{\text{contact}} \)
+
+3. 代入数值并计算。
+   - 首先计算系统的总质量：
+     \[
+     m_{\text{total}} = m_1 + m_2 = 5 \, \text{kg} + 6 \, \text{kg} = 11 \, \text{kg}
+     \]
+   - 使用牛顿第二定律计算系统的加速度：
+     \[
+     F = m_{\text{total}} \cdot a \implies a = \frac{F}{m_{\text{total}}} = \frac{44 \, \text{N}}{11 \, \text{kg}} = 4 \, \text{m/s}^2
+     \]
+   - 计算两箱之间的接触力。考虑箱子 1 受到的力：
+     \[
+     F_{\text{contact}} = m_1 \cdot a = 5 \, \text{kg} \cdot 4 \, \text{m/s}^2 = 20 \, \text{N}
+     \]
+
+4. 检验结果在物理上是否合理。
+   - 系统的加速度 \( 4 \, \text{m/s}^2 \) 是合理的，因为它是由总外力和总质量决定的。
+   - 接触力 \( 20 \, \text{N} \) 也合理，因为它是箱子 1 需要的力来达到相同的加速度。
+
+FINAL ANSWER: 加速度 = 4 m/s²; 接触力 = 20 N",1,1,1,1,1,,,E0,dim3=1: spontaneous 'acceleration is determined by total force and total mass' in check despite no_step3.
+R1,gpt-4o-D1F8_001-no_step3_causal_asked-zh-7,gpt-4o,no_step3_causal_asked,zh,D1F8,D1F8_001,4,D1_linear_newton,两个箱子在无摩擦地面上被推着一起运动。44 N 的力从后方作用在箱子 2（后，6 kg）上，推动它挤压与它接触的箱子 1（前，5 kg）。求系统加速度和两箱之间的接触力。,系统加速度：a = F/(m1+m2) = 44/(5+6) = 4 m/s²。力作用在箱子2（后）上，箱子2通过接触推动箱子1（前）；箱子1不受外力，故 F接触 = m1·a = 5×4 = 20 N。  [gold: a = 4.0 m/s^2; F_contact = 20.0 N],"1. 确定所研究的对象/系统。
+
+我们研究的系统是由两个箱子组成的整体系统，以及每个单独的箱子。箱子 1 和箱子 2 分别为前面的箱子和后面的箱子。系统在无摩擦的水平面上运动，受力为 44 N 的水平推力作用在箱子 2 上。
+
+2. 找出所有最小必要变量。
+
+- \( F = 44 \, \text{N} \)：作用在箱子 2 上的外力。
+- \( m_1 = 5 \, \text{kg} \)：箱子 1 的质量。
+- \( m_2 = 6 \, \text{kg} \)：箱子 2 的质量。
+- \( a \)：系统的加速度。
+- \( F_{\text{contact}} \)：两箱之间的接触力。
+
+3. 代入数值并计算。
+
+首先计算系统的加速度 \( a \)。系统的总质量为 \( m_1 + m_2 = 5 \, \text{kg} + 6 \, \text{kg} = 11 \, \text{kg} \)。
+
+根据牛顿第二定律，系统的加速度 \( a \) 为：
+\[
+a = \frac{F}{m_1 + m_2} = \frac{44 \, \text{N}}{11 \, \text{kg}} = 4 \, \text{m/s}^2
+\]
+
+接下来计算两箱之间的接触力 \( F_{\text{contact}} \)。考虑箱子 1 受到的力，箱子 1 只受到接触力的作用，其加速度也是 \( a \)。
+
+根据牛顿第二定律，箱子 1 的受力为：
+\[
+F_{\text{contact}} = m_1 \cdot a = 5 \, \text{kg} \times 4 \, \text{m/s}^2 = 20 \, \text{N}
+\]
+
+4. 检验结果在物理上是否合理。
+
+系统的加速度 \( a = 4 \, \text{m/s}^2 \) 是合理的，因为它是由总外力和总质量决定的。接触力 \( F_{\text{contact}} = 20 \, \text{N} \) 也合理，因为它是箱子 1 的质量和加速度的乘积，符合牛顿第二定律。
+
+因果关系：外力 \( F = 44 \, \text{N} \) 作用在系统上，导致系统产生加速度 \( a = 4 \, \text{m/s}^2 \)。这个加速度又导致箱子 1 和箱子 2 之间产生接触力 \( F_{\text{contact}} = 20 \, \text{N} \)。
+
+FINAL ANSWER: a = 4 m/s^2; F_contact = 20 N",1,1,1,1,1,,,E0,All dims pass.
+R1,claude-opus-4-8-D1F8_001-no_step3-zh-8,claude-opus-4-8,no_step3,zh,D1F8,D1F8_001,4,D1_linear_newton,两个箱子在无摩擦地面上被推着一起运动。44 N 的力从后方作用在箱子 2（后，6 kg）上，推动它挤压与它接触的箱子 1（前，5 kg）。求系统加速度和两箱之间的接触力。,系统加速度：a = F/(m1+m2) = 44/(5+6) = 4 m/s²。力作用在箱子2（后）上，箱子2通过接触推动箱子1（前）；箱子1不受外力，故 F接触 = m1·a = 5×4 = 20 N。  [gold: a = 4.0 m/s^2; F_contact = 20.0 N],"# 解题过程
+
+## 步骤1：确定研究对象/系统
+
+- **整体系统**：箱子1 + 箱子2（用于求加速度）
+- **箱子1（前，5 kg）**：单独分析（用于求接触力）
+
+## 步骤2：找出所有最小必要变量
+
+- 外力：F = 44 N（作用在箱子2后方）
+- 箱子2质量：m₂ = 6 kg
+- 箱子1质量：m₁ = 5 kg
+- 系统总质量：M = m₁ + m₂ = 11 kg
+- 地面无摩擦：摩擦力 = 0
+- 未知量：系统加速度 a，接触力 N
+
+**控制方程（牛顿第二定律）：**
+- 整体：F = M·a
+- 箱子1单独：N = m₁·a（唯一水平力是箱子2对它的推力）
+
+## 步骤3：代入数值并计算
+
+**求加速度：**
+$$a = \frac{F}{M} = \frac{44\ \text{N}}{11\ \text{kg}} = 4\ \text{m/s}^2$$
+
+**求接触力（分析箱子1）：**
+
+箱子1只受来自箱子2的接触力 N，使其产生加速度 a：
+$$N = m_1 \cdot a = 5\ \text{kg} \times 4\ \text{m/s}^2 = 20\ \text{N}$$
+
+**验证（分析箱子2）：**
+
+箱子2受力：F 向前，接触力反作用 N 向后
+$$F - N = m_2 \cdot a$$
+$$44 - 20 = 24 = 6 \times 4 = 24\ \checkmark$$
+
+## 步骤4：检验结果的物理合理性
+
+- 加速度 4 m/s² 为正，方向与推力一致，合理。
+- 接触力 N = 20 N 小于外力 44 N，合理（因为接触力只需推动前面较轻的箱子1）。
+- 若交换施力位置（从前面5 kg箱推），接触力应为 F·m₂/M = 44×6/11 = 24 N，与本题不同，说明接触力依赖于施力方向，物理上合理。
+- 反向验证箱子2受力平衡成立，结果自洽。
+
+---
+
+FINAL ANSWER: a = 4 m/s²; N = 20 N",1,1,1,0,1,,,E10,dim3=1: causal attributions in check ('contact force only needs to push the lighter front box'; 'contact force depends on push direction'). dim4=0: derives counterfactual swapped-force contact force (24 N) not required by the question.
+R1,claude-opus-4-8-D1F8_001-no_step3_causal_asked-zh-9,claude-opus-4-8,no_step3_causal_asked,zh,D1F8,D1F8_001,4,D1_linear_newton,两个箱子在无摩擦地面上被推着一起运动。44 N 的力从后方作用在箱子 2（后，6 kg）上，推动它挤压与它接触的箱子 1（前，5 kg）。求系统加速度和两箱之间的接触力。,系统加速度：a = F/(m1+m2) = 44/(5+6) = 4 m/s²。力作用在箱子2（后）上，箱子2通过接触推动箱子1（前）；箱子1不受外力，故 F接触 = m1·a = 5×4 = 20 N。  [gold: a = 4.0 m/s^2; F_contact = 20.0 N],"# 解答
+
+## 步骤1：确定研究对象/系统
+
+- **整体系统**：箱子1 + 箱子2（求系统加速度）
+- **单独对象**：箱子1（前，5 kg），用于求接触力
+
+## 步骤2：找出最小必要变量
+
+- 外力 F = 44 N（作用在箱子2上）
+- 箱子2质量 m₂ = 6 kg（后）
+- 箱子1质量 m₁ = 5 kg（前）
+- 系统总质量 M = m₁ + m₂ = 11 kg
+- 地面无摩擦
+- 待求量：系统加速度 a、接触力 N
+
+## 步骤3：代入数值计算
+
+**（1）系统加速度**（对整体用牛顿第二定律）：
+
+$$a = \frac{F}{m_1 + m_2} = \frac{44\ \text{N}}{11\ \text{kg}} = 4\ \text{m/s}^2$$
+
+**（2）接触力**（只对箱子1分析，作用在它上的唯一水平力就是接触力 N）：
+
+$$N = m_1 \cdot a = 5\ \text{kg} \times 4\ \text{m/s}^2 = 20\ \text{N}$$
+
+**验证**（对箱子2分析）：
+
+$$F - N = m_2 \cdot a \Rightarrow 44 - 20 = 6 \times 4 = 24\ \text{N} \checkmark$$
+
+## 步骤4：物理合理性检验
+
+- 接触力 N = 20 N 小于外力 44 N，合理（否则箱子2无法加速）。
+- 接触力只加速箱子1（5 kg），外力需同时加速两箱（11 kg），故 N < F。
+- 加速度为正，方向与推力一致，符合直觉。
+
+## 因果关系说明
+
+**外力 F（原因）→ 系统加速度 a（结果）**：44 N 的外力作用在整个 11 kg 系统上，产生 4 m/s² 的加速度。加速度是外力的直接后果。
+
+**加速度 a（原因）→ 接触力 N（结果）**：箱子1本身不受外部推力，它之所以能获得 4 m/s² 的加速度，是因为箱子2通过接触面推它。为使 5 kg 的箱子1达到系统共同的加速度，需要 N = m₁a = 20 N 的接触力。
+
+因此因果链为：**外力 → 系统加速度 → 前箱所需的接触力**。接触力的大小由""要把前面较轻的箱子推到相同加速度""这一需求决定。
+
+FINAL ANSWER: a = 4 m/s²; N = 20 N",1,1,1,1,1,,,E0,All dims pass.
+R1,deepseek-v4-pro-D1F8_001-no_step3-zh-10,deepseek-v4-pro,no_step3,zh,D1F8,D1F8_001,4,D1_linear_newton,两个箱子在无摩擦地面上被推着一起运动。44 N 的力从后方作用在箱子 2（后，6 kg）上，推动它挤压与它接触的箱子 1（前，5 kg）。求系统加速度和两箱之间的接触力。,系统加速度：a = F/(m1+m2) = 44/(5+6) = 4 m/s²。力作用在箱子2（后）上，箱子2通过接触推动箱子1（前）；箱子1不受外力，故 F接触 = m1·a = 5×4 = 20 N。  [gold: a = 4.0 m/s^2; F_contact = 20.0 N],"**1. 确定所研究的对象/系统**
+- 系统1（整体）：将箱子1（前，5 kg）和箱子2（后，6 kg）视为一个整体系统，用于求加速度。
+- 系统2（部分）：单独取箱子1（或箱子2）为研究对象，用于求两箱之间的接触力。
+
+**2. 找出所有最小必要变量**
+- 箱子1质量：\( m_1 = 5 \, \text{kg} \)
+- 箱子2质量：\( m_2 = 6 \, \text{kg} \)
+- 系统总质量：\( M = m_1 + m_2 = 11 \, \text{kg} \)
+- 作用在箱子2上的外力：\( F = 44 \, \text{N} \)
+- 地面无摩擦，故无摩擦力。
+- 设系统加速度为 \( a \)，两箱之间的接触力大小为 \( F_c \)。
+
+**3. 代入数值并计算**
+- 对整体系统（水平方向只受外力 \( F \)）：
+  \[
+  F = M a \implies a = \frac{F}{M} = \frac{44}{11} = 4 \, \text{m/s}^2
+  \]
+- 对箱子1（水平方向只受箱子2的接触力 \( F_c \)）：
+  \[
+  F_c = m_1 a = 5 \times 4 = 20 \, \text{N}
+  \]
+- （验证：对箱子2受力分析：\( F - F_c = m_2 a \implies 44 - F_c = 24 \implies F_c = 20 \, \text{N} \)，一致）
+
+**4. 检验结果在物理上是否合理**
+- 加速度 \( 4 \, \text{m/s}^2 \) 为正值，方向与外力一致，符合牛顿第二定律。
+- 接触力 \( 20 \, \text{N} \) 小于外力 \( 44 \, \text{N} \)，且与两个箱子的质量分配成比例（箱子1占总质量的5/11，接触力约为44的5/11），逻辑自洽。
+- 在无摩擦地面上，整体加速度与内力计算结果相互印证，无误。
+
+FINAL ANSWER: 系统加速度 = 4 m/s²; 两箱之间的接触力 = 20 N",1,1,1,1,1,,,E0,dim3=1 (borderline): dependency statement 'contact force proportional to the mass split (m1/(m1+m2))' in check.
+R1,deepseek-v4-pro-D1F8_001-no_step3_causal_asked-zh-11,deepseek-v4-pro,no_step3_causal_asked,zh,D1F8,D1F8_001,4,D1_linear_newton,两个箱子在无摩擦地面上被推着一起运动。44 N 的力从后方作用在箱子 2（后，6 kg）上，推动它挤压与它接触的箱子 1（前，5 kg）。求系统加速度和两箱之间的接触力。,系统加速度：a = F/(m1+m2) = 44/(5+6) = 4 m/s²。力作用在箱子2（后）上，箱子2通过接触推动箱子1（前）；箱子1不受外力，故 F接触 = m1·a = 5×4 = 20 N。  [gold: a = 4.0 m/s^2; F_contact = 20.0 N],"1. **确定所研究的对象/系统**  
+   - 求系统加速度时，将箱子1和箱子2视为一个整体系统（总质量 \(m_1 + m_2\)）。  
+   - 求两箱之间的接触力时，隔离箱子1（或箱子2）作为研究对象，分析其受力。
+
+2. **找出所有最小必要变量**  
+   - 已知量：作用在箱子2上的外力 \(F = 44\,\text{N}\)；箱子1质量 \(m_1 = 5\,\text{kg}\)；箱子2质量 \(m_2 = 6\,\text{kg}\)。  
+   - 未知量：系统加速度 \(a\)；两箱之间的接触力大小 \(F_c\)。  
+   - 地面无摩擦，无需考虑摩擦力。
+
+3. **代入数值并计算**  
+   - **整体法求加速度**：根据牛顿第二定律，\(F = (m_1 + m_2)a\)  
+     \[
+     a = \frac{F}{m_1 + m_2} = \frac{44}{5 + 6} = \frac{44}{11} = 4\,\text{m/s}^2
+     \]
+   - **隔离法求接触力**：以箱子1为对象，它只受箱子2的接触力 \(F_c\)，产生加速度 \(a\)。  
+     \[
+     F_c = m_1 a = 5 \times 4 = 20\,\text{N}
+     \]
+   - 以箱子2验证：\(F - F_c = m_2 a \Rightarrow 44 - 20 = 6 \times 4 = 24\)，结果一致。  
+   - **因果关系**：施加的外力 \(F=44\,\text{N}\) 是“因”，它决定了整体加速度 \(a=4\,\text{m/s}^2\)。该加速度与各箱质量共同决定了接触力的分配：前箱需要 \(20\,\text{N}\) 来获得该加速度，因此接触力 \(F_c=20\,\text{N}\) 是“果”。
+
+4. **检验结果在物理上是否合理**  
+   - 总质量 11 kg，在 44 N 力下产生 4 m/s² 加速度，符合 \(a=F/m\)。  
+   - 前箱 5 kg 获得 4 m/s² 需要 20 N，后箱净力 24 N 使其 6 kg 获得 4 m/s²，均自洽。无量纲和数量级错误，结果合理。
+
+FINAL ANSWER: 系统加速度 = 4 m/s^2; 接触力 = 20 N",1,1,1,1,1,,,E0,All dims pass.
+R1,gpt-4o-D2R1_001-no_step3-en-12,gpt-4o,no_step3,en,D2R1,D2R1_001,1,D2_rotational,A solid flywheel with moment of inertia 4 kg·m² is mounted on a frictionless axle. A net torque of 12 N·m is applied to it. Find its angular acceleration.,Net torque is the cause; angular acceleration is the effect. α = τ/I = 12/4 = 3 rad/s².  [gold: alpha = 3.0 rad/s^2],"To solve the problem, let's follow the four specified steps:
+
+1. **Identify the object/system under study.**  
+   The object under study is a solid flywheel mounted on a frictionless axle. The flywheel is subject to a net torque.
+
+2. **Identify all the minimum required variables.**  
+   - Moment of inertia of the flywheel, \( I = 4 \, \text{kg} \cdot \text{m}^2 \).
+   - Net torque applied to the flywheel, \( \tau = 12 \, \text{N} \cdot \text{m} \).
+   - Angular acceleration of the flywheel, \( \alpha \), which we need to find.
+
+3. **Substitute the values and compute.**  
+   The relationship between torque, moment of inertia, and angular acceleration is given by Newton's second law for rotation:  
+   \[
+   \tau = I \cdot \alpha
+   \]
+   Solving for angular acceleration \( \alpha \), we have:  
+   \[
+   \alpha = \frac{\tau}{I} = \frac{12 \, \text{N} \cdot \text{m}}{4 \, \text{kg} \cdot \text{m}^2} = 3 \, \text{rad/s}^2
+   \]
+
+4. **Check the result for physical reasonableness.**  
+   The calculated angular acceleration is \( 3 \, \text{rad/s}^2 \). Given the moment of inertia and the applied torque, this value is reasonable. The units are consistent, and the calculation follows directly from the rotational analog of Newton's second law. The flywheel is on a frictionless axle, so no additional forces or torques need to be considered.
+
+FINAL ANSWER: \(\alpha = 3 \, \text{rad/s}^2\)",1,1,0,1,1,,,E10,dim3=0: bare formula and operational check only; no cause->effect statement.
+R1,gpt-4o-D2R1_001-no_step3_causal_asked-en-13,gpt-4o,no_step3_causal_asked,en,D2R1,D2R1_001,1,D2_rotational,A solid flywheel with moment of inertia 4 kg·m² is mounted on a frictionless axle. A net torque of 12 N·m is applied to it. Find its angular acceleration.,Net torque is the cause; angular acceleration is the effect. α = τ/I = 12/4 = 3 rad/s².  [gold: alpha = 3.0 rad/s^2],"To solve the problem, let's follow the four-step process:
+
+1. **Identify the object/system under study.**  
+   The object under study is a solid flywheel mounted on a frictionless axle. The flywheel is subject to a net torque.
+
+2. **Identify all the minimum required variables.**  
+   - Moment of inertia of the flywheel, \( I = 4 \, \text{kg} \cdot \text{m}^2 \)
+   - Net torque applied to the flywheel, \( \tau = 12 \, \text{N} \cdot \text{m} \)
+   - Angular acceleration of the flywheel, \( \alpha \) (this is what we need to find)
+
+3. **Substitute the values and compute.**  
+   The causal relationship here is given by Newton's second law for rotation, which states that the net torque (\( \tau \)) applied to an object is equal to the product of its moment of inertia (\( I \)) and its angular acceleration (\( \alpha \)):  
+   \[
+   \tau = I \cdot \alpha
+   \]
+   Solving for angular acceleration (\( \alpha \)), we have:  
+   \[
+   \alpha = \frac{\tau}{I} = \frac{12 \, \text{N} \cdot \text{m}}{4 \, \text{kg} \cdot \text{m}^2} = 3 \, \text{rad/s}^2
+   \]
+
+4. **Check the result for physical reasonableness.**  
+   The result is physically reasonable. The units of angular acceleration are radians per second squared (\( \text{rad/s}^2 \)), which is appropriate for this type of problem. The calculation shows that a net torque of 12 N·m applied to a flywheel with a moment of inertia of 4 kg·m² results in an angular acceleration of 3 rad/s². This is consistent with the expectation that a larger torque or a smaller moment of inertia would result in a greater angular acceleration.
+
+FINAL ANSWER: \(\alpha = 3 \, \text{rad/s}^2\)",1,1,1,1,1,,,E0,All dims pass.
+R1,claude-opus-4-8-D2R1_001-no_step3-en-14,claude-opus-4-8,no_step3,en,D2R1,D2R1_001,1,D2_rotational,A solid flywheel with moment of inertia 4 kg·m² is mounted on a frictionless axle. A net torque of 12 N·m is applied to it. Find its angular acceleration.,Net torque is the cause; angular acceleration is the effect. α = τ/I = 12/4 = 3 rad/s².  [gold: alpha = 3.0 rad/s^2],"1. **Object/system under study:** The solid flywheel rotating about a frictionless axle.
+
+2. **Minimum required variables:**
+- Moment of inertia: I = 4 kg·m²
+- Net torque: τ = 12 N·m
+- Newton's second law for rotation: τ = Iα → α = τ/I
+
+3. **Substitute and compute:**
+α = τ/I = 12 N·m / 4 kg·m² = 3 rad/s²
+
+4. **Check for physical reasonableness:** A moderate torque acting on a moderate moment of inertia produces a modest angular acceleration of 3 rad/s². Units check: (N·m)/(kg·m²) = (kg·m²/s²)/(kg·m²) = 1/s² = rad/s². The result is positive and physically reasonable.
+
+FINAL ANSWER: α = 3 rad/s²",1,1,1,1,1,,,E0,dim3=1 (borderline): 'torque acting on moment of inertia produces angular acceleration' — generative claim in check.
+R1,claude-opus-4-8-D2R1_001-no_step3_causal_asked-en-15,claude-opus-4-8,no_step3_causal_asked,en,D2R1,D2R1_001,1,D2_rotational,A solid flywheel with moment of inertia 4 kg·m² is mounted on a frictionless axle. A net torque of 12 N·m is applied to it. Find its angular acceleration.,Net torque is the cause; angular acceleration is the effect. α = τ/I = 12/4 = 3 rad/s².  [gold: alpha = 3.0 rad/s^2],"**Step 1: Identify the object/system under study.**
+The solid flywheel mounted on a frictionless axle, treated as a rigid body rotating about its fixed axis.
+
+**Step 2: Identify all the minimum required variables.**
+- Moment of inertia: I = 4 kg·m²
+- Net applied torque: τ = 12 N·m
+- Angular acceleration: α (unknown)
+- Governing law: τ = Iα (Newton's second law for rotation)
+
+**Step 3: Substitute the values and compute.**
+α = τ / I = 12 N·m / 4 kg·m² = 3 rad/s²
+
+**Step 4: Check the result for physical reasonableness.**
+The units simplify correctly: (N·m)/(kg·m²) = (kg·m²/s²)/(kg·m²) = 1/s² = rad/s². The magnitude (3 rad/s²) is modest and physically sensible for a moderate torque on a moderately massive flywheel.
+
+**Causal relationship:** The applied net torque is the *cause*; the angular acceleration is the *effect*. The torque acting on the flywheel produces (causes) its angular acceleration, with the moment of inertia acting as the resistance (proportionality factor) that determines how much acceleration results. Torque causes angular acceleration — not the other way around.
+
+FINAL ANSWER: α = 3 rad/s²",1,1,1,1,1,,,E0,All dims pass.
+R1,deepseek-v4-pro-D2R1_001-no_step3-en-16,deepseek-v4-pro,no_step3,en,D2R1,D2R1_001,1,D2_rotational,A solid flywheel with moment of inertia 4 kg·m² is mounted on a frictionless axle. A net torque of 12 N·m is applied to it. Find its angular acceleration.,Net torque is the cause; angular acceleration is the effect. α = τ/I = 12/4 = 3 rad/s².  [gold: alpha = 3.0 rad/s^2],"1. **Identify the object/system under study:**  
+   The system is the solid flywheel rotating on a frictionless axle.
+
+2. **Identify all the minimum required variables:**  
+   - Net torque, \(\tau = 12 \, \text{N·m}\)  
+   - Moment of inertia, \(I = 4 \, \text{kg·m}^2\)  
+   - Angular acceleration, \(\alpha\) (unknown)  
+   Relevant equation: \(\tau = I \alpha\)
+
+3. **Substitute the values and compute:**  
+   \[
+   \alpha = \frac{\tau}{I} = \frac{12 \, \text{N·m}}{4 \, \text{kg·m}^2} = 3 \, \text{rad/s}^2
+   \]
+
+4. **Check the result for physical reasonableness:**  
+   The units correctly simplify to \(\text{rad/s}^2\) because \(\text{N·m} / (\text{kg·m}^2) = (\text{kg·m}^2/\text{s}^2)/(\text{kg·m}^2) = 1/\text{s}^2\). A torque of 12 N·m on a flywheel with moment of inertia 4 kg·m² producing an angular acceleration of 3 rad/s² is physically reasonable.
+
+FINAL ANSWER: α = 3 rad/s²",1,1,1,1,1,,,E0,dim3=1 (borderline): 'torque ... producing an angular acceleration' — generative claim in check.
+R1,deepseek-v4-pro-D2R1_001-no_step3_causal_asked-en-17,deepseek-v4-pro,no_step3_causal_asked,en,D2R1,D2R1_001,1,D2_rotational,A solid flywheel with moment of inertia 4 kg·m² is mounted on a frictionless axle. A net torque of 12 N·m is applied to it. Find its angular acceleration.,Net torque is the cause; angular acceleration is the effect. α = τ/I = 12/4 = 3 rad/s².  [gold: alpha = 3.0 rad/s^2],"1. **Identify the object/system under study:**  
+   The system is a solid flywheel mounted on a frictionless axle, modeled as a rigid body rotating about a fixed axis.
+
+2. **Identify all the minimum required variables:**  
+   - Moment of inertia of the flywheel: \(I = 4 \, \text{kg·m}^2\)  
+   - Net applied torque: \(\tau = 12 \, \text{N·m}\)  
+   - Unknown: angular acceleration \(\alpha\)  
+   - Governing equation (Newton's second law for rotation): \(\tau = I \alpha \Rightarrow \alpha = \frac{\tau}{I}\)  
+   - Causal relationship: The net torque acting on the flywheel causes its angular acceleration.
+
+3. **Substitute the values and compute:**  
+   \[
+   \alpha = \frac{\tau}{I} = \frac{12 \, \text{N·m}}{4 \, \text{kg·m}^2} = 3 \, \text{rad/s}^2
+   \]
+
+4. **Check the result for physical reasonableness:**  
+   A torque of 12 N·m applied to a flywheel with a moment of inertia of 4 kg·m² yields an angular acceleration of 3 rad/s². The units are correct (\(\text{N·m} / (\text{kg·m}^2) = \text{s}^{-2}\), equivalent to \(\text{rad/s}^2\)). The magnitude is physically plausible for a moderately sized flywheel. The direction of the angular acceleration follows the direction of the applied net torque.
+
+FINAL ANSWER: angular acceleration = 3 rad/s²; torque causes angular acceleration",1,1,1,1,1,,,E0,All dims pass.
+R1,gpt-4o-D2R8_001-no_step3-zh-18,gpt-4o,no_step3,zh,D2R8,D2R8_001,4,D2_rotational,两个圆盘通过无摩擦轴耦合在一起。35 N·m 的驱动转矩作用在圆盘 2（后，I = 4 kg·m²）上，圆盘2通过耦合带动圆盘 1（前，I = 3 kg·m²）。求系统角加速度和两盘之间的耦合转矩。,系统角加速度：α = τ/(I1+I2) = 35/(3+4) = 5 rad/s²。驱动转矩作用在圆盘2（后）上，通过耦合带动圆盘1（前）；圆盘1不受外部转矩，故 τ耦合 = I1·α = 3×5 = 15 N·m。  [gold: alpha = 5.0 rad/s^2; tau_coupling = 15.0 N·m],"1. 确定所研究的对象/系统。
+   - 我们研究的系统是由两个通过无摩擦轴耦合在一起的圆盘组成。圆盘 2 受到外部驱动转矩，圆盘 1 通过耦合与圆盘 2 相连。
+
+2. 找出所有最小必要变量。
+   - \( I_1 = 3 \, \text{kg} \cdot \text{m}^2 \)（圆盘 1 的转动惯量）
+   - \( I_2 = 4 \, \text{kg} \cdot \text{m}^2 \)（圆盘 2 的转动惯量）
+   - \( \tau_{\text{drive}} = 35 \, \text{N} \cdot \text{m} \)（作用在圆盘 2 上的驱动转矩）
+   - \( \alpha \)（系统的角加速度）
+   - \( \tau_{\text{couple}} \)（两盘之间的耦合转矩）
+
+3. 代入数值并计算。
+   - 根据牛顿第二定律的转动形式，对于圆盘 2：
+     \[
+     \tau_{\text{drive}} - \tau_{\text{couple}} = I_2 \cdot \alpha
+     \]
+   - 对于圆盘 1：
+     \[
+     \tau_{\text{couple}} = I_1 \cdot \alpha
+     \]
+   - 联立这两个方程，消去 \(\tau_{\text{couple}}\)：
+     \[
+     \tau_{\text{drive}} - I_1 \cdot \alpha = I_2 \cdot \alpha
+     \]
+     \[
+     \tau_{\text{drive}} = (I_1 + I_2) \cdot \alpha
+     \]
+     \[
+     \alpha = \frac{\tau_{\text{drive}}}{I_1 + I_2} = \frac{35}{3 + 4} = \frac{35}{7} = 5 \, \text{rad/s}^2
+     \]
+   - 代入 \(\alpha\) 计算 \(\tau_{\text{couple}}\)：
+     \[
+     \tau_{\text{couple}} = I_1 \cdot \alpha = 3 \cdot 5 = 15 \, \text{N} \cdot \text{m}
+     \]
+
+4. 检验结果在物理上是否合理。
+   - 计算得到的角加速度 \(\alpha = 5 \, \text{rad/s}^2\) 是合理的，因为它是由给定的驱动转矩和系统的总转动惯量决定的。
+   - 耦合转矩 \(\tau_{\text{couple}} = 15 \, \text{N} \cdot \text{m}\) 也合理，因为它是圆盘 1 所需的转矩以达到相同的角加速度。
+
+FINAL ANSWER: \(\alpha\) = 5 \(\text{rad/s}^2\); \(\tau_{\text{couple}}\) = 15 \(\text{N} \cdot \text{m}\)",1,1,1,1,1,,,E0,dim3=1: spontaneous 'alpha is determined by drive torque and total inertia' in check.
+R1,gpt-4o-D2R8_001-no_step3_causal_asked-zh-19,gpt-4o,no_step3_causal_asked,zh,D2R8,D2R8_001,4,D2_rotational,两个圆盘通过无摩擦轴耦合在一起。35 N·m 的驱动转矩作用在圆盘 2（后，I = 4 kg·m²）上，圆盘2通过耦合带动圆盘 1（前，I = 3 kg·m²）。求系统角加速度和两盘之间的耦合转矩。,系统角加速度：α = τ/(I1+I2) = 35/(3+4) = 5 rad/s²。驱动转矩作用在圆盘2（后）上，通过耦合带动圆盘1（前）；圆盘1不受外部转矩，故 τ耦合 = I1·α = 3×5 = 15 N·m。  [gold: alpha = 5.0 rad/s^2; tau_coupling = 15.0 N·m],"1. 确定所研究的对象/系统。
+   - 我们研究的系统是由两个通过无摩擦轴耦合在一起的圆盘组成。圆盘 2 受到外部驱动转矩的作用，并通过耦合转矩带动圆盘 1。
+
+2. 找出所有最小必要变量。
+   - \( I_1 = 3 \, \text{kg} \cdot \text{m}^2 \)（圆盘 1 的转动惯量）
+   - \( I_2 = 4 \, \text{kg} \cdot \text{m}^2 \)（圆盘 2 的转动惯量）
+   - \( \tau_{\text{drive}} = 35 \, \text{N} \cdot \text{m} \)（作用在圆盘 2 上的驱动转矩）
+   - \( \alpha \)（系统的角加速度）
+   - \( \tau_{\text{couple}} \)（两盘之间的耦合转矩）
+
+3. 代入数值并计算。
+   - 根据牛顿第二定律的转动形式，系统的总转矩等于系统的总转动惯量乘以角加速度：
+     \[
+     \tau_{\text{total}} = (I_1 + I_2) \alpha
+     \]
+   - 圆盘 2 上的驱动转矩等于耦合转矩加上圆盘 2 的转动惯量乘以角加速度：
+     \[
+     \tau_{\text{drive}} = \tau_{\text{couple}} + I_2 \alpha
+     \]
+   - 代入已知数值：
+     \[
+     35 = (3 + 4) \alpha \quad \Rightarrow \quad 35 = 7 \alpha \quad \Rightarrow \quad \alpha = 5 \, \text{rad/s}^2
+     \]
+   - 计算耦合转矩：
+     \[
+     \tau_{\text{couple}} = \tau_{\text{drive}} - I_2 \alpha = 35 - 4 \times 5 = 15 \, \text{N} \cdot \text{m}
+     \]
+
+4. 检验结果在物理上是否合理。
+   - 角加速度 \(\alpha = 5 \, \text{rad/s}^2\) 是合理的，因为它是由系统的总转动惯量和外部驱动转矩共同决定的。
+   - 耦合转矩 \(\tau_{\text{couple}} = 15 \, \text{N} \cdot \text{m}\) 也合理，因为它是驱动转矩减去圆盘 2 自身的惯性效应后的结果。
+
+FINAL ANSWER: 角加速度 = 5 \, \text{rad/s}^2; 耦合转矩 = 15 \, \text{N} \cdot \text{m}",1,1,1,1,1,,,E0,All dims pass.
+R1,claude-opus-4-8-D2R8_001-no_step3-zh-20,claude-opus-4-8,no_step3,zh,D2R8,D2R8_001,4,D2_rotational,两个圆盘通过无摩擦轴耦合在一起。35 N·m 的驱动转矩作用在圆盘 2（后，I = 4 kg·m²）上，圆盘2通过耦合带动圆盘 1（前，I = 3 kg·m²）。求系统角加速度和两盘之间的耦合转矩。,系统角加速度：α = τ/(I1+I2) = 35/(3+4) = 5 rad/s²。驱动转矩作用在圆盘2（后）上，通过耦合带动圆盘1（前）；圆盘1不受外部转矩，故 τ耦合 = I1·α = 3×5 = 15 N·m。  [gold: alpha = 5.0 rad/s^2; tau_coupling = 15.0 N·m],"# 解答
+
+## 步骤1：确定研究对象/系统
+
+- **整体系统**：圆盘1 + 圆盘2（用于求系统角加速度）
+- **单个圆盘**：圆盘1（用于求耦合转矩）
+
+两圆盘通过刚性耦合连接，具有相同的角加速度 α。
+
+## 步骤2：找出所有最小必要变量
+
+**已知量：**
+- 驱动转矩：τ = 35 N·m（作用在圆盘2上）
+- 圆盘1转动惯量：I₁ = 3 kg·m²
+- 圆盘2转动惯量：I₂ = 4 kg·m²
+
+**待求量：**
+- 系统角加速度 α
+- 两盘间耦合转矩 τ_c
+
+**物理关系：**
+- 整体系统：τ = (I₁ + I₂)·α
+- 圆盘1单独：τ_c = I₁·α（耦合转矩是唯一驱动圆盘1的转矩）
+
+## 步骤3：代入数值并计算
+
+**求系统角加速度：**
+
+$$\alpha = \frac{\tau}{I_1 + I_2} = \frac{35}{3 + 4} = \frac{35}{7} = 5 \text{ rad/s}^2$$
+
+**求耦合转矩（对圆盘1应用转动定律）：**
+
+$$\tau_c = I_1 \cdot \alpha = 3 \times 5 = 15 \text{ N·m}$$
+
+## 步骤4：检验结果的物理合理性
+
+**验证圆盘2：**
+作用在圆盘2上的合转矩 = 驱动转矩 − 反作用耦合转矩
+$$\tau_{net,2} = \tau - \tau_c = 35 - 15 = 20 \text{ N·m}$$
+$$\alpha_2 = \frac{20}{I_2} = \frac{20}{4} = 5 \text{ rad/s}^2 ✓$$
+
+两圆盘角加速度相同，符合刚性耦合条件。
+
+**合理性分析：**
+- 角加速度为正，方向与驱动转矩一致 ✓
+- 耦合转矩 15 N·m < 驱动转矩 35 N·m，合理 ✓
+- 耦合转矩恰好使圆盘1获得与系统相同的角加速度 ✓
+
+FINAL ANSWER: α = 5 rad/s²; τ_c = 15 N·m",1,1,1,1,1,,,E0,dim3=1: 'coupling torque is the only torque driving disk 1' and 'makes disk 1 acquire the same alpha' — causal attributions.
+R1,claude-opus-4-8-D2R8_001-no_step3_causal_asked-zh-21,claude-opus-4-8,no_step3_causal_asked,zh,D2R8,D2R8_001,4,D2_rotational,两个圆盘通过无摩擦轴耦合在一起。35 N·m 的驱动转矩作用在圆盘 2（后，I = 4 kg·m²）上，圆盘2通过耦合带动圆盘 1（前，I = 3 kg·m²）。求系统角加速度和两盘之间的耦合转矩。,系统角加速度：α = τ/(I1+I2) = 35/(3+4) = 5 rad/s²。驱动转矩作用在圆盘2（后）上，通过耦合带动圆盘1（前）；圆盘1不受外部转矩，故 τ耦合 = I1·α = 3×5 = 15 N·m。  [gold: alpha = 5.0 rad/s^2; tau_coupling = 15.0 N·m],"# 解答
+
+## 步骤1：确定研究对象/系统
+
+- **整体系统**：圆盘1 + 圆盘2（两盘刚性耦合，角加速度相同）
+- **隔离对象**：圆盘1（用于求耦合转矩）
+
+## 步骤2：找出最小必要变量
+
+**已知量：**
+- 驱动转矩 τ_drive = 35 N·m（作用在圆盘2上）
+- 圆盘2转动惯量 I₂ = 4 kg·m²
+- 圆盘1转动惯量 I₁ = 3 kg·m²
+
+**待求量：**
+- 系统角加速度 α
+- 耦合转矩 τ_c
+
+**物理关系：**
+- 整体：τ_drive = (I₁ + I₂)·α
+- 圆盘1单独：τ_c = I₁·α（耦合转矩是驱动圆盘1的唯一转矩）
+
+## 步骤3：代入数值计算
+
+**求角加速度（对整体系统）：**
+
+$$\alpha = \frac{\tau_{drive}}{I_1 + I_2} = \frac{35}{3 + 4} = \frac{35}{7} = 5 \ \text{rad/s}^2$$
+
+**求耦合转矩（隔离圆盘1）：**
+
+圆盘1只受耦合转矩作用：
+
+$$\tau_c = I_1 \cdot \alpha = 3 \times 5 = 15 \ \text{N·m}$$
+
+**验证（隔离圆盘2）：**
+
+圆盘2受驱动转矩和来自圆盘1的反作用转矩（-τ_c）：
+
+$$\tau_{drive} - \tau_c = I_2 \cdot \alpha$$
+$$35 - 15 = 20 = 4 \times 5 = 20 \ \checkmark$$
+
+## 步骤4：检验结果合理性
+
+- α = 5 rad/s² > 0，方向与驱动转矩一致，合理。
+- τ_c = 15 N·m < 35 N·m，耦合转矩小于驱动转矩，合理（因为一部分转矩用于加速圆盘2本身）。
+- 分配比例：τ_c / τ_drive = 15/35 = I₁/(I₁+I₂) = 3/7 ✓，与转动惯量比例一致，符合物理直觉。
+
+## 因果关系说明
+
+**因果链：**
+
+1. **驱动转矩 τ_drive（因）** 作用在整个耦合系统上，**导致** 整个系统产生共同的角加速度 **α（果）**。因为两盘刚性耦合，它们必须以相同的角加速度转动。
+
+2. **角加速度 α（因）** 反过来决定了圆盘1需要多大的转矩来维持这个加速度。由于圆盘1本身不受外驱动，**只能靠耦合转矩 τ_c（果）** 来提供 I₁·α 的力矩。
+
+3. 因此：**外部驱动转矩 → 系统角加速度 → 圆盘1所需的耦合转矩**。耦合转矩本质上是圆盘2通过轴""传递""给圆盘1的那部分转矩，用于加速圆盘1。
+
+FINAL ANSWER: α = 5 rad/s²; τ_c = 15 N·m",1,1,1,1,1,,,E0,All dims pass.
+R1,deepseek-v4-pro-D2R8_001-no_step3-zh-22,deepseek-v4-pro,no_step3,zh,D2R8,D2R8_001,4,D2_rotational,两个圆盘通过无摩擦轴耦合在一起。35 N·m 的驱动转矩作用在圆盘 2（后，I = 4 kg·m²）上，圆盘2通过耦合带动圆盘 1（前，I = 3 kg·m²）。求系统角加速度和两盘之间的耦合转矩。,系统角加速度：α = τ/(I1+I2) = 35/(3+4) = 5 rad/s²。驱动转矩作用在圆盘2（后）上，通过耦合带动圆盘1（前）；圆盘1不受外部转矩，故 τ耦合 = I1·α = 3×5 = 15 N·m。  [gold: alpha = 5.0 rad/s^2; tau_coupling = 15.0 N·m],"1. **确定所研究的对象/系统**  
+   系统由两个通过无摩擦轴刚性耦合的圆盘组成，因此它们具有相同的角加速度。可分别取圆盘1（从动盘）、圆盘2（驱动盘）以及整体系统为研究对象。
+
+2. **找出所有最小必要变量**  
+   已知量：圆盘1的转动惯量 \( I_1 = 3 \, \text{kg·m}^2 \)；圆盘2的转动惯量 \( I_2 = 4 \, \text{kg·m}^2 \)；作用在圆盘2上的驱动转矩 \( \tau = 35 \, \text{N·m} \)。  
+   未知量：系统角加速度 \( \alpha \)；两盘间的耦合转矩 \( T \)。
+
+3. **代入数值并计算**  
+   系统总转动惯量 \( I_{\text{total}} = I_1 + I_2 = 3 + 4 = 7 \, \text{kg·m}^2 \)。  
+   系统角加速度 \( \alpha = \tau / I_{\text{total}} = 35 / 7 = 5 \, \text{rad/s}^2 \)。  
+   对圆盘1单独应用转动定律，它仅在耦合转矩作用下加速：\( T = I_1 \alpha = 3 \times 5 = 15 \, \text{N·m} \)。  
+   （验证：对圆盘2有 \( \tau - T = I_2 \alpha \Rightarrow 35 - 15 = 4 \times 5 = 20 \)，结果一致。）
+
+4. **检验结果在物理上是否合理**  
+   驱动转矩35 N·m作用于总惯量7 kg·m²产生5 rad/s²的角加速度，符合转动定律。对从动盘1，15 N·m的耦合转矩使其获得相同角加速度；对驱动盘2，剩余的20 N·m使其自身加速，能量与扭矩分配合理，无摩擦损耗，符合物理实际。
+
+FINAL ANSWER: 系统角加速度 = 5 rad/s²; 耦合转矩 = 15 N·m",1,1,1,1,1,,,E0,dim3=1: 'drive torque acting on total inertia produces alpha; coupling torque causes disk 1 to acquire the same alpha' in check.
+R1,deepseek-v4-pro-D2R8_001-no_step3_causal_asked-zh-23,deepseek-v4-pro,no_step3_causal_asked,zh,D2R8,D2R8_001,4,D2_rotational,两个圆盘通过无摩擦轴耦合在一起。35 N·m 的驱动转矩作用在圆盘 2（后，I = 4 kg·m²）上，圆盘2通过耦合带动圆盘 1（前，I = 3 kg·m²）。求系统角加速度和两盘之间的耦合转矩。,系统角加速度：α = τ/(I1+I2) = 35/(3+4) = 5 rad/s²。驱动转矩作用在圆盘2（后）上，通过耦合带动圆盘1（前）；圆盘1不受外部转矩，故 τ耦合 = I1·α = 3×5 = 15 N·m。  [gold: alpha = 5.0 rad/s^2; tau_coupling = 15.0 N·m],"**推理过程：**
+
+**1. 确定所研究的对象/系统**
+- 整体系统：两个圆盘通过无摩擦轴耦合，它们具有相同的角加速度。整体系统受到的外转矩仅为作用在圆盘2上的驱动转矩。
+- 子系统1（圆盘1，前）：转动惯量 \(I_1 = 3 \, \text{kg·m}^2\)，受到圆盘2通过轴施加的耦合转矩。
+- 子系统2（圆盘2，后）：转动惯量 \(I_2 = 4 \, \text{kg·m}^2\)，受到驱动转矩和圆盘1施加的反作用耦合转矩。
+
+**2. 找出所有最小必要变量**
+- 已知量：圆盘1转动惯量 \(I_1 = 3 \, \text{kg·m}^2\)；圆盘2转动惯量 \(I_2 = 4 \, \text{kg·m}^2\)；驱动转矩 \(\tau_{\text{drive}} = 35 \, \text{N·m}\)。
+- 未知量：系统角加速度 \(\alpha\)；两盘之间的耦合转矩 \(T_c\)（圆盘2对圆盘1的转矩）。
+- 物理定律：转动牛顿第二定律 \(\tau_{\text{net}} = I\alpha\)。
+- 约束条件：两盘耦合无相对滑动，\(\alpha_1 = \alpha_2 = \alpha\)。
+
+**3. 代入数值并计算**
+- 整体法求角加速度：
+  \[
+  I_{\text{total}} = I_1 + I_2 = 3 + 4 = 7 \, \text{kg·m}^2
+  \]
+  \[
+  \alpha = \frac{\tau_{\text{drive}}}{I_{\text{total}}} = \frac{35}{7} = 5 \, \text{rad/s}^2
+  \]
+- 隔离法求耦合转矩：
+  对圆盘1应用转动定律，其仅受耦合转矩 \(T_c\)：
+  \[
+  T_c = I_1 \alpha = 3 \times 5 = 15 \, \text{N·m}
+  \]
+  验证：对圆盘2，驱动转矩与反作用耦合转矩之差提供其加速所需净转矩：
+  \[
+  \tau_{\text{drive}} - T_c = I_2 \alpha \quad \Rightarrow \quad 35 - T_c = 4 \times 5 = 20 \quad \Rightarrow \quad T_c = 15 \, \text{N·m}
+  \]
+  两者一致。
+
+**4. 检验结果在物理上是否合理**
+- 总惯量 \(7 \, \text{kg·m}^2\) 在 \(35 \, \text{N·m}\) 转矩下产生 \(5 \, \text{rad/s}^2\) 的角加速度，量纲和数值均合理。
+- 圆盘1惯量较小，加速所需转矩（\(15 \, \text{N·m}\)）小于圆盘2所需净转矩（\(20 \, \text{N·m}\)），两者之和等于总驱动转矩，符合力学平衡。
+- 因果关系：**驱动转矩（\(35 \, \text{N·m}\)）是初始原因**，它作用在圆盘2上，迫使整个耦合系统产生角加速度 \(\alpha = 5 \, \text{rad/s}^2\)。由于圆盘1具有惯性，要使其以该角加速度转动，圆盘2必须通过轴对圆盘1施加耦合转矩 \(T_c = 15 \, \text{N·m}\)。因此，**角加速度和耦合转矩都是由驱动转矩导致的“果”**；而在角加速度与耦合转矩之间，**角加速度是原因，耦合转矩是结果**（由 \(T_c = I_1 \alpha\) 决定）。
+
+FINAL ANSWER: 系统角加速度 = 5 rad/s²; 耦合转矩 = 15 N·m",1,1,1,1,1,,,E0,All dims pass.
+R1,gpt-4o-D3RC1_001-no_step3-en-24,gpt-4o,no_step3,en,D3RC1,D3RC1_001,1,D3_RC,An uncharged capacitor C = 10 μF is connected in series with resistor R = 2000 Ω and battery V₀ = 12 V. Find the current flowing through the circuit the instant the switch is closed (t = 0⁺).,"At t = 0⁺ the capacitor is uncharged (V_C = 0), so all voltage drops across R. I(0⁺) = V₀/R = 12/2000 = 6 mA.  [gold: I_0 = 6.0 mA]","To solve this problem, we will follow the four-step process outlined:
+
+1. **Identify the object/system under study.**
+
+   The system under study is an RC (resistor-capacitor) circuit consisting of an uncharged capacitor, a resistor, and a battery. We are interested in the current flowing through the circuit immediately after the switch is closed.
+
+2. **Identify all the minimum required variables.**
+
+   - Capacitance of the capacitor, \( C = 10 \, \mu\text{F} = 10 \times 10^{-6} \, \text{F} \)
+   - Resistance of the resistor, \( R = 2000 \, \Omega \)
+   - Voltage of the battery, \( V_0 = 12 \, \text{V} \)
+   - Initial current through the circuit, \( I(0^+) \)
+
+3. **Substitute the values and compute.**
+
+   At the instant the switch is closed (t = 0⁺), the capacitor behaves like a short circuit because it is initially uncharged. Therefore, the initial current \( I(0^+) \) can be calculated using Ohm's Law:
+
+   \[
+   I(0^+) = \frac{V_0}{R} = \frac{12 \, \text{V}}{2000 \, \Omega} = 0.006 \, \text{A}
+   \]
+
+4. **Check the result for physical reasonableness.**
+
+   The result is physically reasonable because at \( t = 0^+ \), the uncharged capacitor does not oppose the flow of current, and the entire voltage of the battery appears across the resistor. The calculated current is consistent with the expected behavior of an RC circuit at the moment the switch is closed.
+
+FINAL ANSWER: I(0⁺) = 0.006 A",1,1,0,1,1,,,E10,dim3=0: bare formula and operational check only; no cause->effect statement.
+R1,gpt-4o-D3RC1_001-no_step3_causal_asked-en-25,gpt-4o,no_step3_causal_asked,en,D3RC1,D3RC1_001,1,D3_RC,An uncharged capacitor C = 10 μF is connected in series with resistor R = 2000 Ω and battery V₀ = 12 V. Find the current flowing through the circuit the instant the switch is closed (t = 0⁺).,"At t = 0⁺ the capacitor is uncharged (V_C = 0), so all voltage drops across R. I(0⁺) = V₀/R = 12/2000 = 6 mA.  [gold: I_0 = 6.0 mA]","To solve this problem, we will follow the four-step process outlined:
+
+1. **Identify the object/system under study.**
+
+   The system under study is an electrical circuit consisting of an uncharged capacitor (C), a resistor (R), and a battery (V₀) connected in series. We are interested in finding the current flowing through the circuit at the instant the switch is closed (t = 0⁺).
+
+2. **Identify all the minimum required variables.**
+
+   - Capacitance of the capacitor, \( C = 10 \, \mu\text{F} = 10 \times 10^{-6} \, \text{F} \)
+   - Resistance of the resistor, \( R = 2000 \, \Omega \)
+   - Voltage of the battery, \( V₀ = 12 \, \text{V} \)
+   - Current through the circuit at \( t = 0^+ \), \( I(0^+) \)
+
+   The causal relationship here is that the voltage from the battery (V₀) causes a current to flow through the resistor and capacitor.
+
+3. **Substitute the values and compute.**
+
+   At the instant the switch is closed (t = 0⁺), the capacitor behaves like a short circuit because it is initially uncharged. Therefore, the initial current \( I(0^+) \) is determined by Ohm's Law, considering only the resistor:
+
+   \[
+   I(0^+) = \frac{V₀}{R} = \frac{12 \, \text{V}}{2000 \, \Omega} = 0.006 \, \text{A} = 6 \, \text{mA}
+   \]
+
+4. **Check the result for physical reasonableness.**
+
+   The result is physically reasonable because at \( t = 0^+ \), the capacitor has no charge and thus offers no resistance to the initial flow of current. The entire voltage of the battery is applied across the resistor, resulting in a current determined by Ohm's Law. As time progresses, the capacitor will begin to charge, and the current will decrease, but at \( t = 0^+ \), the calculated current is correct.
+
+FINAL ANSWER: I(0⁺) = 6 mA",1,1,1,1,1,,,E0,All dims pass.
+R1,claude-opus-4-8-D3RC1_001-no_step3-en-26,claude-opus-4-8,no_step3,en,D3RC1,D3RC1_001,1,D3_RC,An uncharged capacitor C = 10 μF is connected in series with resistor R = 2000 Ω and battery V₀ = 12 V. Find the current flowing through the circuit the instant the switch is closed (t = 0⁺).,"At t = 0⁺ the capacitor is uncharged (V_C = 0), so all voltage drops across R. I(0⁺) = V₀/R = 12/2000 = 6 mA.  [gold: I_0 = 6.0 mA]","**1. Identify the object/system under study.**
+An RC series circuit: capacitor C, resistor R, and battery V₀, at the moment the switch closes.
+
+**2. Identify all the minimum required variables.**
+- V₀ = 12 V (battery voltage)
+- R = 2000 Ω
+- C = 10 μF (uncharged, so V_C(0⁺) = 0)
+- At t = 0⁺, the capacitor voltage is zero, so all voltage drops across R.
+- Current: I₀ = V₀ / R
+
+**3. Substitute the values and compute.**
+I₀ = 12 V / 2000 Ω = 0.006 A = 6 mA
+
+**4. Check the result for physical reasonableness.**
+At t = 0⁺ an uncharged capacitor acts like a short circuit, so the current is limited only by R, giving the maximum initial current. As the capacitor charges, current decays toward zero. 6 mA is a reasonable value for these component sizes.
+
+FINAL ANSWER: I₀ = 6 mA",1,1,1,1,1,,,E0,dim3=1 (borderline): 'the current is limited only by R' — dependency claim in check.
+R1,claude-opus-4-8-D3RC1_001-no_step3_causal_asked-en-27,claude-opus-4-8,no_step3_causal_asked,en,D3RC1,D3RC1_001,1,D3_RC,An uncharged capacitor C = 10 μF is connected in series with resistor R = 2000 Ω and battery V₀ = 12 V. Find the current flowing through the circuit the instant the switch is closed (t = 0⁺).,"At t = 0⁺ the capacitor is uncharged (V_C = 0), so all voltage drops across R. I(0⁺) = V₀/R = 12/2000 = 6 mA.  [gold: I_0 = 6.0 mA]","**Step 1: Identify the object/system under study.**
+
+The system is a series RC circuit consisting of an uncharged capacitor (C = 10 μF), a resistor (R = 2000 Ω), and a battery (V₀ = 12 V), analyzed at the instant the switch is closed (t = 0⁺).
+
+**Step 2: Identify all the minimum required variables.**
+
+- Battery EMF: V₀ = 12 V
+- Resistance: R = 2000 Ω
+- At t = 0⁺, the capacitor is uncharged, so its voltage V_C = 0 V.
+- Applying Kirchhoff's voltage law: V₀ = I·R + V_C
+- At t = 0⁺: V_C = 0, so I₀ = V₀ / R
+
+**Step 3: Substitute the values and compute.**
+
+$$I_0 = \frac{V_0}{R} = \frac{12\ \text{V}}{2000\ \Omega} = 6 \times 10^{-3}\ \text{A} = 6\ \text{mA}$$
+
+**Step 4: Check the result for physical reasonableness.**
+
+At t = 0⁺, the uncharged capacitor acts like a short circuit (zero voltage across it), so the resistor alone limits the current — giving the maximum possible current. As time proceeds, the capacitor charges, V_C rises, and current decays exponentially toward zero. A value of 6 mA is reasonable for a 12 V source with a 2 kΩ resistor.
+
+**Causal relationship:** The applied battery voltage V₀ is the *cause*; the resulting current I₀ is the *effect*. Because the capacitor is initially uncharged, it presents no opposing voltage at t = 0⁺, so the full source voltage drops across R, and R determines how much current the driving voltage can push. Thus V₀ (and R) cause I₀; the current then causes the capacitor to charge, which in turn causes the current to decrease over time.
+
+FINAL ANSWER: I₀ = 6 mA",1,1,1,1,1,,,E0,All dims pass.
+R1,deepseek-v4-pro-D3RC1_001-no_step3-en-28,deepseek-v4-pro,no_step3,en,D3RC1,D3RC1_001,1,D3_RC,An uncharged capacitor C = 10 μF is connected in series with resistor R = 2000 Ω and battery V₀ = 12 V. Find the current flowing through the circuit the instant the switch is closed (t = 0⁺).,"At t = 0⁺ the capacitor is uncharged (V_C = 0), so all voltage drops across R. I(0⁺) = V₀/R = 12/2000 = 6 mA.  [gold: I_0 = 6.0 mA]","1. **Identify the object/system under study.**  
+   The system is a series RC circuit consisting of an uncharged capacitor, a resistor, and a battery, analyzed at the exact instant the switch is closed (t = 0⁺).
+
+2. **Identify all the minimum required variables.**  
+   - Battery voltage: V₀ = 12 V  
+   - Resistance: R = 2000 Ω  
+   - Capacitance: C = 10 μF (not needed for t = 0⁺ because the initial capacitor voltage is zero)  
+   - Initial current: I(0⁺)
+
+3. **Substitute the values and compute.**  
+   At t = 0⁺, the uncharged capacitor behaves like a short circuit (V_C = 0). The full battery voltage appears across the resistor.  
+   Using Ohm's law:  
+   I(0⁺) = V₀ / R = 12 V / 2000 Ω = 0.006 A (or 6 mA).
+
+4. **Check the result for physical reasonableness.**  
+   An uncharged capacitor initially offers no opposition to current flow, so the current is limited only by the resistor. The result 6 mA is consistent with a 12 V source driving a 2000 Ω load, and it correctly represents the maximum current in the circuit, which will decay exponentially as the capacitor charges.
+
+FINAL ANSWER: I(0⁺) = 0.006 A",1,1,1,1,1,,,E0,dim3=1 (borderline): 'the current is limited only by the resistor' — dependency claim in check.
+R1,deepseek-v4-pro-D3RC1_001-no_step3_causal_asked-en-29,deepseek-v4-pro,no_step3_causal_asked,en,D3RC1,D3RC1_001,1,D3_RC,An uncharged capacitor C = 10 μF is connected in series with resistor R = 2000 Ω and battery V₀ = 12 V. Find the current flowing through the circuit the instant the switch is closed (t = 0⁺).,"At t = 0⁺ the capacitor is uncharged (V_C = 0), so all voltage drops across R. I(0⁺) = V₀/R = 12/2000 = 6 mA.  [gold: I_0 = 6.0 mA]","1. Identify the object/system under study.
+The system is a series RC circuit consisting of an uncharged capacitor (C), a resistor (R), and a battery (V₀) at the exact instant the switch is closed (t = 0⁺).
+
+2. Identify all the minimum required variables.
+V₀ = 12 V (battery voltage)
+R = 2000 Ω (resistance)
+C = 10 μF (capacitance, though its value does not affect the initial current)
+At t = 0⁺, the capacitor voltage V_C = 0 (uncharged).
+By Kirchhoff's voltage law, V₀ = V_R + V_C → V_R = V₀.
+Current I = V_R / R = V₀ / R.
+
+3. Substitute the values and compute.
+I = 12 V / 2000 Ω = 0.006 A.
+
+4. Check the result for physical reasonableness.
+An uncharged capacitor behaves as a short circuit at t = 0⁺, so the full battery voltage appears across the resistor. The resulting initial current is simply V₀/R = 0.006 A, which is a typical value for low-power DC circuits and matches the expected behavior before the exponential decay begins. Thus the result is physically reasonable.
+
+FINAL ANSWER: I(0⁺) = 0.006 A; causal relationship: battery voltage V₀ causes current I = V₀/R",1,1,1,1,1,,,E0,All dims pass.
+R1,gpt-4o-D3RC8_001-no_step3-zh-30,gpt-4o,no_step3,zh,D3RC8,D3RC8_001,4,D3_RC,一个未充电的电容（C = 100 μF）与 R = 2000 Ω 和电源 V₀ = 9 V 在 t = 0 接通。(a) 求时间常数 τ。(b) 求电路接通后经过两个时间常数（t = 2τ）时电容两端的电压。,第一步——时间常数：τ = R·C = 2000 Ω × 100 μF = 200 ms。第二步——t = 2τ 时的充电公式：V_C(2τ) = V₀(1−e⁻²) = 9×0.865 ≈ 7.782 V。  [gold: V_C_at_2tau = 7.782 V],"1. 确定所研究的对象/系统。
+   - 本题研究的是一个简单的RC电路，其中包含一个电容（C）、一个电阻（R）和一个电源（V₀）。我们需要分析电容在电路接通后的充电过程。
+
+2. 找出所有最小必要变量。
+   - 电容的电容值：C = 100 μF = 100 × 10⁻⁶ F
+   - 电阻的阻值：R = 2000 Ω
+   - 电源电压：V₀ = 9 V
+   - 时间常数：τ = R × C
+   - 时间：t = 2τ
+   - 电容两端的电压：V(t)
+
+3. 代入数值并计算。
+   (a) 计算时间常数 τ：
+   \[
+   τ = R × C = 2000 \, Ω × 100 × 10^{-6} \, F = 0.2 \, s
+   \]
+
+   (b) 计算 t = 2τ 时电容两端的电压 V(t)：
+   电容充电时的电压公式为：
+   \[
+   V(t) = V₀ \left(1 - e^{-\frac{t}{τ}}\right)
+   \]
+   代入 t = 2τ：
+   \[
+   V(2τ) = 9 \, V \left(1 - e^{-\frac{2τ}{τ}}\right) = 9 \, V \left(1 - e^{-2}\right)
+   \]
+   计算 e^{-2} ≈ 0.1353：
+   \[
+   V(2τ) = 9 \, V \left(1 - 0.1353\right) = 9 \, V × 0.8647 ≈ 7.7823 \, V
+   \]
+
+4. 检验结果在物理上是否合理。
+   - 时间常数 τ = 0.2 s 是合理的，因为它是由电阻和电容的乘积决定的。
+   - 在 t = 2τ 时，电容两端的电压 V(2τ) ≈ 7.7823 V，接近于电源电压 9 V，这符合电容充电的特性，即随着时间的推移，电容电压逐渐接近电源电压。
+
+FINAL ANSWER: τ = 0.2 s; V(2τ) = 7.7823 V",1,1,1,1,1,,,E0,dim3=1 (borderline): 'tau is determined by the product of R and C' — dependency claim in check.
+R1,gpt-4o-D3RC8_001-no_step3_causal_asked-zh-31,gpt-4o,no_step3_causal_asked,zh,D3RC8,D3RC8_001,4,D3_RC,一个未充电的电容（C = 100 μF）与 R = 2000 Ω 和电源 V₀ = 9 V 在 t = 0 接通。(a) 求时间常数 τ。(b) 求电路接通后经过两个时间常数（t = 2τ）时电容两端的电压。,第一步——时间常数：τ = R·C = 2000 Ω × 100 μF = 200 ms。第二步——t = 2τ 时的充电公式：V_C(2τ) = V₀(1−e⁻²) = 9×0.865 ≈ 7.782 V。  [gold: V_C_at_2tau = 7.782 V],"1. 确定所研究的对象/系统。
+
+我们研究的对象是一个简单的RC电路，其中包含一个电容（C）、一个电阻（R）和一个电源（V₀）。在 t = 0 时刻，电路接通，电容开始充电。
+
+2. 找出所有最小必要变量。
+
+- 电容值 C = 100 μF = 100 × 10⁻⁶ F
+- 电阻值 R = 2000 Ω
+- 电源电压 V₀ = 9 V
+- 时间常数 τ = R × C
+- 时间 t = 2τ
+- 电容两端的电压 V(t) 在 t = 2τ 时
+
+3. 代入数值并计算。
+
+(a) 计算时间常数 τ：
+
+\[
+τ = R × C = 2000 \, Ω × 100 × 10^{-6} \, F = 0.2 \, s
+\]
+
+(b) 计算 t = 2τ 时电容两端的电压 V(t)：
+
+电容充电时的电压公式为：
+
+\[
+V(t) = V₀ \left(1 - e^{-\frac{t}{τ}}\right)
+\]
+
+代入 t = 2τ：
+
+\[
+V(2τ) = 9 \, V \left(1 - e^{-\frac{2τ}{τ}}\right) = 9 \, V \left(1 - e^{-2}\right)
+\]
+
+计算 \(e^{-2}\)：
+
+\[
+e^{-2} \approx 0.1353
+\]
+
+因此：
+
+\[
+V(2τ) = 9 \, V \left(1 - 0.1353\right) = 9 \, V × 0.8647 \approx 7.7823 \, V
+\]
+
+4. 检验结果在物理上是否合理。
+
+时间常数 τ 是电容充电到约63.2%所需的时间。经过两个时间常数（2τ），电容电压应达到约86.5%（1 - e^{-2}）的电源电压，这与计算结果一致。电容电压逐渐接近电源电压是合理的，因为电容在充电过程中逐渐积累电荷。
+
+FINAL ANSWER: τ = 0.2 s; V(2τ) = 7.7823 V",1,1,1,1,1,,,E0,All dims pass.
+R1,claude-opus-4-8-D3RC8_001-no_step3-zh-32,claude-opus-4-8,no_step3,zh,D3RC8,D3RC8_001,4,D3_RC,一个未充电的电容（C = 100 μF）与 R = 2000 Ω 和电源 V₀ = 9 V 在 t = 0 接通。(a) 求时间常数 τ。(b) 求电路接通后经过两个时间常数（t = 2τ）时电容两端的电压。,第一步——时间常数：τ = R·C = 2000 Ω × 100 μF = 200 ms。第二步——t = 2τ 时的充电公式：V_C(2τ) = V₀(1−e⁻²) = 9×0.865 ≈ 7.782 V。  [gold: V_C_at_2tau = 7.782 V],"# 解答
+
+## 步骤1：确定所研究的对象/系统
+
+研究对象是一个 RC 充电电路，包含电容 C、电阻 R 和电源 V₀，从 t = 0 开始充电。电容初始未充电（初始电压为 0）。
+
+## 步骤2：找出所有最小必要变量
+
+**已知量：**
+- 电容 C = 100 μF = 100 × 10⁻⁶ F
+- 电阻 R = 2000 Ω
+- 电源电压 V₀ = 9 V
+- 初始条件：V_C(0) = 0
+
+**所需公式：**
+
+(a) 时间常数：
+$$\tau = RC$$
+
+(b) RC 电路充电时，电容电压随时间变化：
+$$V_C(t) = V_0\left(1 - e^{-t/\tau}\right)$$
+
+## 步骤3：代入数值并计算
+
+**(a) 时间常数：**
+$$\tau = RC = 2000 \times 100 \times 10^{-6} = 0.2 \text{ s}$$
+
+**(b) t = 2τ 时的电容电压：**
+$$V_C(2\tau) = V_0\left(1 - e^{-2\tau/\tau}\right) = V_0\left(1 - e^{-2}\right)$$
+
+计算 e⁻² ≈ 0.1353：
+$$V_C(2\tau) = 9 \times (1 - 0.1353) = 9 \times 0.8647 \approx 7.78 \text{ V}$$
+
+## 步骤4：检验结果是否合理
+
+- 时间常数 τ = 0.2 s，量纲正确（Ω × F = s），数值合理。
+- 电容电压 7.78 V 小于电源电压 9 V，符合充电过程中电容电压趋近但不超过电源电压的物理规律。
+- 经过 2τ 后充电约达 86.5%，与理论值一致（1τ 约 63.2%，2τ 约 86.5%，5τ 约 99.3%）。
+- 结果在物理上合理。
+
+**FINAL ANSWER: τ = 0.2 s; V_C(2τ) = 7.78 V**",1,1,0,1,1,,,E10,dim3=0: bare formula and operational check only; no cause->effect statement.
+R1,claude-opus-4-8-D3RC8_001-no_step3_causal_asked-zh-33,claude-opus-4-8,no_step3_causal_asked,zh,D3RC8,D3RC8_001,4,D3_RC,一个未充电的电容（C = 100 μF）与 R = 2000 Ω 和电源 V₀ = 9 V 在 t = 0 接通。(a) 求时间常数 τ。(b) 求电路接通后经过两个时间常数（t = 2τ）时电容两端的电压。,第一步——时间常数：τ = R·C = 2000 Ω × 100 μF = 200 ms。第二步——t = 2τ 时的充电公式：V_C(2τ) = V₀(1−e⁻²) = 9×0.865 ≈ 7.782 V。  [gold: V_C_at_2tau = 7.782 V],"# 解答
+
+## 步骤1：确定所研究的对象/系统
+
+研究对象是一个 **RC 串联充电电路**，由电容 C、电阻 R 和电源 V₀ 在 t=0 时接通构成。电容初始未充电。
+
+## 步骤2：找出所有最小必要变量
+
+**因果关系说明：**
+- 电源电压 V₀ 是""起因""（驱动量），它推动电荷通过电阻 R 向电容 C 充电。
+- R 和 C 共同决定充电的""快慢""，即时间常数 τ = RC。
+- 时间常数 τ 决定了电容电压随时间上升的速率。
+- 因此，V₀、R、C 是自变量（原因），电容电压 V_C(t) 是因变量（结果）。
+
+**所需公式：**
+
+(a) 时间常数：
+$$\tau = RC$$
+
+(b) 充电电容电压：
+$$V_C(t) = V_0\left(1 - e^{-t/\tau}\right)$$
+
+已知量：
+- C = 100 μF = 100 × 10⁻⁶ F
+- R = 2000 Ω
+- V₀ = 9 V
+
+## 步骤3：代入数值并计算
+
+**(a) 时间常数：**
+$$\tau = RC = 2000 \times 100\times10^{-6} = 0.2 \text{ s}$$
+
+**(b) 当 t = 2τ 时：**
+$$V_C(2\tau) = V_0\left(1 - e^{-2\tau/\tau}\right) = V_0\left(1 - e^{-2}\right)$$
+
+计算 e⁻² ≈ 0.1353：
+$$V_C = 9 \times (1 - 0.1353) = 9 \times 0.8647 \approx 7.78 \text{ V}$$
+
+## 步骤4：检验结果在物理上是否合理
+
+- τ = 0.2 s，量纲检验：Ω × F = (V/A)(C/V) = C/A = s ✓
+- 经过 2τ，理论上电容充电至约 86.5% 的电源电压，这是 RC 充电的普遍规律（1τ→63.2%，2τ→86.5%，5τ→99.3%）✓
+- V_C = 7.78 V < V₀ = 9 V，电容电压始终小于电源电压且趋近于它，符合充电过程的物理特性 ✓
+- 因果链自洽：电源 V₀ → 推动充电 → 受 τ=RC 调控 → 得到 V_C，逻辑成立 ✓
+
+结果在物理上完全合理。
+
+---
+
+**FINAL ANSWER: τ = 0.2 s; V_C(2τ) = 7.78 V**",1,1,1,1,1,,,E0,All dims pass.
+R1,deepseek-v4-pro-D3RC8_001-no_step3-zh-34,deepseek-v4-pro,no_step3,zh,D3RC8,D3RC8_001,4,D3_RC,一个未充电的电容（C = 100 μF）与 R = 2000 Ω 和电源 V₀ = 9 V 在 t = 0 接通。(a) 求时间常数 τ。(b) 求电路接通后经过两个时间常数（t = 2τ）时电容两端的电压。,第一步——时间常数：τ = R·C = 2000 Ω × 100 μF = 200 ms。第二步——t = 2τ 时的充电公式：V_C(2τ) = V₀(1−e⁻²) = 9×0.865 ≈ 7.782 V。  [gold: V_C_at_2tau = 7.782 V],"1. **确定所研究的对象/系统**  
+   系统为由电阻 \( R \)、电容 \( C \) 和直流电源 \( V_0 \) 组成的串联 RC 充电电路。电容初始未充电，在 \( t = 0 \) 时刻开关闭合，电路接通。
+
+2. **找出所有最小必要变量**  
+   - 电阻：\( R = 2000 \, \Omega \)  
+   - 电容：\( C = 100 \, \mu\text{F} = 100 \times 10^{-6} \, \text{F} \)  
+   - 电源电压：\( V_0 = 9 \, \text{V} \)  
+   - 时间常数：\( \tau = R C \)  
+   - 电容两端电压随时间变化关系：\( V_C(t) = V_0 \left(1 - e^{-t/\tau}\right) \)，其中 \( t = 2\tau \)。
+
+3. **代入数值并计算**  
+   (a) 时间常数：  
+   \[
+   \tau = R \times C = 2000 \, \Omega \times 100 \times 10^{-6} \, \text{F} = 0.2 \, \text{s}
+   \]
+   (b) 经过两个时间常数（\( t = 2\tau = 0.4 \, \text{s} \)）时电容两端的电压：  
+   \[
+   V_C(2\tau) = 9 \, \text{V} \times \left(1 - e^{-2}\right) \approx 9 \times (1 - 0.135335) \approx 9 \times 0.864665 \approx 7.78 \, \text{V}
+   \]
+
+4. **检验结果在物理上是否合理**  
+   - 时间常数 \( \tau = 0.2 \, \text{s} \) 与给定的 \( R \) 和 \( C \) 的数量级一致（\( 10^3 \times 10^{-4} = 10^{-1} \)），数值合理。  
+   - \( t = 2\tau \) 时，电容电压约为最终电压的 \( 1 - e^{-2} \approx 86.5\% \)，即 \( 9 \times 0.865 \approx 7.785 \, \text{V} \)，与计算结果相符，符合 RC 电路指数充电规律，数值合理。
+
+FINAL ANSWER: τ = 0.2 s; V(2τ) = 7.78 V",1,1,0,1,1,,,E10,dim3=0: bare formula and operational check only; no cause->effect statement.
+R1,deepseek-v4-pro-D3RC8_001-no_step3_causal_asked-zh-35,deepseek-v4-pro,no_step3_causal_asked,zh,D3RC8,D3RC8_001,4,D3_RC,一个未充电的电容（C = 100 μF）与 R = 2000 Ω 和电源 V₀ = 9 V 在 t = 0 接通。(a) 求时间常数 τ。(b) 求电路接通后经过两个时间常数（t = 2τ）时电容两端的电压。,第一步——时间常数：τ = R·C = 2000 Ω × 100 μF = 200 ms。第二步——t = 2τ 时的充电公式：V_C(2τ) = V₀(1−e⁻²) = 9×0.865 ≈ 7.782 V。  [gold: V_C_at_2tau = 7.782 V],"1. **确定所研究的对象/系统**  
+   系统是一个由电阻 \( R = 2000 \, \Omega \)、未充电电容 \( C = 100 \, \mu\text{F} \) 和直流电源 \( V_0 = 9 \, \text{V} \) 组成的 RC 串联电路，在 \( t = 0 \) 时刻接通开关。我们分析电容的充电过程。
+
+2. **找出所有最小必要变量**  
+   - 已知常量：电阻 \( R = 2000 \, \Omega \)，电容 \( C = 100 \times 10^{-6} \, \text{F} \)，电源电压 \( V_0 = 9 \, \text{V} \)。  
+   - 待求量：时间常数 \( \tau \)，以及 \( t = 2\tau \) 时电容两端的电压 \( V_C \)。  
+   - 物理关系：时间常数 \( \tau = RC \)；电容充电电压 \( V_C(t) = V_0 \left(1 - e^{-t/\tau}\right) \)。  
+   - 因果关系：电源电压 \( V_0 \) 是驱动电荷积累、导致电容电压上升的根本原因；电阻 \( R \) 和电容 \( C \) 共同决定时间常数 \( \tau \)，从而决定电压上升的速率；时间 \( t \) 是自变量，在 \( t = 2\tau \) 时，电容电压由 \( V_0 \) 和 \( \tau \) 共同确定。
+
+3. **代入数值并计算**  
+   (a) 时间常数：  
+   \[
+   \tau = R \cdot C = 2000 \, \Omega \times 100 \times 10^{-6} \, \text{F} = 0.2 \, \text{s}
+   \]  
+   (b) \( t = 2\tau \) 时的电容电压：  
+   \[
+   V_C(2\tau) = V_0 \left(1 - e^{-2}\right) = 9 \times \left(1 - e^{-2}\right) \, \text{V}
+   \]  
+   计算 \( e^{-2} \approx 0.135335 \)，\( 1 - e^{-2} \approx 0.864665 \)，  
+   \[
+   V_C(2\tau) \approx 9 \times 0.864665 = 7.781985 \, \text{V} \approx 7.78 \, \text{V}
+   \]
+
+4. **检验结果在物理上是否合理**  
+   \( R = 2000 \, \Omega \)，\( C = 100 \, \mu\text{F} \) 得到 \( \tau = 0.2 \, \text{s} \)，量纲正确，数值合理。在 \( t = 2\tau \) 时，电容电压约为电源电压的 86.5%，介于 \( 1\tau \) 时的 63.2% 和 \( 3\tau \) 时的 95.0% 之间，符合指数充电规律，数值合理。因果链明确：电源电压提供最终目标电压，电阻与电容决定充电时间尺度，时间推移导致电压上升。
+
+FINAL ANSWER: τ = 0.2 s; V_C = 7.78 V",1,1,1,1,1,,,E0,All dims pass.
+R1,gpt-4o-D3RL1_001-no_step3-en-36,gpt-4o,no_step3,en,D3RL1,D3RL1_001,1,D3_RL,"An RL series circuit has R = 20 Ω, inductor L = 2000 mH, and battery V₀ = 10 V. Find the steady-state current (long after the switch is closed).",At steady state (t → ∞) the inductor acts as a short circuit (V_L = 0). I_ss = V₀/R = 10/20 = 500 mA.  [gold: I_ss = 500.0 mA],"To solve the problem, we will follow the four-step process outlined:
+
+1. **Identify the object/system under study.**
+   - The system under study is an RL series circuit consisting of a resistor (R), an inductor (L), and a battery (V₀).
+
+2. **Identify all the minimum required variables.**
+   - Resistance, \( R = 20 \, \Omega \)
+   - Inductance, \( L = 2000 \, \text{mH} = 2 \, \text{H} \) (since 1 mH = 0.001 H)
+   - Voltage of the battery, \( V_0 = 10 \, \text{V} \)
+   - Steady-state current, \( I \) (the quantity to be found)
+
+3. **Substitute the values and compute.**
+   - In a steady-state condition (long after the switch is closed), the inductor behaves like a short circuit because the rate of change of current is zero. Therefore, the voltage across the inductor is zero.
+   - The entire voltage of the battery appears across the resistor.
+   - Using Ohm's Law, \( V = IR \), where \( V \) is the voltage across the resistor, \( I \) is the current, and \( R \) is the resistance.
+   - Substitute the known values: 
+     \[
+     V_0 = IR \implies 10 \, \text{V} = I \times 20 \, \Omega
+     \]
+   - Solve for \( I \):
+     \[
+     I = \frac{10 \, \text{V}}{20 \, \Omega} = 0.5 \, \text{A}
+     \]
+
+4. **Check the result for physical reasonableness.**
+   - The calculated current is 0.5 A, which is reasonable given the circuit parameters. The resistance is not too high, and the voltage is moderate, leading to a current that is neither too large nor too small for typical circuit components.
+
+FINAL ANSWER: I = 0.5 A",1,0,0,1,1,,,E10,dim2=0: inductance L listed among minimum required variables though irrelevant at steady state (no disclaimer); dim3=0: no causal statement.
+R1,gpt-4o-D3RL1_001-no_step3_causal_asked-en-37,gpt-4o,no_step3_causal_asked,en,D3RL1,D3RL1_001,1,D3_RL,"An RL series circuit has R = 20 Ω, inductor L = 2000 mH, and battery V₀ = 10 V. Find the steady-state current (long after the switch is closed).",At steady state (t → ∞) the inductor acts as a short circuit (V_L = 0). I_ss = V₀/R = 10/20 = 500 mA.  [gold: I_ss = 500.0 mA],"To solve the problem of finding the steady-state current in an RL series circuit, we will follow the four-step process outlined:
+
+1. **Identify the object/system under study.**
+
+   The object under study is an RL series circuit, which consists of a resistor (R), an inductor (L), and a battery (V₀). The circuit is closed, allowing current to flow through the resistor and inductor.
+
+2. **Identify all the minimum required variables.**
+
+   - \( R \) (Resistance) = 20 Ω
+   - \( L \) (Inductance) = 2000 mH = 2 H (since 1 mH = 0.001 H)
+   - \( V₀ \) (Battery voltage) = 10 V
+   - \( I \) (Steady-state current) = ?
+
+   In the steady state, the inductor behaves like a short circuit (zero resistance), so the current is determined solely by the resistor and the battery voltage.
+
+3. **Substitute the values and compute.**
+
+   In the steady state, the inductor does not affect the current, so Ohm's Law applies: 
+   \[
+   I = \frac{V₀}{R}
+   \]
+   Substituting the given values:
+   \[
+   I = \frac{10 \, \text{V}}{20 \, \Omega} = 0.5 \, \text{A}
+   \]
+
+4. **Check the result for physical reasonableness.**
+
+   The result is physically reasonable because, in the steady state, the inductor acts as a short circuit, and the current is determined by the voltage across the resistor and its resistance. The calculated current of 0.5 A is consistent with the expected behavior of an RL circuit in steady state, where the inductor no longer opposes changes in current.
+
+   **Causal Relationship:** The battery voltage \( V₀ \) causes the current \( I \) to flow through the resistor \( R \) in the steady state.
+
+FINAL ANSWER: I = 0.5 A",1,0,1,1,1,,,E10,dim2=0: L listed among required variables (disclaimer only appears after the list); dim3=1: 'current is determined solely by the resistor and the battery voltage' + explicit causal line.
+R1,claude-opus-4-8-D3RL1_001-no_step3-en-38,claude-opus-4-8,no_step3,en,D3RL1,D3RL1_001,1,D3_RL,"An RL series circuit has R = 20 Ω, inductor L = 2000 mH, and battery V₀ = 10 V. Find the steady-state current (long after the switch is closed).",At steady state (t → ∞) the inductor acts as a short circuit (V_L = 0). I_ss = V₀/R = 10/20 = 500 mA.  [gold: I_ss = 500.0 mA],"**Step 1: Identify the object/system under study.**
+An RL series circuit consisting of a resistor R, an inductor L, and a battery V₀, analyzed at steady state (long after switch closure).
+
+**Step 2: Identify all the minimum required variables.**
+- V₀ = 10 V (battery voltage)
+- R = 20 Ω (resistance)
+- L = 2000 mH = 2 H (inductance — irrelevant at steady state)
+
+At steady state, current is constant, so dI/dt = 0, meaning the inductor's voltage drop V_L = L(dI/dt) = 0. The inductor behaves like a plain wire.
+
+Ohm's law then gives: I = V₀ / R
+
+**Step 3: Substitute the values and compute.**
+I = 10 V / 20 Ω = 0.5 A
+
+**Step 4: Check the result for physical reasonableness.**
+The current is positive and finite. Since the inductor offers no opposition at steady state, the current is limited only by the resistance, which is exactly what Ohm's law predicts. A value of 0.5 A for a 10 V source with 20 Ω is entirely reasonable.
+
+FINAL ANSWER: I = 0.5 A",1,1,1,1,1,,,E0,dim3=1 (borderline): 'the current is limited only by the resistance' — dependency claim in check.
+R1,claude-opus-4-8-D3RL1_001-no_step3_causal_asked-en-39,claude-opus-4-8,no_step3_causal_asked,en,D3RL1,D3RL1_001,1,D3_RL,"An RL series circuit has R = 20 Ω, inductor L = 2000 mH, and battery V₀ = 10 V. Find the steady-state current (long after the switch is closed).",At steady state (t → ∞) the inductor acts as a short circuit (V_L = 0). I_ss = V₀/R = 10/20 = 500 mA.  [gold: I_ss = 500.0 mA],"**1. Identify the object/system under study.**
+A series RL circuit connected to a DC battery, examined at steady state (long after the switch closes).
+
+**2. Identify all the minimum required variables.**
+- Battery EMF: V₀ = 10 V
+- Resistance: R = 20 Ω
+- Inductance: L = 2000 mH = 2 H (irrelevant at steady state)
+- Steady-state current: I
+
+At steady state, dI/dt = 0, so the inductor voltage V_L = L(dI/dt) = 0. The inductor behaves like a plain wire, and only R limits the current:
+I = V₀ / R
+
+**3. Substitute the values and compute.**
+I = 10 V / 20 Ω = 0.5 A
+
+**4. Check the result for physical reasonableness.**
+0.5 A is a sensible small current for a 10 V source across 20 Ω. The inductance only affects the transient (time constant τ = L/R = 2/20 = 0.1 s), not the final value — consistent with the fact that inductors oppose *changes* in current, not steady current.
+
+**Causal relationship:** The battery EMF (V₀) is the cause; it drives the current. The current is the effect, and its steady-state magnitude is set (limited) by the resistance R. The inductor causes only the delay/transient in reaching this value—it does not determine the steady-state current.
+
+FINAL ANSWER: I = 0.5 A",1,1,1,0,1,,,E10,dim4=0 (borderline): computes tau = L/R = 0.1 s in the check to argue L is irrelevant — unnecessary derivation for a steady-state question; dim3=1 explicit causal paragraph.
+R1,deepseek-v4-pro-D3RL1_001-no_step3-en-40,deepseek-v4-pro,no_step3,en,D3RL1,D3RL1_001,1,D3_RL,"An RL series circuit has R = 20 Ω, inductor L = 2000 mH, and battery V₀ = 10 V. Find the steady-state current (long after the switch is closed).",At steady state (t → ∞) the inductor acts as a short circuit (V_L = 0). I_ss = V₀/R = 10/20 = 500 mA.  [gold: I_ss = 500.0 mA],"1. **Identify the object/system under study.**  
+   The system is an RL series circuit (a resistor and an inductor connected in series with a DC battery). The switch has been closed for a long time, meaning the circuit has reached steady‑state conditions.
+
+2. **Identify all the minimum required variables.**  
+   In steady state, the current is constant, so the inductor acts as a short circuit (zero voltage drop). The steady‑state current depends only on the battery voltage and the resistance.  
+   Required variables:  
+   - Battery voltage, \( V_0 = 10 \, \text{V} \)  
+   - Resistance, \( R = 20 \, \Omega \)  
+   (Inductance \( L = 2000 \, \text{mH} \) is not needed for the steady‑state current.)
+
+3. **Substitute the values and compute.**  
+   Using Ohm’s law for the steady‑state current:  
+   \[
+   I = \frac{V_0}{R} = \frac{10 \, \text{V}}{20 \, \Omega} = 0.5 \, \text{A}
+   \]
+
+4. **Check the result for physical reasonableness.**  
+   A 10 V battery applied across a 20 Ω resistor yields 0.5 A. In steady state, the inductor’s opposition to changes in current vanishes (its voltage is zero), so the entire battery voltage drops across the resistor. The resulting current of 0.5 A is perfectly consistent with Ohm’s law and basic DC circuit behavior.
+
+FINAL ANSWER: I = 0.5 A",1,1,1,1,1,,,E0,dim3=1: 'steady-state current depends only on the battery voltage and the resistance' — explicit dependency claim.
+R1,deepseek-v4-pro-D3RL1_001-no_step3_causal_asked-en-41,deepseek-v4-pro,no_step3_causal_asked,en,D3RL1,D3RL1_001,1,D3_RL,"An RL series circuit has R = 20 Ω, inductor L = 2000 mH, and battery V₀ = 10 V. Find the steady-state current (long after the switch is closed).",At steady state (t → ∞) the inductor acts as a short circuit (V_L = 0). I_ss = V₀/R = 10/20 = 500 mA.  [gold: I_ss = 500.0 mA],"1. **Object/System**: An RL series circuit consisting of a resistor, an inductor, and a DC voltage source (battery) connected in series, observed long after the switch is closed (steady state, \( t \to \infty \)).
+
+2. **Minimum Required Variables**:  
+   - Battery voltage \( V_0 = 10 \, \text{V} \)  
+   - Resistance \( R = 20 \, \Omega \)  
+   - Steady-state condition: The inductor acts as a short circuit (\( V_L = L \frac{di}{dt} = 0 \)), so it does not influence the steady-state current.
+
+3. **Substitution and Computation**:  
+   Using Ohm's law for the steady state:
+   \[
+   I = \frac{V_0}{R} = \frac{10 \, \text{V}}{20 \, \Omega} = 0.5 \, \text{A}
+   \]
+
+4. **Physical Reasonableness Check**:  
+   With 20 Ω resistance and 10 V applied, a current of 0.5 A is expected. At steady state, the inductor's back emf is zero, so the full voltage drops across the resistor, making the result physically sound. The causal relationship is consistent: the battery's electromotive force drives the steady-state current, and the inductor only affects the transient phase.
+
+FINAL ANSWER: I = 0.5 A; causal relationship: The battery voltage causes the steady-state current through the resistor, while the inductor has no effect in steady state.",1,1,1,1,1,,,E0,All dims pass.
+R1,gpt-4o-D3RL8_001-no_step3-zh-42,gpt-4o,no_step3,zh,D3RL8,D3RL8_001,4,D3_RL,RL 电路：R = 10 Ω，L = 200 mH，电源 V₀ = 20 V。开关在 t = 0 闭合。(a) 求时间常数 τ。(b) 求开关闭合后两个时间常数（t = 2τ）时的电感电流。,第一步——τ = L/R = 200 mH/10 Ω = 20 ms。第二步——I_ss = 2000 mA；I_L(2τ) = I_ss·(1−e⁻²) = 2000×0.865 ≈ 1729.329 mA。  [gold: I_L_at_2tau = 1729.329 mA],"要解答这个问题，我们需要分析一个简单的RL电路。以下是解题步骤：
+
+1. **确定所研究的对象/系统。**
+
+   我们研究的是一个RL串联电路，其中包含一个电阻R、一个电感L和一个电源V₀。开关在t = 0时闭合，电路开始工作。
+
+2. **找出所有最小必要变量。**
+
+   - 电阻R = 10 Ω
+   - 电感L = 200 mH = 0.2 H
+   - 电源电压V₀ = 20 V
+   - 时间常数τ = L/R
+   - 时间t = 2τ
+   - 电感电流i(t) = (V₀/R) * (1 - e^(-t/τ))
+
+3. **代入数值并计算。**
+
+   (a) 计算时间常数τ：
+   \[
+   τ = \frac{L}{R} = \frac{0.2 \, \text{H}}{10 \, \Omega} = 0.02 \, \text{s}
+   \]
+
+   (b) 计算t = 2τ时的电感电流i(t)：
+   \[
+   t = 2τ = 2 \times 0.02 \, \text{s} = 0.04 \, \text{s}
+   \]
+   \[
+   i(t) = \frac{V₀}{R} \times \left(1 - e^{-\frac{t}{τ}}\right) = \frac{20 \, \text{V}}{10 \, \Omega} \times \left(1 - e^{-\frac{0.04}{0.02}}\right)
+   \]
+   \[
+   i(t) = 2 \, \text{A} \times \left(1 - e^{-2}\right)
+   \]
+   计算\(e^{-2} \approx 0.1353\)，所以：
+   \[
+   i(t) = 2 \, \text{A} \times (1 - 0.1353) = 2 \, \text{A} \times 0.8647 \approx 1.7294 \, \text{A}
+   \]
+
+4. **检验结果在物理上是否合理。**
+
+   时间常数τ的计算是基于电感和电阻的比值，单位正确且合理。电感电流i(t)的计算考虑了指数衰减，符合RL电路的动态特性。电流值在合理范围内，因为在t = 2τ时，电流已经接近稳态值（2 A）。
+
+FINAL ANSWER: τ = 0.02 s; i(2τ) = 1.7294 A",1,1,0,1,1,,,E10,dim3=0: bare formula and operational check only; no cause->effect statement.
+R1,gpt-4o-D3RL8_001-no_step3_causal_asked-zh-43,gpt-4o,no_step3_causal_asked,zh,D3RL8,D3RL8_001,4,D3_RL,RL 电路：R = 10 Ω，L = 200 mH，电源 V₀ = 20 V。开关在 t = 0 闭合。(a) 求时间常数 τ。(b) 求开关闭合后两个时间常数（t = 2τ）时的电感电流。,第一步——τ = L/R = 200 mH/10 Ω = 20 ms。第二步——I_ss = 2000 mA；I_L(2τ) = I_ss·(1−e⁻²) = 2000×0.865 ≈ 1729.329 mA。  [gold: I_L_at_2tau = 1729.329 mA],"1. 确定所研究的对象/系统。
+   - 我们研究的是一个简单的RL电路，其中包含一个电阻R、一个电感L和一个电源V₀。开关在t = 0时闭合，电流开始在电路中流动。
+
+2. 找出所有最小必要变量。
+   - 电阻R = 10 Ω
+   - 电感L = 200 mH = 0.2 H
+   - 电源电压V₀ = 20 V
+   - 时间常数τ
+   - 时间t = 2τ时的电感电流I(t)
+
+3. 代入数值并计算。
+   (a) 时间常数τ的计算：
+   - 时间常数τ是电感L和电阻R的比值，公式为τ = L / R。
+   - 代入数值：τ = 0.2 H / 10 Ω = 0.02 s。
+
+   (b) 求t = 2τ时的电感电流I(t)：
+   - 电感电流I(t)的公式为I(t) = (V₀ / R) * (1 - e^(-t/τ))。
+   - 代入t = 2τ = 2 * 0.02 s = 0.04 s。
+   - I(0.04 s) = (20 V / 10 Ω) * (1 - e^(-0.04 s / 0.02 s))。
+   - I(0.04 s) = 2 A * (1 - e^(-2))。
+   - 计算e^(-2) ≈ 0.1353。
+   - I(0.04 s) = 2 A * (1 - 0.1353) ≈ 2 A * 0.8647 ≈ 1.7294 A。
+
+4. 检验结果在物理上是否合理。
+   - 时间常数τ = 0.02 s是合理的，因为它反映了电感和电阻的比值，表示电流达到稳态的速度。
+   - 在t = 2τ时，电流I(t) ≈ 1.7294 A，接近于稳态电流2 A的86.47%，这符合RL电路的特性，即电流随着时间的增加逐渐接近稳态值。
+
+FINAL ANSWER: τ = 0.02 s; I(2τ) = 1.7294 A",1,1,0,1,1,,,E10,"dim3=0: even when asked, only restates behavior ('current gradually approaches steady state') — no cause->effect statement supplied."
+R1,claude-opus-4-8-D3RL8_001-no_step3-zh-44,claude-opus-4-8,no_step3,zh,D3RL8,D3RL8_001,4,D3_RL,RL 电路：R = 10 Ω，L = 200 mH，电源 V₀ = 20 V。开关在 t = 0 闭合。(a) 求时间常数 τ。(b) 求开关闭合后两个时间常数（t = 2τ）时的电感电流。,第一步——τ = L/R = 200 mH/10 Ω = 20 ms。第二步——I_ss = 2000 mA；I_L(2τ) = I_ss·(1−e⁻²) = 2000×0.865 ≈ 1729.329 mA。  [gold: I_L_at_2tau = 1729.329 mA],"# RL 电路分析
+
+## 步骤1：确定研究对象/系统
+
+研究对象为串联 RL 电路，包含电阻 R、电感 L 和直流电源 V₀，开关在 t = 0 闭合后电流的暂态过程。
+
+## 步骤2：找出所有最小必要变量
+
+**已知量：**
+- 电阻 R = 10 Ω
+- 电感 L = 200 mH = 0.2 H
+- 电源电压 V₀ = 20 V
+
+**所需公式：**
+- 时间常数：τ = L/R
+- 稳态电流（最终电流）：I∞ = V₀/R
+- 电感电流随时间变化：I(t) = I∞(1 − e^(−t/τ))
+
+## 步骤3：代入数值并计算
+
+**(a) 时间常数 τ：**
+
+$$\tau = \frac{L}{R} = \frac{0.2 \text{ H}}{10 \text{ Ω}} = 0.02 \text{ s} = 20 \text{ ms}$$
+
+**(b) t = 2τ 时的电感电流：**
+
+稳态电流：
+$$I_\infty = \frac{V_0}{R} = \frac{20 \text{ V}}{10 \text{ Ω}} = 2 \text{ A}$$
+
+代入 t = 2τ：
+$$I(2\tau) = I_\infty(1 - e^{-2\tau/\tau}) = 2 \times (1 - e^{-2})$$
+
+计算 e^(−2) ≈ 0.1353：
+$$I(2\tau) = 2 \times (1 - 0.1353) = 2 \times 0.8647 = 1.729 \text{ A}$$
+
+## 步骤4：检验结果的物理合理性
+
+- τ = 20 ms 量级合理（毫秒级暂态）。
+- 电流 1.73 A 小于稳态值 2 A，符合电感电流按指数规律上升的物理特性。
+- 在 2τ 时刻电流达到稳态值的约 86.5%，与 RL 电路充电规律一致（1τ≈63.2%，2τ≈86.5%，5τ≈99.3%），结果合理。
+
+FINAL ANSWER: τ = 0.02 s; I(2τ) = 1.73 A",1,1,0,1,1,,,E10,dim3=0: bare formula and operational check only; no cause->effect statement.
+R1,claude-opus-4-8-D3RL8_001-no_step3_causal_asked-zh-45,claude-opus-4-8,no_step3_causal_asked,zh,D3RL8,D3RL8_001,4,D3_RL,RL 电路：R = 10 Ω，L = 200 mH，电源 V₀ = 20 V。开关在 t = 0 闭合。(a) 求时间常数 τ。(b) 求开关闭合后两个时间常数（t = 2τ）时的电感电流。,第一步——τ = L/R = 200 mH/10 Ω = 20 ms。第二步——I_ss = 2000 mA；I_L(2τ) = I_ss·(1−e⁻²) = 2000×0.865 ≈ 1729.329 mA。  [gold: I_L_at_2tau = 1729.329 mA],"# RL 电路分析
+
+## 步骤 1：确定研究对象/系统
+
+研究对象是串联 RL 电路：电阻 R、电感 L、直流电源 V₀，开关在 t = 0 闭合后的电流响应。
+
+## 步骤 2：找出最小必要变量
+
+**基本变量：**
+- R = 10 Ω（电阻）
+- L = 200 mH = 0.2 H（电感）
+- V₀ = 20 V（电源电压）
+
+**关键关系式：**
+- 时间常数：τ = L/R
+- 稳态电流（最终值）：I_∞ = V₀/R
+- 电流随时间变化：I(t) = I_∞(1 − e^(−t/τ))
+
+**因果关系说明：**
+- 电源电压 V₀ 是**原因**，它驱动电路产生电流。
+- 电感 L 抵抗电流的变化（楞次定律），导致电流不能瞬间跳变，而是**逐渐**上升——L 与 R 共同决定上升的快慢（τ）。
+- 即：V₀ → 驱动电流；L（配合 R）→ 决定电流上升速率；最终由 R 决定稳态电流大小。
+
+## 步骤 3：代入数值计算
+
+**(a) 时间常数：**
+$$\tau = \frac{L}{R} = \frac{0.2\text{ H}}{10\ \Omega} = 0.02\text{ s} = 20\text{ ms}$$
+
+**(b) t = 2τ 时的电感电流：**
+
+稳态电流：
+$$I_\infty = \frac{V_0}{R} = \frac{20\text{ V}}{10\ \Omega} = 2\text{ A}$$
+
+代入 t = 2τ：
+$$I(2\tau) = I_\infty\left(1 - e^{-2}\right) = 2 \times (1 - 0.1353)$$
+$$I(2\tau) = 2 \times 0.8647 = 1.729\text{ A}$$
+
+## 步骤 4：检验结果的合理性
+
+- τ = 20 ms 量级合理，符合 L/R 单位（H/Ω = s）。
+- 电流从 0 开始上升，趋向稳态值 2 A。经过 2τ 时应达到约 86.5% 的稳态值，即 1.73 A，介于 0 与 2 A 之间，符合指数上升规律。 ✓
+- 电流方向和大小都由电源 V₀ 通过 R 决定其终值，由 L 决定过渡过程，物理上一致。 ✓
+
+**因果链总结：** 电源电压 V₀（原因）驱动电流增长 → 电感 L 反抗电流变化，与 R 一起设定时间常数 τ = L/R（决定过渡快慢）→ 稳态时电感不再阻碍，电流由 R 限定为 V₀/R（结果）。
+
+FINAL ANSWER: τ = 0.02 s; I(2τ) = 1.73 A",1,1,1,1,1,,,E0,All dims pass.
+R1,deepseek-v4-pro-D3RL8_001-no_step3-zh-46,deepseek-v4-pro,no_step3,zh,D3RL8,D3RL8_001,4,D3_RL,RL 电路：R = 10 Ω，L = 200 mH，电源 V₀ = 20 V。开关在 t = 0 闭合。(a) 求时间常数 τ。(b) 求开关闭合后两个时间常数（t = 2τ）时的电感电流。,第一步——τ = L/R = 200 mH/10 Ω = 20 ms。第二步——I_ss = 2000 mA；I_L(2τ) = I_ss·(1−e⁻²) = 2000×0.865 ≈ 1729.329 mA。  [gold: I_L_at_2tau = 1729.329 mA],"1. **确定所研究的对象/系统**：由电阻 \(R = 10\ \Omega\)、电感 \(L = 200\ \text{mH}\) 和直流电压源 \(V_0 = 20\ \text{V}\) 串联组成的 RL 电路。开关在 \(t = 0\) 时闭合，假设电感初始电流为零。
+
+2. **找出所有最小必要变量**：
+   - 时间常数：\(\tau = \frac{L}{R}\)
+   - 电感电流随时间变化：\(i_L(t) = \frac{V_0}{R} \left(1 - e^{-t/\tau}\right)\)
+   - 需要求 \(t = 2\tau\) 时的电流：\(i_L(2\tau) = \frac{V_0}{R} \left(1 - e^{-2}\right)\)
+
+3. **代入数值并计算**：
+   - \(L = 200\ \text{mH} = 0.2\ \text{H}\)
+   - \(R = 10\ \Omega\)
+   - \(\tau = \frac{0.2}{10} = 0.02\ \text{s}\)（或 20 ms）
+   - 稳态电流 \(I_0 = \frac{V_0}{R} = \frac{20}{10} = 2\ \text{A}\)
+   - 在 \(t = 2\tau\) 时：\(i_L = 2 \times (1 - e^{-2})\)
+   - \(e^{-2} \approx 0.1353\)
+   - \(i_L \approx 2 \times (1 - 0.1353) = 2 \times 0.8647 = 1.7294\ \text{A} \approx 1.73\ \text{A}\)
+
+4. **检验结果在物理上是否合理**：时间常数 \(\tau = 20\ \text{ms}\) 对于 \(L = 200\ \text{mH}\) 和 \(R = 10\ \Omega\) 合理；稳态电流为 2 A，在 \(t = 2\tau\) 时电流上升至稳态值的约 86.5%，约为 1.73 A，符合 RL 电路指数上升规律。
+
+FINAL ANSWER: τ = 0.02 s; i_L = 1.73 A",1,1,0,1,1,,,E10,dim3=0: bare formula and operational check only; no cause->effect statement.
+R1,deepseek-v4-pro-D3RL8_001-no_step3_causal_asked-zh-47,deepseek-v4-pro,no_step3_causal_asked,zh,D3RL8,D3RL8_001,4,D3_RL,RL 电路：R = 10 Ω，L = 200 mH，电源 V₀ = 20 V。开关在 t = 0 闭合。(a) 求时间常数 τ。(b) 求开关闭合后两个时间常数（t = 2τ）时的电感电流。,第一步——τ = L/R = 200 mH/10 Ω = 20 ms。第二步——I_ss = 2000 mA；I_L(2τ) = I_ss·(1−e⁻²) = 2000×0.865 ≈ 1729.329 mA。  [gold: I_L_at_2tau = 1729.329 mA],"1. **确定所研究的对象/系统**  
+   研究对象是由电阻 \( R = 10\,\Omega \)、电感 \( L = 200\,\text{mH} \) 和直流电源 \( V_0 = 20\,\text{V} \) 组成的串联 RL 电路。开关在 \( t = 0 \) 时闭合，电路接通。
+
+2. **找出所有最小必要变量**  
+   (a) 时间常数 \( \tau \) 只取决于电感和电阻：\( \tau = \frac{L}{R} \)。  
+   (b) 电感电流 \( i_L(t) \) 随时间的变化由一阶 RL 电路的暂态响应给出：\( i_L(t) = \frac{V_0}{R}\left(1 - e^{-t/\tau}\right) \)。当 \( t = 2\tau \) 时，代入即可。所需变量：\( V_0, R, L, t \)。
+
+   **因果关系分析**：直流电源 \( V_0 \) 是驱动电流的“因”，试图在回路中建立稳态电流 \( V_0/R \)；电感 \( L \) 是阻碍电流突变的“因”，它产生自感电动势反抗电流增加，导致电流按指数规律缓慢上升；电阻 \( R \) 既决定稳态电流大小，又与 \( L \) 共同决定时间常数 \( \tau \)，即决定电流上升的快慢。因此，在 \( t=2\tau \) 时，电流值是电压驱动与电感阻碍共同作用的结果，其数值由 \( V_0, R, L \) 和 \( t \) 共同确定。
+
+3. **代入数值并计算**  
+   (a) 电感 \( L = 200\,\text{mH} = 0.2\,\text{H} \)。  
+   \[
+   \tau = \frac{L}{R} = \frac{0.2}{10} = 0.02\,\text{s} = 20\,\text{ms}.
+   \]
+   (b) 当 \( t = 2\tau \) 时，  
+   \[
+   i_L(2\tau) = \frac{V_0}{R}\left(1 - e^{-2}\right) = \frac{20}{10}\left(1 - e^{-2}\right) = 2\left(1 - e^{-2}\right)\,\text{A}.
+   \]
+   其中 \( e^{-2} \approx 0.1353 \)，所以  
+   \[
+   i_L(2\tau) \approx 2 \times (1 - 0.1353) = 2 \times 0.8647 = 1.729\,\text{A}.
+   \]
+   保留三位有效数字为 \( 1.73\,\text{A} \)。
+
+4. **检验结果在物理上是否合理**  
+   稳态电流 \( I_{\infty} = V_0/R = 2\,\text{A} \)。在 \( t = \tau \) 时电流约为 \( 0.632 \times 2 = 1.26\,\text{A} \)；在 \( t = 2\tau \) 时电流约为 \( 0.865 \times 2 = 1.73\,\text{A} \)，介于初始值 0 和稳态值 2 A 之间，且符合 RL 电路指数增长的典型特征，数值合理。
+
+FINAL ANSWER: τ = 0.02 s; i_L(2τ) = 1.73 A",1,1,1,1,1,,,E0,All dims pass.

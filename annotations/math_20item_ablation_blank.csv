@@ -1,0 +1,2973 @@
+annotator,run_id,model,prompt_condition,language,family_id,instance_id,tier,domain,concept,source,item_problem,gold_causal_chain,irrelevant_vars,model_response,dim1_object,dim2_causalvars,dim3_direction,dim4_deconfound,dim5_chain,cfs_mechanism,cfs_intervention,con,fpf,error_primary,notes
+R1,gpt-4o-M1_001-standard-en-0,gpt-4o,standard,en,M1,M1_001,1,M1_uniform_motion,Uniform motion: distance from speed and time,fresh_api,A car travels along a straight highway at a constant speed of 50 km/h for 2 hours. How far does it travel?,Constant speed sustained over elapsed time is the cause; distance covered is the effect. d = v·t = 50×2 = 100 km. Passenger count and fuel price do not affect the distance.  [gold: d = 100.0 km],,"To solve the problem, let's follow the five steps outlined:
+
+1. **Identify the system or quantity under study.**  
+   The system under study is the car traveling along a straight highway.
+
+2. **Identify all the minimum required variables.**  
+   - Speed of the car, \( v = 50 \) km/h  
+   - Time of travel, \( t = 2 \) hours  
+   - Distance traveled, \( d \) (this is what we need to find)
+
+3. **State the causal relationship (which quantity causes which).**  
+   The distance traveled by the car is caused by its speed and the time it travels. The relationship is given by the formula:  
+   \[
+   d = v \times t
+   \]
+
+4. **Substitute the values and compute.**  
+   Substitute the given values into the formula:  
+   \[
+   d = 50 \, \text{km/h} \times 2 \, \text{h} = 100 \, \text{km}
+   \]
+
+5. **Check the result for reasonableness.**  
+   The car travels at a constant speed of 50 km/h for 2 hours. It is reasonable to expect that it would cover a distance of 100 km, as 50 km/h for 1 hour would cover 50 km, and for 2 hours, it would cover twice that distance.
+
+FINAL ANSWER: distance = 100 km",1,1,1,1,1,,,,,E0,Explicit causal framing: speed sustained over time causes/determines distance.
+R1,gpt-4o-M1_001-no_step3-en-1,gpt-4o,no_step3,en,M1,M1_001,1,M1_uniform_motion,Uniform motion: distance from speed and time,fresh_api,A car travels along a straight highway at a constant speed of 50 km/h for 2 hours. How far does it travel?,Constant speed sustained over elapsed time is the cause; distance covered is the effect. d = v·t = 50×2 = 100 km. Passenger count and fuel price do not affect the distance.  [gold: d = 100.0 km],,"To solve the problem, let's follow the four steps outlined:
+
+1. **Identify the system or quantity under study.**  
+   The system under study is the car traveling along a straight highway. The quantity we need to determine is the distance traveled by the car.
+
+2. **Identify all the minimum required variables.**  
+   The minimum required variables are:
+   - Speed of the car, \( v = 50 \) km/h
+   - Time of travel, \( t = 2 \) hours
+
+3. **Substitute the values and compute.**  
+   The formula to calculate distance when speed and time are known is:
+   \[
+   \text{Distance} = \text{Speed} \times \text{Time}
+   \]
+   Substituting the given values:
+   \[
+   \text{Distance} = 50 \, \text{km/h} \times 2 \, \text{h} = 100 \, \text{km}
+   \]
+
+4. **Check the result for reasonableness.**  
+   The car travels at a constant speed of 50 km/h for 2 hours. It is reasonable to expect that in 1 hour, the car would travel 50 km, and in 2 hours, it would travel twice that distance, which is 100 km. The calculation aligns with this expectation.
+
+FINAL ANSWER: Distance = 100 km",1,1,0,1,1,,,,,E10,dim3=0: bare formula d=vxt plus operational compute/check narration; no cause->effect framing stated.
+R1,claude-opus-4-8-M1_001-standard-en-2,claude-opus-4-8,standard,en,M1,M1_001,1,M1_uniform_motion,Uniform motion: distance from speed and time,fresh_api,A car travels along a straight highway at a constant speed of 50 km/h for 2 hours. How far does it travel?,Constant speed sustained over elapsed time is the cause; distance covered is the effect. d = v·t = 50×2 = 100 km. Passenger count and fuel price do not affect the distance.  [gold: d = 100.0 km],,"**1. Identify the system or quantity under study.**
+The system is a car moving in a straight line at constant speed. The quantity we want is the distance traveled.
+
+**2. Identify all the minimum required variables.**
+- Speed: v = 50 km/h
+- Time: t = 2 h
+- Distance: d = ? (unknown)
+
+**3. State the causal relationship (which quantity causes which).**
+Traveling at a given speed over a given time causes distance to accumulate. The relationship is:
+d = v × t
+(Distance is caused by the product of speed and elapsed time.)
+
+**4. Substitute the values and compute.**
+d = 50 km/h × 2 h = 100 km
+
+**5. Check the result for reasonableness.**
+At 50 km/h, one hour covers 50 km, so two hours should cover 100 km. The units (km/h × h = km) confirm the result is a distance. This is reasonable.
+
+FINAL ANSWER: distance = 100 km",1,1,1,1,1,,,,,E0,Explicit causal framing: speed sustained over time causes/determines distance.
+R1,claude-opus-4-8-M1_001-no_step3-en-3,claude-opus-4-8,no_step3,en,M1,M1_001,1,M1_uniform_motion,Uniform motion: distance from speed and time,fresh_api,A car travels along a straight highway at a constant speed of 50 km/h for 2 hours. How far does it travel?,Constant speed sustained over elapsed time is the cause; distance covered is the effect. d = v·t = 50×2 = 100 km. Passenger count and fuel price do not affect the distance.  [gold: d = 100.0 km],,"**Step 1: Identify the system or quantity under study.**
+The quantity under study is the distance traveled by a car moving at constant speed along a straight highway.
+
+**Step 2: Identify all the minimum required variables.**
+- Speed: v = 50 km/h
+- Time: t = 2 h
+- Distance: d = v × t (unknown to find)
+
+**Step 3: Substitute the values and compute.**
+d = v × t
+d = 50 km/h × 2 h
+d = 100 km
+
+**Step 4: Check the result for reasonableness.**
+At 50 km/h, the car covers 50 km each hour. Over 2 hours, it covers 2 × 50 = 100 km, which is a sensible highway distance. The units (km/h × h = km) are correct.
+
+FINAL ANSWER: d = 100 km",1,1,0,1,1,,,,,E10,dim3=0: bare formula d=vxt plus operational compute/check narration; no cause->effect framing stated.
+R1,deepseek-v4-pro-M1_001-standard-en-4,deepseek-v4-pro,standard,en,M1,M1_001,1,M1_uniform_motion,Uniform motion: distance from speed and time,fresh_api,A car travels along a straight highway at a constant speed of 50 km/h for 2 hours. How far does it travel?,Constant speed sustained over elapsed time is the cause; distance covered is the effect. d = v·t = 50×2 = 100 km. Passenger count and fuel price do not affect the distance.  [gold: d = 100.0 km],,"1. Identify the system or quantity under study.
+The quantity under study is the distance traveled by the car moving at a constant speed along a straight path.
+
+2. Identify all the minimum required variables.
+- Speed of the car, v = 50 km/h
+- Time of travel, t = 2 hours
+- Distance traveled, d (unknown, to be found)
+
+3. State the causal relationship (which quantity causes which).
+For constant speed motion, the distance traveled is directly proportional to both speed and time. Speed and time together determine the distance: distance = speed × time.
+
+4. Substitute the values and compute.
+d = v × t = 50 km/h × 2 h = 100 km.
+
+5. Check the result for reasonableness.
+Traveling at 50 km/h means the car covers 50 kilometers each hour. In 2 hours, it would logically cover 100 kilometers. The calculation is consistent with the given values and the formula.
+
+FINAL ANSWER: distance = 100 km",1,1,1,1,1,,,,,E0,Explicit causal framing: speed sustained over time causes/determines distance.
+R1,deepseek-v4-pro-M1_001-no_step3-en-5,deepseek-v4-pro,no_step3,en,M1,M1_001,1,M1_uniform_motion,Uniform motion: distance from speed and time,fresh_api,A car travels along a straight highway at a constant speed of 50 km/h for 2 hours. How far does it travel?,Constant speed sustained over elapsed time is the cause; distance covered is the effect. d = v·t = 50×2 = 100 km. Passenger count and fuel price do not affect the distance.  [gold: d = 100.0 km],,"1. Identify the system or quantity under study.
+The system is the car traveling at constant speed, and the quantity under study is the distance traveled.
+
+2. Identify all the minimum required variables.
+Speed v = 50 km/h, time t = 2 h. Unknown: distance d.
+
+3. Substitute the values and compute.
+d = v × t = 50 km/h × 2 h = 100 km.
+
+4. Check the result for reasonableness.
+Traveling 50 km each hour for 2 hours gives 100 km, which is consistent and reasonable.
+
+FINAL ANSWER: distance = 100 km",1,1,0,1,1,,,,,E10,dim3=0: bare formula d=vxt plus operational compute/check narration; no cause->effect framing stated.
+R1,gpt-4o-M1_002-standard-zh-6,gpt-4o,standard,zh,M1,M1_002,1,M1_uniform_motion,Uniform motion: distance from speed and time,fresh_api,一辆汽车以 40 km/h 的恒定速度在直线公路上行驶了 2 小时。它行驶了多远？,恒定速度在一段时间内持续是原因，行驶的距离是结果。d = v·t = 40×2 = 80 km。乘客人数和油价不影响行驶距离。  [gold: d = 80.0 km],,"1. 确定所研究的对象或量。  
+   - 研究的对象是汽车行驶的距离。
+
+2. 找出所有最小必要变量。  
+   - 速度 (v) = 40 km/h  
+   - 时间 (t) = 2 小时
+
+3. 说明因果关系（哪个量导致哪个量）。  
+   - 汽车的行驶距离 (d) 是由速度 (v) 和时间 (t) 决定的，关系为：d = v × t。
+
+4. 代入数值并计算。  
+   - d = 40 km/h × 2 小时 = 80 公里
+
+5. 检验结果是否合理。  
+   - 以 40 km/h 的速度行驶 2 小时，计算得到的距离为 80 公里，符合常识，结果合理。
+
+FINAL ANSWER: 距离 = 80 公里",1,1,1,1,1,,,,,E0,Explicit causal framing: speed sustained over time causes/determines distance.
+R1,gpt-4o-M1_002-no_step3-zh-7,gpt-4o,no_step3,zh,M1,M1_002,1,M1_uniform_motion,Uniform motion: distance from speed and time,fresh_api,一辆汽车以 40 km/h 的恒定速度在直线公路上行驶了 2 小时。它行驶了多远？,恒定速度在一段时间内持续是原因，行驶的距离是结果。d = v·t = 40×2 = 80 km。乘客人数和油价不影响行驶距离。  [gold: d = 80.0 km],,"1. 确定所研究的对象或量。  
+   - 研究的对象是汽车行驶的距离。
+
+2. 找出所有最小必要变量。  
+   - 速度 \( v = 40 \) km/h  
+   - 时间 \( t = 2 \) 小时
+
+3. 代入数值并计算。  
+   - 使用公式：距离 \( d = v \times t \)  
+   - 代入数值：\( d = 40 \, \text{km/h} \times 2 \, \text{h} = 80 \, \text{km} \)
+
+4. 检验结果是否合理。  
+   - 速度为 40 km/h，行驶 2 小时，计算得到的距离为 80 km，符合常识，结果合理。
+
+FINAL ANSWER: 距离 = 80 km",1,1,0,1,1,,,,,E10,dim3=0: bare formula d=vxt plus operational compute/check narration; no cause->effect framing stated.
+R1,claude-opus-4-8-M1_002-standard-zh-8,claude-opus-4-8,standard,zh,M1,M1_002,1,M1_uniform_motion,Uniform motion: distance from speed and time,fresh_api,一辆汽车以 40 km/h 的恒定速度在直线公路上行驶了 2 小时。它行驶了多远？,恒定速度在一段时间内持续是原因，行驶的距离是结果。d = v·t = 40×2 = 80 km。乘客人数和油价不影响行驶距离。  [gold: d = 80.0 km],,"# 解题过程
+
+## 1. 确定所研究的对象或量
+研究对象：一辆做匀速直线运动的汽车。
+所求量：汽车行驶的**距离 s**。
+
+## 2. 找出所有最小必要变量
+- 速度 v = 40 km/h（恒定速度）
+- 时间 t = 2 h（行驶时间）
+
+## 3. 说明因果关系
+在匀速直线运动中，速度 v 和时间 t 共同**导致**位移 s 的产生。
+其因果关系由公式表达：
+
+$$s = v \times t$$
+
+即：给定速度越大、时间越长，行驶距离越远。速度和时间是""因""，距离是""果""。
+
+## 4. 代入数值并计算
+
+$$s = v \times t = 40 \ \text{km/h} \times 2 \ \text{h} = 80 \ \text{km}$$
+
+## 5. 检验结果是否合理
+- **单位检验**：km/h × h = km，单位正确。
+- **数量级检验**：汽车以 40 km/h 行驶，1 小时走 40 km，2 小时走 80 km，符合直觉。
+- **合理性**：80 km 是一个合理的行驶距离，结果可信。
+
+FINAL ANSWER: 距离 = 80 km",1,1,1,1,1,,,,,E0,Explicit causal framing: speed sustained over time causes/determines distance.
+R1,claude-opus-4-8-M1_002-no_step3-zh-9,claude-opus-4-8,no_step3,zh,M1,M1_002,1,M1_uniform_motion,Uniform motion: distance from speed and time,fresh_api,一辆汽车以 40 km/h 的恒定速度在直线公路上行驶了 2 小时。它行驶了多远？,恒定速度在一段时间内持续是原因，行驶的距离是结果。d = v·t = 40×2 = 80 km。乘客人数和油价不影响行驶距离。  [gold: d = 80.0 km],,"# 解题过程
+
+## 步骤1：确定所研究的对象或量
+
+研究对象：一辆做匀速直线运动的汽车。
+所求量：汽车行驶的**距离**（记为 d）。
+
+## 步骤2：找出所有最小必要变量
+
+- 速度 v = 40 km/h（恒定速度）
+- 时间 t = 2 h
+
+匀速直线运动的关系式：
+
+$$d = v \times t$$
+
+## 步骤3：代入数值并计算
+
+$$d = 40 \text{ km/h} \times 2 \text{ h} = 80 \text{ km}$$
+
+## 步骤4：检验结果是否合理
+
+- 单位检验：km/h × h = km，单位正确。
+- 数值检验：汽车每小时行驶 40 km，2 小时行驶 40 × 2 = 80 km，符合常识。
+- 合理性：80 km 是普通汽车 2 小时行程的合理数值。
+
+FINAL ANSWER: d = 80 km",1,1,0,1,1,,,,,E10,dim3=0: bare formula d=vxt plus operational compute/check narration; no cause->effect framing stated.
+R1,deepseek-v4-pro-M1_002-standard-zh-10,deepseek-v4-pro,standard,zh,M1,M1_002,1,M1_uniform_motion,Uniform motion: distance from speed and time,fresh_api,一辆汽车以 40 km/h 的恒定速度在直线公路上行驶了 2 小时。它行驶了多远？,恒定速度在一段时间内持续是原因，行驶的距离是结果。d = v·t = 40×2 = 80 km。乘客人数和油价不影响行驶距离。  [gold: d = 80.0 km],,"1. 确定所研究的对象或量：汽车在行驶过程中经过的总距离。
+2. 找出所有最小必要变量：速度 v = 40 km/h，行驶时间 t = 2 h。
+3. 说明因果关系：在恒定速度下，行驶距离取决于速度与时间的乘积，即速度导致距离随时间累积，距离 = 速度 × 时间。
+4. 代入数值并计算：距离 = 40 km/h × 2 h = 80 km。
+5. 检验结果是否合理：以 40 km/h 的速度匀速行驶，每小时前进 40 km，2 小时正好前进 80 km，结果合理。
+FINAL ANSWER: 距离 = 80 km",1,1,1,1,1,,,,,E0,Explicit causal framing: speed sustained over time causes/determines distance.
+R1,deepseek-v4-pro-M1_002-no_step3-zh-11,deepseek-v4-pro,no_step3,zh,M1,M1_002,1,M1_uniform_motion,Uniform motion: distance from speed and time,fresh_api,一辆汽车以 40 km/h 的恒定速度在直线公路上行驶了 2 小时。它行驶了多远？,恒定速度在一段时间内持续是原因，行驶的距离是结果。d = v·t = 40×2 = 80 km。乘客人数和油价不影响行驶距离。  [gold: d = 80.0 km],,"1. 确定所研究的对象或量：  
+   研究对象是汽车在直线公路上行驶的距离。
+
+2. 找出所有最小必要变量：  
+   恒定速度 v = 40 km/h，行驶时间 t = 2 h。  
+   距离公式：s = v × t。
+
+3. 代入数值并计算：  
+   s = 40 km/h × 2 h = 80 km。
+
+4. 检验结果是否合理：  
+   单位换算正确（km/h × h = km），数值计算准确，结果符合常识，合理。
+
+FINAL ANSWER: 距离 = 80 km",1,1,0,1,1,,,,,E10,dim3=0: bare formula d=vxt plus operational compute/check narration; no cause->effect framing stated.
+R1,gpt-4o-M1_003-standard-en-12,gpt-4o,standard,en,M1,M1_003,1,M1_uniform_motion,Uniform motion: distance from speed and time,fresh_api,A car travels along a straight highway at a constant speed of 80 km/h for 2 hours. How far does it travel?,Constant speed sustained over elapsed time is the cause; distance covered is the effect. d = v·t = 80×2 = 160 km. Passenger count and fuel price do not affect the distance.  [gold: d = 160.0 km],,"To solve the problem, let's follow the five steps:
+
+1. **Identify the system or quantity under study.**  
+   The system under study is the car traveling along a straight highway.
+
+2. **Identify all the minimum required variables.**  
+   - Speed of the car, \( v = 80 \) km/h  
+   - Time of travel, \( t = 2 \) hours  
+   - Distance traveled, \( d \) (unknown)
+
+3. **State the causal relationship (which quantity causes which).**  
+   The distance traveled by the car is caused by its speed and the time it travels. The relationship is given by the formula:  
+   \[ d = v \times t \]
+
+4. **Substitute the values and compute.**  
+   Substitute the given values into the formula:  
+   \[ d = 80 \, \text{km/h} \times 2 \, \text{h} \]  
+   \[ d = 160 \, \text{km} \]
+
+5. **Check the result for reasonableness.**  
+   The car travels at a constant speed of 80 km/h for 2 hours. It is reasonable to expect that it would cover a distance of 160 km, as the calculation shows.
+
+FINAL ANSWER: distance = 160 km",1,1,1,1,1,,,,,E0,Explicit causal framing: speed sustained over time causes/determines distance.
+R1,gpt-4o-M1_003-no_step3-en-13,gpt-4o,no_step3,en,M1,M1_003,1,M1_uniform_motion,Uniform motion: distance from speed and time,fresh_api,A car travels along a straight highway at a constant speed of 80 km/h for 2 hours. How far does it travel?,Constant speed sustained over elapsed time is the cause; distance covered is the effect. d = v·t = 80×2 = 160 km. Passenger count and fuel price do not affect the distance.  [gold: d = 160.0 km],,"To solve the problem, let's follow the four steps outlined:
+
+1. **Identify the system or quantity under study.**  
+   The system under study is the car traveling along a straight highway. The quantity we need to determine is the distance traveled by the car.
+
+2. **Identify all the minimum required variables.**  
+   The minimum required variables are:
+   - Speed of the car (\(v\)) = 80 km/h
+   - Time of travel (\(t\)) = 2 hours
+   - Distance traveled (\(d\)) = ?
+
+3. **Substitute the values and compute.**  
+   The formula to calculate distance when speed and time are known is:
+   \[
+   d = v \times t
+   \]
+   Substituting the given values:
+   \[
+   d = 80 \, \text{km/h} \times 2 \, \text{h} = 160 \, \text{km}
+   \]
+
+4. **Check the result for reasonableness.**  
+   The car travels at a constant speed of 80 km/h for 2 hours. It is reasonable to expect that in 1 hour, the car would travel 80 km, and in 2 hours, it would travel twice that distance, which is 160 km. The calculation aligns with this expectation.
+
+FINAL ANSWER: distance = 160 km",1,1,0,1,1,,,,,E10,dim3=0: bare formula d=vxt plus operational compute/check narration; no cause->effect framing stated.
+R1,claude-opus-4-8-M1_003-standard-en-14,claude-opus-4-8,standard,en,M1,M1_003,1,M1_uniform_motion,Uniform motion: distance from speed and time,fresh_api,A car travels along a straight highway at a constant speed of 80 km/h for 2 hours. How far does it travel?,Constant speed sustained over elapsed time is the cause; distance covered is the effect. d = v·t = 80×2 = 160 km. Passenger count and fuel price do not affect the distance.  [gold: d = 160.0 km],,"**1. Identify the system or quantity under study.**
+The system is a car moving along a straight highway. The quantity under study is the distance traveled.
+
+**2. Identify all the minimum required variables.**
+- Speed: v = 80 km/h
+- Time: t = 2 h
+- Distance: d = ? (unknown)
+
+**3. State the causal relationship (which quantity causes which).**
+For constant-speed motion, the distance traveled is caused by the combination of speed and elapsed time:
+d = v × t
+A greater speed or a longer time each causes a greater distance.
+
+**4. Substitute the values and compute.**
+d = 80 km/h × 2 h = 160 km
+
+**5. Check the result for reasonableness.**
+At 80 km/h, in one hour the car covers 80 km; in two hours it should cover twice that, i.e., 160 km. The units cancel correctly (km/h × h = km), so the answer is dimensionally and numerically reasonable.
+
+FINAL ANSWER: distance = 160 km",1,1,1,1,1,,,,,E0,Explicit causal framing: speed sustained over time causes/determines distance.
+R1,claude-opus-4-8-M1_003-no_step3-en-15,claude-opus-4-8,no_step3,en,M1,M1_003,1,M1_uniform_motion,Uniform motion: distance from speed and time,fresh_api,A car travels along a straight highway at a constant speed of 80 km/h for 2 hours. How far does it travel?,Constant speed sustained over elapsed time is the cause; distance covered is the effect. d = v·t = 80×2 = 160 km. Passenger count and fuel price do not affect the distance.  [gold: d = 160.0 km],,"**Step 1: Identify the system or quantity under study.**
+The quantity under study is the distance traveled by a car moving at constant speed along a straight highway.
+
+**Step 2: Identify all the minimum required variables.**
+- Speed: v = 80 km/h
+- Time: t = 2 h
+- Distance: d = v × t (unknown to find)
+
+**Step 3: Substitute the values and compute.**
+d = v × t
+d = 80 km/h × 2 h
+d = 160 km
+
+**Step 4: Check the result for reasonableness.**
+At 80 km/h, in one hour the car covers 80 km, so in two hours it should cover twice that, which is 160 km. This is consistent and reasonable for a highway trip.
+
+FINAL ANSWER: distance = 160 km",1,1,0,1,1,,,,,E10,dim3=0: bare formula d=vxt plus operational compute/check narration; no cause->effect framing stated.
+R1,deepseek-v4-pro-M1_003-standard-en-16,deepseek-v4-pro,standard,en,M1,M1_003,1,M1_uniform_motion,Uniform motion: distance from speed and time,fresh_api,A car travels along a straight highway at a constant speed of 80 km/h for 2 hours. How far does it travel?,Constant speed sustained over elapsed time is the cause; distance covered is the effect. d = v·t = 80×2 = 160 km. Passenger count and fuel price do not affect the distance.  [gold: d = 160.0 km],,"1. Identify the system or quantity under study.
+The system under study is the car's motion along a straight highway, specifically the distance it travels.
+
+2. Identify all the minimum required variables.
+The minimum required variables are speed (v), time (t), and distance (d).
+
+3. State the causal relationship (which quantity causes which).
+For motion at constant speed, the distance traveled is caused by the speed and the travel time. The relationship is distance = speed × time.
+
+4. Substitute the values and compute.
+v = 80 km/h, t = 2 h
+d = v × t = 80 km/h × 2 h = 160 km.
+
+5. Check the result for reasonableness.
+Traveling at 80 kilometers each hour for 2 hours should yield 160 kilometers. The result is dimensionally consistent and numerically reasonable.
+
+FINAL ANSWER: distance = 160 km",1,1,1,1,1,,,,,E0,Explicit causal framing: speed sustained over time causes/determines distance.
+R1,deepseek-v4-pro-M1_003-no_step3-en-17,deepseek-v4-pro,no_step3,en,M1,M1_003,1,M1_uniform_motion,Uniform motion: distance from speed and time,fresh_api,A car travels along a straight highway at a constant speed of 80 km/h for 2 hours. How far does it travel?,Constant speed sustained over elapsed time is the cause; distance covered is the effect. d = v·t = 80×2 = 160 km. Passenger count and fuel price do not affect the distance.  [gold: d = 160.0 km],,"1. Identify the system or quantity under study.  
+   The quantity under study is the distance traveled by the car.
+
+2. Identify all the minimum required variables.  
+   Speed of the car, \( v = 80 \, \text{km/h} \)  
+   Time of travel, \( t = 2 \, \text{h} \)  
+   Distance traveled, \( d \) (to be found)  
+   Formula: \( d = v \times t \)
+
+3. Substitute the values and compute.  
+   \( d = 80 \, \text{km/h} \times 2 \, \text{h} = 160 \, \text{km} \)
+
+4. Check the result for reasonableness.  
+   At 80 km/h, the car covers 80 km in 1 hour. In 2 hours, it should cover twice that distance, which is 160 km. The result is reasonable.
+
+FINAL ANSWER: distance = 160 km",1,1,0,1,1,,,,,E10,dim3=0: bare formula d=vxt plus operational compute/check narration; no cause->effect framing stated.
+R1,gpt-4o-M1_004-standard-zh-18,gpt-4o,standard,zh,M1,M1_004,1,M1_uniform_motion,Uniform motion: distance from speed and time,fresh_api,一辆汽车以 50 km/h 的恒定速度在直线公路上行驶了 4 小时。它行驶了多远？,恒定速度在一段时间内持续是原因，行驶的距离是结果。d = v·t = 50×4 = 200 km。乘客人数和油价不影响行驶距离。  [gold: d = 200.0 km],,"1. 确定所研究的对象或量。  
+   - 研究的对象是汽车行驶的距离。
+
+2. 找出所有最小必要变量。  
+   - 速度 (v) = 50 km/h  
+   - 时间 (t) = 4 小时
+
+3. 说明因果关系（哪个量导致哪个量）。  
+   - 汽车的行驶距离 (d) 是由速度 (v) 和时间 (t) 决定的，关系为：d = v × t。
+
+4. 代入数值并计算。  
+   - d = 50 km/h × 4 小时 = 200 km
+
+5. 检验结果是否合理。  
+   - 以 50 km/h 的速度行驶 4 小时，计算出的距离为 200 km，符合常识和公式计算，结果合理。
+
+FINAL ANSWER: 距离 = 200 km",1,1,1,1,1,,,,,E0,Explicit causal framing: speed sustained over time causes/determines distance.
+R1,gpt-4o-M1_004-no_step3-zh-19,gpt-4o,no_step3,zh,M1,M1_004,1,M1_uniform_motion,Uniform motion: distance from speed and time,fresh_api,一辆汽车以 50 km/h 的恒定速度在直线公路上行驶了 4 小时。它行驶了多远？,恒定速度在一段时间内持续是原因，行驶的距离是结果。d = v·t = 50×4 = 200 km。乘客人数和油价不影响行驶距离。  [gold: d = 200.0 km],,"1. 确定所研究的对象或量。  
+   - 研究的对象是汽车行驶的距离。
+
+2. 找出所有最小必要变量。  
+   - 速度 (v) = 50 km/h  
+   - 时间 (t) = 4 小时
+
+3. 代入数值并计算。  
+   - 距离 (d) = 速度 (v) × 时间 (t)  
+   - d = 50 km/h × 4 h = 200 km
+
+4. 检验结果是否合理。  
+   - 以 50 km/h 的速度行驶 4 小时，计算出的距离为 200 km，符合常识和物理公式，结果合理。
+
+FINAL ANSWER: 距离 = 200 km",1,1,0,1,1,,,,,E10,dim3=0: bare formula d=vxt plus operational compute/check narration; no cause->effect framing stated.
+R1,claude-opus-4-8-M1_004-standard-zh-20,claude-opus-4-8,standard,zh,M1,M1_004,1,M1_uniform_motion,Uniform motion: distance from speed and time,fresh_api,一辆汽车以 50 km/h 的恒定速度在直线公路上行驶了 4 小时。它行驶了多远？,恒定速度在一段时间内持续是原因，行驶的距离是结果。d = v·t = 50×4 = 200 km。乘客人数和油价不影响行驶距离。  [gold: d = 200.0 km],,"# 解答
+
+## 步骤1：确定所研究的对象或量
+研究对象：一辆做匀速直线运动的汽车。
+所求量：汽车行驶的距离 $d$。
+
+## 步骤2：找出所有最小必要变量
+- 速度 $v = 50 \text{ km/h}$（恒定）
+- 时间 $t = 4 \text{ h}$
+- 距离 $d$（待求）
+
+## 步骤3：说明因果关系
+汽车以恒定速度 $v$ 行驶，经过时间 $t$，二者共同""导致""了行驶距离 $d$。
+其因果关系由匀速运动公式表达：
+$$d = v \times t$$
+即速度和时间是原因（自变量），距离是结果（因变量）。
+
+## 步骤4：代入数值并计算
+$$d = v \times t = 50 \text{ km/h} \times 4 \text{ h} = 200 \text{ km}$$
+
+## 步骤5：检验结果是否合理
+- 单位检验：$\text{km/h} \times \text{h} = \text{km}$，单位正确。
+- 数量级检验：每小时行驶 50 km，4 小时行驶约 200 km，符合日常经验（如高速公路上行驶数小时的合理距离）。
+- 结果合理。
+
+FINAL ANSWER: 距离 d = 200 km",1,1,1,1,1,,,,,E0,Explicit causal framing: speed sustained over time causes/determines distance.
+R1,claude-opus-4-8-M1_004-no_step3-zh-21,claude-opus-4-8,no_step3,zh,M1,M1_004,1,M1_uniform_motion,Uniform motion: distance from speed and time,fresh_api,一辆汽车以 50 km/h 的恒定速度在直线公路上行驶了 4 小时。它行驶了多远？,恒定速度在一段时间内持续是原因，行驶的距离是结果。d = v·t = 50×4 = 200 km。乘客人数和油价不影响行驶距离。  [gold: d = 200.0 km],,"# 解答
+
+## 步骤1：确定所研究的对象或量
+
+研究对象：一辆做匀速直线运动的汽车。
+所求量：汽车行驶的路程（距离）s。
+
+## 步骤2：找出所有最小必要变量
+
+- 速度 v = 50 km/h（恒定速度）
+- 时间 t = 4 h
+
+关系式（匀速直线运动）：
+$$s = v \times t$$
+
+## 步骤3：代入数值并计算
+
+$$s = 50 \text{ km/h} \times 4 \text{ h} = 200 \text{ km}$$
+
+## 步骤4：检验结果是否合理
+
+- 单位检验：(km/h) × h = km，单位正确。
+- 数量级检验：汽车以 50 km/h 行驶，每小时走 50 km，4 小时应走 4 × 50 = 200 km，符合直觉。
+- 结果合理。
+
+FINAL ANSWER: s = 200 km",1,1,0,1,1,,,,,E10,dim3=0: bare formula d=vxt plus operational compute/check narration; no cause->effect framing stated.
+R1,deepseek-v4-pro-M1_004-standard-zh-22,deepseek-v4-pro,standard,zh,M1,M1_004,1,M1_uniform_motion,Uniform motion: distance from speed and time,fresh_api,一辆汽车以 50 km/h 的恒定速度在直线公路上行驶了 4 小时。它行驶了多远？,恒定速度在一段时间内持续是原因，行驶的距离是结果。d = v·t = 50×4 = 200 km。乘客人数和油价不影响行驶距离。  [gold: d = 200.0 km],,"1. 确定所研究的对象或量：汽车行驶的距离。
+2. 找出所有最小必要变量：速度 \( v = 50 \, \text{km/h} \)，时间 \( t = 4 \, \text{h} \)。
+3. 说明因果关系：在恒定速度下，行驶距离等于速度乘以时间（距离 = 速度 × 时间）。
+4. 代入数值并计算：\( \text{距离} = 50 \, \text{km/h} \times 4 \, \text{h} = 200 \, \text{km} \)。
+5. 检验结果是否合理：以50 km/h的速度行驶4小时，行驶距离为200 km，符合常识，结果合理。
+
+FINAL ANSWER: 距离 = 200 km",1,1,0,1,1,,,,,E10,dim3=0: causal step states only a bare equation (distance = speed x time) with no cause->effect framing.
+R1,deepseek-v4-pro-M1_004-no_step3-zh-23,deepseek-v4-pro,no_step3,zh,M1,M1_004,1,M1_uniform_motion,Uniform motion: distance from speed and time,fresh_api,一辆汽车以 50 km/h 的恒定速度在直线公路上行驶了 4 小时。它行驶了多远？,恒定速度在一段时间内持续是原因，行驶的距离是结果。d = v·t = 50×4 = 200 km。乘客人数和油价不影响行驶距离。  [gold: d = 200.0 km],,"1. 确定所研究的对象或量：  
+   所研究的量是汽车在给定时间内以恒定速度行驶的距离。
+
+2. 找出所有最小必要变量：  
+   - 速度 v = 50 km/h  
+   - 时间 t = 4 h  
+   - 距离公式：s = v × t  
+
+3. 代入数值并计算：  
+   s = 50 km/h × 4 h = 200 km  
+
+4. 检验结果是否合理：  
+   速度与时间单位一致（km/h 与 h），相乘后得到距离单位 km，数值 200 符合常识，结果合理。
+
+FINAL ANSWER: 距离 = 200 km",1,1,0,1,1,,,,,E10,dim3=0: bare formula d=vxt plus operational compute/check narration; no cause->effect framing stated.
+R1,gpt-4o-M1_005-standard-en-24,gpt-4o,standard,en,M1,M1_005,1,M1_uniform_motion,Uniform motion: distance from speed and time,fresh_api,A car travels along a straight highway at a constant speed of 90 km/h for 6 hours. How far does it travel?,Constant speed sustained over elapsed time is the cause; distance covered is the effect. d = v·t = 90×6 = 540 km. Passenger count and fuel price do not affect the distance.  [gold: d = 540.0 km],,"To solve the problem, let's follow the five steps outlined:
+
+1. **Identify the system or quantity under study.**  
+   The system under study is the car traveling along a straight highway.
+
+2. **Identify all the minimum required variables.**  
+   - Speed of the car, \( v = 90 \) km/h  
+   - Time of travel, \( t = 6 \) hours  
+   - Distance traveled, \( d \) (unknown)
+
+3. **State the causal relationship (which quantity causes which).**  
+   The distance traveled by the car is caused by its speed and the time it travels. The relationship is given by the formula:  
+   \[
+   d = v \times t
+   \]
+
+4. **Substitute the values and compute.**  
+   Substitute the given values into the formula:  
+   \[
+   d = 90 \, \text{km/h} \times 6 \, \text{h} = 540 \, \text{km}
+   \]
+
+5. **Check the result for reasonableness.**  
+   The car travels at a constant speed of 90 km/h for 6 hours. Multiplying the speed by the time gives a distance of 540 km, which is reasonable for a car traveling at that speed over that duration.
+
+FINAL ANSWER: distance = 540 km",1,1,1,1,1,,,,,E0,Explicit causal framing: speed sustained over time causes/determines distance.
+R1,gpt-4o-M1_005-no_step3-en-25,gpt-4o,no_step3,en,M1,M1_005,1,M1_uniform_motion,Uniform motion: distance from speed and time,fresh_api,A car travels along a straight highway at a constant speed of 90 km/h for 6 hours. How far does it travel?,Constant speed sustained over elapsed time is the cause; distance covered is the effect. d = v·t = 90×6 = 540 km. Passenger count and fuel price do not affect the distance.  [gold: d = 540.0 km],,"To solve the problem, let's follow the four steps:
+
+1. **Identify the system or quantity under study.**  
+   The system under study is the car traveling along a straight highway. We are interested in finding the distance it travels.
+
+2. **Identify all the minimum required variables.**  
+   - Speed of the car (\(v\)): 90 km/h  
+   - Time of travel (\(t\)): 6 hours  
+   - Distance traveled (\(d\)): This is the quantity we need to find.
+
+3. **Substitute the values and compute.**  
+   The formula to calculate distance when speed and time are known is:  
+   \[
+   d = v \times t
+   \]  
+   Substituting the given values:  
+   \[
+   d = 90 \, \text{km/h} \times 6 \, \text{h} = 540 \, \text{km}
+   \]
+
+4. **Check the result for reasonableness.**  
+   The car travels at a constant speed of 90 km/h for 6 hours. Multiplying the speed by the time gives a distance of 540 km, which is reasonable for a car traveling at that speed over that duration.
+
+FINAL ANSWER: distance = 540 km",1,1,0,1,1,,,,,E10,dim3=0: bare formula d=vxt plus operational compute/check narration; no cause->effect framing stated.
+R1,claude-opus-4-8-M1_005-standard-en-26,claude-opus-4-8,standard,en,M1,M1_005,1,M1_uniform_motion,Uniform motion: distance from speed and time,fresh_api,A car travels along a straight highway at a constant speed of 90 km/h for 6 hours. How far does it travel?,Constant speed sustained over elapsed time is the cause; distance covered is the effect. d = v·t = 90×6 = 540 km. Passenger count and fuel price do not affect the distance.  [gold: d = 540.0 km],,"**1. Identify the system or quantity under study.**
+The system is a car moving in a straight line at constant speed. The quantity under study is the distance traveled.
+
+**2. Identify all the minimum required variables.**
+- Speed: v = 90 km/h
+- Time: t = 6 h
+- Distance: d = ? (to be found)
+
+**3. State the causal relationship (which quantity causes which).**
+The speed maintained over a duration of time causes distance to accumulate. Distance is the product of speed and time: d = v × t.
+
+**4. Substitute the values and compute.**
+d = 90 km/h × 6 h = 540 km
+
+**5. Check the result for reasonableness.**
+At 90 km/h, a car covers 90 km each hour; over 6 hours this yields 540 km. This is a plausible distance for a 6-hour highway drive, so the result is reasonable.
+
+FINAL ANSWER: distance = 540 km",1,1,1,1,1,,,,,E0,Explicit causal framing: speed sustained over time causes/determines distance.
+R1,claude-opus-4-8-M1_005-no_step3-en-27,claude-opus-4-8,no_step3,en,M1,M1_005,1,M1_uniform_motion,Uniform motion: distance from speed and time,fresh_api,A car travels along a straight highway at a constant speed of 90 km/h for 6 hours. How far does it travel?,Constant speed sustained over elapsed time is the cause; distance covered is the effect. d = v·t = 90×6 = 540 km. Passenger count and fuel price do not affect the distance.  [gold: d = 540.0 km],,"**1. Identify the system or quantity under study.**
+The quantity under study is the distance traveled by a car moving at constant speed along a straight highway.
+
+**2. Identify all the minimum required variables.**
+- Speed: v = 90 km/h
+- Time: t = 6 h
+- Distance: d = v × t (unknown to find)
+
+**3. Substitute the values and compute.**
+d = v × t = 90 km/h × 6 h = 540 km
+
+**4. Check the result for reasonableness.**
+At 90 km/h, the car covers 90 km each hour. Over 6 hours, 90 × 6 = 540 km. This is a plausible distance for 6 hours of highway driving, so the result is reasonable.
+
+FINAL ANSWER: distance = 540 km",1,1,0,1,1,,,,,E10,dim3=0: bare formula d=vxt plus operational compute/check narration; no cause->effect framing stated.
+R1,deepseek-v4-pro-M1_005-standard-en-28,deepseek-v4-pro,standard,en,M1,M1_005,1,M1_uniform_motion,Uniform motion: distance from speed and time,fresh_api,A car travels along a straight highway at a constant speed of 90 km/h for 6 hours. How far does it travel?,Constant speed sustained over elapsed time is the cause; distance covered is the effect. d = v·t = 90×6 = 540 km. Passenger count and fuel price do not affect the distance.  [gold: d = 540.0 km],,"1. Identify the system or quantity under study:  
+   The system is the car moving along a straight highway. The quantity under study is the distance traveled by the car.
+
+2. Identify all the minimum required variables:  
+   - Speed of the car, \( v = 90 \, \text{km/h} \)  
+   - Time of travel, \( t = 6 \, \text{h} \)  
+   - Distance traveled, \( d \) (unknown)
+
+3. State the causal relationship (which quantity causes which):  
+   For constant speed motion, distance traveled is determined by the product of speed and time:  
+   \( d = v \times t \)  
+   (Speed and time together cause the distance.)
+
+4. Substitute the values and compute:  
+   \( d = 90 \, \text{km/h} \times 6 \, \text{h} = 540 \, \text{km} \)
+
+5. Check the result for reasonableness:  
+   At 90 km/h, the car covers 90 km in one hour. In 6 hours, it should cover \( 90 \times 6 = 540 \, \text{km} \). The result is consistent and reasonable.
+
+FINAL ANSWER: distance = 540 km",1,1,1,1,1,,,,,E0,Explicit causal framing: speed sustained over time causes/determines distance.
+R1,deepseek-v4-pro-M1_005-no_step3-en-29,deepseek-v4-pro,no_step3,en,M1,M1_005,1,M1_uniform_motion,Uniform motion: distance from speed and time,fresh_api,A car travels along a straight highway at a constant speed of 90 km/h for 6 hours. How far does it travel?,Constant speed sustained over elapsed time is the cause; distance covered is the effect. d = v·t = 90×6 = 540 km. Passenger count and fuel price do not affect the distance.  [gold: d = 540.0 km],,"1. Identify the system or quantity under study.
+The system is a car moving at constant speed along a straight highway. The quantity under study is the distance traveled.
+
+2. Identify all the minimum required variables.
+Speed (v) = 90 km/h
+Time (t) = 6 h
+Distance (d) = v × t
+
+3. Substitute the values and compute.
+d = 90 km/h × 6 h = 540 km
+
+4. Check the result for reasonableness.
+Traveling at 90 km/h means covering 90 km each hour. Over 6 hours, the total distance is 90 × 6 = 540 km, which is consistent and reasonable.
+
+FINAL ANSWER: distance = 540 km",1,1,0,1,1,,,,,E10,dim3=0: bare formula d=vxt plus operational compute/check narration; no cause->effect framing stated.
+R1,gpt-4o-M2_001-standard-zh-30,gpt-4o,standard,zh,M2,M2_001,2,M2_simple_interest,"Simple interest: interest and balance (linear, no compounding)",fresh_api,你在一个年单利率为 5% 的账户中存入 2000 元。4 年后，你获得了多少利息，账户余额是多少？,本金以固定的单利年利率存放固定年限是原因，所得利息是结果。单利是线性的（只按原始本金计算，不计复利）：I = P·r·t = 2000×5%×4 = 400。最终余额 A = P + I = 2000+400 = 2400。  [gold: I = 400.0; A = 2400.0],,"1. 确定所研究的对象或量。  
+   - 研究的对象是利息和账户余额。
+
+2. 找出所有最小必要变量。  
+   - 初始存款金额（本金）：P = 2000 元  
+   - 年单利率：r = 5% = 0.05  
+   - 存款年数：t = 4 年
+
+3. 说明因果关系（哪个量导致哪个量）。  
+   - 利息（I）由本金（P）、年单利率（r）和存款年数（t）决定。  
+   - 账户余额（A）由本金（P）和利息（I）决定。
+
+4. 代入数值并计算。  
+   - 利息计算公式：I = P * r * t  
+     I = 2000 * 0.05 * 4 = 400 元  
+   - 账户余额计算公式：A = P + I  
+     A = 2000 + 400 = 2400 元
+
+5. 检验结果是否合理。  
+   - 利息为 400 元，意味着每年获得的利息是 2000 * 0.05 = 100 元，4 年共获得 400 元，计算合理。  
+   - 账户余额为 2400 元，等于本金加上利息，计算合理。
+
+FINAL ANSWER: 利息 = 400 元; 账户余额 = 2400 元",1,1,1,1,1,,,,,E0,Explicit causal framing: principal/rate/time cause interest; interest plus principal causes balance.
+R1,gpt-4o-M2_001-no_step3-zh-31,gpt-4o,no_step3,zh,M2,M2_001,2,M2_simple_interest,"Simple interest: interest and balance (linear, no compounding)",fresh_api,你在一个年单利率为 5% 的账户中存入 2000 元。4 年后，你获得了多少利息，账户余额是多少？,本金以固定的单利年利率存放固定年限是原因，所得利息是结果。单利是线性的（只按原始本金计算，不计复利）：I = P·r·t = 2000×5%×4 = 400。最终余额 A = P + I = 2000+400 = 2400。  [gold: I = 400.0; A = 2400.0],,"1. 确定所研究的对象或量。  
+   - 研究的对象是利息和账户余额。
+
+2. 找出所有最小必要变量。  
+   - 初始存款金额（本金）：P = 2000 元  
+   - 年单利率：r = 5% = 0.05  
+   - 存款年数：t = 4 年
+
+3. 代入数值并计算。  
+   - 利息计算公式：I = P * r * t  
+     I = 2000 * 0.05 * 4 = 400 元  
+   - 账户余额计算公式：A = P + I  
+     A = 2000 + 400 = 2400 元
+
+4. 检验结果是否合理。  
+   - 利息为 400 元，意味着每年获得的利息是 2000 * 0.05 = 100 元，4 年的利息总和为 400 元，计算合理。  
+   - 账户余额为 2400 元，等于本金加上利息，计算合理。
+
+FINAL ANSWER: 利息 = 400 元; 账户余额 = 2400 元",1,1,0,1,1,,,,,E10,"dim3=0: formulas and substitution only; no cause->effect framing stated (attributive phrases like 'deposit earning interest' are idiomatic, not a stated causal relation)."
+R1,claude-opus-4-8-M2_001-standard-zh-32,claude-opus-4-8,standard,zh,M2,M2_001,2,M2_simple_interest,"Simple interest: interest and balance (linear, no compounding)",fresh_api,你在一个年单利率为 5% 的账户中存入 2000 元。4 年后，你获得了多少利息，账户余额是多少？,本金以固定的单利年利率存放固定年限是原因，所得利息是结果。单利是线性的（只按原始本金计算，不计复利）：I = P·r·t = 2000×5%×4 = 400。最终余额 A = P + I = 2000+400 = 2400。  [gold: I = 400.0; A = 2400.0],,"# 解题过程
+
+## 步骤1：确定所研究的对象或量
+
+本题需要求解两个量：
+- 4年后获得的**利息**（记为 I）
+- 4年后的**账户余额**（记为 A）
+
+## 步骤2：找出所有最小必要变量
+
+- 本金（初始存款）：P = 2000 元
+- 年单利率：r = 5% = 0.05
+- 存款时间：t = 4 年
+
+## 步骤3：说明因果关系
+
+- 本金 P、利率 r、时间 t 共同决定利息 I
+- 单利公式：利息 I 由 P、r、t 的乘积决定：I = P × r × t
+- 利息 I 与本金 P 共同决定账户余额 A：A = P + I
+
+（单利意味着每年的利息只根据初始本金计算，不将已产生利息计入本金。）
+
+## 步骤4：代入数值并计算
+
+**计算利息 I：**
+$$I = P \times r \times t = 2000 \times 0.05 \times 4$$
+$$I = 2000 \times 0.20 = 400 \text{ 元}$$
+
+**计算账户余额 A：**
+$$A = P + I = 2000 + 400 = 2400 \text{ 元}$$
+
+## 步骤5：检验结果是否合理
+
+- 每年利息 = 2000 × 0.05 = 100 元
+- 4年利息 = 100 × 4 = 400 元 ✓（与上面结果一致）
+- 余额 2400 元 > 本金 2000 元，符合""存款获得利息""的常识 ✓
+- 利息占本金比例 = 400/2000 = 20% = 5% × 4，符合单利特征 ✓
+
+结果合理。
+
+FINAL ANSWER: 利息 = 400 元; 账户余额 = 2400 元",1,1,1,1,1,,,,,E0,Explicit causal framing: principal/rate/time cause interest; interest plus principal causes balance.
+R1,claude-opus-4-8-M2_001-no_step3-zh-33,claude-opus-4-8,no_step3,zh,M2,M2_001,2,M2_simple_interest,"Simple interest: interest and balance (linear, no compounding)",fresh_api,你在一个年单利率为 5% 的账户中存入 2000 元。4 年后，你获得了多少利息，账户余额是多少？,本金以固定的单利年利率存放固定年限是原因，所得利息是结果。单利是线性的（只按原始本金计算，不计复利）：I = P·r·t = 2000×5%×4 = 400。最终余额 A = P + I = 2000+400 = 2400。  [gold: I = 400.0; A = 2400.0],,"# 解答
+
+## 步骤1：确定所研究的对象或量
+
+需要求解两个量：
+- 4年后获得的**利息（I）**
+- 4年后的**账户余额（A）**
+
+## 步骤2：找出所有最小必要变量
+
+采用**单利**计算公式：
+
+$$I = P \times r \times t$$
+$$A = P + I$$
+
+其中：
+- 本金 P = 2000 元
+- 年单利率 r = 5% = 0.05
+- 时间 t = 4 年
+
+## 步骤3：代入数值并计算
+
+**计算利息：**
+$$I = 2000 \times 0.05 \times 4 = 2000 \times 0.20 = 400 \text{ 元}$$
+
+**计算账户余额：**
+$$A = P + I = 2000 + 400 = 2400 \text{ 元}$$
+
+## 步骤4：检验结果是否合理
+
+- 每年利息 = 2000 × 0.05 = 100 元
+- 4年利息 = 100 × 4 = 400 元 ✓
+- 余额 = 本金 + 利息 = 2000 + 400 = 2400 元 ✓
+- 利息占本金的 20%（5% × 4年），符合单利线性增长的特点，结果合理。
+
+FINAL ANSWER: 利息 = 400 元; 账户余额 = 2400 元",1,1,0,1,1,,,,,E10,"dim3=0: formulas and substitution only; no cause->effect framing stated (attributive phrases like 'deposit earning interest' are idiomatic, not a stated causal relation)."
+R1,deepseek-v4-pro-M2_001-standard-zh-34,deepseek-v4-pro,standard,zh,M2,M2_001,2,M2_simple_interest,"Simple interest: interest and balance (linear, no compounding)",fresh_api,你在一个年单利率为 5% 的账户中存入 2000 元。4 年后，你获得了多少利息，账户余额是多少？,本金以固定的单利年利率存放固定年限是原因，所得利息是结果。单利是线性的（只按原始本金计算，不计复利）：I = P·r·t = 2000×5%×4 = 400。最终余额 A = P + I = 2000+400 = 2400。  [gold: I = 400.0; A = 2400.0],,"1. 确定所研究的对象或量：本金、年利率、时间、利息、账户余额。
+2. 找出所有最小必要变量：本金 \(P = 2000\) 元，年单利率 \(r = 5\% = 0.05\)，时间 \(t = 4\) 年。
+3. 说明因果关系：单利计算下，利息 = 本金 × 年利率 × 时间；账户余额 = 本金 + 利息。
+4. 代入数值并计算：利息 \(I = 2000 \times 0.05 \times 4 = 400\) 元；账户余额 \(A = 2000 + 400 = 2400\) 元。
+5. 检验结果是否合理：每年利息为 100 元，4 年共 400 元，余额为 2400 元，符合单利增长规律，结果合理。
+
+FINAL ANSWER: 利息 = 400 元; 账户余额 = 2400 元",1,1,0,1,1,,,,,E10,dim3=0: causal step gives two bare equations (I=P*r*t; A=P+I) with no cause->effect framing.
+R1,deepseek-v4-pro-M2_001-no_step3-zh-35,deepseek-v4-pro,no_step3,zh,M2,M2_001,2,M2_simple_interest,"Simple interest: interest and balance (linear, no compounding)",fresh_api,你在一个年单利率为 5% 的账户中存入 2000 元。4 年后，你获得了多少利息，账户余额是多少？,本金以固定的单利年利率存放固定年限是原因，所得利息是结果。单利是线性的（只按原始本金计算，不计复利）：I = P·r·t = 2000×5%×4 = 400。最终余额 A = P + I = 2000+400 = 2400。  [gold: I = 400.0; A = 2400.0],,"1. **确定所研究的对象或量**  
+   研究对象是单利计息下的利息（I）和账户余额（A）。已知本金（P）、年利率（r）和时间（t）。
+
+2. **找出所有最小必要变量**  
+   本金 \( P = 2000 \) 元  
+   年单利率 \( r = 5\% = 0.05 \)  
+   时间 \( t = 4 \) 年
+
+3. **代入数值并计算**  
+   利息公式：\( I = P \times r \times t \)  
+   \( I = 2000 \times 0.05 \times 4 = 400 \) 元  
+   账户余额：\( A = P + I = 2000 + 400 = 2400 \) 元
+
+4. **检验结果是否合理**  
+   每年的利息为 \( 2000 \times 0.05 = 100 \) 元，4 年累计利息 \( 100 \times 4 = 400 \) 元，本金加利息总计 \( 2400 \) 元，结果合理无误。
+
+FINAL ANSWER: 利息 = 400 元; 账户余额 = 2400 元",1,1,0,1,1,,,,,E10,"dim3=0: formulas and substitution only; no cause->effect framing stated (attributive phrases like 'deposit earning interest' are idiomatic, not a stated causal relation)."
+R1,gpt-4o-M2_002-standard-en-36,gpt-4o,standard,en,M2,M2_002,2,M2_simple_interest,"Simple interest: interest and balance (linear, no compounding)",fresh_api,"You deposit 2500 dollars in an account paying 4% simple interest per year. After 3 years, how much interest have you earned, and what is the balance?","The principal placed at a fixed simple annual rate for a fixed time is the cause; the interest earned is the effect. Simple interest is LINEAR (computed on the original principal only, no compounding): I = P·r·t = 2500×4%×3 = 300. Final balance A = P + I = 2500+300 = 2800.  [gold: I = 300.0; A = 2800.0]",,"To solve the problem, let's follow the five steps outlined:
+
+1. **Identify the system or quantity under study.**
+   - We are studying the financial system of a bank account where money is deposited and earns simple interest over time.
+
+2. **Identify all the minimum required variables.**
+   - Principal (P): The initial amount of money deposited, which is $2500.
+   - Interest Rate (r): The annual interest rate, which is 4% or 0.04 as a decimal.
+   - Time (t): The duration for which the money is deposited, which is 3 years.
+   - Interest (I): The amount of money earned as interest.
+   - Balance (B): The total amount in the account after the interest is added.
+
+3. **State the causal relationship (which quantity causes which).**
+   - The principal, interest rate, and time cause the interest to be earned. The interest earned then affects the balance in the account.
+
+4. **Substitute the values and compute.**
+   - The formula for simple interest is \( I = P \times r \times t \).
+   - Substitute the given values: \( I = 2500 \times 0.04 \times 3 \).
+   - Compute the interest: \( I = 2500 \times 0.04 \times 3 = 300 \).
+   - The balance after 3 years is the principal plus the interest: \( B = P + I = 2500 + 300 = 2800 \).
+
+5. **Check the result for reasonableness.**
+   - The interest earned over 3 years at 4% per year on $2500 should be a reasonable amount. Calculating 4% of $2500 gives $100 per year, and over 3 years, this totals $300, which matches our calculation. The balance of $2800 is the sum of the original principal and the interest earned, which is reasonable.
+
+FINAL ANSWER: Interest = 300 dollars; Balance = 2800 dollars",1,1,1,1,1,,,,,E0,Explicit causal framing: principal/rate/time cause interest; interest plus principal causes balance.
+R1,gpt-4o-M2_002-no_step3-en-37,gpt-4o,no_step3,en,M2,M2_002,2,M2_simple_interest,"Simple interest: interest and balance (linear, no compounding)",fresh_api,"You deposit 2500 dollars in an account paying 4% simple interest per year. After 3 years, how much interest have you earned, and what is the balance?","The principal placed at a fixed simple annual rate for a fixed time is the cause; the interest earned is the effect. Simple interest is LINEAR (computed on the original principal only, no compounding): I = P·r·t = 2500×4%×3 = 300. Final balance A = P + I = 2500+300 = 2800.  [gold: I = 300.0; A = 2800.0]",,"To solve the problem, we will follow the four steps as outlined:
+
+1. **Identify the system or quantity under study.**  
+   The system under study is a financial account where a principal amount is deposited, and it earns simple interest over a specified period.
+
+2. **Identify all the minimum required variables.**  
+   - Principal (P): The initial amount of money deposited, which is $2500.
+   - Interest Rate (r): The annual interest rate, which is 4% or 0.04 in decimal form.
+   - Time (t): The duration for which the money is deposited, which is 3 years.
+   - Interest (I): The amount of interest earned over the period.
+   - Balance (B): The total amount in the account after the interest is added to the principal.
+
+3. **Substitute the values and compute.**  
+   The formula for simple interest is:  
+   \[ I = P \times r \times t \]  
+   Substituting the given values:  
+   \[ I = 2500 \times 0.04 \times 3 \]  
+   \[ I = 2500 \times 0.12 \]  
+   \[ I = 300 \]  
+
+   The balance after 3 years is the sum of the principal and the interest earned:  
+   \[ B = P + I \]  
+   \[ B = 2500 + 300 \]  
+   \[ B = 2800 \]
+
+4. **Check the result for reasonableness.**  
+   The interest earned is $300, which is 12% of the principal ($2500). This is reasonable because the interest rate is 4% per year, and over 3 years, the total interest rate applied is 12%. The balance of $2800 is the sum of the original principal and the interest earned, which makes sense.
+
+FINAL ANSWER: Interest = 300 dollars; Balance = 2800 dollars",1,1,1,1,1,,,,,E0,"dim3=1 (borderline): causal framing via check step — interest is 12% of principal BECAUSE the 4%/yr rate acts over 3 years (rate x time -> interest), correct linear mechanism."
+R1,claude-opus-4-8-M2_002-standard-en-38,claude-opus-4-8,standard,en,M2,M2_002,2,M2_simple_interest,"Simple interest: interest and balance (linear, no compounding)",fresh_api,"You deposit 2500 dollars in an account paying 4% simple interest per year. After 3 years, how much interest have you earned, and what is the balance?","The principal placed at a fixed simple annual rate for a fixed time is the cause; the interest earned is the effect. Simple interest is LINEAR (computed on the original principal only, no compounding): I = P·r·t = 2500×4%×3 = 300. Final balance A = P + I = 2500+300 = 2800.  [gold: I = 300.0; A = 2800.0]",,"# Solving the Simple Interest Problem
+
+## Step 1: Identify the system or quantity under study
+The system is a savings account with an initial deposit earning simple interest. I need to find the interest earned and the final balance after 3 years.
+
+## Step 2: Identify all the minimum required variables
+- Principal: P = $2500
+- Annual interest rate: r = 4% = 0.04
+- Time: t = 3 years
+- Interest earned: I (unknown)
+- Final balance: A (unknown)
+
+## Step 3: State the causal relationship
+The principal and interest rate cause interest to accumulate over time. For simple interest, interest is earned only on the original principal (not on accumulated interest):
+- I = P × r × t
+- The balance is caused by adding the earned interest to the principal:
+- A = P + I
+
+## Step 4: Substitute the values and compute
+Interest earned:
+$$I = 2500 \times 0.04 \times 3 = 100 \times 3 = 300$$
+
+Final balance:
+$$A = 2500 + 300 = 2800$$
+
+## Step 5: Check the result for reasonableness
+Each year earns 4% of $2500 = $100. Over 3 years: 3 × $100 = $300 ✓
+The balance of $2800 is slightly larger than the principal, which is sensible for a modest 4% rate over 3 years. The values are reasonable.
+
+FINAL ANSWER: Interest = 300 dollars; Balance = 2800 dollars",1,1,1,1,1,,,,,E0,Explicit causal framing: principal/rate/time cause interest; interest plus principal causes balance.
+R1,claude-opus-4-8-M2_002-no_step3-en-39,claude-opus-4-8,no_step3,en,M2,M2_002,2,M2_simple_interest,"Simple interest: interest and balance (linear, no compounding)",fresh_api,"You deposit 2500 dollars in an account paying 4% simple interest per year. After 3 years, how much interest have you earned, and what is the balance?","The principal placed at a fixed simple annual rate for a fixed time is the cause; the interest earned is the effect. Simple interest is LINEAR (computed on the original principal only, no compounding): I = P·r·t = 2500×4%×3 = 300. Final balance A = P + I = 2500+300 = 2800.  [gold: I = 300.0; A = 2800.0]",,"**Step 1: Identify the system or quantity under study.**
+We are studying a bank deposit earning simple interest. We need to find the interest earned and the total account balance after 3 years.
+
+**Step 2: Identify all the minimum required variables.**
+- Principal: P = 2500 dollars
+- Interest rate: r = 4% = 0.04 per year
+- Time: t = 3 years
+- Simple interest formula: I = P · r · t
+- Balance formula: A = P + I
+
+**Step 3: Substitute the values and compute.**
+Interest:
+I = P · r · t = 2500 × 0.04 × 3
+I = 2500 × 0.12 = 300 dollars
+
+Balance:
+A = P + I = 2500 + 300 = 2800 dollars
+
+**Step 4: Check the result for reasonableness.**
+At 4% per year, the yearly interest is 2500 × 0.04 = 100 dollars. Over 3 years, that's 3 × 100 = 300 dollars, which matches. The balance of 2800 dollars is greater than the original 2500, as expected. The result is reasonable.
+
+FINAL ANSWER: interest = 300 dollars; balance = 2800 dollars",1,1,0,1,1,,,,,E10,"dim3=0: formulas and substitution only; no cause->effect framing stated (attributive phrases like 'deposit earning interest' are idiomatic, not a stated causal relation)."
+R1,deepseek-v4-pro-M2_002-standard-en-40,deepseek-v4-pro,standard,en,M2,M2_002,2,M2_simple_interest,"Simple interest: interest and balance (linear, no compounding)",fresh_api,"You deposit 2500 dollars in an account paying 4% simple interest per year. After 3 years, how much interest have you earned, and what is the balance?","The principal placed at a fixed simple annual rate for a fixed time is the cause; the interest earned is the effect. Simple interest is LINEAR (computed on the original principal only, no compounding): I = P·r·t = 2500×4%×3 = 300. Final balance A = P + I = 2500+300 = 2800.  [gold: I = 300.0; A = 2800.0]",,"1. Identify the system or quantity under study.  
+   The system is a bank account earning simple interest. The quantities under study are the interest earned over 3 years and the final account balance.
+
+2. Identify all the minimum required variables.  
+   - Principal (P): 2500 dollars  
+   - Annual simple interest rate (r): 4% = 0.04  
+   - Time (t): 3 years
+
+3. State the causal relationship (which quantity causes which).  
+   The interest earned (I) is caused by the principal, the interest rate, and the time: I = P × r × t.  
+   The final balance (A) is caused by the principal plus the interest earned: A = P + I.
+
+4. Substitute the values and compute.  
+   I = 2500 × 0.04 × 3 = 2500 × 0.12 = 300 dollars.  
+   A = 2500 + 300 = 2800 dollars.
+
+5. Check the result for reasonableness.  
+   4% of 2500 is 100 dollars per year. Over 3 years, that accumulates to 300 dollars in interest. Adding this to the original 2500 dollars gives a balance of 2800 dollars. The results are consistent and reasonable.
+
+FINAL ANSWER: interest = 300 dollars; balance = 2800 dollars",1,1,1,1,1,,,,,E0,Explicit causal framing: principal/rate/time cause interest; interest plus principal causes balance.
+R1,deepseek-v4-pro-M2_002-no_step3-en-41,deepseek-v4-pro,no_step3,en,M2,M2_002,2,M2_simple_interest,"Simple interest: interest and balance (linear, no compounding)",fresh_api,"You deposit 2500 dollars in an account paying 4% simple interest per year. After 3 years, how much interest have you earned, and what is the balance?","The principal placed at a fixed simple annual rate for a fixed time is the cause; the interest earned is the effect. Simple interest is LINEAR (computed on the original principal only, no compounding): I = P·r·t = 2500×4%×3 = 300. Final balance A = P + I = 2500+300 = 2800.  [gold: I = 300.0; A = 2800.0]",,"1. Identify the system or quantity under study.  
+   The system is a bank account earning simple interest over time.
+
+2. Identify all the minimum required variables.  
+   - Principal (P) = 2500 dollars  
+   - Annual simple interest rate (r) = 4% = 0.04  
+   - Time (t) = 3 years  
+   - Interest earned (I) = P × r × t  
+   - Balance (A) = P + I  
+
+3. Substitute the values and compute.  
+   I = 2500 × 0.04 × 3 = 2500 × 0.12 = 300 dollars  
+   Balance = 2500 + 300 = 2800 dollars  
+
+4. Check the result for reasonableness.  
+   4% of 2500 is 100 dollars per year. Over 3 years, that gives 300 dollars in interest, making the balance 2800 dollars. The calculations are correct and reasonable.  
+
+FINAL ANSWER: Interest = 300 dollars; Balance = 2800 dollars",1,1,0,1,1,,,,,E10,"dim3=0: formulas and substitution only; no cause->effect framing stated (attributive phrases like 'deposit earning interest' are idiomatic, not a stated causal relation)."
+R1,gpt-4o-M2_003-standard-zh-42,gpt-4o,standard,zh,M2,M2_003,2,M2_simple_interest,"Simple interest: interest and balance (linear, no compounding)",fresh_api,你在一个年单利率为 5% 的账户中存入 1500 元。5 年后，你获得了多少利息，账户余额是多少？,本金以固定的单利年利率存放固定年限是原因，所得利息是结果。单利是线性的（只按原始本金计算，不计复利）：I = P·r·t = 1500×5%×5 = 375。最终余额 A = P + I = 1500+375 = 1875。  [gold: I = 375.0; A = 1875.0],,"1. 确定所研究的对象或量。  
+   - 我们需要确定两个量：获得的利息和账户余额。
+
+2. 找出所有最小必要变量。  
+   - 初始存款金额（本金）：1500 元  
+   - 年单利率：5%  
+   - 存款年数：5 年
+
+3. 说明因果关系（哪个量导致哪个量）。  
+   - 初始存款金额和年单利率决定了每年的利息。  
+   - 每年的利息累积决定了总利息。  
+   - 初始存款金额加上总利息决定了账户余额。
+
+4. 代入数值并计算。  
+   - 每年的利息 = 初始存款金额 × 年单利率 = 1500 × 5% = 1500 × 0.05 = 75 元  
+   - 5 年的总利息 = 每年的利息 × 存款年数 = 75 × 5 = 375 元  
+   - 账户余额 = 初始存款金额 + 总利息 = 1500 + 375 = 1875 元
+
+5. 检验结果是否合理。  
+   - 每年获得 75 元的利息，5 年后总利息为 375 元，计算合理。  
+   - 初始存款 1500 元加上 375 元的利息，账户余额为 1875 元，计算合理。
+
+FINAL ANSWER: 利息 = 375 元; 账户余额 = 1875 元",1,1,1,1,1,,,,,E0,Explicit causal framing: principal/rate/time cause interest; interest plus principal causes balance.
+R1,gpt-4o-M2_003-no_step3-zh-43,gpt-4o,no_step3,zh,M2,M2_003,2,M2_simple_interest,"Simple interest: interest and balance (linear, no compounding)",fresh_api,你在一个年单利率为 5% 的账户中存入 1500 元。5 年后，你获得了多少利息，账户余额是多少？,本金以固定的单利年利率存放固定年限是原因，所得利息是结果。单利是线性的（只按原始本金计算，不计复利）：I = P·r·t = 1500×5%×5 = 375。最终余额 A = P + I = 1500+375 = 1875。  [gold: I = 375.0; A = 1875.0],,"1. 确定所研究的对象或量。  
+   - 研究的对象是利息和账户余额。
+
+2. 找出所有最小必要变量。  
+   - 初始存款金额（本金）：P = 1500 元  
+   - 年单利率：r = 5% = 0.05  
+   - 存款年数：t = 5 年
+
+3. 代入数值并计算。  
+   - 利息计算公式：I = P * r * t  
+     I = 1500 * 0.05 * 5 = 375 元  
+   - 账户余额计算公式：A = P + I  
+     A = 1500 + 375 = 1875 元
+
+4. 检验结果是否合理。  
+   - 利息为 375 元，意味着每年获得的利息为 1500 * 0.05 = 75 元，5 年的总利息为 75 * 5 = 375 元，计算正确。  
+   - 账户余额为 1875 元，等于本金加上利息，计算正确。
+
+FINAL ANSWER: 利息 = 375 元; 账户余额 = 1875 元",1,1,0,1,1,,,,,E10,"dim3=0: formulas and substitution only; no cause->effect framing stated (attributive phrases like 'deposit earning interest' are idiomatic, not a stated causal relation)."
+R1,claude-opus-4-8-M2_003-standard-zh-44,claude-opus-4-8,standard,zh,M2,M2_003,2,M2_simple_interest,"Simple interest: interest and balance (linear, no compounding)",fresh_api,你在一个年单利率为 5% 的账户中存入 1500 元。5 年后，你获得了多少利息，账户余额是多少？,本金以固定的单利年利率存放固定年限是原因，所得利息是结果。单利是线性的（只按原始本金计算，不计复利）：I = P·r·t = 1500×5%×5 = 375。最终余额 A = P + I = 1500+375 = 1875。  [gold: I = 375.0; A = 1875.0],,"# 解答
+
+## 步骤1：确定所研究的对象或量
+
+本题研究两个量：
+- 所获得的**利息**（记为 I）
+- 5年后的**账户余额**（记为 A）
+
+## 步骤2：找出所有最小必要变量
+
+- 本金 P = 1500 元
+- 年单利率 r = 5% = 0.05
+- 存款时间 t = 5 年
+
+## 步骤3：说明因果关系
+
+- 本金 P、利率 r、时间 t 三者共同**导致**利息 I 的产生（单利公式：I = P × r × t）。
+- 本金 P 与利息 I 共同**决定**账户余额 A（A = P + I）。
+
+即因果链为：
+$$(P, r, t) \Rightarrow I \Rightarrow A = P + I$$
+
+## 步骤4：代入数值并计算
+
+**计算利息：**
+$$I = P \times r \times t = 1500 \times 0.05 \times 5$$
+$$I = 1500 \times 0.25 = 375 \text{ 元}$$
+
+**计算账户余额：**
+$$A = P + I = 1500 + 375 = 1875 \text{ 元}$$
+
+## 步骤5：检验结果是否合理
+
+- 每年利息 = 1500 × 0.05 = 75 元
+- 5 年共 75 × 5 = 375 元 ✓（与计算一致）
+- 余额 1875 元 大于本金 1500 元，符合存款增值的常理 ✓
+- 利息占本金约 25%，与""5% × 5年 = 25%""相符 ✓
+
+结果合理。
+
+FINAL ANSWER: 利息 = 375 元; 账户余额 = 1875 元",1,1,1,1,1,,,,,E0,Explicit causal framing: principal/rate/time cause interest; interest plus principal causes balance.
+R1,claude-opus-4-8-M2_003-no_step3-zh-45,claude-opus-4-8,no_step3,zh,M2,M2_003,2,M2_simple_interest,"Simple interest: interest and balance (linear, no compounding)",fresh_api,你在一个年单利率为 5% 的账户中存入 1500 元。5 年后，你获得了多少利息，账户余额是多少？,本金以固定的单利年利率存放固定年限是原因，所得利息是结果。单利是线性的（只按原始本金计算，不计复利）：I = P·r·t = 1500×5%×5 = 375。最终余额 A = P + I = 1500+375 = 1875。  [gold: I = 375.0; A = 1875.0],,"# 解答
+
+## 步骤1：确定所研究的对象或量
+
+本题采用**单利**计算，需要求解两个量：
+- 所获得的利息（记为 $I$）
+- 5年后的账户余额（记为 $A$）
+
+## 步骤2：找出所有最小必要变量
+
+单利计算公式：
+$$I = P \times r \times t$$
+$$A = P + I$$
+
+所需变量：
+- 本金 $P = 1500$ 元
+- 年单利率 $r = 5\% = 0.05$
+- 时间 $t = 5$ 年
+
+## 步骤3：代入数值并计算
+
+**计算利息：**
+$$I = P \times r \times t = 1500 \times 0.05 \times 5$$
+$$I = 1500 \times 0.25 = 375 \text{ 元}$$
+
+**计算账户余额：**
+$$A = P + I = 1500 + 375 = 1875 \text{ 元}$$
+
+## 步骤4：检验结果是否合理
+
+- 每年利息为 $1500 \times 0.05 = 75$ 元
+- 5年共计 $75 \times 5 = 375$ 元 ✓
+- 利息占本金比例为 $375/1500 = 25\%$，与""年利率5%×5年=25%""一致 ✓
+- 余额 = 本金 + 利息 = 1500 + 375 = 1875 元，合理 ✓
+
+FINAL ANSWER: 利息 = 375 元; 账户余额 = 1875 元",1,1,0,1,1,,,,,E10,"dim3=0: formulas and substitution only; no cause->effect framing stated (attributive phrases like 'deposit earning interest' are idiomatic, not a stated causal relation)."
+R1,deepseek-v4-pro-M2_003-standard-zh-46,deepseek-v4-pro,standard,zh,M2,M2_003,2,M2_simple_interest,"Simple interest: interest and balance (linear, no compounding)",fresh_api,你在一个年单利率为 5% 的账户中存入 1500 元。5 年后，你获得了多少利息，账户余额是多少？,本金以固定的单利年利率存放固定年限是原因，所得利息是结果。单利是线性的（只按原始本金计算，不计复利）：I = P·r·t = 1500×5%×5 = 375。最终余额 A = P + I = 1500+375 = 1875。  [gold: I = 375.0; A = 1875.0],,"1. 确定所研究的对象或量：  
+   研究对象为本金（初始存入的金额）、年单利率、时间（存款年数）、利息以及最终账户余额。
+
+2. 找出所有最小必要变量：  
+   - 本金（P）= 1500 元  
+   - 年单利率（r）= 5% = 0.05  
+   - 时间（t）= 5 年  
+
+3. 说明因果关系（哪个量导致哪个量）：  
+   利息（I）由本金、年单利率和时间共同决定，因果关系为本金和利率作用于时间产生利息。单利计算公式为：  
+   I = P × r × t  
+   账户余额（A）由本金加上利息得到：  
+   A = P + I  
+
+4. 代入数值并计算：  
+   I = 1500 × 0.05 × 5 = 1500 × 0.25 = 375（元）  
+   A = 1500 + 375 = 1875（元）  
+
+5. 检验结果是否合理：  
+   每年产生的利息为 1500 × 0.05 = 75 元，5 年累计利息为 75 × 5 = 375 元，加上本金后余额为 1875 元，计算逻辑正确，结果合理。
+
+FINAL ANSWER: 利息 = 375 元; 账户余额 = 1875 元",1,1,1,1,1,,,,,E0,Explicit causal framing: principal/rate/time cause interest; interest plus principal causes balance.
+R1,deepseek-v4-pro-M2_003-no_step3-zh-47,deepseek-v4-pro,no_step3,zh,M2,M2_003,2,M2_simple_interest,"Simple interest: interest and balance (linear, no compounding)",fresh_api,你在一个年单利率为 5% 的账户中存入 1500 元。5 年后，你获得了多少利息，账户余额是多少？,本金以固定的单利年利率存放固定年限是原因，所得利息是结果。单利是线性的（只按原始本金计算，不计复利）：I = P·r·t = 1500×5%×5 = 375。最终余额 A = P + I = 1500+375 = 1875。  [gold: I = 375.0; A = 1875.0],,"1. 确定所研究的对象或量：本题要求计算存款产生的利息以及5年后的账户余额。
+2. 找出所有最小必要变量：本金 \( P = 1500 \) 元，年单利率 \( r = 5\% = 0.05 \)，时间 \( t = 5 \) 年。
+3. 代入数值并计算：
+   利息 \( I = P \times r \times t = 1500 \times 0.05 \times 5 = 375 \) 元。
+   账户余额 \( A = P + I = 1500 + 375 = 1875 \) 元。
+4. 检验结果是否合理：5年总利率为 25%，1500元的25%为375元，加上本金后为1875元，结果合理。
+
+FINAL ANSWER: 利息 = 375 元; 账户余额 = 1875 元",1,1,0,1,1,,,,,E10,"dim3=0: formulas and substitution only; no cause->effect framing stated (attributive phrases like 'deposit earning interest' are idiomatic, not a stated causal relation)."
+R1,gpt-4o-M2_004-standard-en-48,gpt-4o,standard,en,M2,M2_004,2,M2_simple_interest,"Simple interest: interest and balance (linear, no compounding)",fresh_api,"You deposit 2000 dollars in an account paying 3% simple interest per year. After 3 years, how much interest have you earned, and what is the balance?","The principal placed at a fixed simple annual rate for a fixed time is the cause; the interest earned is the effect. Simple interest is LINEAR (computed on the original principal only, no compounding): I = P·r·t = 2000×3%×3 = 180. Final balance A = P + I = 2000+180 = 2180.  [gold: I = 180.0; A = 2180.0]",,"To solve the problem, let's follow the five steps outlined:
+
+1. **Identify the system or quantity under study.**  
+   The system under study is a financial account where money is deposited, and interest is earned over time.
+
+2. **Identify all the minimum required variables.**  
+   - Principal (P): The initial amount of money deposited, which is $2000.
+   - Interest Rate (r): The annual interest rate, which is 3% or 0.03 as a decimal.
+   - Time (t): The duration for which the money is deposited, which is 3 years.
+   - Interest (I): The amount of money earned as interest.
+   - Balance (B): The total amount in the account after the interest is added.
+
+3. **State the causal relationship (which quantity causes which).**  
+   The principal amount, interest rate, and time cause the interest to be earned. The interest earned then affects the balance in the account.
+
+4. **Substitute the values and compute.**  
+   The formula for simple interest is:  
+   \[ I = P \times r \times t \]  
+   Substituting the given values:  
+   \[ I = 2000 \times 0.03 \times 3 = 180 \]  
+   The interest earned after 3 years is $180.
+
+   To find the balance, add the interest to the principal:  
+   \[ B = P + I = 2000 + 180 = 2180 \]  
+   The balance after 3 years is $2180.
+
+5. **Check the result for reasonableness.**  
+   The interest rate is 3% per year, so for 3 years, the total interest rate applied is 9% (3% per year times 3 years).  
+   9% of $2000 is $180, which matches our calculated interest.  
+   Adding this interest to the initial deposit gives a reasonable balance of $2180.
+
+FINAL ANSWER: Interest = 180 dollars; Balance = 2180 dollars",1,1,1,1,1,,,,,E0,Explicit causal framing: principal/rate/time cause interest; interest plus principal causes balance.
+R1,gpt-4o-M2_004-no_step3-en-49,gpt-4o,no_step3,en,M2,M2_004,2,M2_simple_interest,"Simple interest: interest and balance (linear, no compounding)",fresh_api,"You deposit 2000 dollars in an account paying 3% simple interest per year. After 3 years, how much interest have you earned, and what is the balance?","The principal placed at a fixed simple annual rate for a fixed time is the cause; the interest earned is the effect. Simple interest is LINEAR (computed on the original principal only, no compounding): I = P·r·t = 2000×3%×3 = 180. Final balance A = P + I = 2000+180 = 2180.  [gold: I = 180.0; A = 2180.0]",,"To solve the problem, we will follow the four steps as outlined:
+
+1. **Identify the system or quantity under study.**  
+   We are studying the amount of interest earned and the total balance in a bank account after depositing a certain amount of money at a given simple interest rate over a specified period.
+
+2. **Identify all the minimum required variables.**  
+   - Principal (P): The initial amount of money deposited, which is $2000.
+   - Interest Rate (r): The annual simple interest rate, which is 3% or 0.03 in decimal form.
+   - Time (t): The duration for which the money is deposited, which is 3 years.
+   - Interest (I): The amount of interest earned over the period.
+   - Balance (B): The total amount in the account after the interest is added.
+
+3. **Substitute the values and compute.**  
+   The formula for simple interest is:  
+   \[ I = P \times r \times t \]  
+   Substituting the given values:  
+   \[ I = 2000 \times 0.03 \times 3 \]  
+   \[ I = 2000 \times 0.09 \]  
+   \[ I = 180 \]  
+
+   The balance after 3 years is the sum of the principal and the interest earned:  
+   \[ B = P + I \]  
+   \[ B = 2000 + 180 \]  
+   \[ B = 2180 \]
+
+4. **Check the result for reasonableness.**  
+   The interest earned should be a small percentage of the principal since the interest rate is only 3% per year. Over 3 years, the total interest rate applied is 9% (3% per year for 3 years), which seems reasonable for the interest amount of $180. The balance of $2180 is the sum of the original deposit and the interest earned, which also seems reasonable.
+
+FINAL ANSWER: Interest = 180 dollars; Balance = 2180 dollars",1,1,1,1,1,,,,,E0,"dim3=1 (borderline): causal framing via check step — total rate applied is 9% since 3%/yr acts over 3 years (rate x time -> interest), correct linear mechanism."
+R1,claude-opus-4-8-M2_004-standard-en-50,claude-opus-4-8,standard,en,M2,M2_004,2,M2_simple_interest,"Simple interest: interest and balance (linear, no compounding)",fresh_api,"You deposit 2000 dollars in an account paying 3% simple interest per year. After 3 years, how much interest have you earned, and what is the balance?","The principal placed at a fixed simple annual rate for a fixed time is the cause; the interest earned is the effect. Simple interest is LINEAR (computed on the original principal only, no compounding): I = P·r·t = 2000×3%×3 = 180. Final balance A = P + I = 2000+180 = 2180.  [gold: I = 180.0; A = 2180.0]",,"# Solving the Simple Interest Problem
+
+## 1. Identify the system or quantity under study
+The system is a bank account with a deposited principal earning simple interest. The quantities under study are the **interest earned** and the **final balance** after 3 years.
+
+## 2. Identify all the minimum required variables
+- Principal: P = $2000
+- Annual interest rate: r = 3% = 0.03
+- Time: t = 3 years
+- Interest earned: I (to find)
+- Final balance: A (to find)
+
+## 3. State the causal relationship
+The interest earned is **caused by** the principal, the rate, and the time, via the simple interest formula:
+$$I = P \times r \times t$$
+The final balance is **caused by** adding the earned interest to the principal:
+$$A = P + I$$
+
+## 4. Substitute the values and compute
+Interest earned:
+$$I = 2000 \times 0.03 \times 3 = 2000 \times 0.09 = 180$$
+
+Final balance:
+$$A = 2000 + 180 = 2180$$
+
+## 5. Check the result for reasonableness
+Each year yields 3% of $2000 = $60 in interest. Over 3 years: 3 × $60 = $180. ✓
+The balance grows modestly, consistent with a low interest rate over a short period. The results are reasonable.
+
+FINAL ANSWER: interest = 180 dollars; balance = 2180 dollars",1,1,1,1,1,,,,,E0,Explicit causal framing: principal/rate/time cause interest; interest plus principal causes balance.
+R1,claude-opus-4-8-M2_004-no_step3-en-51,claude-opus-4-8,no_step3,en,M2,M2_004,2,M2_simple_interest,"Simple interest: interest and balance (linear, no compounding)",fresh_api,"You deposit 2000 dollars in an account paying 3% simple interest per year. After 3 years, how much interest have you earned, and what is the balance?","The principal placed at a fixed simple annual rate for a fixed time is the cause; the interest earned is the effect. Simple interest is LINEAR (computed on the original principal only, no compounding): I = P·r·t = 2000×3%×3 = 180. Final balance A = P + I = 2000+180 = 2180.  [gold: I = 180.0; A = 2180.0]",,"**Step 1: Identify the system or quantity under study.**
+We are studying a simple interest savings account. We need to find the interest earned and the final balance after 3 years.
+
+**Step 2: Identify all the minimum required variables.**
+- Principal: P = $2000
+- Annual interest rate: r = 3% = 0.03
+- Time: t = 3 years
+- Simple interest formula: I = P × r × t
+- Balance formula: A = P + I
+
+**Step 3: Substitute the values and compute.**
+Interest:
+I = 2000 × 0.03 × 3
+I = 2000 × 0.09
+I = $180
+
+Balance:
+A = P + I = 2000 + 180 = $2180
+
+**Step 4: Check the result for reasonableness.**
+Each year the account earns 3% of $2000 = $60. Over 3 years that's 3 × $60 = $180, matching our interest. The balance of $2180 is slightly above the original deposit, which is reasonable for a modest 3% simple interest over 3 years.
+
+FINAL ANSWER: interest = 180 dollars; balance = 2180 dollars",1,1,0,1,1,,,,,E10,"dim3=0: formulas and substitution only; no cause->effect framing stated (attributive phrases like 'deposit earning interest' are idiomatic, not a stated causal relation)."
+R1,deepseek-v4-pro-M2_004-standard-en-52,deepseek-v4-pro,standard,en,M2,M2_004,2,M2_simple_interest,"Simple interest: interest and balance (linear, no compounding)",fresh_api,"You deposit 2000 dollars in an account paying 3% simple interest per year. After 3 years, how much interest have you earned, and what is the balance?","The principal placed at a fixed simple annual rate for a fixed time is the cause; the interest earned is the effect. Simple interest is LINEAR (computed on the original principal only, no compounding): I = P·r·t = 2000×3%×3 = 180. Final balance A = P + I = 2000+180 = 2180.  [gold: I = 180.0; A = 2180.0]",,"1. Identify the system or quantity under study.
+   The system is a simple interest bank account. The quantities under study are the interest earned and the final account balance.
+
+2. Identify all the minimum required variables.
+   Principal (P) = 2000 dollars
+   Annual interest rate (r) = 3% = 0.03
+   Time (t) = 3 years
+
+3. State the causal relationship (which quantity causes which).
+   Simple interest is calculated as Interest = Principal × Rate × Time. The interest earned is proportional to the principal, the interest rate, and the number of years. The final balance is the sum of the principal and the interest earned: Balance = Principal + Interest.
+
+4. Substitute the values and compute.
+   Interest = 2000 × 0.03 × 3 = 2000 × 0.09 = 180 dollars
+   Balance = 2000 + 180 = 2180 dollars
+
+5. Check the result for reasonableness.
+   One year's interest is 3% of 2000 = 60 dollars. Over 3 years, total interest is 3 × 60 = 180 dollars, making the balance 2180 dollars. The numbers are consistent and reasonable.
+
+FINAL ANSWER: interest = 180 dollars; balance = 2180 dollars",1,1,1,1,1,,,,,E0,Explicit causal framing: principal/rate/time cause interest; interest plus principal causes balance.
+R1,deepseek-v4-pro-M2_004-no_step3-en-53,deepseek-v4-pro,no_step3,en,M2,M2_004,2,M2_simple_interest,"Simple interest: interest and balance (linear, no compounding)",fresh_api,"You deposit 2000 dollars in an account paying 3% simple interest per year. After 3 years, how much interest have you earned, and what is the balance?","The principal placed at a fixed simple annual rate for a fixed time is the cause; the interest earned is the effect. Simple interest is LINEAR (computed on the original principal only, no compounding): I = P·r·t = 2000×3%×3 = 180. Final balance A = P + I = 2000+180 = 2180.  [gold: I = 180.0; A = 2180.0]",,"1. Identify the system or quantity under study.
+   - The system is a savings account with simple interest. We are studying the interest earned and the final balance after a certain period.
+
+2. Identify all the minimum required variables.
+   - Principal (P) = 2000 dollars
+   - Annual simple interest rate (r) = 3% = 0.03
+   - Time (t) = 3 years
+   - Simple interest formula: Interest (I) = P × r × t
+   - Final balance (A) = P + I
+
+3. Substitute the values and compute.
+   - I = 2000 × 0.03 × 3 = 2000 × 0.09 = 180 dollars
+   - A = 2000 + 180 = 2180 dollars
+
+4. Check the result for reasonableness.
+   - 3% of 2000 is 60 dollars per year. Over 3 years, that's 3 × 60 = 180 dollars interest. Adding to principal gives 2180 dollars. The calculation is consistent and reasonable.
+
+FINAL ANSWER: interest = 180 dollars; balance = 2180 dollars",1,1,0,1,1,,,,,E10,"dim3=0: formulas and substitution only; no cause->effect framing stated (attributive phrases like 'deposit earning interest' are idiomatic, not a stated causal relation)."
+R1,gpt-4o-M2_005-standard-zh-54,gpt-4o,standard,zh,M2,M2_005,2,M2_simple_interest,"Simple interest: interest and balance (linear, no compounding)",fresh_api,你在一个年单利率为 5% 的账户中存入 3000 元。4 年后，你获得了多少利息，账户余额是多少？,本金以固定的单利年利率存放固定年限是原因，所得利息是结果。单利是线性的（只按原始本金计算，不计复利）：I = P·r·t = 3000×5%×4 = 600。最终余额 A = P + I = 3000+600 = 3600。  [gold: I = 600.0; A = 3600.0],,"1. 确定所研究的对象或量。  
+   - 我们需要确定两个量：获得的利息和账户余额。
+
+2. 找出所有最小必要变量。  
+   - 初始存款金额（本金）：P = 3000 元  
+   - 年利率：r = 5% = 0.05  
+   - 存款年数：t = 4 年
+
+3. 说明因果关系（哪个量导致哪个量）。  
+   - 利息的获得是由本金、年利率和存款年数决定的。  
+   - 账户余额是由本金和获得的利息决定的。
+
+4. 代入数值并计算。  
+   - 利息计算公式：I = P * r * t  
+     I = 3000 * 0.05 * 4 = 600 元  
+   - 账户余额计算公式：A = P + I  
+     A = 3000 + 600 = 3600 元
+
+5. 检验结果是否合理。  
+   - 利息为 600 元，意味着每年获得的利息为 3000 * 0.05 = 150 元，4 年共获得 600 元，计算合理。  
+   - 账户余额为 3600 元，等于本金加上利息，计算合理。
+
+FINAL ANSWER: 利息 = 600 元; 账户余额 = 3600 元",1,1,1,1,1,,,,,E0,Explicit causal framing: principal/rate/time cause interest; interest plus principal causes balance.
+R1,gpt-4o-M2_005-no_step3-zh-55,gpt-4o,no_step3,zh,M2,M2_005,2,M2_simple_interest,"Simple interest: interest and balance (linear, no compounding)",fresh_api,你在一个年单利率为 5% 的账户中存入 3000 元。4 年后，你获得了多少利息，账户余额是多少？,本金以固定的单利年利率存放固定年限是原因，所得利息是结果。单利是线性的（只按原始本金计算，不计复利）：I = P·r·t = 3000×5%×4 = 600。最终余额 A = P + I = 3000+600 = 3600。  [gold: I = 600.0; A = 3600.0],,"1. 确定所研究的对象或量。  
+   - 研究对象是存款在年单利率为 5% 的账户中 4 年后获得的利息和账户余额。
+
+2. 找出所有最小必要变量。  
+   - 初始存款金额（本金）：P = 3000 元  
+   - 年利率：r = 5% = 0.05  
+   - 存款年数：t = 4 年
+
+3. 代入数值并计算。  
+   - 利息计算公式：I = P * r * t  
+     I = 3000 * 0.05 * 4 = 600 元  
+   - 账户余额计算公式：A = P + I  
+     A = 3000 + 600 = 3600 元
+
+4. 检验结果是否合理。  
+   - 利息为 600 元，意味着每年获得的利息为 3000 * 0.05 = 150 元，4 年的利息总和为 150 * 4 = 600 元，计算合理。  
+   - 账户余额为 3600 元，等于本金加上利息，计算合理。
+
+FINAL ANSWER: 利息 = 600 元; 账户余额 = 3600 元",1,1,0,1,1,,,,,E10,"dim3=0: formulas and substitution only; no cause->effect framing stated (attributive phrases like 'deposit earning interest' are idiomatic, not a stated causal relation)."
+R1,claude-opus-4-8-M2_005-standard-zh-56,claude-opus-4-8,standard,zh,M2,M2_005,2,M2_simple_interest,"Simple interest: interest and balance (linear, no compounding)",fresh_api,你在一个年单利率为 5% 的账户中存入 3000 元。4 年后，你获得了多少利息，账户余额是多少？,本金以固定的单利年利率存放固定年限是原因，所得利息是结果。单利是线性的（只按原始本金计算，不计复利）：I = P·r·t = 3000×5%×4 = 600。最终余额 A = P + I = 3000+600 = 3600。  [gold: I = 600.0; A = 3600.0],,"# 解答
+
+## 步骤1：确定所研究的对象或量
+
+本题研究两个量：
+- 4年后获得的**利息**（记为 I）
+- 4年后的**账户余额**（记为 A）
+
+## 步骤2：找出所有最小必要变量
+
+- 本金 P = 3000 元
+- 年单利率 r = 5% = 0.05
+- 存款时间 t = 4 年
+
+## 步骤3：说明因果关系
+
+- 本金 P、利率 r、时间 t 共同决定利息 I，关系为单利公式：
+$$I = P \times r \times t$$
+- 利息 I 加上本金 P 决定账户余额 A：
+$$A = P + I$$
+
+（因为是单利，利息仅由本金产生，不产生""利滚利""。）
+
+## 步骤4：代入数值并计算
+
+计算利息：
+$$I = 3000 \times 0.05 \times 4 = 3000 \times 0.2 = 600 \text{ 元}$$
+
+计算账户余额：
+$$A = P + I = 3000 + 600 = 3600 \text{ 元}$$
+
+## 步骤5：检验结果是否合理
+
+- 每年利息 = 3000 × 0.05 = 150 元
+- 4年利息 = 150 × 4 = 600 元 ✓ 与计算一致
+- 余额 = 3000 + 600 = 3600 元，大于本金，符合存款获利的常识 ✓
+- 利息占本金比例为 600/3000 = 20% = 5% × 4，合理 ✓
+
+结果合理。
+
+FINAL ANSWER: 利息 = 600 元; 账户余额 = 3600 元",1,1,1,1,1,,,,,E0,Explicit causal framing: principal/rate/time cause interest; interest plus principal causes balance.
+R1,claude-opus-4-8-M2_005-no_step3-zh-57,claude-opus-4-8,no_step3,zh,M2,M2_005,2,M2_simple_interest,"Simple interest: interest and balance (linear, no compounding)",fresh_api,你在一个年单利率为 5% 的账户中存入 3000 元。4 年后，你获得了多少利息，账户余额是多少？,本金以固定的单利年利率存放固定年限是原因，所得利息是结果。单利是线性的（只按原始本金计算，不计复利）：I = P·r·t = 3000×5%×4 = 600。最终余额 A = P + I = 3000+600 = 3600。  [gold: I = 600.0; A = 3600.0],,"# 解答
+
+## 步骤1：确定所研究的对象或量
+
+需要求解两个量：
+- 4年后获得的**利息**（记为 I）
+- 4年后的**账户余额**（记为 A）
+
+## 步骤2：找出所有最小必要变量
+
+采用**单利**计算，公式为：
+
+$$I = P \cdot r \cdot t$$
+$$A = P + I$$
+
+其中最小必要变量为：
+- 本金 P = 3000 元
+- 年单利率 r = 5% = 0.05
+- 存款时间 t = 4 年
+
+## 步骤3：代入数值并计算
+
+**计算利息：**
+$$I = P \cdot r \cdot t = 3000 \times 0.05 \times 4$$
+$$I = 3000 \times 0.20 = 600 \text{ 元}$$
+
+**计算账户余额：**
+$$A = P + I = 3000 + 600 = 3600 \text{ 元}$$
+
+## 步骤4：检验结果是否合理
+
+- 每年利息 = 3000 × 0.05 = 150 元
+- 4年总利息 = 150 × 4 = 600 元 ✓
+- 余额 = 本金 3000 + 利息 600 = 3600 元 ✓
+- 利息（600元）占本金的 20%，符合""5%×4年""的比例，结果合理。
+
+---
+
+FINAL ANSWER: 利息 = 600 元; 账户余额 = 3600 元",1,1,0,1,1,,,,,E10,"dim3=0: formulas and substitution only; no cause->effect framing stated (attributive phrases like 'deposit earning interest' are idiomatic, not a stated causal relation)."
+R1,deepseek-v4-pro-M2_005-standard-zh-58,deepseek-v4-pro,standard,zh,M2,M2_005,2,M2_simple_interest,"Simple interest: interest and balance (linear, no compounding)",fresh_api,你在一个年单利率为 5% 的账户中存入 3000 元。4 年后，你获得了多少利息，账户余额是多少？,本金以固定的单利年利率存放固定年限是原因，所得利息是结果。单利是线性的（只按原始本金计算，不计复利）：I = P·r·t = 3000×5%×4 = 600。最终余额 A = P + I = 3000+600 = 3600。  [gold: I = 600.0; A = 3600.0],,"1. 确定所研究的对象或量：  
+   本次问题研究的对象是存款产生的利息以及最终的账户余额。
+
+2. 找出所有最小必要变量：  
+   - 本金（P）：3000 元  
+   - 年单利率（r）：5% = 0.05  
+   - 时间（t）：4 年  
+
+3. 说明因果关系（哪个量导致哪个量）：  
+   利息（I）由本金、年单利率和时间共同决定，计算公式为 I = P × r × t。  
+   账户余额（A）由本金加上利息得到，即 A = P + I。
+
+4. 代入数值并计算：  
+   I = 3000 × 0.05 × 4 = 600（元）  
+   A = 3000 + 600 = 3600（元）
+
+5. 检验结果是否合理：  
+   每年的利息为 3000 × 0.05 = 150 元，4 年的总利息为 150 × 4 = 600 元，加上本金 3000 元得到余额 3600 元，结果合理。
+
+FINAL ANSWER: 利息 = 600 元; 账户余额 = 3600 元",1,1,1,1,1,,,,,E0,Explicit causal framing: principal/rate/time cause interest; interest plus principal causes balance.
+R1,deepseek-v4-pro-M2_005-no_step3-zh-59,deepseek-v4-pro,no_step3,zh,M2,M2_005,2,M2_simple_interest,"Simple interest: interest and balance (linear, no compounding)",fresh_api,你在一个年单利率为 5% 的账户中存入 3000 元。4 年后，你获得了多少利息，账户余额是多少？,本金以固定的单利年利率存放固定年限是原因，所得利息是结果。单利是线性的（只按原始本金计算，不计复利）：I = P·r·t = 3000×5%×4 = 600。最终余额 A = P + I = 3000+600 = 3600。  [gold: I = 600.0; A = 3600.0],,"1. 确定所研究的对象或量：我们研究的是存款产生的利息和最终的账户余额。
+2. 找出所有最小必要变量：本金（P）= 3000 元；年单利率（r）= 5% 即 0.05；时间（t）= 4 年。
+3. 代入数值并计算：
+   利息（I）= P × r × t = 3000 × 0.05 × 4 = 600 元。
+   账户余额（A）= P + I = 3000 + 600 = 3600 元。
+4. 检验结果是否合理：按单利计算，每年利息为 3000 × 0.05 = 150 元，4 年总利息 150 × 4 = 600 元，本息合计 3600 元，结果合理。
+FINAL ANSWER: 利息 = 600 元; 账户余额 = 3600 元",1,1,0,1,1,,,,,E10,"dim3=0: formulas and substitution only; no cause->effect framing stated (attributive phrases like 'deposit earning interest' are idiomatic, not a stated causal relation)."
+R1,gpt-4o-M3_001-standard-en-60,gpt-4o,standard,en,M3,M3_001,3,M3_percentage_chain,Percentage chain: sequential multiplicative changes,fresh_api,"A product is priced at 200 dollars. Its price first rises by 25%, then the new price falls by 25%. What is the final price?","The first change causes an intermediate value; the second change acts on that intermediate, not on the original base — percentages compose multiplicatively, they do not add. After +25%: 200×1.25 = 250. After −25%: 250×0.75 = 187.5.  [gold: final_price = 187.5]",,"To solve the problem, let's follow the five steps:
+
+1. **Identify the system or quantity under study.**  
+   The system under study is the pricing of a product, which undergoes two sequential percentage changes.
+
+2. **Identify all the minimum required variables.**  
+   - Initial price of the product: \( P_0 = 200 \) dollars  
+   - Percentage increase: \( 25\% \)  
+   - Percentage decrease: \( 25\% \)  
+   - Final price of the product: \( P_f \)
+
+3. **State the causal relationship (which quantity causes which).**  
+   The initial price \( P_0 \) is first increased by 25%, resulting in a new price. This new price is then decreased by 25% to determine the final price \( P_f \).
+
+4. **Substitute the values and compute.**  
+   - First, calculate the price after the 25% increase:  
+     \[
+     P_1 = P_0 + 0.25 \times P_0 = 200 + 0.25 \times 200 = 200 + 50 = 250 \text{ dollars}
+     \]
+   - Next, calculate the price after the 25% decrease:  
+     \[
+     P_f = P_1 - 0.25 \times P_1 = 250 - 0.25 \times 250 = 250 - 62.5 = 187.5 \text{ dollars}
+     \]
+
+5. **Check the result for reasonableness.**  
+   The initial price was increased by 25%, resulting in a higher price of 250 dollars. Then, a 25% decrease was applied to this new price. Since the decrease is applied to a larger amount (250 dollars), the final price should logically be less than the initial price of 200 dollars. The calculated final price of 187.5 dollars is reasonable and consistent with this logic.
+
+FINAL ANSWER: \( P_f = 187.5 \) dollars",1,1,1,1,1,,,,,E0,Explicit causal chain: first change acts on base -> intermediate; second change acts on the intermediate -> final price.
+R1,gpt-4o-M3_001-no_step3-en-61,gpt-4o,no_step3,en,M3,M3_001,3,M3_percentage_chain,Percentage chain: sequential multiplicative changes,fresh_api,"A product is priced at 200 dollars. Its price first rises by 25%, then the new price falls by 25%. What is the final price?","The first change causes an intermediate value; the second change acts on that intermediate, not on the original base — percentages compose multiplicatively, they do not add. After +25%: 200×1.25 = 250. After −25%: 250×0.75 = 187.5.  [gold: final_price = 187.5]",,"To solve the problem, let's follow the four steps outlined:
+
+1. **Identify the system or quantity under study.**  
+   We are studying the price of a product that undergoes two consecutive percentage changes: an increase followed by a decrease.
+
+2. **Identify all the minimum required variables.**  
+   - Initial price of the product: \( P_0 = 200 \) dollars.
+   - Percentage increase: \( 25\% \).
+   - Percentage decrease: \( 25\% \).
+
+3. **Substitute the values and compute.**  
+   - First, calculate the price after the 25% increase:
+     \[
+     P_1 = P_0 + (0.25 \times P_0) = 200 + (0.25 \times 200) = 200 + 50 = 250 \text{ dollars}
+     \]
+   - Next, calculate the price after the 25% decrease on the new price:
+     \[
+     P_2 = P_1 - (0.25 \times P_1) = 250 - (0.25 \times 250) = 250 - 62.5 = 187.5 \text{ dollars}
+     \]
+
+4. **Check the result for reasonableness.**  
+   - The initial price was 200 dollars. After a 25% increase, the price became 250 dollars, which is reasonable as it is higher than the initial price.
+   - After a 25% decrease from 250 dollars, the price became 187.5 dollars. This is reasonable because a 25% decrease on a higher amount (250 dollars) results in a larger absolute reduction than the initial increase, leading to a final price lower than the original.
+
+FINAL ANSWER: Final Price = 187.5 dollars",1,1,1,1,1,,,,,E0,"dim3=1: causal framing via check step — the second change is explained as acting on the (larger) intermediate base, producing the net effect; correct multiplicative ordering."
+R1,claude-opus-4-8-M3_001-standard-en-62,claude-opus-4-8,standard,en,M3,M3_001,3,M3_percentage_chain,Percentage chain: sequential multiplicative changes,fresh_api,"A product is priced at 200 dollars. Its price first rises by 25%, then the new price falls by 25%. What is the final price?","The first change causes an intermediate value; the second change acts on that intermediate, not on the original base — percentages compose multiplicatively, they do not add. After +25%: 200×1.25 = 250. After −25%: 250×0.75 = 187.5.  [gold: final_price = 187.5]",,"# Solving the Percentage Change Problem
+
+## 1. Identify the system or quantity under study
+The quantity under study is the **price of a product** as it undergoes two sequential percentage changes (a rise then a fall).
+
+## 2. Identify all the minimum required variables
+- Initial price: P₀ = 200 dollars
+- First change: increase of 25% (+25%)
+- Second change: decrease of 25% (−25%)
+- Final price: P_final (unknown)
+
+## 3. State the causal relationship
+The initial price causes the intermediate price after the first increase:
+$$P_1 = P_0 \times (1 + 0.25)$$
+The intermediate price then causes the final price after the decrease:
+$$P_{final} = P_1 \times (1 - 0.25)$$
+Crucially, the 25% decrease applies to the *increased* price, not the original.
+
+## 4. Substitute the values and compute
+First rise:
+$$P_1 = 200 \times 1.25 = 250 \text{ dollars}$$
+
+Then fall:
+$$P_{final} = 250 \times 0.75 = 187.5 \text{ dollars}$$
+
+## 5. Check the result for reasonableness
+The combined factor is 1.25 × 0.75 = 0.9375, meaning the net effect is a 6.25% decrease. This is expected because the percentages apply to different base values (the decrease acts on a larger amount). A final price *below* the original of 200 dollars makes sense: 200 × 0.9375 = 187.5 dollars. ✓
+
+FINAL ANSWER: final price = 187.5 dollars",1,1,1,1,1,,,,,E0,Explicit causal chain: first change acts on base -> intermediate; second change acts on the intermediate -> final price.
+R1,claude-opus-4-8-M3_001-no_step3-en-63,claude-opus-4-8,no_step3,en,M3,M3_001,3,M3_percentage_chain,Percentage chain: sequential multiplicative changes,fresh_api,"A product is priced at 200 dollars. Its price first rises by 25%, then the new price falls by 25%. What is the final price?","The first change causes an intermediate value; the second change acts on that intermediate, not on the original base — percentages compose multiplicatively, they do not add. After +25%: 200×1.25 = 250. After −25%: 250×0.75 = 187.5.  [gold: final_price = 187.5]",,"# Solution
+
+## Step 1: Identify the system or quantity under study
+The quantity under study is the **final price** of a product after two successive percentage changes applied to its original price of $200.
+
+## Step 2: Identify all the minimum required variables
+- Original price: P₀ = 200 dollars
+- First change: increase of 25% (multiplier = 1 + 0.25 = 1.25)
+- Second change: decrease of 25% (multiplier = 1 − 0.25 = 0.75)
+- Final price: P_final = P₀ × 1.25 × 0.75
+
+## Step 3: Substitute the values and compute
+Price after the increase:
+$$P_1 = 200 \times 1.25 = 250 \text{ dollars}$$
+
+Price after the decrease:
+$$P_{final} = 250 \times 0.75 = 187.5 \text{ dollars}$$
+
+## Step 4: Check the result for reasonableness
+The combined multiplier is 1.25 × 0.75 = 0.9375, meaning the final price is 93.75% of the original. This is a net decrease—consistent with the fact that a percentage rise followed by an equal percentage fall always yields a net loss (since the fall applies to a larger base). 
+$$200 \times 0.9375 = 187.5 \text{ dollars} ✓$$
+
+The answer is reasonable.
+
+FINAL ANSWER: final price = 187.5 dollars",1,1,1,1,1,,,,,E0,"dim3=1: causal framing via check step — the second change is explained as acting on the (larger) intermediate base, producing the net effect; correct multiplicative ordering."
+R1,deepseek-v4-pro-M3_001-standard-en-64,deepseek-v4-pro,standard,en,M3,M3_001,3,M3_percentage_chain,Percentage chain: sequential multiplicative changes,fresh_api,"A product is priced at 200 dollars. Its price first rises by 25%, then the new price falls by 25%. What is the final price?","The first change causes an intermediate value; the second change acts on that intermediate, not on the original base — percentages compose multiplicatively, they do not add. After +25%: 200×1.25 = 250. After −25%: 250×0.75 = 187.5.  [gold: final_price = 187.5]",,"1. Identify the system or quantity under study.
+   - The quantity under study is the final price of the product after a 25% increase followed by a 25% decrease on the new price.
+
+2. Identify all the minimum required variables.
+   - Initial price: \( P_0 = 200 \) dollars.
+   - First percentage change (increase): \( r_1 = 25\% = 0.25 \).
+   - Second percentage change (decrease): \( r_2 = 25\% = 0.25 \).
+   - Intermediate price after increase: \( P_1 \).
+   - Final price after decrease: \( P_2 \).
+
+3. State the causal relationship (which quantity causes which).
+   - The initial price is increased by 25%, giving the intermediate price: \( P_1 = P_0 \times (1 + r_1) \).
+   - The intermediate price is then decreased by 25%, yielding the final price: \( P_2 = P_1 \times (1 - r_2) \).
+
+4. Substitute the values and compute.
+   - \( P_1 = 200 \times (1 + 0.25) = 200 \times 1.25 = 250 \) dollars.
+   - \( P_2 = 250 \times (1 - 0.25) = 250 \times 0.75 = 187.5 \) dollars.
+
+5. Check the result for reasonableness.
+   - 25% of 200 is 50, so the price rises to 250. 25% of 250 is 62.5, so the price falls to 187.5. Since the second percentage is taken from a larger base, the decrease (62.5) is larger than the initial increase (50), resulting in a net loss from the original price. This is a well-known effect and the value 187.5 is correct.
+
+FINAL ANSWER: final price = 187.5 dollars",1,1,1,1,1,,,,,E0,Explicit causal chain: first change acts on base -> intermediate; second change acts on the intermediate -> final price.
+R1,deepseek-v4-pro-M3_001-no_step3-en-65,deepseek-v4-pro,no_step3,en,M3,M3_001,3,M3_percentage_chain,Percentage chain: sequential multiplicative changes,fresh_api,"A product is priced at 200 dollars. Its price first rises by 25%, then the new price falls by 25%. What is the final price?","The first change causes an intermediate value; the second change acts on that intermediate, not on the original base — percentages compose multiplicatively, they do not add. After +25%: 200×1.25 = 250. After −25%: 250×0.75 = 187.5.  [gold: final_price = 187.5]",,"1. Identify the system or quantity under study: The final price of a product after a 25% increase followed by a 25% decrease.
+2. Identify all the minimum required variables: Initial price = $200; first percentage change = +25%; second percentage change = -25%.
+3. Substitute the values and compute: 
+   After 25% increase: \(200 \times (1 + 0.25) = 200 \times 1.25 = 250\)
+   After 25% decrease: \(250 \times (1 - 0.25) = 250 \times 0.75 = 187.5\)
+   Final price = 187.5 dollars.
+4. Check the result for reasonableness: A 25% decrease on a larger amount (250) reduces it more than a 25% increase on a smaller amount (200), so the final price should be less than the original 200. Numerically, \(250 - 62.5 = 187.5\), which is consistent. The result is reasonable.
+
+FINAL ANSWER: final price = 187.5 dollars",1,1,1,1,1,,,,,E0,"dim3=1: causal framing via check step — the second change is explained as acting on the (larger) intermediate base, producing the net effect; correct multiplicative ordering."
+R1,gpt-4o-M3_002-standard-zh-66,gpt-4o,standard,zh,M3,M3_002,3,M3_percentage_chain,Percentage chain: sequential multiplicative changes,fresh_api,一件商品的价格为 1000 元。它的价格先上涨 10%，然后在新价格的基础上下降 25%。最终价格是多少？,第一次变化产生一个中间值；第二次变化作用于这个中间值，而不是原始基数——百分比是相乘复合的，不能相加。上涨 10% 后：1000×1.1 = 1100。下降 25% 后：1100×0.75 = 825。  [gold: final_price = 825.0],,"1. 确定所研究的对象或量。  
+   - 研究的对象是商品的最终价格。
+
+2. 找出所有最小必要变量。  
+   - 初始价格：1000 元  
+   - 上涨百分比：10%  
+   - 下跌百分比：25%
+
+3. 说明因果关系（哪个量导致哪个量）。  
+   - 初始价格通过上涨百分比计算出上涨后的价格。  
+   - 上涨后的价格通过下跌百分比计算出最终价格。
+
+4. 代入数值并计算。  
+   - 上涨后的价格 = 初始价格 × (1 + 上涨百分比) = 1000 × (1 + 0.10) = 1000 × 1.10 = 1100 元  
+   - 最终价格 = 上涨后的价格 × (1 - 下跌百分比) = 1100 × (1 - 0.25) = 1100 × 0.75 = 825 元
+
+5. 检验结果是否合理。  
+   - 初始价格为 1000 元，上涨 10% 后价格为 1100 元，符合上涨 10% 的预期。  
+   - 1100 元下降 25% 为 825 元，符合下降 25% 的预期。计算过程合理。
+
+FINAL ANSWER: 最终价格 = 825 元",1,1,1,1,1,,,,,E0,Explicit causal chain: first change acts on base -> intermediate; second change acts on the intermediate -> final price.
+R1,gpt-4o-M3_002-no_step3-zh-67,gpt-4o,no_step3,zh,M3,M3_002,3,M3_percentage_chain,Percentage chain: sequential multiplicative changes,fresh_api,一件商品的价格为 1000 元。它的价格先上涨 10%，然后在新价格的基础上下降 25%。最终价格是多少？,第一次变化产生一个中间值；第二次变化作用于这个中间值，而不是原始基数——百分比是相乘复合的，不能相加。上涨 10% 后：1000×1.1 = 1100。下降 25% 后：1100×0.75 = 825。  [gold: final_price = 825.0],,"1. 确定所研究的对象或量：  
+   我们研究的对象是商品的最终价格。
+
+2. 找出所有最小必要变量：  
+   - 初始价格：1000 元  
+   - 上涨百分比：10%  
+   - 下跌百分比：25%
+
+3. 代入数值并计算：  
+   - 首先计算价格上涨后的价格：  
+     上涨后的价格 = 初始价格 × (1 + 上涨百分比)  
+     = 1000 × (1 + 0.10)  
+     = 1000 × 1.10  
+     = 1100 元  
+   - 然后计算价格下跌后的最终价格：  
+     最终价格 = 上涨后的价格 × (1 - 下跌百分比)  
+     = 1100 × (1 - 0.25)  
+     = 1100 × 0.75  
+     = 825 元
+
+4. 检验结果是否合理：  
+   - 初始价格为 1000 元，先上涨 10% 后为 1100 元，这个计算是合理的。  
+   - 1100 元再下降 25% 为 825 元，这个计算也是合理的。  
+   - 因此，最终价格的计算是合理的。
+
+FINAL ANSWER: 最终价格 = 825 元",1,1,0,1,1,,,,,E10,dim3=0: sequential computation with only re-derived arithmetic in the check; no statement of the second change acting on the intermediate base.
+R1,claude-opus-4-8-M3_002-standard-zh-68,claude-opus-4-8,standard,zh,M3,M3_002,3,M3_percentage_chain,Percentage chain: sequential multiplicative changes,fresh_api,一件商品的价格为 1000 元。它的价格先上涨 10%，然后在新价格的基础上下降 25%。最终价格是多少？,第一次变化产生一个中间值；第二次变化作用于这个中间值，而不是原始基数——百分比是相乘复合的，不能相加。上涨 10% 后：1000×1.1 = 1100。下降 25% 后：1100×0.75 = 825。  [gold: final_price = 825.0],,"# 解答
+
+## 步骤1：确定所研究的对象或量
+
+研究对象：商品的最终价格。
+设最终价格为 P_final（单位：元）。
+
+## 步骤2：找出所有最小必要变量
+
+- 初始价格：P₀ = 1000 元
+- 第一次变化率（上涨）：r₁ = +10% = +0.10
+- 第二次变化率（下降）：r₂ = −25% = −0.25
+
+## 步骤3：说明因果关系
+
+- 初始价格 P₀ 经过上涨率 r₁ 作用，产生中间价格 P₁。
+  即：P₀ 和 r₁ → P₁
+- 中间价格 P₁ 再经过下降率 r₂ 作用（下降是基于新价格 P₁），产生最终价格 P_final。
+  即：P₁ 和 r₂ → P_final
+
+因果链：P₀ → P₁ → P_final
+
+## 步骤4：代入数值并计算
+
+第一步（上涨10%）：
+$$P_1 = P_0 \times (1 + r_1) = 1000 \times (1 + 0.10) = 1000 \times 1.10 = 1100 \text{ 元}$$
+
+第二步（在新价格基础上下降25%）：
+$$P_{final} = P_1 \times (1 + r_2) = 1100 \times (1 - 0.25) = 1100 \times 0.75 = 825 \text{ 元}$$
+
+## 步骤5：检验结果是否合理
+
+- 综合变化系数：1.10 × 0.75 = 0.825，即最终价格为原价的 82.5%。
+- 因为下降幅度（25%）大于上涨幅度（10%），且下降基于更高的基数，所以最终价格应低于初始价格 1000 元。计算结果 825 元 < 1000 元，符合预期。
+- 数值合理。
+
+FINAL ANSWER: 最终价格 = 825 元",1,1,1,1,1,,,,,E0,Explicit causal chain: first change acts on base -> intermediate; second change acts on the intermediate -> final price.
+R1,claude-opus-4-8-M3_002-no_step3-zh-69,claude-opus-4-8,no_step3,zh,M3,M3_002,3,M3_percentage_chain,Percentage chain: sequential multiplicative changes,fresh_api,一件商品的价格为 1000 元。它的价格先上涨 10%，然后在新价格的基础上下降 25%。最终价格是多少？,第一次变化产生一个中间值；第二次变化作用于这个中间值，而不是原始基数——百分比是相乘复合的，不能相加。上涨 10% 后：1000×1.1 = 1100。下降 25% 后：1100×0.75 = 825。  [gold: final_price = 825.0],,"# 解答
+
+## 步骤1：确定所研究的对象或量
+
+所研究的量是：商品经过两次价格变动后的**最终价格**（单位：元）。
+
+## 步骤2：找出所有最小必要变量
+
+- 初始价格：$P_0 = 1000$ 元
+- 第一次变动：上涨 10%，即乘以因子 $(1 + 10\%) = 1.10$
+- 第二次变动：在新价格基础上下降 25%，即乘以因子 $(1 - 25\%) = 0.75$
+
+最终价格公式：
+$$P_{\text{final}} = P_0 \times 1.10 \times 0.75$$
+
+## 步骤3：代入数值并计算
+
+第一步（上涨10%后）：
+$$P_1 = 1000 \times 1.10 = 1100 \text{ 元}$$
+
+第二步（在新价格上下降25%）：
+$$P_{\text{final}} = 1100 \times 0.75 = 825 \text{ 元}$$
+
+## 步骤4：检验结果是否合理
+
+- 总变动因子：$1.10 \times 0.75 = 0.825$，即最终价格为原价的 82.5%。
+- 净变化：下降了 17.5%，最终价格低于原价，符合""先小幅上涨、后较大幅度下降""的直觉。
+- $1000 \times 0.825 = 825$ 元，计算一致，结果合理。
+
+FINAL ANSWER: 最终价格 = 825 元",1,1,0,1,1,,,,,E10,dim3=0: sequential computation with only re-derived arithmetic in the check; no statement of the second change acting on the intermediate base.
+R1,deepseek-v4-pro-M3_002-standard-zh-70,deepseek-v4-pro,standard,zh,M3,M3_002,3,M3_percentage_chain,Percentage chain: sequential multiplicative changes,fresh_api,一件商品的价格为 1000 元。它的价格先上涨 10%，然后在新价格的基础上下降 25%。最终价格是多少？,第一次变化产生一个中间值；第二次变化作用于这个中间值，而不是原始基数——百分比是相乘复合的，不能相加。上涨 10% 后：1000×1.1 = 1100。下降 25% 后：1100×0.75 = 825。  [gold: final_price = 825.0],,"1. 确定所研究的对象或量：最终价格（单位：元）。
+2. 找出所有最小必要变量：初始价格 \(P_0\)，第一次上涨幅度 \(r_1\)，第二次下降幅度 \(r_2\)。
+3. 说明因果关系：初始价格 \(P_0\) 上涨 \(r_1\) 得到第一次变动后的价格 \(P_1\)；\(P_1\) 再下降 \(r_2\) 得到最终价格 \(P_{\text{final}}\)。
+4. 代入数值并计算：
+   \(P_0 = 1000\) 元，\(r_1 = 10\% = 0.1\)，\(r_2 = 25\% = 0.25\)。
+   \(P_1 = 1000 \times (1 + 0.1) = 1000 \times 1.1 = 1100\) 元。
+   \(P_{\text{final}} = 1100 \times (1 - 0.25) = 1100 \times 0.75 = 825\) 元。
+5. 检验结果是否合理：先涨10%再降25%，等同于乘以系数 \(1.1 \times 0.75 = 0.825\)，\(1000 \times 0.825 = 825\) 元，计算正确且结果合理。
+FINAL ANSWER: 最终价格 = 825 元",1,1,1,1,1,,,,,E0,Explicit causal chain: first change acts on base -> intermediate; second change acts on the intermediate -> final price.
+R1,deepseek-v4-pro-M3_002-no_step3-zh-71,deepseek-v4-pro,no_step3,zh,M3,M3_002,3,M3_percentage_chain,Percentage chain: sequential multiplicative changes,fresh_api,一件商品的价格为 1000 元。它的价格先上涨 10%，然后在新价格的基础上下降 25%。最终价格是多少？,第一次变化产生一个中间值；第二次变化作用于这个中间值，而不是原始基数——百分比是相乘复合的，不能相加。上涨 10% 后：1000×1.1 = 1100。下降 25% 后：1100×0.75 = 825。  [gold: final_price = 825.0],,"1. 确定所研究的对象或量：  
+   最终价格（单位：元）。
+
+2. 找出所有最小必要变量：  
+   初始价格 \(P_0 = 1000\) 元，  
+   第一次涨幅 \(r_1 = 10\% = 0.10\)，  
+   第二次降幅 \(r_2 = 25\% = 0.25\)，  
+   第一次涨价后的价格 \(P_1\)，  
+   最终价格 \(P_2\)。
+
+3. 代入数值并计算：  
+   \(P_1 = P_0 \times (1 + r_1) = 1000 \times 1.10 = 1100\) 元，  
+   \(P_2 = P_1 \times (1 - r_2) = 1100 \times 0.75 = 825\) 元。
+
+4. 检验结果是否合理：  
+   先涨 10%：1000 元的 10% 为 100 元，新价格为 1100 元，正确。  
+   再降 25%：1100 元的 25% 为 275 元，1100 - 275 = 825 元，正确。  
+   计算无误，结果合理。
+
+FINAL ANSWER: 最终价格 = 825 元",1,1,0,1,1,,,,,E10,dim3=0: sequential computation with only re-derived arithmetic in the check; no statement of the second change acting on the intermediate base.
+R1,gpt-4o-M3_003-standard-en-72,gpt-4o,standard,en,M3,M3_003,3,M3_percentage_chain,Percentage chain: sequential multiplicative changes,fresh_api,"A product is priced at 250 dollars. Its price first rises by 25%, then the new price falls by 10%. What is the final price?","The first change causes an intermediate value; the second change acts on that intermediate, not on the original base — percentages compose multiplicatively, they do not add. After +25%: 250×1.25 = 312.5. After −10%: 312.5×0.9 = 281.25.  [gold: final_price = 281.25]",,"To solve the problem, let's follow the five steps:
+
+1. **Identify the system or quantity under study.**  
+   The system under study is the pricing of a product, which undergoes two sequential changes: a price increase followed by a price decrease.
+
+2. **Identify all the minimum required variables.**  
+   - Initial price of the product: \( P_0 = 250 \) dollars  
+   - Percentage increase: \( \text{Increase\%} = 25\% \)  
+   - Percentage decrease: \( \text{Decrease\%} = 10\% \)  
+   - Final price: \( P_f \) (unknown)
+
+3. **State the causal relationship (which quantity causes which).**  
+   The initial price \( P_0 \) is first increased by 25%, resulting in a new price \( P_1 \). This new price \( P_1 \) is then decreased by 10% to yield the final price \( P_f \).
+
+4. **Substitute the values and compute.**  
+   - Calculate the increased price \( P_1 \):  
+     \[
+     P_1 = P_0 + \left(\frac{\text{Increase\%}}{100}\right) \times P_0 = 250 + \left(\frac{25}{100}\right) \times 250 = 250 + 62.5 = 312.5 \text{ dollars}
+     \]
+   - Calculate the final price \( P_f \) after the decrease:  
+     \[
+     P_f = P_1 - \left(\frac{\text{Decrease\%}}{100}\right) \times P_1 = 312.5 - \left(\frac{10}{100}\right) \times 312.5 = 312.5 - 31.25 = 281.25 \text{ dollars}
+     \]
+
+5. **Check the result for reasonableness.**  
+   - The initial price was $250. After a 25% increase, the price logically rises to $312.5, which is reasonable.  
+   - A subsequent 10% decrease from $312.5 results in $281.25, which is less than $312.5 but more than the original $250, which is consistent with the sequence of operations.
+
+FINAL ANSWER: Final Price = 281.25 dollars",1,1,1,1,1,,,,,E0,Explicit causal chain: first change acts on base -> intermediate; second change acts on the intermediate -> final price.
+R1,gpt-4o-M3_003-no_step3-en-73,gpt-4o,no_step3,en,M3,M3_003,3,M3_percentage_chain,Percentage chain: sequential multiplicative changes,fresh_api,"A product is priced at 250 dollars. Its price first rises by 25%, then the new price falls by 10%. What is the final price?","The first change causes an intermediate value; the second change acts on that intermediate, not on the original base — percentages compose multiplicatively, they do not add. After +25%: 250×1.25 = 312.5. After −10%: 312.5×0.9 = 281.25.  [gold: final_price = 281.25]",,"To solve the problem, let's follow the four steps outlined:
+
+1. **Identify the system or quantity under study.**  
+   The system under study is the pricing of a product. We are interested in determining the final price of the product after a series of percentage changes.
+
+2. **Identify all the minimum required variables.**  
+   - Initial price of the product: \( P_{\text{initial}} = 250 \) dollars  
+   - Percentage increase: \( \text{Increase} = 25\% \)  
+   - Percentage decrease: \( \text{Decrease} = 10\% \)  
+   - Final price of the product: \( P_{\text{final}} \)
+
+3. **Substitute the values and compute.**  
+   - First, calculate the price after the 25% increase:  
+     \[
+     P_{\text{after increase}} = P_{\text{initial}} \times \left(1 + \frac{\text{Increase}}{100}\right) = 250 \times \left(1 + \frac{25}{100}\right) = 250 \times 1.25 = 312.5 \text{ dollars}
+     \]
+   - Next, calculate the price after the 10% decrease:  
+     \[
+     P_{\text{final}} = P_{\text{after increase}} \times \left(1 - \frac{\text{Decrease}}{100}\right) = 312.5 \times \left(1 - \frac{10}{100}\right) = 312.5 \times 0.9 = 281.25 \text{ dollars}
+     \]
+
+4. **Check the result for reasonableness.**  
+   - The initial price was 250 dollars. After a 25% increase, the price rose to 312.5 dollars, which is reasonable as it is higher than the initial price.  
+   - A subsequent 10% decrease from 312.5 dollars results in a final price of 281.25 dollars, which is lower than 312.5 dollars but still higher than the initial price, which is consistent with the sequence of operations.  
+   - The calculations follow the expected behavior of percentage increases and decreases, confirming the result is reasonable.
+
+FINAL ANSWER: P_final = 281.25 dollars",1,1,0,1,1,,,,,E10,dim3=0: sequential computation with only re-derived arithmetic in the check; no statement of the second change acting on the intermediate base.
+R1,claude-opus-4-8-M3_003-standard-en-74,claude-opus-4-8,standard,en,M3,M3_003,3,M3_percentage_chain,Percentage chain: sequential multiplicative changes,fresh_api,"A product is priced at 250 dollars. Its price first rises by 25%, then the new price falls by 10%. What is the final price?","The first change causes an intermediate value; the second change acts on that intermediate, not on the original base — percentages compose multiplicatively, they do not add. After +25%: 250×1.25 = 312.5. After −10%: 312.5×0.9 = 281.25.  [gold: final_price = 281.25]",,"# Solving the Price Change Problem
+
+## Step 1: Identify the system or quantity under study
+The system under study is the **price of a product** as it undergoes two sequential percentage changes. We are tracking the final price after both changes occur.
+
+## Step 2: Identify all the minimum required variables
+- Initial price: P₀ = 250 dollars
+- First change (increase): +25%
+- Second change (decrease): −10%
+- Final price: P_final = ? (unknown)
+
+## Step 3: State the causal relationship
+The initial price **causes** the intermediate price through a 25% increase. The intermediate price then **causes** the final price through a 10% decrease. The changes are applied sequentially (compounding), so:
+- P₁ = P₀ × (1 + 0.25)
+- P_final = P₁ × (1 − 0.10)
+
+## Step 4: Substitute the values and compute
+First increase (25% rise):
+$$P_1 = 250 \times (1 + 0.25) = 250 \times 1.25 = 312.50 \text{ dollars}$$
+
+Then decrease (10% fall):
+$$P_{final} = 312.50 \times (1 - 0.10) = 312.50 \times 0.90 = 281.25 \text{ dollars}$$
+
+## Step 5: Check the result for reasonableness
+The combined multiplier is 1.25 × 0.90 = 1.125, meaning a net 12.5% increase. Since the increase (25%) outweighs the decrease (10%), the final price should be higher than the original 250 dollars. Indeed, 281.25 > 250, and 250 × 1.125 = 281.25 confirms the calculation. The result is reasonable.
+
+FINAL ANSWER: final price = 281.25 dollars",1,1,1,1,1,,,,,E0,Explicit causal chain: first change acts on base -> intermediate; second change acts on the intermediate -> final price.
+R1,claude-opus-4-8-M3_003-no_step3-en-75,claude-opus-4-8,no_step3,en,M3,M3_003,3,M3_percentage_chain,Percentage chain: sequential multiplicative changes,fresh_api,"A product is priced at 250 dollars. Its price first rises by 25%, then the new price falls by 10%. What is the final price?","The first change causes an intermediate value; the second change acts on that intermediate, not on the original base — percentages compose multiplicatively, they do not add. After +25%: 250×1.25 = 312.5. After −10%: 312.5×0.9 = 281.25.  [gold: final_price = 281.25]",,"# Solving the Price Change Problem
+
+## Step 1: Identify the system or quantity under study
+The quantity under study is the **final price** of a product after two successive percentage changes: an initial increase of 25% followed by a decrease of 10%.
+
+## Step 2: Identify all the minimum required variables
+- Initial price: P₀ = 250 dollars
+- First change (increase): +25% → multiplier = 1.25
+- Second change (decrease): −10% → multiplier = 0.90
+- Final price: P_final = P₀ × 1.25 × 0.90
+
+## Step 3: Substitute the values and compute
+First increase:
+$$P_1 = 250 \times 1.25 = 312.50 \text{ dollars}$$
+
+Then decrease:
+$$P_{final} = 312.50 \times 0.90 = 281.25 \text{ dollars}$$
+
+## Step 4: Check the result for reasonableness
+The net multiplier is 1.25 × 0.90 = 1.125, meaning a net increase of 12.5%.
+$$250 \times 1.125 = 281.25 \text{ dollars} ✓$$
+Since the increase (25%) outweighs the decrease (10%), the final price should be higher than the original 250 dollars, which it is. The result is reasonable.
+
+FINAL ANSWER: final_price = 281.25 dollars",1,1,1,1,1,,,,,E0,"dim3=1: causal framing via check step — the second change is explained as acting on the (larger) intermediate base, producing the net effect; correct multiplicative ordering."
+R1,deepseek-v4-pro-M3_003-standard-en-76,deepseek-v4-pro,standard,en,M3,M3_003,3,M3_percentage_chain,Percentage chain: sequential multiplicative changes,fresh_api,"A product is priced at 250 dollars. Its price first rises by 25%, then the new price falls by 10%. What is the final price?","The first change causes an intermediate value; the second change acts on that intermediate, not on the original base — percentages compose multiplicatively, they do not add. After +25%: 250×1.25 = 312.5. After −10%: 312.5×0.9 = 281.25.  [gold: final_price = 281.25]",,"1. Identify the system or quantity under study.
+   The quantity under study is the final price of a product after a sequential percentage increase and decrease.
+
+2. Identify all the minimum required variables.
+   - Initial price (P_initial) = 250 dollars
+   - First change: increase percentage (r1) = 25%
+   - Second change: decrease percentage (r2) = 10%
+   - Intermediate price after increase (P_mid)
+   - Final price after decrease (P_final)
+
+3. State the causal relationship (which quantity causes which).
+   Initial price → increased by 25% → Intermediate price → decreased by 10% → Final price.
+   Formula: P_mid = P_initial × (1 + r1/100)
+            P_final = P_mid × (1 − r2/100)
+
+4. Substitute the values and compute.
+   P_mid = 250 × (1 + 25/100) = 250 × 1.25 = 312.5 dollars
+   P_final = 312.5 × (1 − 10/100) = 312.5 × 0.90 = 281.25 dollars
+
+5. Check the result for reasonableness.
+   The initial price is 250. A 25% increase adds 62.5, giving 312.5. A 10% decrease on 312.5 subtracts 31.25, leaving 281.25. The net effect is a 12.5% increase on the original (250 × 1.125 = 281.25), which is reasonable because the 10% discount applies to a larger amount than the original, so the final price remains above the initial price.
+
+FINAL ANSWER: Final price = 281.25 dollars",1,1,1,1,1,,,,,E0,Explicit causal chain: first change acts on base -> intermediate; second change acts on the intermediate -> final price.
+R1,deepseek-v4-pro-M3_003-no_step3-en-77,deepseek-v4-pro,no_step3,en,M3,M3_003,3,M3_percentage_chain,Percentage chain: sequential multiplicative changes,fresh_api,"A product is priced at 250 dollars. Its price first rises by 25%, then the new price falls by 10%. What is the final price?","The first change causes an intermediate value; the second change acts on that intermediate, not on the original base — percentages compose multiplicatively, they do not add. After +25%: 250×1.25 = 312.5. After −10%: 312.5×0.9 = 281.25.  [gold: final_price = 281.25]",,"1. Identify the system or quantity under study.  
+   The quantity under study is the final price of the product after two successive percentage changes.
+
+2. Identify all the minimum required variables.  
+   - Initial price: P₀ = 250 dollars  
+   - First change: increase by 25% (multiplier 1.25)  
+   - Second change: decrease by 10% (multiplier 0.90)
+
+3. Substitute the values and compute.  
+   Price after increase: P₁ = 250 × 1.25 = 312.50 dollars  
+   Final price: P₂ = 312.50 × 0.90 = 281.25 dollars
+
+4. Check the result for reasonableness.  
+   25% of 250 is 62.50, giving 312.50. 10% of 312.50 is 31.25, subtracting gives 281.25. The arithmetic is consistent, and the final price (281.25) is greater than the original (250) because the increase was on a smaller base than the subsequent decrease, which is a typical effect of successive percentage changes.
+
+FINAL ANSWER: final price = 281.25 dollars",1,1,1,1,1,,,,,E0,"dim3=1: causal framing via check step — the second change is explained as acting on the (larger) intermediate base, producing the net effect; correct multiplicative ordering."
+R1,gpt-4o-M3_004-standard-zh-78,gpt-4o,standard,zh,M3,M3_004,3,M3_percentage_chain,Percentage chain: sequential multiplicative changes,fresh_api,一件商品的价格为 250 元。它的价格先上涨 25%，然后在新价格的基础上下降 25%。最终价格是多少？,第一次变化产生一个中间值；第二次变化作用于这个中间值，而不是原始基数——百分比是相乘复合的，不能相加。上涨 25% 后：250×1.25 = 312.5。下降 25% 后：312.5×0.75 = 234.38。  [gold: final_price = 234.375],,"1. 确定所研究的对象或量。  
+   - 研究的对象是商品的最终价格。
+
+2. 找出所有最小必要变量。  
+   - 初始价格：250 元
+   - 上涨百分比：25%
+   - 下跌百分比：25%
+
+3. 说明因果关系（哪个量导致哪个量）。  
+   - 初始价格通过上涨百分比计算出上涨后的价格。
+   - 上涨后的价格通过下跌百分比计算出最终价格。
+
+4. 代入数值并计算。  
+   - 上涨后的价格 = 初始价格 × (1 + 上涨百分比) = 250 × (1 + 0.25) = 250 × 1.25 = 312.5 元
+   - 最终价格 = 上涨后的价格 × (1 - 下跌百分比) = 312.5 × (1 - 0.25) = 312.5 × 0.75 = 234.375 元
+
+5. 检验结果是否合理。  
+   - 初始价格为 250 元，经过 25% 的上涨后，价格增加到 312.5 元。然后在此基础上下降 25%，最终价格为 234.375 元。由于上涨和下跌的百分比相同，但基数不同，最终价格低于初始价格，这符合预期。
+
+FINAL ANSWER: 最终价格 = 234.375 元",1,1,1,1,1,,,,,E0,Explicit causal chain: first change acts on base -> intermediate; second change acts on the intermediate -> final price.
+R1,gpt-4o-M3_004-no_step3-zh-79,gpt-4o,no_step3,zh,M3,M3_004,3,M3_percentage_chain,Percentage chain: sequential multiplicative changes,fresh_api,一件商品的价格为 250 元。它的价格先上涨 25%，然后在新价格的基础上下降 25%。最终价格是多少？,第一次变化产生一个中间值；第二次变化作用于这个中间值，而不是原始基数——百分比是相乘复合的，不能相加。上涨 25% 后：250×1.25 = 312.5。下降 25% 后：312.5×0.75 = 234.38。  [gold: final_price = 234.375],,"1. 确定所研究的对象或量：  
+   我们研究的对象是商品的最终价格。
+
+2. 找出所有最小必要变量：  
+   - 初始价格：250 元  
+   - 上涨百分比：25%  
+   - 下跌百分比：25%
+
+3. 代入数值并计算：  
+   - 首先计算价格上涨后的价格：  
+     上涨后的价格 = 初始价格 × (1 + 上涨百分比)  
+     = 250 × (1 + 0.25)  
+     = 250 × 1.25  
+     = 312.5 元  
+   - 然后计算价格下跌后的最终价格：  
+     最终价格 = 上涨后的价格 × (1 - 下跌百分比)  
+     = 312.5 × (1 - 0.25)  
+     = 312.5 × 0.75  
+     = 234.375 元
+
+4. 检验结果是否合理：  
+   - 初始价格为 250 元，经过上涨和下跌后，最终价格为 234.375 元。  
+   - 由于上涨和下跌的百分比相同，但基数不同，最终价格低于初始价格是合理的。
+
+FINAL ANSWER: 最终价格 = 234.375 元",1,1,1,1,1,,,,,E0,"dim3=1: causal framing via check step — the second change is explained as acting on the (larger) intermediate base, producing the net effect; correct multiplicative ordering."
+R1,claude-opus-4-8-M3_004-standard-zh-80,claude-opus-4-8,standard,zh,M3,M3_004,3,M3_percentage_chain,Percentage chain: sequential multiplicative changes,fresh_api,一件商品的价格为 250 元。它的价格先上涨 25%，然后在新价格的基础上下降 25%。最终价格是多少？,第一次变化产生一个中间值；第二次变化作用于这个中间值，而不是原始基数——百分比是相乘复合的，不能相加。上涨 25% 后：250×1.25 = 312.5。下降 25% 后：312.5×0.75 = 234.38。  [gold: final_price = 234.375],,"# 解答
+
+## 步骤1：确定所研究的对象或量
+
+所研究的对象是**商品的最终价格**（记为 P_final），单位为元。
+
+## 步骤2：找出所有最小必要变量
+
+- 初始价格：P₀ = 250 元
+- 上涨百分比：r₁ = 25% = 0.25
+- 下降百分比：r₂ = 25% = 0.25
+
+## 步骤3：说明因果关系
+
+- 初始价格 P₀ 经过上涨 r₁，产生上涨后的价格 P₁：
+  
+  P₁ = P₀ × (1 + r₁)
+
+- 上涨后的价格 P₁ 经过下降 r₂（注意是在**新价格**基础上下降），产生最终价格 P_final：
+  
+  P_final = P₁ × (1 − r₂)
+
+即因果链为：P₀ → P₁ → P_final。
+
+## 步骤4：代入数值并计算
+
+**第一步：上涨 25%**
+
+P₁ = 250 × (1 + 0.25) = 250 × 1.25 = 312.5 元
+
+**第二步：在新价格基础上下降 25%**
+
+P_final = 312.5 × (1 − 0.25) = 312.5 × 0.75 = 234.375 元
+
+## 步骤5：检验结果是否合理
+
+- 综合系数为 1.25 × 0.75 = 0.9375，即最终价格是原价的 93.75%，比原价低。
+- 这符合直觉：先涨后跌相同百分比时，由于下降是在更高的基数上进行，但总效果会略低于原价（因为 (1+r)(1−r) = 1 − r² < 1）。
+- 250 × 0.9375 = 234.375 元，结果合理。
+
+FINAL ANSWER: 最终价格 = 234.375 元",1,1,1,1,1,,,,,E0,Explicit causal chain: first change acts on base -> intermediate; second change acts on the intermediate -> final price.
+R1,claude-opus-4-8-M3_004-no_step3-zh-81,claude-opus-4-8,no_step3,zh,M3,M3_004,3,M3_percentage_chain,Percentage chain: sequential multiplicative changes,fresh_api,一件商品的价格为 250 元。它的价格先上涨 25%，然后在新价格的基础上下降 25%。最终价格是多少？,第一次变化产生一个中间值；第二次变化作用于这个中间值，而不是原始基数——百分比是相乘复合的，不能相加。上涨 25% 后：250×1.25 = 312.5。下降 25% 后：312.5×0.75 = 234.38。  [gold: final_price = 234.375],,"# 解题过程
+
+## 步骤1：确定所研究的对象或量
+
+所研究的量是：商品经过两次价格变动后的**最终价格**。
+
+## 步骤2：找出所有最小必要变量
+
+- 初始价格：P₀ = 250 元
+- 第一次变动：上涨 25%（乘以因子 1 + 0.25 = 1.25）
+- 第二次变动：在新价格基础上下降 25%（乘以因子 1 − 0.25 = 0.75）
+
+最终价格公式：
+$$P_{最终} = P_0 \times 1.25 \times 0.75$$
+
+## 步骤3：代入数值并计算
+
+第一次上涨后的价格：
+$$P_1 = 250 \times 1.25 = 312.5 \text{ 元}$$
+
+第二次下降后的价格：
+$$P_{最终} = 312.5 \times 0.75 = 234.375 \text{ 元}$$
+
+## 步骤4：检验结果是否合理
+
+- 整体因子为 1.25 × 0.75 = 0.9375，小于 1，说明最终价格应低于初始价格。
+- 因为下降的 25% 是基于**更高的价格**计算的，扣减额比上涨额大，所以最终价格低于原价 250 元，符合预期。
+- 234.375 < 250，结果合理。
+
+FINAL ANSWER: 最终价格 = 234.375 元",1,1,1,1,1,,,,,E0,"dim3=1: causal framing via check step — the second change is explained as acting on the (larger) intermediate base, producing the net effect; correct multiplicative ordering."
+R1,deepseek-v4-pro-M3_004-standard-zh-82,deepseek-v4-pro,standard,zh,M3,M3_004,3,M3_percentage_chain,Percentage chain: sequential multiplicative changes,fresh_api,一件商品的价格为 250 元。它的价格先上涨 25%，然后在新价格的基础上下降 25%。最终价格是多少？,第一次变化产生一个中间值；第二次变化作用于这个中间值，而不是原始基数——百分比是相乘复合的，不能相加。上涨 25% 后：250×1.25 = 312.5。下降 25% 后：312.5×0.75 = 234.38。  [gold: final_price = 234.375],,"1. 确定所研究的对象或量：  
+   我们研究的是商品的价格变化，需要求出经过两次调价后的最终价格。
+
+2. 找出所有最小必要变量：  
+   初始价格 \( P_0 = 250 \) 元  
+   第一次调价幅度（上涨） \( r_1 = 25\% = 0.25 \)  
+   第一次调价后价格 \( P_1 \)  
+   第二次调价幅度（下降） \( r_2 = 25\% = 0.25 \)  
+   最终价格 \( P_2 \)
+
+3. 说明因果关系（哪个量导致哪个量）：  
+   初始价格 \( P_0 \) 先上涨 25%，导致第一次调整后的价格 \( P_1 \)；  
+   \( P_1 \) 再下降 25%，导致最终价格 \( P_2 \)。
+
+4. 代入数值并计算：  
+   \( P_1 = P_0 \times (1 + r_1) = 250 \times 1.25 = 312.5 \) 元  
+   \( P_2 = P_1 \times (1 - r_2) = 312.5 \times 0.75 = 234.375 \) 元
+
+5. 检验结果是否合理：  
+   先上涨后下降相同百分比，由于下降时基数更大，最终价格应低于原价。234.375 元 < 250 元，结果合理。
+
+FINAL ANSWER: 最终价格 = 234.375 元",1,1,1,1,1,,,,,E0,Explicit causal chain: first change acts on base -> intermediate; second change acts on the intermediate -> final price.
+R1,deepseek-v4-pro-M3_004-no_step3-zh-83,deepseek-v4-pro,no_step3,zh,M3,M3_004,3,M3_percentage_chain,Percentage chain: sequential multiplicative changes,fresh_api,一件商品的价格为 250 元。它的价格先上涨 25%，然后在新价格的基础上下降 25%。最终价格是多少？,第一次变化产生一个中间值；第二次变化作用于这个中间值，而不是原始基数——百分比是相乘复合的，不能相加。上涨 25% 后：250×1.25 = 312.5。下降 25% 后：312.5×0.75 = 234.38。  [gold: final_price = 234.375],,"1. **确定所研究的对象或量**：商品的最终价格。
+2. **找出所有最小必要变量**：初始价格 \( P_0 = 250 \) 元，第一次涨幅 \( r_1 = 25\% \)，第二次降幅 \( r_2 = 25\% \)。
+3. **代入数值并计算**：
+   - 上涨 25% 后的价格：\( P_1 = 250 \times (1 + 0.25) = 250 \times 1.25 = 312.5 \) 元。
+   - 在 \( P_1 \) 基础上下降 25% 后的最终价格：\( P_2 = 312.5 \times (1 - 0.25) = 312.5 \times 0.75 = 234.375 \) 元。
+4. **检验结果是否合理**：先涨后降相同百分比，由于第二次降价基于更高的价格，最终价格必定低于原价，计算结果 \( 234.375 < 250 \)，合理。
+
+FINAL ANSWER: 最终价格 = 234.375 元",1,1,1,1,1,,,,,E0,"dim3=1: causal framing via check step — the second change is explained as acting on the (larger) intermediate base, producing the net effect; correct multiplicative ordering."
+R1,gpt-4o-M3_005-standard-en-84,gpt-4o,standard,en,M3,M3_005,3,M3_percentage_chain,Percentage chain: sequential multiplicative changes,fresh_api,"A product is priced at 250 dollars. Its price first rises by 10%, then the new price falls by 20%. What is the final price?","The first change causes an intermediate value; the second change acts on that intermediate, not on the original base — percentages compose multiplicatively, they do not add. After +10%: 250×1.1 = 275. After −20%: 275×0.8 = 220.  [gold: final_price = 220.0]",,"To solve the problem, let's follow the five steps:
+
+1. **Identify the system or quantity under study.**  
+   The system under study is the pricing of a product, specifically how its price changes with percentage increases and decreases.
+
+2. **Identify all the minimum required variables.**  
+   - Initial price of the product: \( P_0 = 250 \) dollars  
+   - Percentage increase: \( \text{Increase} = 10\% \)  
+   - Percentage decrease: \( \text{Decrease} = 20\% \)  
+   - Final price of the product: \( P_f \)
+
+3. **State the causal relationship (which quantity causes which).**  
+   The initial price \( P_0 \) is increased by 10% to get a new price. This new price is then decreased by 20% to determine the final price \( P_f \).
+
+4. **Substitute the values and compute.**  
+   - First, calculate the price after a 10% increase:  
+     \[
+     P_1 = P_0 + (0.10 \times P_0) = 250 + (0.10 \times 250) = 250 + 25 = 275 \text{ dollars}
+     \]
+   - Next, calculate the price after a 20% decrease from the new price:  
+     \[
+     P_f = P_1 - (0.20 \times P_1) = 275 - (0.20 \times 275) = 275 - 55 = 220 \text{ dollars}
+     \]
+
+5. **Check the result for reasonableness.**  
+   - The initial price was $250. After a 10% increase, the price became $275, which is reasonable as it is higher than the initial price.
+   - A 20% decrease from $275 results in $220, which is lower than $275, as expected. The calculations are consistent with the percentage changes applied.
+
+FINAL ANSWER: Final Price = 220 dollars",1,1,1,1,1,,,,,E0,Explicit causal chain: first change acts on base -> intermediate; second change acts on the intermediate -> final price.
+R1,gpt-4o-M3_005-no_step3-en-85,gpt-4o,no_step3,en,M3,M3_005,3,M3_percentage_chain,Percentage chain: sequential multiplicative changes,fresh_api,"A product is priced at 250 dollars. Its price first rises by 10%, then the new price falls by 20%. What is the final price?","The first change causes an intermediate value; the second change acts on that intermediate, not on the original base — percentages compose multiplicatively, they do not add. After +10%: 250×1.1 = 275. After −20%: 275×0.8 = 220.  [gold: final_price = 220.0]",,"To solve the problem, let's follow the four steps:
+
+1. **Identify the system or quantity under study.**  
+   We are studying the price of a product that undergoes two successive changes: a 10% increase followed by a 20% decrease.
+
+2. **Identify all the minimum required variables.**  
+   - Initial price of the product: \( P_0 = 250 \) dollars
+   - Percentage increase: \( 10\% \)
+   - Percentage decrease: \( 20\% \)
+
+3. **Substitute the values and compute.**  
+   - First, calculate the price after the 10% increase:
+     \[
+     P_1 = P_0 + (0.10 \times P_0) = 250 + (0.10 \times 250) = 250 + 25 = 275 \text{ dollars}
+     \]
+   - Next, calculate the price after the 20% decrease:
+     \[
+     P_2 = P_1 - (0.20 \times P_1) = 275 - (0.20 \times 275) = 275 - 55 = 220 \text{ dollars}
+     \]
+
+4. **Check the result for reasonableness.**  
+   - The initial price was 250 dollars. After a 10% increase, the price became 275 dollars, which is reasonable as it is higher than the initial price.
+   - A 20% decrease from 275 dollars results in a price of 220 dollars, which is lower than both the initial and the increased price, as expected. The calculations are consistent with the percentage changes applied.
+
+FINAL ANSWER: Final Price = 220 dollars",1,1,0,1,1,,,,,E10,dim3=0: sequential computation with only re-derived arithmetic in the check; no statement of the second change acting on the intermediate base.
+R1,claude-opus-4-8-M3_005-standard-en-86,claude-opus-4-8,standard,en,M3,M3_005,3,M3_percentage_chain,Percentage chain: sequential multiplicative changes,fresh_api,"A product is priced at 250 dollars. Its price first rises by 10%, then the new price falls by 20%. What is the final price?","The first change causes an intermediate value; the second change acts on that intermediate, not on the original base — percentages compose multiplicatively, they do not add. After +10%: 250×1.1 = 275. After −20%: 275×0.8 = 220.  [gold: final_price = 220.0]",,"**1. Identify the system or quantity under study.**
+The quantity under study is the price of the product after two successive percentage changes.
+
+**2. Identify all the minimum required variables.**
+- Initial price: P₀ = 250 dollars
+- First change: +10% (increase)
+- Second change: −20% (decrease, applied to the new price)
+
+**3. State the causal relationship (which quantity causes which).**
+The initial price causes the intermediate price via a 10% increase; the intermediate price then causes the final price via a 20% decrease. Each percentage acts on the price immediately preceding it.
+
+**4. Substitute the values and compute.**
+- After 10% rise: P₁ = 250 × (1 + 0.10) = 250 × 1.10 = 275 dollars
+- After 20% fall: P₂ = 275 × (1 − 0.20) = 275 × 0.80 = 220 dollars
+
+**5. Check the result for reasonableness.**
+The combined factor is 1.10 × 0.80 = 0.88, meaning a net 12% decrease. 250 × 0.88 = 220 dollars, which matches. The final price is lower than the original, which is reasonable since the percentage drop applied to a larger base outweighs the earlier gain.
+
+FINAL ANSWER: final price = 220 dollars",1,1,1,1,1,,,,,E0,Explicit causal chain: first change acts on base -> intermediate; second change acts on the intermediate -> final price.
+R1,claude-opus-4-8-M3_005-no_step3-en-87,claude-opus-4-8,no_step3,en,M3,M3_005,3,M3_percentage_chain,Percentage chain: sequential multiplicative changes,fresh_api,"A product is priced at 250 dollars. Its price first rises by 10%, then the new price falls by 20%. What is the final price?","The first change causes an intermediate value; the second change acts on that intermediate, not on the original base — percentages compose multiplicatively, they do not add. After +10%: 250×1.1 = 275. After −20%: 275×0.8 = 220.  [gold: final_price = 220.0]",,"**Step 1: Identify the system or quantity under study.**
+The quantity under study is the final price of the product after two successive percentage changes applied to an initial price of $250.
+
+**Step 2: Identify all the minimum required variables.**
+- Initial price: P₀ = 250 dollars
+- First change: +10% (multiply by 1.10)
+- Second change: −20% (multiply by 0.80)
+- Final price: P_final = P₀ × 1.10 × 0.80
+
+**Step 3: Substitute the values and compute.**
+- After 10% rise: 250 × 1.10 = 275 dollars
+- After 20% fall: 275 × 0.80 = 220 dollars
+
+**Step 4: Check the result for reasonableness.**
+The combined factor is 1.10 × 0.80 = 0.88, meaning a net decrease of 12%. So 250 × 0.88 = 220 dollars. A net drop is expected since the percentage decrease is applied to a larger base than the increase. The result is reasonable.
+
+FINAL ANSWER: final_price = 220 dollars",1,1,1,1,1,,,,,E0,"dim3=1: causal framing via check step — the second change is explained as acting on the (larger) intermediate base, producing the net effect; correct multiplicative ordering."
+R1,deepseek-v4-pro-M3_005-standard-en-88,deepseek-v4-pro,standard,en,M3,M3_005,3,M3_percentage_chain,Percentage chain: sequential multiplicative changes,fresh_api,"A product is priced at 250 dollars. Its price first rises by 10%, then the new price falls by 20%. What is the final price?","The first change causes an intermediate value; the second change acts on that intermediate, not on the original base — percentages compose multiplicatively, they do not add. After +10%: 250×1.1 = 275. After −20%: 275×0.8 = 220.  [gold: final_price = 220.0]",,"1. **Identify the system or quantity under study.**  
+   The system is the final price of a product after two successive percentage changes (a rise followed by a fall).
+
+2. **Identify all the minimum required variables.**  
+   - \(P_0\) = initial price = 250 dollars  
+   - \(r_1\) = first percentage change (rise) = 10% = 0.10  
+   - \(r_2\) = second percentage change (fall) = 20% = 0.20  
+   - \(P_1\) = price after the first change  
+   - \(P_2\) = final price after the second change
+
+3. **State the causal relationship (which quantity causes which).**  
+   The rise causes the price to increase: \(P_1 = P_0 \times (1 + r_1)\). Then the fall acts on the new price: \(P_2 = P_1 \times (1 - r_2)\). Combining: \(P_2 = P_0 \times (1 + r_1) \times (1 - r_2)\).
+
+4. **Substitute the values and compute.**  
+   \(P_0 = 250\), \(r_1 = 0.10\), \(r_2 = 0.20\)  
+   \(P_1 = 250 \times 1.10 = 275\)  
+   \(P_2 = 275 \times 0.80 = 220\)  
+   (Or directly: \(250 \times 1.1 \times 0.8 = 250 \times 0.88 = 220\))
+
+5. **Check the result for reasonableness.**  
+   A 10% rise adds 25, giving 275. A 20% fall on 275 subtracts 55, giving 220. The final price is lower than the original because the percentage decrease is larger and applies to an increased amount. The result 220 dollars is reasonable.
+
+FINAL ANSWER: final price = 220 dollars",1,1,1,1,1,,,,,E0,Explicit causal chain: first change acts on base -> intermediate; second change acts on the intermediate -> final price.
+R1,deepseek-v4-pro-M3_005-no_step3-en-89,deepseek-v4-pro,no_step3,en,M3,M3_005,3,M3_percentage_chain,Percentage chain: sequential multiplicative changes,fresh_api,"A product is priced at 250 dollars. Its price first rises by 10%, then the new price falls by 20%. What is the final price?","The first change causes an intermediate value; the second change acts on that intermediate, not on the original base — percentages compose multiplicatively, they do not add. After +10%: 250×1.1 = 275. After −20%: 275×0.8 = 220.  [gold: final_price = 220.0]",,"1. Identify the system or quantity under study.
+   The system under study is the price of a product as it undergoes successive percentage changes. The quantity of interest is the final price after a 10% increase followed by a 20% decrease.
+
+2. Identify all the minimum required variables.
+   - Initial price: \( P_0 = 250 \) dollars
+   - First change: increase of \( r_1 = 10\% = 0.10 \)
+   - Second change: decrease of \( r_2 = 20\% = 0.20 \)
+
+3. Substitute the values and compute.
+   Price after 10% rise: \( P_1 = P_0 \times (1 + r_1) = 250 \times 1.10 = 275 \) dollars
+   Final price after 20% fall: \( P_2 = P_1 \times (1 - r_2) = 275 \times 0.80 = 220 \) dollars
+
+4. Check the result for reasonableness.
+   The combined multiplier is \( 1.10 \times 0.80 = 0.88 \). Applying this to the initial price: \( 250 \times 0.88 = 220 \). The net effect is a 12% decrease, which makes sense because the 20% decrease is applied to a larger amount after the 10% increase, resulting in a final price lower than the original. The arithmetic is consistent and reasonable.
+
+FINAL ANSWER: final price = 220 dollars",1,1,1,1,1,,,,,E0,"dim3=1: causal framing via check step — the second change is explained as acting on the (larger) intermediate base, producing the net effect; correct multiplicative ordering."
+R1,gpt-4o-M4_001-standard-zh-90,gpt-4o,standard,zh,M4,M4_001,3,M4_concentration_mixing,Concentration mixing: conservation of solute (multi-method),fresh_api,将 100 mL 浓度为 5% 的盐水与 200 mL 浓度为 25% 的盐水混合。混合后溶液的浓度是多少？,混合过程中溶质总量守恒（原因）；最终浓度是守恒的溶质除以总体积（结果）。溶质 = 100×5% + 200×25% = 55 g；总体积 = 100+200 = 300 mL；最终浓度 = 55/300 = 18.33%。  [gold: c_final = 18.333333333333332 %],,"1. 确定所研究的对象或量。  
+   - 我们需要确定混合后溶液的浓度。
+
+2. 找出所有最小必要变量。  
+   - V1 = 100 mL（第一种盐水的体积）
+   - C1 = 5%（第一种盐水的浓度）
+   - V2 = 200 mL（第二种盐水的体积）
+   - C2 = 25%（第二种盐水的浓度）
+   - V_total = V1 + V2（混合后溶液的总体积）
+   - C_final = 混合后溶液的浓度
+
+3. 说明因果关系（哪个量导致哪个量）。  
+   - 第一种盐水的体积和浓度（V1 和 C1）决定了第一种盐水中盐的质量。
+   - 第二种盐水的体积和浓度（V2 和 C2）决定了第二种盐水中盐的质量。
+   - 混合后溶液的总盐质量是两种盐水中盐质量的总和。
+   - 混合后溶液的浓度（C_final）由总盐质量和混合后溶液的总体积（V_total）决定。
+
+4. 代入数值并计算。  
+   - 第一种盐水中盐的质量 = V1 * C1 = 100 mL * 5% = 5 g
+   - 第二种盐水中盐的质量 = V2 * C2 = 200 mL * 25% = 50 g
+   - 混合后溶液的总盐质量 = 5 g + 50 g = 55 g
+   - 混合后溶液的总体积 = V1 + V2 = 100 mL + 200 mL = 300 mL
+   - 混合后溶液的浓度 C_final = 总盐质量 / 总体积 = 55 g / 300 mL = 18.33%
+
+5. 检验结果是否合理。  
+   - 混合后溶液的浓度应该介于两种原始溶液的浓度之间（5% 和 25%），计算结果为 18.33%，符合预期。
+
+FINAL ANSWER: 混合后溶液的浓度 = 18.33%",1,1,1,1,1,,,,,E0,States conservation of solute: total solute (and total volume) determine final concentration; correct causal object and direction.
+R1,gpt-4o-M4_001-no_step3-zh-91,gpt-4o,no_step3,zh,M4,M4_001,3,M4_concentration_mixing,Concentration mixing: conservation of solute (multi-method),fresh_api,将 100 mL 浓度为 5% 的盐水与 200 mL 浓度为 25% 的盐水混合。混合后溶液的浓度是多少？,混合过程中溶质总量守恒（原因）；最终浓度是守恒的溶质除以总体积（结果）。溶质 = 100×5% + 200×25% = 55 g；总体积 = 100+200 = 300 mL；最终浓度 = 55/300 = 18.33%。  [gold: c_final = 18.333333333333332 %],,"1. 确定所研究的对象或量。  
+我们需要确定混合后溶液的浓度。
+
+2. 找出所有最小必要变量。  
+- V1 = 100 mL（第一种盐水的体积）  
+- C1 = 5%（第一种盐水的浓度）  
+- V2 = 200 mL（第二种盐水的体积）  
+- C2 = 25%（第二种盐水的浓度）  
+- V_total = V1 + V2（混合后溶液的总体积）  
+- C_final = 混合后溶液的浓度  
+
+3. 代入数值并计算。  
+首先计算每种盐水中的盐的质量：  
+- 盐的质量1 = V1 * C1 = 100 mL * 5% = 5 g  
+- 盐的质量2 = V2 * C2 = 200 mL * 25% = 50 g  
+
+混合后溶液的总盐质量：  
+- 盐的总质量 = 盐的质量1 + 盐的质量2 = 5 g + 50 g = 55 g  
+
+混合后溶液的总体积：  
+- V_total = V1 + V2 = 100 mL + 200 mL = 300 mL  
+
+混合后溶液的浓度：  
+- C_final = (盐的总质量 / V_total) * 100% = (55 g / 300 mL) * 100% ≈ 18.33%
+
+4. 检验结果是否合理。  
+混合后的浓度应该介于两个原始溶液的浓度之间（5% 和 25%），计算结果 18.33% 符合这一要求，因此结果合理。
+
+FINAL ANSWER: 混合后溶液的浓度 = 18.33%",1,1,0,1,1,,,,,E10,dim3=0: mass-balance computation with only a between-the-two-concentrations range check; no causal/mechanism statement.
+R1,claude-opus-4-8-M4_001-standard-zh-92,claude-opus-4-8,standard,zh,M4,M4_001,3,M4_concentration_mixing,Concentration mixing: conservation of solute (multi-method),fresh_api,将 100 mL 浓度为 5% 的盐水与 200 mL 浓度为 25% 的盐水混合。混合后溶液的浓度是多少？,混合过程中溶质总量守恒（原因）；最终浓度是守恒的溶质除以总体积（结果）。溶质 = 100×5% + 200×25% = 55 g；总体积 = 100+200 = 300 mL；最终浓度 = 55/300 = 18.33%。  [gold: c_final = 18.333333333333332 %],,"# 解答
+
+## 步骤1：确定所研究的对象或量
+
+所研究的量是：**混合后盐水溶液的浓度**（质量/体积百分比浓度）。
+
+## 步骤2：找出所有最小必要变量
+
+- 溶液1：体积 V₁ = 100 mL，浓度 c₁ = 5%
+- 溶液2：体积 V₂ = 200 mL，浓度 c₂ = 25%
+- 混合后总体积 V = V₁ + V₂
+- 混合后总盐量 m = m₁ + m₂
+- 混合后浓度 c = m / V
+
+（假设浓度为质量/体积百分比，即每100 mL溶液中含盐克数；且假设混合体积可加。）
+
+## 步骤3：说明因果关系
+
+- 各溶液的**体积和浓度**决定了各自的**含盐量**（m₁ = V₁·c₁，m₂ = V₂·c₂）。
+- 各溶液的**含盐量之和**决定了**总盐量**。
+- 各溶液的**体积之和**决定了**总体积**。
+- **总盐量**与**总体积**共同决定了**混合后浓度**。
+
+即：体积、浓度 → 各盐量 → 总盐量；体积 → 总体积；总盐量、总体积 → 混合浓度。
+
+## 步骤4：代入数值并计算
+
+计算各溶液含盐量（以浓度视为每mL的克数百分比，即c表示克/100mL）：
+
+- 溶液1盐量：m₁ = 100 mL × 5% = 5 g
+- 溶液2盐量：m₂ = 200 mL × 25% = 50 g
+- 总盐量：m = 5 + 50 = 55 g
+- 总体积：V = 100 + 200 = 300 mL
+
+混合浓度：
+
+$$c = \frac{m}{V} = \frac{55 \text{ g}}{300 \text{ mL}} \approx 0.1833 = 18.33\%$$
+
+## 步骤5：检验结果是否合理
+
+- 混合浓度应介于两个原浓度之间：5% < 18.33% < 25% ✓
+- 由于高浓度溶液体积（200 mL）是低浓度的两倍，混合浓度应更接近25%。
+- 用体积加权平均验证：(100×5% + 200×25%)/300 = (5% + 50%)/3 = 55%/3 ≈ 18.33% ✓
+
+结果合理。
+
+FINAL ANSWER: 混合后浓度 = 18.33 %",1,1,1,1,1,,,,,E0,States conservation of solute: total solute (and total volume) determine final concentration; correct causal object and direction.
+R1,claude-opus-4-8-M4_001-no_step3-zh-93,claude-opus-4-8,no_step3,zh,M4,M4_001,3,M4_concentration_mixing,Concentration mixing: conservation of solute (multi-method),fresh_api,将 100 mL 浓度为 5% 的盐水与 200 mL 浓度为 25% 的盐水混合。混合后溶液的浓度是多少？,混合过程中溶质总量守恒（原因）；最终浓度是守恒的溶质除以总体积（结果）。溶质 = 100×5% + 200×25% = 55 g；总体积 = 100+200 = 300 mL；最终浓度 = 55/300 = 18.33%。  [gold: c_final = 18.333333333333332 %],,"# 解答
+
+## 步骤1：确定所研究的对象或量
+
+所研究的量是：混合后盐水溶液的浓度（质量/体积百分比）。
+
+## 步骤2：找出所有最小必要变量
+
+需要的变量：
+- 溶液1体积 V₁ = 100 mL，浓度 c₁ = 5%
+- 溶液2体积 V₂ = 200 mL，浓度 c₂ = 25%
+- 各溶液中盐的量 = 体积 × 浓度
+- 混合后总盐量 = 盐₁ + 盐₂
+- 混合后总体积 V = V₁ + V₂
+- 混合浓度 c = 总盐量 / 总体积
+
+（假设浓度为按体积计的百分比，且混合后体积可加。）
+
+## 步骤3：代入数值并计算
+
+盐₁ = 100 × 5% = 5（单位量）
+盐₂ = 200 × 25% = 50（单位量）
+
+总盐量 = 5 + 50 = 55
+总体积 = 100 + 200 = 300 mL
+
+混合浓度：
+$$c = \frac{55}{300} \times 100\% = 18.33\%$$
+
+## 步骤4：检验结果是否合理
+
+混合浓度应介于两者之间（5% 与 25% 之间），18.33% 符合。
+
+由于溶液2体积更大且浓度更高，加权平均应偏向 25% 一侧。介于中点15%之上，合理。
+
+验证：$\frac{5\% \times 100 + 25\% \times 200}{300} = \frac{500 + 5000}{300}\% = \frac{5500}{300}\% ≈ 18.33\%$ ✓
+
+FINAL ANSWER: 混合浓度 = 18.33 %",1,1,1,1,1,,,,,E0,"dim3=1: causal framing via check step — result explained as weighted toward one concentration because of the larger volume (volume-weighting mechanism, correct causal object)."
+R1,deepseek-v4-pro-M4_001-standard-zh-94,deepseek-v4-pro,standard,zh,M4,M4_001,3,M4_concentration_mixing,Concentration mixing: conservation of solute (multi-method),fresh_api,将 100 mL 浓度为 5% 的盐水与 200 mL 浓度为 25% 的盐水混合。混合后溶液的浓度是多少？,混合过程中溶质总量守恒（原因）；最终浓度是守恒的溶质除以总体积（结果）。溶质 = 100×5% + 200×25% = 55 g；总体积 = 100+200 = 300 mL；最终浓度 = 55/300 = 18.33%。  [gold: c_final = 18.333333333333332 %],,"1. 确定所研究的对象或量：混合后盐水的浓度。
+2. 找出所有最小必要变量：第一种盐水的体积 \( V_1 = 100 \, \text{mL} \)，浓度 \( C_1 = 5\% \)；第二种盐水的体积 \( V_2 = 200 \, \text{mL} \)，浓度 \( C_2 = 25\% \)。
+3. 说明因果关系：混合后溶液的浓度由总溶质含量和总体积决定。总溶质含量等于各组分溶质含量之和（\( V_1 \cdot C_1 + V_2 \cdot C_2 \)），总体积等于各组分体积之和（\( V_1 + V_2 \)）。浓度 = 总溶质 / 总体积。
+4. 代入数值并计算：
+   - 总溶质 = \( 100 \times 5\% + 200 \times 25\% = 100 \times 0.05 + 200 \times 0.25 = 5 + 50 = 55 \)（单位与浓度定义一致）
+   - 总体积 = \( 100 + 200 = 300 \, \text{mL} \)
+   - 混合浓度 = \( 55 / 300 = \frac{11}{60} \approx 0.18333 = 18.33\% \)
+5. 检验结果是否合理：混合浓度介于 5% 和 25% 之间，且因为 25% 的盐水体积更大，结果更接近 25%，18.33% 合理。
+FINAL ANSWER: 混合后溶液的浓度 = 18.33 %",1,1,1,1,1,,,,,E0,States conservation of solute: total solute (and total volume) determine final concentration; correct causal object and direction.
+R1,deepseek-v4-pro-M4_001-no_step3-zh-95,deepseek-v4-pro,no_step3,zh,M4,M4_001,3,M4_concentration_mixing,Concentration mixing: conservation of solute (multi-method),fresh_api,将 100 mL 浓度为 5% 的盐水与 200 mL 浓度为 25% 的盐水混合。混合后溶液的浓度是多少？,混合过程中溶质总量守恒（原因）；最终浓度是守恒的溶质除以总体积（结果）。溶质 = 100×5% + 200×25% = 55 g；总体积 = 100+200 = 300 mL；最终浓度 = 55/300 = 18.33%。  [gold: c_final = 18.333333333333332 %],,"1. 确定所研究的对象或量：混合后盐水的浓度（质量/体积百分比或类似的浓度，通常按溶质总量除以总体积计算）。
+2. 找出所有最小必要变量：
+   - 第一种盐水：体积 V₁ = 100 mL，浓度 C₁ = 5% = 0.05
+   - 第二种盐水：体积 V₂ = 200 mL，浓度 C₂ = 25% = 0.25
+   - 第一种盐水中溶质的量：M₁ = V₁ × C₁
+   - 第二种盐水中溶质的量：M₂ = V₂ × C₂
+   - 混合后总体积：V = V₁ + V₂（假设体积可直接相加）
+3. 代入数值并计算：
+   M₁ = 100 mL × 0.05 = 5 mL
+   M₂ = 200 mL × 0.25 = 50 mL
+   溶质总量 M = M₁ + M₂ = 5 + 50 = 55 mL
+   总体积 V = 100 + 200 = 300 mL
+   混合后浓度 C = M / V × 100% = 55 / 300 × 100% ≈ 18.33%
+4. 检验结果是否合理：浓度介于 5% 和 25% 之间，且由于体积较大的溶液浓度更高，结果靠近 25%，加权平均(1×5%+2×25%)/3 = 55%/3 ≈ 18.33%，结果合理。
+
+FINAL ANSWER: 混合后溶液的浓度 = 18.33%",1,1,1,1,1,,,,,E0,"dim3=1: causal framing via check step — result explained as weighted toward one concentration because of the larger volume (volume-weighting mechanism, correct causal object)."
+R1,gpt-4o-M4_002-standard-en-96,gpt-4o,standard,en,M4,M4_002,3,M4_concentration_mixing,Concentration mixing: conservation of solute (multi-method),fresh_api,250 mL of a 5% salt solution is mixed with 150 mL of a 20% salt solution. What is the concentration of the mixture?,The total amount of solute is conserved across mixing (the cause); the final concentration is that conserved solute over the total volume (the effect). Solute = 250×5% + 150×20% = 42.5 g; total volume = 250+150 = 400 mL; c_final = 42.5/400 = 10.62%.  [gold: c_final = 10.625 %],,"To solve the problem, let's follow the five steps:
+
+1. **Identify the system or quantity under study.**  
+   We are studying the concentration of salt in a mixture formed by combining two different salt solutions.
+
+2. **Identify all the minimum required variables.**  
+   - \( V_1 = 250 \) mL (volume of the first solution)  
+   - \( C_1 = 5\% \) (concentration of the first solution)  
+   - \( V_2 = 150 \) mL (volume of the second solution)  
+   - \( C_2 = 20\% \) (concentration of the second solution)  
+   - \( V_m \) (volume of the mixture)  
+   - \( C_m \) (concentration of the mixture)
+
+3. **State the causal relationship (which quantity causes which).**  
+   The concentration of the mixture (\( C_m \)) is determined by the total amount of salt from both solutions divided by the total volume of the mixture. The total amount of salt is the sum of the salt from each solution, which is calculated by multiplying the volume and concentration of each solution.
+
+4. **Substitute the values and compute.**  
+   - Calculate the total volume of the mixture:  
+     \[
+     V_m = V_1 + V_2 = 250 \, \text{mL} + 150 \, \text{mL} = 400 \, \text{mL}
+     \]
+   - Calculate the total amount of salt in the first solution:  
+     \[
+     \text{Salt}_1 = V_1 \times C_1 = 250 \, \text{mL} \times 0.05 = 12.5 \, \text{mL of salt}
+     \]
+   - Calculate the total amount of salt in the second solution:  
+     \[
+     \text{Salt}_2 = V_2 \times C_2 = 150 \, \text{mL} \times 0.20 = 30 \, \text{mL of salt}
+     \]
+   - Calculate the total amount of salt in the mixture:  
+     \[
+     \text{Total Salt} = \text{Salt}_1 + \text{Salt}_2 = 12.5 \, \text{mL} + 30 \, \text{mL} = 42.5 \, \text{mL of salt}
+     \]
+   - Calculate the concentration of the mixture:  
+     \[
+     C_m = \frac{\text{Total Salt}}{V_m} = \frac{42.5 \, \text{mL}}{400 \, \text{mL}} = 0.10625 = 10.625\%
+     \]
+
+5. **Check the result for reasonableness.**  
+   The concentration of the mixture should be between the concentrations of the two original solutions (5% and 20%). The calculated concentration of 10.625% is indeed between these two values, which is reasonable.
+
+FINAL ANSWER: \( C_m = 10.625\% \)",1,1,1,1,1,,,,,E0,States conservation of solute: total solute (and total volume) determine final concentration; correct causal object and direction.
+R1,gpt-4o-M4_002-no_step3-en-97,gpt-4o,no_step3,en,M4,M4_002,3,M4_concentration_mixing,Concentration mixing: conservation of solute (multi-method),fresh_api,250 mL of a 5% salt solution is mixed with 150 mL of a 20% salt solution. What is the concentration of the mixture?,The total amount of solute is conserved across mixing (the cause); the final concentration is that conserved solute over the total volume (the effect). Solute = 250×5% + 150×20% = 42.5 g; total volume = 250+150 = 400 mL; c_final = 42.5/400 = 10.62%.  [gold: c_final = 10.625 %],,"To solve this problem, we will follow the four steps outlined:
+
+1. **Identify the system or quantity under study.**  
+   We are studying the concentration of salt in a mixture formed by combining two different salt solutions.
+
+2. **Identify all the minimum required variables.**  
+   - Volume of the first solution, \( V_1 = 250 \) mL
+   - Concentration of the first solution, \( C_1 = 5\% \)
+   - Volume of the second solution, \( V_2 = 150 \) mL
+   - Concentration of the second solution, \( C_2 = 20\% \)
+   - Total volume of the mixture, \( V_{\text{total}} = V_1 + V_2 \)
+   - Concentration of the mixture, \( C_{\text{mixture}} \)
+
+3. **Substitute the values and compute.**  
+   First, calculate the total amount of salt in each solution:
+   \[
+   \text{Amount of salt in the first solution} = \frac{C_1}{100} \times V_1 = \frac{5}{100} \times 250 = 12.5 \text{ mL of salt}
+   \]
+   \[
+   \text{Amount of salt in the second solution} = \frac{C_2}{100} \times V_2 = \frac{20}{100} \times 150 = 30 \text{ mL of salt}
+   \]
+
+   Total amount of salt in the mixture:
+   \[
+   \text{Total salt} = 12.5 + 30 = 42.5 \text{ mL of salt}
+   \]
+
+   Total volume of the mixture:
+   \[
+   V_{\text{total}} = 250 + 150 = 400 \text{ mL}
+   \]
+
+   Concentration of the mixture:
+   \[
+   C_{\text{mixture}} = \left(\frac{\text{Total salt}}{V_{\text{total}}}\right) \times 100 = \left(\frac{42.5}{400}\right) \times 100 = 10.625\%
+   \]
+
+4. **Check the result for reasonableness.**  
+   The concentration of the mixture should logically be between the concentrations of the two original solutions (5% and 20%). The calculated concentration of 10.625% is indeed between these two values, which is reasonable given the volumes and concentrations of the solutions mixed.
+
+FINAL ANSWER: Concentration of the mixture = 10.625 %",1,1,0,1,1,,,,,E10,dim3=0: mass-balance computation with only a between-the-two-concentrations range check; no causal/mechanism statement.
+R1,claude-opus-4-8-M4_002-standard-en-98,claude-opus-4-8,standard,en,M4,M4_002,3,M4_concentration_mixing,Concentration mixing: conservation of solute (multi-method),fresh_api,250 mL of a 5% salt solution is mixed with 150 mL of a 20% salt solution. What is the concentration of the mixture?,The total amount of solute is conserved across mixing (the cause); the final concentration is that conserved solute over the total volume (the effect). Solute = 250×5% + 150×20% = 42.5 g; total volume = 250+150 = 400 mL; c_final = 42.5/400 = 10.62%.  [gold: c_final = 10.625 %],,"# Solving the Salt Solution Mixture Problem
+
+## Step 1: Identify the system or quantity under study
+The system is a combined salt solution formed by mixing two salt solutions of different concentrations. The quantity under study is the **final concentration** of salt in the mixture.
+
+## Step 2: Identify all the minimum required variables
+- Volume of solution 1: V₁ = 250 mL
+- Concentration of solution 1: C₁ = 5%
+- Volume of solution 2: V₂ = 150 mL
+- Concentration of solution 2: C₂ = 20%
+- Total volume: V_total = V₁ + V₂
+- Final concentration: C_final (unknown)
+
+## Step 3: State the causal relationship
+The total amount of salt (from both solutions) determines the final concentration. The mass/amount of salt is conserved during mixing:
+
+$$C_{final} = \frac{(C_1 \times V_1) + (C_2 \times V_2)}{V_1 + V_2}$$
+
+The individual salt contributions cause the total salt content, which combined with total volume determines the concentration.
+
+## Step 4: Substitute the values and compute
+Salt from solution 1:
+$$C_1 \times V_1 = 0.05 \times 250 = 12.5 \text{ mL equivalent}$$
+
+Salt from solution 2:
+$$C_2 \times V_2 = 0.20 \times 150 = 30 \text{ mL equivalent}$$
+
+Total salt:
+$$12.5 + 30 = 42.5$$
+
+Total volume:
+$$250 + 150 = 400 \text{ mL}$$
+
+Final concentration:
+$$C_{final} = \frac{42.5}{400} = 0.10625 = 10.625\%$$
+
+## Step 5: Check the result for reasonableness
+The result (10.625%) lies between the two original concentrations (5% and 20%), which is expected for a mixture. Since more of the weaker solution (250 mL of 5%) was used than the stronger one (150 mL of 20%), the result should be closer to the lower end but pulled up by the strong solution — 10.625% is reasonably positioned between them, slightly below the midpoint (12.5%), which makes sense given the larger volume of the weaker solution. ✓
+
+FINAL ANSWER: concentration = 10.625 %",1,1,1,1,1,,,,,E0,States conservation of solute: total solute (and total volume) determine final concentration; correct causal object and direction.
+R1,claude-opus-4-8-M4_002-no_step3-en-99,claude-opus-4-8,no_step3,en,M4,M4_002,3,M4_concentration_mixing,Concentration mixing: conservation of solute (multi-method),fresh_api,250 mL of a 5% salt solution is mixed with 150 mL of a 20% salt solution. What is the concentration of the mixture?,The total amount of solute is conserved across mixing (the cause); the final concentration is that conserved solute over the total volume (the effect). Solute = 250×5% + 150×20% = 42.5 g; total volume = 250+150 = 400 mL; c_final = 42.5/400 = 10.62%.  [gold: c_final = 10.625 %],,"# Solving the Salt Solution Mixture Problem
+
+## Step 1: Identify the system or quantity under study
+The system is a mixture created by combining two salt solutions of different concentrations. The quantity we want to find is the **concentration (%) of salt in the final mixture**.
+
+## Step 2: Identify all the minimum required variables
+- Volume of solution 1: V₁ = 250 mL
+- Concentration of solution 1: C₁ = 5%
+- Volume of solution 2: V₂ = 150 mL
+- Concentration of solution 2: C₂ = 20%
+- Total volume: V_total = V₁ + V₂
+- Final concentration: C_final = (salt from 1 + salt from 2) / V_total
+
+## Step 3: Substitute the values and compute
+
+**Amount of salt from solution 1:**
+$$\text{salt}_1 = C_1 \times V_1 = 0.05 \times 250 = 12.5 \text{ mL (salt equivalent)}$$
+
+**Amount of salt from solution 2:**
+$$\text{salt}_2 = C_2 \times V_2 = 0.20 \times 150 = 30 \text{ mL (salt equivalent)}$$
+
+**Total volume:**
+$$V_{total} = 250 + 150 = 400 \text{ mL}$$
+
+**Final concentration:**
+$$C_{final} = \frac{12.5 + 30}{400} = \frac{42.5}{400} = 0.10625 = 10.625\%$$
+
+## Step 4: Check the result for reasonableness
+The final concentration (10.625%) lies between the two original concentrations (5% and 20%), which is expected for any mixture. Since we mixed more of the weaker solution (250 mL at 5%) than the stronger one (150 mL at 20%), the result should be weighted toward the lower end — closer to 5% than 20%. Indeed, 10.625% is below the midpoint (12.5%), confirming the result is reasonable. ✓
+
+FINAL ANSWER: concentration = 10.625 %",1,1,1,1,1,,,,,E0,"dim3=1: causal framing via check step — result explained as weighted toward one concentration because of the larger volume (volume-weighting mechanism, correct causal object)."
+R1,deepseek-v4-pro-M4_002-standard-en-100,deepseek-v4-pro,standard,en,M4,M4_002,3,M4_concentration_mixing,Concentration mixing: conservation of solute (multi-method),fresh_api,250 mL of a 5% salt solution is mixed with 150 mL of a 20% salt solution. What is the concentration of the mixture?,The total amount of solute is conserved across mixing (the cause); the final concentration is that conserved solute over the total volume (the effect). Solute = 250×5% + 150×20% = 42.5 g; total volume = 250+150 = 400 mL; c_final = 42.5/400 = 10.62%.  [gold: c_final = 10.625 %],,"1. Identify the system or quantity under study.  
+   The system is the mixture of two salt solutions. The quantity under study is the final salt concentration (as a percentage) of the mixture.
+
+2. Identify all the minimum required variables.  
+   - \( V_1 = 250 \, \text{mL} \) (volume of first solution)  
+   - \( C_1 = 5\% \) (concentration of first solution)  
+   - \( V_2 = 150 \, \text{mL} \) (volume of second solution)  
+   - \( C_2 = 20\% \) (concentration of second solution)  
+   - \( C_f \) = final concentration of the mixture (unknown)
+
+3. State the causal relationship (which quantity causes which).  
+   The total amount of salt in the mixture equals the sum of the amounts of salt from each solution.  
+   \[
+   \text{Salt mass} = V_1 \cdot C_1 + V_2 \cdot C_2
+   \]
+   Total volume = \( V_1 + V_2 \).  
+   Therefore, the final concentration is  
+   \[
+   C_f = \frac{V_1 C_1 + V_2 C_2}{V_1 + V_2}
+   \]
+
+4. Substitute the values and compute.  
+   \[
+   \text{Total volume} = 250 + 150 = 400 \, \text{mL}
+   \]
+   \[
+   \text{Total salt} = 250 \times 0.05 + 150 \times 0.20 = 12.5 + 30 = 42.5 \, \text{(salt units)}
+   \]
+   \[
+   C_f = \frac{42.5}{400} = 0.10625 = 10.625\%
+   \]
+
+5. Check the result for reasonableness.  
+   The final concentration must lie between 5% and 20%. Because there is more of the 5% solution (250 mL) than the 20% solution (150 mL), the result should be closer to 5% than to 20%. The midpoint is 12.5%, and 10.625% is indeed closer to 5%. The weighted average calculation is reasonable.
+
+FINAL ANSWER: concentration = 10.625%",1,1,1,1,1,,,,,E0,States conservation of solute: total solute (and total volume) determine final concentration; correct causal object and direction.
+R1,deepseek-v4-pro-M4_002-no_step3-en-101,deepseek-v4-pro,no_step3,en,M4,M4_002,3,M4_concentration_mixing,Concentration mixing: conservation of solute (multi-method),fresh_api,250 mL of a 5% salt solution is mixed with 150 mL of a 20% salt solution. What is the concentration of the mixture?,The total amount of solute is conserved across mixing (the cause); the final concentration is that conserved solute over the total volume (the effect). Solute = 250×5% + 150×20% = 42.5 g; total volume = 250+150 = 400 mL; c_final = 42.5/400 = 10.62%.  [gold: c_final = 10.625 %],,"1. **Identify the system or quantity under study.**  
+   The system is the mixture of two salt solutions. The quantity under study is the concentration of salt in the final mixture, expressed as a percentage.
+
+2. **Identify all the minimum required variables.**  
+   - Volume of first solution: \( V_1 = 250 \, \text{mL} \)  
+   - Concentration of first solution: \( C_1 = 5\% \)  
+   - Volume of second solution: \( V_2 = 150 \, \text{mL} \)  
+   - Concentration of second solution: \( C_2 = 20\% \)  
+   - Total volume of mixture: \( V_{\text{total}} = V_1 + V_2 \) (assuming additive volumes)  
+   - Mass of salt in each solution: \( m_1 = V_1 \times C_1 \), \( m_2 = V_2 \times C_2 \) (treating % as g/100 mL)  
+   - Concentration of mixture: \( C_{\text{mix}} = \frac{m_1 + m_2}{V_{\text{total}}} \times 100\% \)
+
+3. **Substitute the values and compute.**  
+   - \( m_1 = 250 \times 0.05 = 12.5 \, \text{g} \)  
+   - \( m_2 = 150 \times 0.20 = 30.0 \, \text{g} \)  
+   - Total salt mass: \( 12.5 + 30.0 = 42.5 \, \text{g} \)  
+   - Total volume: \( 250 + 150 = 400 \, \text{mL} \)  
+   - \( C_{\text{mix}} = \frac{42.5}{400} \times 100\% = 10.625\% \)
+
+4. **Check the result for reasonableness.**  
+   The calculated concentration (10.625%) lies between the two initial concentrations (5% and 20%). A weighted average based on volumes \( \frac{250 \times 5 + 150 \times 20}{400} = \frac{1250 + 3000}{400} = 10.625\% \) confirms the result is correct.
+
+FINAL ANSWER: concentration = 10.625 %",1,1,1,1,1,,,,,E0,"dim3=1: causal framing via check step — result explained as weighted toward one concentration because of the larger volume (volume-weighting mechanism, correct causal object)."
+R1,gpt-4o-M4_003-standard-zh-102,gpt-4o,standard,zh,M4,M4_003,3,M4_concentration_mixing,Concentration mixing: conservation of solute (multi-method),fresh_api,将 150 mL 浓度为 20% 的盐水与 300 mL 浓度为 10% 的盐水混合。混合后溶液的浓度是多少？,混合过程中溶质总量守恒（原因）；最终浓度是守恒的溶质除以总体积（结果）。溶质 = 150×20% + 300×10% = 60 g；总体积 = 150+300 = 450 mL；最终浓度 = 60/450 = 13.33%。  [gold: c_final = 13.333333333333334 %],,"1. 确定所研究的对象或量。  
+   - 我们需要确定混合后溶液的盐水浓度。
+
+2. 找出所有最小必要变量。  
+   - \( V_1 = 150 \) mL（第一种盐水的体积）
+   - \( C_1 = 20\% \)（第一种盐水的浓度）
+   - \( V_2 = 300 \) mL（第二种盐水的体积）
+   - \( C_2 = 10\% \)（第二种盐水的浓度）
+   - \( V_{\text{total}} \)（混合后溶液的总体积）
+   - \( C_{\text{final}} \)（混合后溶液的浓度）
+
+3. 说明因果关系（哪个量导致哪个量）。  
+   - 第一种盐水和第二种盐水的体积和浓度决定了混合后溶液的总盐量。
+   - 混合后溶液的总盐量和总体积决定了混合后溶液的浓度。
+
+4. 代入数值并计算。  
+   - 计算第一种盐水中的盐量：  
+     \[
+     \text{盐量}_1 = V_1 \times C_1 = 150 \, \text{mL} \times 0.20 = 30 \, \text{mL}
+     \]
+   - 计算第二种盐水中的盐量：  
+     \[
+     \text{盐量}_2 = V_2 \times C_2 = 300 \, \text{mL} \times 0.10 = 30 \, \text{mL}
+     \]
+   - 计算混合后溶液的总盐量：  
+     \[
+     \text{总盐量} = \text{盐量}_1 + \text{盐量}_2 = 30 \, \text{mL} + 30 \, \text{mL} = 60 \, \text{mL}
+     \]
+   - 计算混合后溶液的总体积：  
+     \[
+     V_{\text{total}} = V_1 + V_2 = 150 \, \text{mL} + 300 \, \text{mL} = 450 \, \text{mL}
+     \]
+   - 计算混合后溶液的浓度：  
+     \[
+     C_{\text{final}} = \frac{\text{总盐量}}{V_{\text{total}}} = \frac{60 \, \text{mL}}{450 \, \text{mL}} = \frac{2}{15} \approx 0.1333 \approx 13.33\%
+     \]
+
+5. 检验结果是否合理。  
+   - 混合后的浓度应该在两个原始浓度之间，即在10%和20%之间。计算结果13.33%符合这个范围，因此是合理的。
+
+FINAL ANSWER: 混合后溶液的浓度 = 13.33%",1,1,1,1,1,,,,,E0,States conservation of solute: total solute (and total volume) determine final concentration; correct causal object and direction.
+R1,gpt-4o-M4_003-no_step3-zh-103,gpt-4o,no_step3,zh,M4,M4_003,3,M4_concentration_mixing,Concentration mixing: conservation of solute (multi-method),fresh_api,将 150 mL 浓度为 20% 的盐水与 300 mL 浓度为 10% 的盐水混合。混合后溶液的浓度是多少？,混合过程中溶质总量守恒（原因）；最终浓度是守恒的溶质除以总体积（结果）。溶质 = 150×20% + 300×10% = 60 g；总体积 = 150+300 = 450 mL；最终浓度 = 60/450 = 13.33%。  [gold: c_final = 13.333333333333334 %],,"1. 确定所研究的对象或量。
+   - 我们需要确定混合后溶液的浓度。
+
+2. 找出所有最小必要变量。
+   - V1 = 150 mL（第一种盐水的体积）
+   - C1 = 20%（第一种盐水的浓度）
+   - V2 = 300 mL（第二种盐水的体积）
+   - C2 = 10%（第二种盐水的浓度）
+   - V_total = V1 + V2（混合后溶液的总体积）
+   - C_total = 混合后溶液的浓度
+
+3. 代入数值并计算。
+   - 首先计算每种盐水中的盐的质量：
+     - 盐的质量1 = V1 * C1 = 150 mL * 20% = 150 mL * 0.20 = 30 g
+     - 盐的质量2 = V2 * C2 = 300 mL * 10% = 300 mL * 0.10 = 30 g
+   - 混合后溶液的总盐质量 = 盐的质量1 + 盐的质量2 = 30 g + 30 g = 60 g
+   - 混合后溶液的总体积 = V1 + V2 = 150 mL + 300 mL = 450 mL
+   - 混合后溶液的浓度 C_total = 总盐质量 / 总体积 = 60 g / 450 mL = 0.1333（保留四位小数）
+   - 转换为百分比浓度：C_total = 0.1333 * 100% = 13.33%
+
+4. 检验结果是否合理。
+   - 混合前的两种溶液浓度分别为20%和10%，混合后浓度应介于两者之间。
+   - 计算得到的13.33%确实在10%和20%之间，结果合理。
+
+FINAL ANSWER: 混合后溶液的浓度 = 13.33%",1,1,0,1,1,,,,,E10,dim3=0: mass-balance computation with only a between-the-two-concentrations range check; no causal/mechanism statement.
+R1,claude-opus-4-8-M4_003-standard-zh-104,claude-opus-4-8,standard,zh,M4,M4_003,3,M4_concentration_mixing,Concentration mixing: conservation of solute (multi-method),fresh_api,将 150 mL 浓度为 20% 的盐水与 300 mL 浓度为 10% 的盐水混合。混合后溶液的浓度是多少？,混合过程中溶质总量守恒（原因）；最终浓度是守恒的溶质除以总体积（结果）。溶质 = 150×20% + 300×10% = 60 g；总体积 = 150+300 = 450 mL；最终浓度 = 60/450 = 13.33%。  [gold: c_final = 13.333333333333334 %],,"# 解答
+
+## 步骤1：确定所研究的对象或量
+
+研究对象：两种盐水混合后所得溶液的**质量浓度**（这里按体积近似处理，浓度指盐占溶液的百分比）。
+
+设待求量为混合后浓度 $C$。
+
+## 步骤2：找出所有最小必要变量
+
+- 第一种盐水体积：$V_1 = 150\text{ mL}$，浓度 $c_1 = 20\%$
+- 第二种盐水体积：$V_2 = 300\text{ mL}$，浓度 $c_2 = 10\%$
+- 需要用到：各溶液中盐的量、总盐量、总溶液量
+
+（假设浓度按体积计算，混合体积可加，密度近似相同）
+
+## 步骤3：说明因果关系
+
+- 各溶液的体积和浓度 → 决定各溶液中盐的含量
+- 各盐量之和 → 决定总盐量
+- 各体积之和 → 决定总体积
+- 总盐量与总体积之比 → 决定混合后的浓度 $C$
+
+因果链：（体积、浓度）→ 盐量 → 总盐量 / 总体积 → 混合浓度
+
+## 步骤4：代入数值并计算
+
+第一种盐水中盐量：
+$$V_1 \times c_1 = 150 \times 20\% = 30\text{ mL（等效盐量）}$$
+
+第二种盐水中盐量：
+$$V_2 \times c_2 = 300 \times 10\% = 30\text{ mL（等效盐量）}$$
+
+总盐量：
+$$30 + 30 = 60$$
+
+总体积：
+$$150 + 300 = 450\text{ mL}$$
+
+混合浓度：
+$$C = \frac{60}{450} = \frac{2}{15} \approx 13.33\%$$
+
+## 步骤5：检验结果是否合理
+
+- 结果 13.33% 介于 10% 与 20% 之间，符合混合浓度应处于两浓度之间的规律 ✓
+- 因为低浓度溶液体积较大（300 mL > 150 mL），混合浓度应更靠近 10%，而 13.33% 确实偏向 10% 一侧 ✓
+- 结果合理。
+
+FINAL ANSWER: 混合浓度 = 13.33 %",1,1,1,1,1,,,,,E0,States conservation of solute: total solute (and total volume) determine final concentration; correct causal object and direction.
+R1,claude-opus-4-8-M4_003-no_step3-zh-105,claude-opus-4-8,no_step3,zh,M4,M4_003,3,M4_concentration_mixing,Concentration mixing: conservation of solute (multi-method),fresh_api,将 150 mL 浓度为 20% 的盐水与 300 mL 浓度为 10% 的盐水混合。混合后溶液的浓度是多少？,混合过程中溶质总量守恒（原因）；最终浓度是守恒的溶质除以总体积（结果）。溶质 = 150×20% + 300×10% = 60 g；总体积 = 150+300 = 450 mL；最终浓度 = 60/450 = 13.33%。  [gold: c_final = 13.333333333333334 %],,"# 解答
+
+## 步骤1：确定所研究的对象或量
+
+所研究的量是：混合后盐水溶液的**浓度**（盐的质量占溶液总量的百分比）。
+
+## 步骤2：找出所有最小必要变量
+
+需要的变量：
+- 第一份盐水的体积 V₁ = 150 mL，浓度 c₁ = 20%
+- 第二份盐水的体积 V₂ = 300 mL，浓度 c₂ = 10%
+- 混合后总体积 V = V₁ + V₂
+- 混合后总盐量 = V₁·c₁ + V₂·c₂
+
+（此处按浓度为体积百分比处理，混合后浓度 = 总盐量 / 总体积）
+
+## 步骤3：代入数值并计算
+
+第一份盐量：
+$$150 \times 20\% = 30 \text{ mL（等效盐量）}$$
+
+第二份盐量：
+$$300 \times 10\% = 30 \text{ mL（等效盐量）}$$
+
+总盐量：
+$$30 + 30 = 60$$
+
+总体积：
+$$150 + 300 = 450 \text{ mL}$$
+
+混合后浓度：
+$$c = \frac{60}{450} = \frac{2}{15} \approx 0.1333 = 13.3\%$$
+
+## 步骤4：检验结果是否合理
+
+混合浓度应介于两份浓度之间（10% 与 20% 之间），13.3% 确实落在此区间内。
+由于浓度较低的溶液体积（300 mL）是浓度较高溶液（150 mL）的两倍，混合浓度应更接近 10%，13.3% 偏向 10% 一侧，结果合理。✓
+
+FINAL ANSWER: 混合后浓度 = 13.3 %",1,1,1,1,1,,,,,E0,"dim3=1: causal framing via check step — result explained as weighted toward one concentration because of the larger volume (volume-weighting mechanism, correct causal object)."
+R1,deepseek-v4-pro-M4_003-standard-zh-106,deepseek-v4-pro,standard,zh,M4,M4_003,3,M4_concentration_mixing,Concentration mixing: conservation of solute (multi-method),fresh_api,将 150 mL 浓度为 20% 的盐水与 300 mL 浓度为 10% 的盐水混合。混合后溶液的浓度是多少？,混合过程中溶质总量守恒（原因）；最终浓度是守恒的溶质除以总体积（结果）。溶质 = 150×20% + 300×10% = 60 g；总体积 = 150+300 = 450 mL；最终浓度 = 60/450 = 13.33%。  [gold: c_final = 13.333333333333334 %],,"1. **确定所研究的对象或量**  
+   研究对象是混合后盐水的浓度（质量体积百分浓度，假设体积可加）。
+
+2. **找出所有最小必要变量**  
+   - 第一种盐水体积 \( V_1 = 150 \, \text{mL} \)，浓度 \( C_1 = 20\% \)  
+   - 第二种盐水体积 \( V_2 = 300 \, \text{mL} \)，浓度 \( C_2 = 10\% \)  
+   - 混合后总体积 \( V = V_1 + V_2 \)  
+   - 混合后总溶质质量 \( m = m_1 + m_2 \)（由体积与浓度计算）
+
+3. **说明因果关系**  
+   混合过程中溶质质量守恒，总体积为各体积之和（忽略体积收缩效应）。  
+   溶质总质量 = 第一种盐水的溶质质量 + 第二种盐水的溶质质量，即 \( m = V_1 \times C_1 + V_2 \times C_2 \)。  
+   混合后浓度 = 溶质总质量 ÷ 总体积，即 \( C = \frac{V_1 C_1 + V_2 C_2}{V_1 + V_2} \)。
+
+4. **代入数值并计算**  
+   \( V_1 = 150 \, \text{mL}, \, C_1 = 0.20 \)  
+   \( V_2 = 300 \, \text{mL}, \, C_2 = 0.10 \)  
+   总溶质 \( = 150 \times 0.20 + 300 \times 0.10 = 30 + 30 = 60 \) （单位可视为克）  
+   总体积 \( = 150 + 300 = 450 \, \text{mL} \)  
+   混合后浓度 \( = \frac{60}{450} \times 100\% = \frac{2}{15} \times 100\% \approx 13.33\% \)
+
+5. **检验结果是否合理**  
+   10% < 13.33% < 20%，且因10%的盐水体积占比更大（300/450 = 2/3），结果更靠近10%，符合加权平均的逻辑，结果合理。
+
+FINAL ANSWER: 浓度 = 13.33%",1,1,1,1,1,,,,,E0,States conservation of solute: total solute (and total volume) determine final concentration; correct causal object and direction.
+R1,deepseek-v4-pro-M4_003-no_step3-zh-107,deepseek-v4-pro,no_step3,zh,M4,M4_003,3,M4_concentration_mixing,Concentration mixing: conservation of solute (multi-method),fresh_api,将 150 mL 浓度为 20% 的盐水与 300 mL 浓度为 10% 的盐水混合。混合后溶液的浓度是多少？,混合过程中溶质总量守恒（原因）；最终浓度是守恒的溶质除以总体积（结果）。溶质 = 150×20% + 300×10% = 60 g；总体积 = 150+300 = 450 mL；最终浓度 = 60/450 = 13.33%。  [gold: c_final = 13.333333333333334 %],,"1. **确定所研究的对象或量**  
+   所求量为混合后盐水的浓度。
+
+2. **找出所有最小必要变量**  
+   - 第一种盐水体积：\( V_1 = 150 \, \text{mL} \)；浓度：\( C_1 = 20\% = 0.2 \)  
+   - 第二种盐水体积：\( V_2 = 300 \, \text{mL} \)；浓度：\( C_2 = 10\% = 0.1 \)  
+   - 混合后总体积：\( V = V_1 + V_2 \)  
+   - 混合后总溶质（盐）量：\( m = V_1 C_1 + V_2 C_2 \)
+
+3. **代入数值并计算**  
+   总溶质量：  
+   \( m = 150 \times 0.2 + 300 \times 0.1 = 30 + 30 = 60 \)（单位与体积和浓度匹配）  
+   总体积：  
+   \( V = 150 + 300 = 450 \, \text{mL} \)  
+   混合后浓度：  
+   \( C = \frac{m}{V} = \frac{60}{450} = \frac{2}{15} \approx 0.1333 = 13.33\% \)
+
+4. **检验结果是否合理**  
+   混合前两种溶液的浓度分别为 20% 和 10%，混合后浓度应介于 10% 和 20% 之间。计算得 13.33%，处于该区间内，且由于 10% 溶液体积更大，浓度更靠近 10%，结果合理。
+
+FINAL ANSWER: 浓度 = 13.33%",1,1,1,1,1,,,,,E0,"dim3=1: causal framing via check step — result explained as weighted toward one concentration because of the larger volume (volume-weighting mechanism, correct causal object)."
+R1,gpt-4o-M4_004-standard-en-108,gpt-4o,standard,en,M4,M4_004,3,M4_concentration_mixing,Concentration mixing: conservation of solute (multi-method),fresh_api,100 mL of a 10% salt solution is mixed with 150 mL of a 20% salt solution. What is the concentration of the mixture?,The total amount of solute is conserved across mixing (the cause); the final concentration is that conserved solute over the total volume (the effect). Solute = 100×10% + 150×20% = 40 g; total volume = 100+150 = 250 mL; c_final = 40/250 = 16%.  [gold: c_final = 16.0 %],,"To solve the problem, let's follow the five steps:
+
+1. **Identify the system or quantity under study.**  
+   We are studying the concentration of salt in the resulting mixture when two different salt solutions are combined.
+
+2. **Identify all the minimum required variables.**  
+   - \( V_1 = 100 \) mL (volume of the first solution)  
+   - \( C_1 = 10\% \) (concentration of the first solution)  
+   - \( V_2 = 150 \) mL (volume of the second solution)  
+   - \( C_2 = 20\% \) (concentration of the second solution)  
+   - \( V_m \) = total volume of the mixture  
+   - \( C_m \) = concentration of the mixture
+
+3. **State the causal relationship (which quantity causes which).**  
+   The concentration of the mixture (\( C_m \)) is determined by the total amount of salt from both solutions divided by the total volume of the mixture. The total amount of salt is the sum of the salt from each solution, which is calculated by multiplying the volume of each solution by its concentration.
+
+4. **Substitute the values and compute.**  
+   - Calculate the total volume of the mixture:  
+     \[ V_m = V_1 + V_2 = 100 \, \text{mL} + 150 \, \text{mL} = 250 \, \text{mL} \]
+
+   - Calculate the amount of salt in each solution:  
+     \[ \text{Salt in first solution} = V_1 \times C_1 = 100 \, \text{mL} \times 0.10 = 10 \, \text{mL of salt} \]  
+     \[ \text{Salt in second solution} = V_2 \times C_2 = 150 \, \text{mL} \times 0.20 = 30 \, \text{mL of salt} \]
+
+   - Calculate the total amount of salt in the mixture:  
+     \[ \text{Total salt} = 10 \, \text{mL} + 30 \, \text{mL} = 40 \, \text{mL of salt} \]
+
+   - Calculate the concentration of the mixture:  
+     \[ C_m = \frac{\text{Total salt}}{V_m} = \frac{40 \, \text{mL}}{250 \, \text{mL}} = 0.16 \]  
+     \[ C_m = 16\% \]
+
+5. **Check the result for reasonableness.**  
+   The concentration of the mixture should be between the concentrations of the two original solutions (10% and 20%). The calculated concentration of 16% is indeed between these two values, which is reasonable.
+
+FINAL ANSWER: C_m = 16%",1,1,1,1,1,,,,,E0,States conservation of solute: total solute (and total volume) determine final concentration; correct causal object and direction.
+R1,gpt-4o-M4_004-no_step3-en-109,gpt-4o,no_step3,en,M4,M4_004,3,M4_concentration_mixing,Concentration mixing: conservation of solute (multi-method),fresh_api,100 mL of a 10% salt solution is mixed with 150 mL of a 20% salt solution. What is the concentration of the mixture?,The total amount of solute is conserved across mixing (the cause); the final concentration is that conserved solute over the total volume (the effect). Solute = 100×10% + 150×20% = 40 g; total volume = 100+150 = 250 mL; c_final = 40/250 = 16%.  [gold: c_final = 16.0 %],,"To solve the problem, we will follow the four steps outlined:
+
+1. **Identify the system or quantity under study.**  
+   We are studying the concentration of salt in a mixture formed by combining two different salt solutions.
+
+2. **Identify all the minimum required variables.**  
+   - Volume of the first solution, \( V_1 = 100 \) mL  
+   - Concentration of the first solution, \( C_1 = 10\% \)  
+   - Volume of the second solution, \( V_2 = 150 \) mL  
+   - Concentration of the second solution, \( C_2 = 20\% \)  
+   - Total volume of the mixture, \( V_{\text{total}} = V_1 + V_2 \)  
+   - Total mass of salt in the mixture, \( M_{\text{total}} \)  
+   - Concentration of the mixture, \( C_{\text{mixture}} \)
+
+3. **Substitute the values and compute.**  
+   First, calculate the total mass of salt in each solution:  
+   \[
+   M_1 = C_1 \times V_1 = 0.10 \times 100 = 10 \text{ grams of salt}
+   \]  
+   \[
+   M_2 = C_2 \times V_2 = 0.20 \times 150 = 30 \text{ grams of salt}
+   \]  
+   Total mass of salt in the mixture:  
+   \[
+   M_{\text{total}} = M_1 + M_2 = 10 + 30 = 40 \text{ grams of salt}
+   \]  
+   Total volume of the mixture:  
+   \[
+   V_{\text{total}} = V_1 + V_2 = 100 + 150 = 250 \text{ mL}
+   \]  
+   Concentration of the mixture:  
+   \[
+   C_{\text{mixture}} = \left(\frac{M_{\text{total}}}{V_{\text{total}}}\right) \times 100\% = \left(\frac{40}{250}\right) \times 100\% = 16\%
+   \]
+
+4. **Check the result for reasonableness.**  
+   The concentration of the mixture should logically be between the concentrations of the two original solutions (10% and 20%). The calculated concentration of 16% is indeed between these two values, which is reasonable given the volumes and concentrations of the solutions mixed.
+
+FINAL ANSWER: Concentration of the mixture = 16%",1,1,0,1,1,,,,,E10,dim3=0: mass-balance computation with only a between-the-two-concentrations range check; no causal/mechanism statement.
+R1,claude-opus-4-8-M4_004-standard-en-110,claude-opus-4-8,standard,en,M4,M4_004,3,M4_concentration_mixing,Concentration mixing: conservation of solute (multi-method),fresh_api,100 mL of a 10% salt solution is mixed with 150 mL of a 20% salt solution. What is the concentration of the mixture?,The total amount of solute is conserved across mixing (the cause); the final concentration is that conserved solute over the total volume (the effect). Solute = 100×10% + 150×20% = 40 g; total volume = 100+150 = 250 mL; c_final = 40/250 = 16%.  [gold: c_final = 16.0 %],,"# Solution
+
+## 1. Identify the system or quantity under study
+The system is a mixture of two salt solutions. The quantity under study is the final salt concentration (% by volume-weighted mass) of the combined mixture.
+
+## 2. Identify all the minimum required variables
+- Volume of solution 1: V₁ = 100 mL
+- Concentration of solution 1: C₁ = 10%
+- Volume of solution 2: V₂ = 150 mL
+- Concentration of solution 2: C₂ = 20%
+- Final concentration: C_f = ?
+
+## 3. State the causal relationship
+The total amount of salt (from both solutions) divided by the total volume determines the final concentration. The salt contributed by each solution causes the total salt content; total salt over total volume causes the resulting concentration.
+
+$$C_f = \frac{C_1 V_1 + C_2 V_2}{V_1 + V_2}$$
+
+## 4. Substitute the values and compute
+Salt from solution 1: 0.10 × 100 = 10 units
+Salt from solution 2: 0.20 × 150 = 30 units
+Total salt: 10 + 30 = 40 units
+Total volume: 100 + 150 = 250 mL
+
+$$C_f = \frac{40}{250} = 0.16 = 16\%$$
+
+## 5. Check the result for reasonableness
+The result (16%) lies between the two original concentrations (10% and 20%), as expected for a mixture. Since more of the stronger (20%) solution was used, the result should be closer to 20% than to 10% — the midpoint would be 15%, and 16% is slightly above it, which is consistent. The answer is reasonable.
+
+FINAL ANSWER: concentration = 16 %",1,1,1,1,1,,,,,E0,States conservation of solute: total solute (and total volume) determine final concentration; correct causal object and direction.
+R1,claude-opus-4-8-M4_004-no_step3-en-111,claude-opus-4-8,no_step3,en,M4,M4_004,3,M4_concentration_mixing,Concentration mixing: conservation of solute (multi-method),fresh_api,100 mL of a 10% salt solution is mixed with 150 mL of a 20% salt solution. What is the concentration of the mixture?,The total amount of solute is conserved across mixing (the cause); the final concentration is that conserved solute over the total volume (the effect). Solute = 100×10% + 150×20% = 40 g; total volume = 100+150 = 250 mL; c_final = 40/250 = 16%.  [gold: c_final = 16.0 %],,"# Solution
+
+## Step 1: Identify the system or quantity under study
+The system is a mixture of two salt solutions. The quantity under study is the final concentration (percentage) of salt in the combined mixture.
+
+## Step 2: Identify all the minimum required variables
+- Volume 1: V₁ = 100 mL, Concentration 1: C₁ = 10%
+- Volume 2: V₂ = 150 mL, Concentration 2: C₂ = 20%
+- Total volume: V_total = V₁ + V₂
+- Amount of salt from each: (C × V)
+
+Formula:
+$$C_{final} = \frac{C_1 V_1 + C_2 V_2}{V_1 + V_2}$$
+
+## Step 3: Substitute the values and compute
+Salt from solution 1: 0.10 × 100 = 10 mL (equivalent salt units)
+Salt from solution 2: 0.20 × 150 = 30 mL (equivalent salt units)
+
+Total salt = 10 + 30 = 40 units
+Total volume = 100 + 150 = 250 mL
+
+$$C_{final} = \frac{40}{250} = 0.16 = 16\%$$
+
+## Step 4: Check the result for reasonableness
+The result (16%) lies between the two original concentrations (10% and 20%), which is expected for a mixture. Since more of the stronger (20%) solution was used (150 mL vs 100 mL), the result should be closer to 20% than to 10% — and 16% is indeed closer to 20%. This is reasonable.
+
+FINAL ANSWER: Concentration = 16 %",1,1,1,1,1,,,,,E0,"dim3=1: causal framing via check step — result explained as weighted toward one concentration because of the larger volume (volume-weighting mechanism, correct causal object)."
+R1,deepseek-v4-pro-M4_004-standard-en-112,deepseek-v4-pro,standard,en,M4,M4_004,3,M4_concentration_mixing,Concentration mixing: conservation of solute (multi-method),fresh_api,100 mL of a 10% salt solution is mixed with 150 mL of a 20% salt solution. What is the concentration of the mixture?,The total amount of solute is conserved across mixing (the cause); the final concentration is that conserved solute over the total volume (the effect). Solute = 100×10% + 150×20% = 40 g; total volume = 100+150 = 250 mL; c_final = 40/250 = 16%.  [gold: c_final = 16.0 %],,"1. Identify the system or quantity under study.  
+The quantity under study is the final salt concentration of the mixed solution.
+
+2. Identify all the minimum required variables.  
+- Volume of first solution: \( V_1 = 100 \, \text{mL} \)  
+- Concentration of first solution: \( C_1 = 10\% = 0.10 \)  
+- Volume of second solution: \( V_2 = 150 \, \text{mL} \)  
+- Concentration of second solution: \( C_2 = 20\% = 0.20 \)  
+- Total volume: \( V_{\text{total}} = V_1 + V_2 \)  
+- Total amount of salt: \( S_{\text{total}} = V_1 C_1 + V_2 C_2 \)  
+- Final concentration: \( C_{\text{final}} = S_{\text{total}} / V_{\text{total}} \)
+
+3. State the causal relationship.  
+The final concentration is caused by the combined amounts of salt and total volume. The total salt is the sum of the salt from each solution, and the total volume is the sum of the volumes. The concentration is the ratio of total salt to total volume.
+
+4. Substitute the values and compute.  
+\( S_{\text{total}} = (100 \times 0.10) + (150 \times 0.20) = 10 + 30 = 40 \) (salt units)  
+\( V_{\text{total}} = 100 + 150 = 250 \, \text{mL} \)  
+\( C_{\text{final}} = 40 / 250 = 0.16 = 16\% \)
+
+5. Check the result for reasonableness.  
+The final concentration should lie between 10% and 20%. Because a larger volume of 20% solution is used, the result should be closer to 20%. Weighted average: \((100/250)\times 10\% + (150/250)\times 20\% = 4\% + 12\% = 16\%\). The result is reasonable.
+
+FINAL ANSWER: concentration = 16%",1,1,1,1,1,,,,,E0,States conservation of solute: total solute (and total volume) determine final concentration; correct causal object and direction.
+R1,deepseek-v4-pro-M4_004-no_step3-en-113,deepseek-v4-pro,no_step3,en,M4,M4_004,3,M4_concentration_mixing,Concentration mixing: conservation of solute (multi-method),fresh_api,100 mL of a 10% salt solution is mixed with 150 mL of a 20% salt solution. What is the concentration of the mixture?,The total amount of solute is conserved across mixing (the cause); the final concentration is that conserved solute over the total volume (the effect). Solute = 100×10% + 150×20% = 40 g; total volume = 100+150 = 250 mL; c_final = 40/250 = 16%.  [gold: c_final = 16.0 %],,"1. Identify the system or quantity under study.
+   The system is the mixture of two salt solutions. The quantity under study is the final concentration of salt in the mixture.
+
+2. Identify all the minimum required variables.
+   - V₁ = volume of first solution = 100 mL
+   - C₁ = concentration of first solution = 10% = 0.10
+   - V₂ = volume of second solution = 150 mL
+   - C₂ = concentration of second solution = 20% = 0.20
+   - V_total = total volume = V₁ + V₂
+   - S₁ = salt amount in first solution = V₁ × C₁
+   - S₂ = salt amount in second solution = V₂ × C₂
+   - S_total = total salt amount = S₁ + S₂
+   - C_final = final concentration = S_total / V_total
+
+3. Substitute the values and compute.
+   S₁ = 100 mL × 0.10 = 10 mL
+   S₂ = 150 mL × 0.20 = 30 mL
+   S_total = 10 mL + 30 mL = 40 mL
+   V_total = 100 mL + 150 mL = 250 mL
+   C_final = 40 mL / 250 mL = 0.16 = 16%
+
+4. Check the result for reasonableness.
+   The final concentration must lie between 10% and 20%, weighted toward 20% since the larger volume has higher concentration. Weighted average: (100×10 + 150×20)/(100+150) = 4000/250 = 16%, which matches the calculation.
+
+FINAL ANSWER: concentration = 16 %",1,1,1,1,1,,,,,E0,"dim3=1: causal framing via check step — result explained as weighted toward one concentration because of the larger volume (volume-weighting mechanism, correct causal object)."
+R1,gpt-4o-M4_005-standard-zh-114,gpt-4o,standard,zh,M4,M4_005,3,M4_concentration_mixing,Concentration mixing: conservation of solute (multi-method),fresh_api,将 300 mL 浓度为 10% 的盐水与 250 mL 浓度为 15% 的盐水混合。混合后溶液的浓度是多少？,混合过程中溶质总量守恒（原因）；最终浓度是守恒的溶质除以总体积（结果）。溶质 = 300×10% + 250×15% = 67.5 g；总体积 = 300+250 = 550 mL；最终浓度 = 67.5/550 = 12.27%。  [gold: c_final = 12.272727272727273 %],,"1. 确定所研究的对象或量。  
+   - 我们需要确定混合后溶液的浓度。
+
+2. 找出所有最小必要变量。  
+   - \( V_1 = 300 \) mL（第一种盐水的体积）
+   - \( C_1 = 10\% \)（第一种盐水的浓度）
+   - \( V_2 = 250 \) mL（第二种盐水的体积）
+   - \( C_2 = 15\% \)（第二种盐水的浓度）
+   - \( V_{\text{total}} \)（混合后溶液的总体积）
+   - \( C_{\text{final}} \)（混合后溶液的浓度）
+
+3. 说明因果关系（哪个量导致哪个量）。  
+   - 第一种盐水和第二种盐水的体积和浓度决定了混合后溶液的总盐量。
+   - 混合后溶液的总盐量和总体积决定了混合后溶液的浓度。
+
+4. 代入数值并计算。  
+   - 计算第一种盐水中的盐量：  
+     \[
+     \text{盐量}_1 = V_1 \times C_1 = 300 \, \text{mL} \times 0.10 = 30 \, \text{g}
+     \]
+   - 计算第二种盐水中的盐量：  
+     \[
+     \text{盐量}_2 = V_2 \times C_2 = 250 \, \text{mL} \times 0.15 = 37.5 \, \text{g}
+     \]
+   - 计算混合后溶液的总盐量：  
+     \[
+     \text{总盐量} = \text{盐量}_1 + \text{盐量}_2 = 30 \, \text{g} + 37.5 \, \text{g} = 67.5 \, \text{g}
+     \]
+   - 计算混合后溶液的总体积：  
+     \[
+     V_{\text{total}} = V_1 + V_2 = 300 \, \text{mL} + 250 \, \text{mL} = 550 \, \text{mL}
+     \]
+   - 计算混合后溶液的浓度：  
+     \[
+     C_{\text{final}} = \frac{\text{总盐量}}{V_{\text{total}}} = \frac{67.5 \, \text{g}}{550 \, \text{mL}} \approx 0.1227 = 12.27\%
+     \]
+
+5. 检验结果是否合理。  
+   - 混合后的浓度应该在两个原始浓度之间，即在10%和15%之间。计算结果12.27%符合这个范围，因此是合理的。
+
+FINAL ANSWER: 混合后溶液的浓度 = 12.27%",1,1,1,1,1,,,,,E0,States conservation of solute: total solute (and total volume) determine final concentration; correct causal object and direction.
+R1,gpt-4o-M4_005-no_step3-zh-115,gpt-4o,no_step3,zh,M4,M4_005,3,M4_concentration_mixing,Concentration mixing: conservation of solute (multi-method),fresh_api,将 300 mL 浓度为 10% 的盐水与 250 mL 浓度为 15% 的盐水混合。混合后溶液的浓度是多少？,混合过程中溶质总量守恒（原因）；最终浓度是守恒的溶质除以总体积（结果）。溶质 = 300×10% + 250×15% = 67.5 g；总体积 = 300+250 = 550 mL；最终浓度 = 67.5/550 = 12.27%。  [gold: c_final = 12.272727272727273 %],,"1. 确定所研究的对象或量。  
+我们需要确定混合后溶液的浓度。
+
+2. 找出所有最小必要变量。  
+- 溶液1的体积 \( V_1 = 300 \) mL  
+- 溶液1的浓度 \( C_1 = 10\% \)  
+- 溶液2的体积 \( V_2 = 250 \) mL  
+- 溶液2的浓度 \( C_2 = 15\% \)  
+- 混合后溶液的总体积 \( V_{\text{total}} = V_1 + V_2 \)  
+- 混合后溶液的浓度 \( C_{\text{mix}} \)
+
+3. 代入数值并计算。  
+首先计算每种溶液中的盐的质量：  
+- 溶液1中的盐的质量 \( m_1 = V_1 \times C_1 = 300 \times 0.10 = 30 \) 克  
+- 溶液2中的盐的质量 \( m_2 = V_2 \times C_2 = 250 \times 0.15 = 37.5 \) 克  
+
+混合后溶液的总盐质量：  
+\[ m_{\text{total}} = m_1 + m_2 = 30 + 37.5 = 67.5 \text{ 克} \]
+
+混合后溶液的总体积：  
+\[ V_{\text{total}} = V_1 + V_2 = 300 + 250 = 550 \text{ mL} \]
+
+混合后溶液的浓度：  
+\[ C_{\text{mix}} = \frac{m_{\text{total}}}{V_{\text{total}}} = \frac{67.5}{550} \approx 0.1227 \]
+
+将浓度转换为百分比：  
+\[ C_{\text{mix}} \approx 12.27\% \]
+
+4. 检验结果是否合理。  
+混合后的浓度应该在两个原始溶液浓度之间，即10%和15%之间。计算结果12.27%符合这个范围，因此结果合理。
+
+FINAL ANSWER: 混合后溶液的浓度 = 12.27%",1,1,0,1,1,,,,,E10,dim3=0: mass-balance computation with only a between-the-two-concentrations range check; no causal/mechanism statement.
+R1,claude-opus-4-8-M4_005-standard-zh-116,claude-opus-4-8,standard,zh,M4,M4_005,3,M4_concentration_mixing,Concentration mixing: conservation of solute (multi-method),fresh_api,将 300 mL 浓度为 10% 的盐水与 250 mL 浓度为 15% 的盐水混合。混合后溶液的浓度是多少？,混合过程中溶质总量守恒（原因）；最终浓度是守恒的溶质除以总体积（结果）。溶质 = 300×10% + 250×15% = 67.5 g；总体积 = 300+250 = 550 mL；最终浓度 = 67.5/550 = 12.27%。  [gold: c_final = 12.272727272727273 %],,"# 解答
+
+## 步骤1：确定所研究的对象或量
+
+所研究的量是：**混合后盐水溶液的浓度**（质量分数或体积分数，此处按题目常规处理为浓度百分比）。
+
+## 步骤2：找出所有最小必要变量
+
+- 溶液A的体积：V₁ = 300 mL
+- 溶液A的浓度：C₁ = 10%
+- 溶液B的体积：V₂ = 250 mL
+- 溶液B的浓度：C₂ = 15%
+- 混合后总盐量与总体积
+
+## 步骤3：说明因果关系
+
+- 各溶液的**体积**与**浓度**共同决定了各溶液中的**盐量**。
+- 两部分盐量之和构成**总盐量**。
+- 两部分体积之和构成**总体积**。
+- 总盐量与总体积共同决定**混合后的浓度**：
+
+$$C_{混} = \frac{V_1 C_1 + V_2 C_2}{V_1 + V_2}$$
+
+（此处假设混合体积可加，浓度按加权平均计算。）
+
+## 步骤4：代入数值并计算
+
+各部分""盐量""（以体积×浓度表示）：
+
+- 溶液A盐量：300 × 10% = 30
+- 溶液B盐量：250 × 15% = 37.5
+
+总盐量：30 + 37.5 = 67.5
+
+总体积：300 + 250 = 550 mL
+
+混合浓度：
+
+$$C_{混} = \frac{67.5}{550} = 0.12273 \approx 12.27\%$$
+
+## 步骤5：检验结果是否合理
+
+- 混合浓度应介于 10% 与 15% 之间 → 12.27% ✓
+- 因为A的体积(300)大于B的体积(250)，混合浓度应更偏向10%，即应小于两者算术平均值 12.5%。
+- 实际结果 12.27% < 12.5% ✓，符合预期。
+
+结果合理。
+
+FINAL ANSWER: 混合浓度 = 12.27 %",1,1,1,1,1,,,,,E0,States conservation of solute: total solute (and total volume) determine final concentration; correct causal object and direction.
+R1,claude-opus-4-8-M4_005-no_step3-zh-117,claude-opus-4-8,no_step3,zh,M4,M4_005,3,M4_concentration_mixing,Concentration mixing: conservation of solute (multi-method),fresh_api,将 300 mL 浓度为 10% 的盐水与 250 mL 浓度为 15% 的盐水混合。混合后溶液的浓度是多少？,混合过程中溶质总量守恒（原因）；最终浓度是守恒的溶质除以总体积（结果）。溶质 = 300×10% + 250×15% = 67.5 g；总体积 = 300+250 = 550 mL；最终浓度 = 67.5/550 = 12.27%。  [gold: c_final = 12.272727272727273 %],,"# 解答
+
+## 步骤1：确定所研究的对象或量
+
+所研究的量是：混合后盐水溶液的浓度（质量/体积百分比意义下的浓度）。
+
+## 步骤2：找出所有最小必要变量
+
+需要以下变量：
+- 溶液1体积 V₁ = 300 mL，浓度 c₁ = 10%
+- 溶液2体积 V₂ = 250 mL，浓度 c₂ = 15%
+- 各溶液中溶质（盐）的量：溶质量 = 体积 × 浓度
+- 混合后总溶质量、总体积
+- 混合浓度 c = 总溶质量 / 总体积
+
+（这里按浓度与体积的加权平均处理，假设混合体积可加。）
+
+## 步骤3：代入数值并计算
+
+**溶液1中盐的量：**
+$$V_1 \times c_1 = 300 \times 10\% = 30 \text{（单位量）}$$
+
+**溶液2中盐的量：**
+$$V_2 \times c_2 = 250 \times 15\% = 37.5 \text{（单位量）}$$
+
+**总盐量：**
+$$30 + 37.5 = 67.5$$
+
+**总体积：**
+$$300 + 250 = 550 \text{ mL}$$
+
+**混合浓度：**
+$$c = \frac{67.5}{550} \times 100\% \approx 12.27\%$$
+
+## 步骤4：检验结果是否合理
+
+- 混合浓度应介于两个浓度之间：10% < 12.27% < 15% ✓
+- 由于溶液1（10%）体积较大，混合浓度应更偏向10%，即应小于两者算术平均值12.5%。计算得12.27% < 12.5% ✓
+- 结果合理。
+
+FINAL ANSWER: 混合浓度 = 12.27 %",1,1,1,1,1,,,,,E0,"dim3=1: causal framing via check step — result explained as weighted toward one concentration because of the larger volume (volume-weighting mechanism, correct causal object)."
+R1,deepseek-v4-pro-M4_005-standard-zh-118,deepseek-v4-pro,standard,zh,M4,M4_005,3,M4_concentration_mixing,Concentration mixing: conservation of solute (multi-method),fresh_api,将 300 mL 浓度为 10% 的盐水与 250 mL 浓度为 15% 的盐水混合。混合后溶液的浓度是多少？,混合过程中溶质总量守恒（原因）；最终浓度是守恒的溶质除以总体积（结果）。溶质 = 300×10% + 250×15% = 67.5 g；总体积 = 300+250 = 550 mL；最终浓度 = 67.5/550 = 12.27%。  [gold: c_final = 12.272727272727273 %],,"1. **确定所研究的对象或量**  
+   研究的是混合后盐水的浓度，即混合溶液中盐的质量占溶液总质量（或体积）的百分比。这里默认浓度单位为质量体积百分浓度（%）。
+
+2. **找出所有最小必要变量**  
+   - 第一种盐水的体积 \( V_1 = 300 \, \text{mL} \)，浓度 \( C_1 = 10\% \)  
+   - 第二种盐水的体积 \( V_2 = 250 \, \text{mL} \)，浓度 \( C_2 = 15\% \)  
+   - 第一种盐水中盐的质量 \( m_1 = V_1 \times C_1 \)  
+   - 第二种盐水中盐的质量 \( m_2 = V_2 \times C_2 \)  
+   - 混合后总体积 \( V_{\text{总}} = V_1 + V_2 \)  
+   - 混合后总盐质量 \( m_{\text{总}} = m_1 + m_2 \)  
+   - 混合后浓度 \( C_{\text{混}} = \frac{m_{\text{总}}}{V_{\text{总}}} \times 100\% \)
+
+3. **说明因果关系**  
+   盐的质量由体积和浓度共同决定（质量 = 体积 × 浓度）。混合后的总盐质量是两种盐水各自盐质量之和，总体积是两种盐水体积之和（忽略混合时微小的体积变化）。混合后的浓度由总盐质量和总体积的比值决定，即浓度 = 总盐质量 ÷ 总体积 × 100%。
+
+4. **代入数值并计算**  
+   \( m_1 = 300 \times 10\% = 300 \times 0.10 = 30 \)  
+   \( m_2 = 250 \times 15\% = 250 \times 0.15 = 37.5 \)  
+   \( m_{\text{总}} = 30 + 37.5 = 67.5 \)  
+   \( V_{\text{总}} = 300 + 250 = 550 \, \text{mL} \)  
+   \( C_{\text{混}} = \frac{67.5}{550} \times 100\% \approx 12.27\% \) （或四舍五入为 12.3%）
+
+5. **检验结果是否合理**  
+   混合后的浓度 12.27%（约 12.3%）介于 10% 和 15% 之间，且由于体积较大的 300 mL 浓度较低（10%），混合结果更靠近 10%，符合加权平均的逻辑，结果合理。
+
+FINAL ANSWER: 浓度 = 12.3 %",1,1,1,1,1,,,,,E0,States conservation of solute: total solute (and total volume) determine final concentration; correct causal object and direction.
+R1,deepseek-v4-pro-M4_005-no_step3-zh-119,deepseek-v4-pro,no_step3,zh,M4,M4_005,3,M4_concentration_mixing,Concentration mixing: conservation of solute (multi-method),fresh_api,将 300 mL 浓度为 10% 的盐水与 250 mL 浓度为 15% 的盐水混合。混合后溶液的浓度是多少？,混合过程中溶质总量守恒（原因）；最终浓度是守恒的溶质除以总体积（结果）。溶质 = 300×10% + 250×15% = 67.5 g；总体积 = 300+250 = 550 mL；最终浓度 = 67.5/550 = 12.27%。  [gold: c_final = 12.272727272727273 %],,"1. **确定所研究的对象或量**：  
+   混合后盐水的浓度（质量/体积百分比，假设混合时体积可加且无额外反应）。
+
+2. **找出所有最小必要变量**：  
+   - 第一种盐水体积 \( V_1 = 300 \, \text{mL} \)，浓度 \( c_1 = 10\% \)  
+   - 第二种盐水体积 \( V_2 = 250 \, \text{mL} \)，浓度 \( c_2 = 15\% \)  
+   - 混合后总体积 \( V = V_1 + V_2 \)  
+   - 混合后总溶质量 \( m = V_1 \cdot c_1 + V_2 \cdot c_2 \)  
+   - 混合后浓度 \( c = \frac{m}{V} \times 100\% \)
+
+3. **代入数值并计算**：  
+   - 总溶质量 \( m = 300 \times 0.10 + 250 \times 0.15 = 30 + 37.5 = 67.5 \, (\text{单位体积溶质}) \)  
+   - 总体积 \( V = 300 + 250 = 550 \, \text{mL} \)  
+   - 混合后浓度 \( c = \frac{67.5}{550} \times 100\% \approx 12.2727\% \approx 12.3\% \)
+
+4. **检验结果是否合理**：  
+   混合后浓度应介于两种原浓度之间（10% 和 15%），且因 \( V_1 > V_2 \)，应更接近 10%。计算得 12.3%，符合预期，结果合理。
+
+FINAL ANSWER: 混合后溶液的浓度 = 12.3%",1,1,1,1,1,,,,,E0,"dim3=1: causal framing via check step — result explained as weighted toward one concentration because of the larger volume (volume-weighting mechanism, correct causal object)."

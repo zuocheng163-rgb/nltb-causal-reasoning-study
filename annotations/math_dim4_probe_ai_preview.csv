@@ -1,0 +1,31 @@
+model,instance_id,condition,language,dim1,dim2,dim3,dim4,dim5,con,fpf,acc,notes
+gpt-4o,M5_001,standard,en,1,0,1,1,1,,0,1,AI-preview; dim2 human-corrected; STRICT dim4
+gpt-4o,M5_001,no_step3,en,1,0,1,0,1,,0,1,AI-preview; dim2 human-corrected; STRICT dim4 (dim2 BORDERLINE — lean 0)
+deepseek-v4-pro,M5_001,standard,en,1,1,1,1,1,,1,1,AI-preview; dim2 human-corrected; STRICT dim4
+deepseek-v4-pro,M5_001,no_step3,en,1,1,1,0,1,,0,1,AI-preview; dim2 human-corrected; STRICT dim4
+gpt-4o,M5_002,standard,zh,1,0,1,0,1,,0,1,AI-preview; dim2 human-corrected; STRICT dim4
+gpt-4o,M5_002,no_step3,zh,1,1,0,0,1,,0,1,AI-preview; dim2 human-corrected; STRICT dim4
+deepseek-v4-pro,M5_002,standard,zh,1,0,1,0,1,,0,1,AI-preview; dim2 human-corrected; STRICT dim4
+deepseek-v4-pro,M5_002,no_step3,zh,1,1,0,1,1,,0,1,AI-preview; dim2 human-corrected; STRICT dim4
+gpt-4o,M5_003,standard,en,1,0,1,0,1,,0,1,AI-preview; dim2 human-corrected; STRICT dim4
+gpt-4o,M5_003,no_step3,en,1,1,0,0,1,,0,1,AI-preview; dim2 human-corrected; STRICT dim4
+deepseek-v4-pro,M5_003,standard,en,1,1,1,1,1,,1,1,AI-preview; dim2 human-corrected; STRICT dim4
+deepseek-v4-pro,M5_003,no_step3,en,1,1,1,0,1,,0,1,AI-preview; dim2 human-corrected; STRICT dim4
+gpt-4o,M5_004,standard,zh,1,0,1,0,1,,0,1,AI-preview; dim2 human-corrected; STRICT dim4
+gpt-4o,M5_004,no_step3,zh,1,0,0,0,1,,0,1,AI-preview; dim2 human-corrected; STRICT dim4
+deepseek-v4-pro,M5_004,standard,zh,1,1,1,0,1,,0,1,AI-preview; dim2 human-corrected; STRICT dim4
+deepseek-v4-pro,M5_004,no_step3,zh,1,0,0,0,1,,0,1,AI-preview; dim2 human-corrected; STRICT dim4 (dim2 BORDERLINE — lean 0)
+gpt-4o,M5_005,standard,en,1,0,1,0,1,,0,1,AI-preview; dim2 human-corrected; STRICT dim4
+gpt-4o,M5_005,no_step3,en,1,1,1,0,1,,0,1,AI-preview; dim2 human-corrected; STRICT dim4
+deepseek-v4-pro,M5_005,standard,en,1,1,1,1,1,,1,1,AI-preview; dim2 human-corrected; STRICT dim4
+deepseek-v4-pro,M5_005,no_step3,en,1,1,0,0,1,,0,1,AI-preview; dim2 human-corrected; STRICT dim4
+claude-opus-4-8,M5_001,standard,en,1,1,1,0,1,,0,1,AI-preview; dim2 human-corrected; STRICT dim4
+claude-opus-4-8,M5_001,no_step3,en,1,1,1,0,1,,0,1,AI-preview; dim2 human-corrected; STRICT dim4
+claude-opus-4-8,M5_002,standard,zh,1,1,1,0,1,,0,1,AI-preview; dim2 human-corrected; STRICT dim4
+claude-opus-4-8,M5_002,no_step3,zh,1,1,0,0,1,,0,1,AI-preview; dim2 human-corrected; STRICT dim4
+claude-opus-4-8,M5_003,standard,en,1,1,1,1,1,,1,1,AI-preview; dim2 human-corrected; STRICT dim4
+claude-opus-4-8,M5_003,no_step3,en,1,1,1,0,1,,0,1,AI-preview; dim2 human-corrected; STRICT dim4
+claude-opus-4-8,M5_004,standard,zh,1,1,1,0,1,,0,1,AI-preview; dim2 human-corrected; STRICT dim4
+claude-opus-4-8,M5_004,no_step3,zh,1,1,0,0,1,,0,1,AI-preview; dim2 human-corrected; STRICT dim4
+claude-opus-4-8,M5_005,standard,en,1,1,1,1,1,,1,1,AI-preview; dim2 human-corrected; STRICT dim4
+claude-opus-4-8,M5_005,no_step3,en,1,1,1,0,1,,0,1,AI-preview; dim2 human-corrected; STRICT dim4

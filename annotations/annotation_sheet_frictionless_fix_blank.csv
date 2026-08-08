@@ -1,0 +1,1335 @@
+annotator,run_id,language,family_id,instance_id,condition,item_problem,gold_causal_chain,irrelevant_vars,model_response,dim1_object,dim2_causalvars,dim3_direction,dim4_deconfound,dim5_chain,cfs_mechanism,cfs_intervention,con,fpf,error_primary,error_secondary,notes
+R1,D1F5_001-zh-DA-FF,zh,D1F5,D1F5_001,distractor_alien,模块 A（质量 4 kg，对接摩擦系数 μ_k = 0.08，连接件长度 290 mm）以 16 N 推模块 B（质量 16 kg），两者都在无摩擦太空中。求 A 的反作用力和各自加速度。哪些数据无关？,F_reaction = 16.0 N; a_A = 4.0 m/s^2; a_B = 1.0 m/s^2,对接摩擦系数 μ_k = 0.08; 连接件长度（290 mm）,"1. 确定所研究的对象/系统。
+
+我们研究的对象是模块 A 和模块 B，它们在无摩擦的太空中相互作用。模块 A 施加一个 16 N 的力在模块 B 上。
+
+2. 找出所有的力并求合力。
+
+对于模块 A：
+- 模块 A 受到模块 B 的反作用力 \( F_{\text{AB}} \)。
+
+对于模块 B：
+- 模块 B 受到模块 A 的作用力 16 N。
+
+由于系统在无摩擦的太空中，摩擦力不影响系统，因此摩擦系数 μ_k = 0.08 是无关数据。
+
+3. 说明因果关系（哪个量导致哪个量）。
+
+模块 A 施加一个 16 N 的力在模块 B 上，导致模块 B 产生加速度。根据牛顿第三定律，模块 B 施加一个大小相等、方向相反的反作用力在模块 A 上，导致模块 A 产生加速度。
+
+4. 代入数值并计算。
+
+对于模块 B：
+- 施加的力 \( F = 16 \, \text{N} \)
+- 模块 B 的质量 \( m_B = 16 \, \text{kg} \)
+- 模块 B 的加速度 \( a_B = \frac{F}{m_B} = \frac{16 \, \text{N}}{16 \, \text{kg}} = 1 \, \text{m/s}^2 \)
+
+对于模块 A：
+- 反作用力 \( F_{\text{AB}} = 16 \, \text{N} \)（根据牛顿第三定律）
+- 模块 A 的质量 \( m_A = 4 \, \text{kg} \)
+- 模块 A 的加速度 \( a_A = \frac{F_{\text{AB}}}{m_A} = \frac{16 \, \text{N}}{4 \, \text{kg}} = 4 \, \text{m/s}^2 \)
+
+5. 检验结果在物理上是否合理。
+
+在无摩擦的太空中，模块 A 和模块 B 之间的相互作用力是相等且反向的，符合牛顿第三定律。计算出的加速度也符合牛顿第二定律，因此结果在物理上是合理的。
+
+FINAL ANSWER: 反作用力 = 16 N; A 的加速度 = 4 m/s²; B 的加速度 = 1 m/s²。",1,1,1,1,1,,,0,,,,
+R1,D1F5_001-zh-DF-FF,zh,D1F5,D1F5_001,distractor_familiar,溜冰者 A（质量 4 kg，冰面动摩擦系数 μ_k = 0.08，冰刀接触长度 290 mm）以 16 N 推溜冰者 B（质量 16 kg），两人都在无摩擦冰面上。求 A 的反作用力和各自加速度。哪些数据无关？,F_reaction = 16.0 N; a_A = 4.0 m/s^2; a_B = 1.0 m/s^2,冰面动摩擦系数 μ_k = 0.08; 冰刀接触长度（290 mm）,"1. 确定所研究的对象/系统。
+
+我们研究的对象是溜冰者 A 和溜冰者 B。两者在无摩擦的冰面上相互作用。
+
+2. 找出所有的力并求合力。
+
+对于溜冰者 A：
+- 溜冰者 A 施加给溜冰者 B 的力 F_AB = 16 N。
+- 根据牛顿第三定律，溜冰者 B 施加给溜冰者 A 的反作用力 F_BA = -16 N。
+
+对于溜冰者 B：
+- 溜冰者 A 施加给溜冰者 B 的力 F_AB = 16 N。
+
+由于冰面无摩擦，冰刀接触长度和动摩擦系数对系统没有影响。
+
+3. 说明因果关系（哪个量导致哪个量）。
+
+溜冰者 A 施加给溜冰者 B 的力 F_AB 导致溜冰者 B 产生加速度。同样，溜冰者 B 施加给溜冰者 A 的反作用力 F_BA 导致溜冰者 A 产生加速度。
+
+4. 代入数值并计算。
+
+对于溜冰者 A：
+- 反作用力 F_BA = -16 N。
+- 根据牛顿第二定律，A 的加速度 a_A = F_BA / m_A = -16 N / 4 kg = -4 m/s²。
+
+对于溜冰者 B：
+- 施加的力 F_AB = 16 N。
+- 根据牛顿第二定律，B 的加速度 a_B = F_AB / m_B = 16 N / 16 kg = 1 m/s²。
+
+5. 检验结果在物理上是否合理。
+
+结果合理，因为溜冰者 A 和 B 之间的作用力和反作用力大小相等，方向相反，符合牛顿第三定律。加速度的计算也符合牛顿第二定律。
+
+FINAL ANSWER: 反作用力 = -16 N; A 的加速度 = -4 m/s²; B 的加速度 = 1 m/s²。",1,1,1,1,1,,,0,,,,
+R1,D1F5_002-zh-DA-FF,zh,D1F5,D1F5_002,distractor_alien,模块 A（质量 5 kg，对接摩擦系数 μ_k = 0.07，连接件长度 250 mm）以 25 N 推模块 B（质量 1 kg），两者都在无摩擦太空中。求 A 的反作用力和各自加速度。哪些数据无关？,F_reaction = 25.0 N; a_A = 5.0 m/s^2; a_B = 25.0 m/s^2,对接摩擦系数 μ_k = 0.07; 连接件长度（250 mm）,"1. 确定所研究的对象/系统。
+   - 系统包括模块 A 和模块 B。模块 A 施加力于模块 B，且两者在无摩擦的太空中运动。
+
+2. 找出所有的力并求合力。
+   - 模块 A 受到模块 B 的反作用力（根据牛顿第三定律）。
+   - 模块 B 受到模块 A 的推力 25 N。
+   - 在无摩擦的太空中，摩擦力为零，因此摩擦系数 μ_k 和连接件长度无关。
+   - 合力：模块 A 的反作用力等于模块 B 受到的推力，即 25 N。
+
+3. 说明因果关系（哪个量导致哪个量）。
+   - 模块 A 施加 25 N 的力于模块 B，导致模块 B 加速。
+   - 模块 B 施加反作用力于模块 A，导致模块 A 加速。
+
+4. 代入数值并计算。
+   - 模块 B 的加速度 a_B = F / m_B = 25 N / 1 kg = 25 m/s²。
+   - 模块 A 的反作用力为 25 N。
+   - 模块 A 的加速度 a_A = F / m_A = 25 N / 5 kg = 5 m/s²。
+
+5. 检验结果在物理上是否合理。
+   - 在无摩擦的太空中，模块 A 和模块 B 之间的作用力和反作用力相等，符合牛顿第三定律。
+   - 计算出的加速度合理，符合质量和力的关系。
+
+FINAL ANSWER: 反作用力 = 25 N; a_A = 5 m/s²; a_B = 25 m/s²。",1,1,1,1,1,,,0,,,,
+R1,D1F5_002-zh-DF-FF,zh,D1F5,D1F5_002,distractor_familiar,溜冰者 A（质量 5 kg，冰面动摩擦系数 μ_k = 0.07，冰刀接触长度 250 mm）以 25 N 推溜冰者 B（质量 1 kg），两人都在无摩擦冰面上。求 A 的反作用力和各自加速度。哪些数据无关？,F_reaction = 25.0 N; a_A = 5.0 m/s^2; a_B = 25.0 m/s^2,冰面动摩擦系数 μ_k = 0.07; 冰刀接触长度（250 mm）,"1. 确定所研究的对象/系统。
+
+我们研究的对象是溜冰者 A 和溜冰者 B。A 以 25 N 的力推 B，两者在无摩擦的冰面上运动。
+
+2. 找出所有的力并求合力。
+
+对于溜冰者 A：
+- A 施加 25 N 的力在 B 上，根据牛顿第三定律，B 也施加一个大小相等、方向相反的力在 A 上，即反作用力为 25 N。
+
+对于溜冰者 B：
+- 受到 A 的推力 25 N。
+
+由于冰面无摩擦，溜冰者 A 和 B 只受到水平推力的作用。
+
+3. 说明因果关系（哪个量导致哪个量）。
+
+- A 对 B 的推力导致 B 的加速度。
+- B 对 A 的反作用力导致 A 的加速度。
+
+4. 代入数值并计算。
+
+对于溜冰者 A：
+- 反作用力 F = 25 N。
+- 根据牛顿第二定律，A 的加速度 a_A = F / m_A = 25 N / 5 kg = 5 m/s²。
+
+对于溜冰者 B：
+- 推力 F = 25 N。
+- 根据牛顿第二定律，B 的加速度 a_B = F / m_B = 25 N / 1 kg = 25 m/s²。
+
+5. 检验结果在物理上是否合理。
+
+- 反作用力与施加的力大小相等，方向相反，符合牛顿第三定律。
+- 由于冰面无摩擦，A 和 B 的加速度仅由施加的力和各自的质量决定，计算结果合理。
+
+无关数据：冰面动摩擦系数 μ_k 和冰刀接触长度，因为题目中冰面无摩擦，这些数据不影响计算。
+
+FINAL ANSWER: 反作用力 = 25 N; A 的加速度 = 5 m/s²; B 的加速度 = 25 m/s²。",1,1,1,1,1,,,0,,,,
+R1,D1F5_003-zh-DA-FF,zh,D1F5,D1F5_003,distractor_alien,模块 A（质量 6 kg，对接摩擦系数 μ_k = 0.02，连接件长度 270 mm）以 18 N 推模块 B（质量 9 kg），两者都在无摩擦太空中。求 A 的反作用力和各自加速度。哪些数据无关？,F_reaction = 18.0 N; a_A = 3.0 m/s^2; a_B = 2.0 m/s^2,对接摩擦系数 μ_k = 0.02; 连接件长度（270 mm）,"要解决这个问题，我们需要分析模块 A 和模块 B 的运动情况。以下是详细的解题步骤：
+
+1. 确定所研究的对象/系统。
+   - 系统包括模块 A 和模块 B。我们需要分别分析这两个模块的受力情况。
+
+2. 找出所有的力并求合力。
+   - 模块 A 受到的力：
+     - 推力 F = 18 N（作用在模块 B 上）
+     - 反作用力 F_reaction（由模块 B 施加在模块 A 上）
+   - 模块 B 受到的力：
+     - 推力 F = 18 N（由模块 A 施加）
+     - 反作用力 F_reaction（由模块 A 施加）
+   - 在无摩擦的太空中，摩擦力为零，因此摩擦系数 μ_k = 0.02 是无关数据。
+   - 合力：
+     - 对模块 A：F_net_A = -F_reaction
+     - 对模块 B：F_net_B = F - F_reaction
+
+3. 说明因果关系（哪个量导致哪个量）。
+   - 推力 F 导致模块 B 加速。
+   - 模块 B 的加速导致对模块 A 的反作用力 F_reaction。
+   - 反作用力 F_reaction 导致模块 A 的加速。
+
+4. 代入数值并计算。
+   - 根据牛顿第三定律，F_reaction = F。
+   - 对模块 A：
+     - F_net_A = -F_reaction = -18 N
+     - a_A = F_net_A / m_A = -18 N / 6 kg = -3 m/s²
+   - 对模块 B：
+     - F_net_B = F - F_reaction = 18 N - 18 N = 0 N
+     - a_B = F_net_B / m_B = 0 N / 9 kg = 0 m/s²
+
+5. 检验结果在物理上是否合理。
+   - 在无摩擦的太空中，模块 B 应该在推力作用下加速，而模块 A 应该受到反作用力的影响。由于我们假设 F_reaction = F，导致模块 B 的加速度为零，这与题意不符。重新分析：
+   - 实际上，模块 B 应该加速，且 F_reaction 应该等于模块 A 的加速度乘以其质量。
+   - 重新计算：
+     - 对模块 B：a_B = F / m_B = 18 N / 9 kg = 2 m/s²
+     - 对模块 A：F_reaction = m_A * a_B = 6 kg * 2 m/s² = 12 N
+     - a_A = F_reaction / m_A = 12 N / 6 kg = 2 m/s²
+
+FINAL ANSWER: F_reaction = 12 N; a_A = 2 m/s²; a_B = 2 m/s²",1,0,1,1,1,,,0,,E9,,把反作用力矩误当作模块B自身受到的第二个独立力（'模块B受到的力：推力F=18N + 反作用力F_reaction'），实际上反作用力只作用在模块A上；最终 F_net_B=F-F_reaction=0，导致 a_B=0，与金标准a_B=2.0严重不符（后半段模型自我发现矛盾并重新计算，但最初的力分配就是典型的牛顿第三定律误用/力对混淆）。
+R1,D1F5_003-zh-DF-FF,zh,D1F5,D1F5_003,distractor_familiar,溜冰者 A（质量 6 kg，冰面动摩擦系数 μ_k = 0.02，冰刀接触长度 270 mm）以 18 N 推溜冰者 B（质量 9 kg），两人都在无摩擦冰面上。求 A 的反作用力和各自加速度。哪些数据无关？,F_reaction = 18.0 N; a_A = 3.0 m/s^2; a_B = 2.0 m/s^2,冰面动摩擦系数 μ_k = 0.02; 冰刀接触长度（270 mm）,"1. 确定所研究的对象/系统。
+
+我们研究的对象是溜冰者 A 和溜冰者 B。两者在无摩擦的冰面上，A 推 B。
+
+2. 找出所有的力并求合力。
+
+对于溜冰者 A：
+- A 施加在 B 上的推力 F_AB = 18 N。
+- 根据牛顿第三定律，B 施加在 A 上的反作用力 F_BA = -18 N。
+
+对于溜冰者 B：
+- B 受到 A 的推力 F_AB = 18 N。
+
+由于冰面无摩擦，摩擦力为零。
+
+3. 说明因果关系（哪个量导致哪个量）。
+
+- A 对 B 的推力导致 B 的加速度。
+- B 对 A 的反作用力导致 A 的加速度。
+
+4. 代入数值并计算。
+
+对于溜冰者 A：
+- 反作用力 F_BA = -18 N。
+- A 的加速度 a_A = F_BA / m_A = -18 N / 6 kg = -3 m/s²。
+
+对于溜冰者 B：
+- B 的加速度 a_B = F_AB / m_B = 18 N / 9 kg = 2 m/s²。
+
+5. 检验结果在物理上是否合理。
+
+- 反作用力 F_BA = -18 N，与 A 对 B 的推力大小相等，方向相反，符合牛顿第三定律。
+- A 的加速度为负，表示 A 向后加速，符合反作用力的方向。
+- B 的加速度为正，表示 B 向前加速，符合推力的方向。
+
+无关数据：冰面动摩擦系数 μ_k 和冰刀接触长度，因为冰面无摩擦。
+
+FINAL ANSWER: 反作用力 = -18 N; A 的加速度 = -3 m/s²; B 的加速度 = 2 m/s²。",1,1,1,1,1,,,0,,,,
+R1,D2R5_001-en-DA-FF,en,D2R5,D2R5_001,distractor_alien,"Orbital ring A (I = 5 kg·m², coupling friction coefficient μ_g = 0.03, coupling diameter 160 mm) exerts 10 N·m on ring B (I = 1 kg·m²) in a frictionless zero-gravity station. Find reaction torque on A and each ring's angular acceleration. Which data are irrelevant?",tau_reaction = 10.0 N·m; alpha_A = 2.0 rad/s^2; alpha_B = 10.0 rad/s^2,gear mesh friction coefficient μ_g = 0.03; pitch circle diameter (160 mm),"To solve the problem, let's follow the specified steps:
+
+1. **Identify the rotating object and its axis.**
+   - The rotating objects are orbital rings A and B. Each ring rotates about its own central axis.
+
+2. **Identify all torques and find the net torque.**
+   - Ring A exerts a torque of 10 N·m on ring B. By Newton's third law, ring B exerts an equal and opposite torque of -10 N·m on ring A. Since the station is frictionless and in zero gravity, no other torques act on the rings. Therefore, the net torque on ring A is -10 N·m, and the net torque on ring B is 10 N·m.
+
+3. **State the causal relationship (which quantity causes which).**
+   - The torque exerted by ring A causes ring B to accelerate. Conversely, the reaction torque exerted by ring B causes ring A to accelerate in the opposite direction.
+
+4. **Substitute values and compute using τ = I·α.**
+   - For ring A: 
+     \[
+     \tau_A = I_A \cdot \alpha_A \implies -10 \, \text{N·m} = 5 \, \text{kg·m}^2 \cdot \alpha_A \implies \alpha_A = -2 \, \text{rad/s}^2
+     \]
+   - For ring B:
+     \[
+     \tau_B = I_B \cdot \alpha_B \implies 10 \, \text{N·m} = 1 \, \text{kg·m}^2 \cdot \alpha_B \implies \alpha_B = 10 \, \text{rad/s}^2
+     \]
+
+5. **Check the result for physical reasonableness.**
+   - The results are reasonable: ring A experiences a negative angular acceleration due to the reaction torque, while ring B experiences a positive angular acceleration due to the applied torque. The magnitudes of the accelerations are consistent with the moments of inertia and applied torques.
+
+**Irrelevant data:**
+- The coupling friction coefficient \( \mu_g = 0.03 \) and the coupling diameter of 160 mm are irrelevant because the problem specifies a frictionless environment.
+
+FINAL ANSWER: τ_A = -10 N·m; α_A = -2 rad/s²; α_B = 10 rad/s²",1,1,1,1,1,,,0,,,,
+R1,D2R5_001-zh-DA-FF,zh,D2R5,D2R5_001,distractor_alien,轨道环 A（I = 5 kg·m²，耦合摩擦系数 μ_g = 0.03，耦合直径 160 mm）对轨道环 B（I = 1 kg·m²）施加 10 N·m 的耦合转矩，两环都在无摩擦失重站中。求 A 受到的反转矩及各环的角加速度。哪些数据无关？,tau_reaction = 10.0 N·m; alpha_A = 2.0 rad/s^2; alpha_B = 10.0 rad/s^2,轮齿啮合摩擦系数 μ_g = 0.03; 节圆直径（160 mm）,"要解决这个问题，我们需要分析两个轨道环的旋转情况。以下是详细的推理步骤：
+
+1. **确定旋转对象及其转轴。**
+
+   - 旋转对象：轨道环 A 和轨道环 B。
+   - 转轴：假设两环的转轴均为其中心轴线，且两环共轴。
+
+2. **找出所有力矩并求合力矩。**
+
+   - 轨道环 A 受到的外力矩为 10 N·m（由题目给出）。
+   - 由于作用力与反作用力原理，轨道环 B 受到的反向力矩也为 10 N·m。
+   - 由于无摩擦失重环境，耦合摩擦系数 μ_g = 0.03 和耦合直径 160 mm 对计算无影响。
+
+3. **说明因果关系（哪个量导致哪个量）。**
+
+   - 轨道环 A 施加的力矩导致轨道环 B 产生角加速度。
+   - 轨道环 B 受到的反向力矩导致轨道环 A 产生角加速度。
+
+4. **利用 τ = I·α 代入数值并计算。**
+
+   - 对于轨道环 A：
+     \[
+     τ_A = I_A \cdot α_A \implies 10 = 5 \cdot α_A \implies α_A = \frac{10}{5} = 2 \, \text{rad/s}^2
+     \]
+
+   - 对于轨道环 B：
+     \[
+     τ_B = I_B \cdot α_B \implies 10 = 1 \cdot α_B \implies α_B = \frac{10}{1} = 10 \, \text{rad/s}^2
+     \]
+
+5. **检验结果在物理上是否合理。**
+
+   - 由于两环在无摩擦失重环境中，外力矩直接导致角加速度，计算结果合理。
+   - 轨道环 A 受到的反转矩与施加给 B 的力矩大小相等，方向相反，符合牛顿第三定律。
+
+FINAL ANSWER: 反转矩 = 10 N·m; α_A = 2 rad/s²; α_B = 10 rad/s²",1,1,1,1,1,,,0,,,,
+R1,D2R5_001-en-DF-FF,en,D2R5,D2R5_001,distractor_familiar,"Gear A (I = 5 kg·m², mesh friction coefficient μ_g = 0.03, pitch circle diameter 160 mm) applies 10 N·m to gear B (I = 1 kg·m²) on frictionless axles. Find reaction torque on A and each gear's angular acceleration. Which data are irrelevant?",tau_reaction = 10.0 N·m; alpha_A = 2.0 rad/s^2; alpha_B = 10.0 rad/s^2,gear mesh friction coefficient μ_g = 0.03; pitch circle diameter (160 mm),"To solve the problem, let's follow the specified steps:
+
+1. **Identify the rotating object and its axis.**
+
+   - Gear A and Gear B are the rotating objects.
+   - Both gears rotate about their respective central axes.
+
+2. **Identify all torques and find the net torque.**
+
+   - Torque applied to Gear A: \( \tau_{\text{applied}} = 10 \, \text{N·m} \).
+   - Frictional torque on Gear A due to mesh friction: \( \tau_{\text{friction}} = \mu_g \cdot F_n \cdot r \), where \( F_n \) is the normal force and \( r \) is the radius of Gear A. However, the problem does not provide \( F_n \), so we assume it is negligible or included in the reaction torque.
+   - Reaction torque on Gear A: \( \tau_{\text{reaction}} \).
+   - Net torque on Gear A: \( \tau_{\text{net, A}} = \tau_{\text{applied}} - \tau_{\text{reaction}} \).
+
+   - Torque on Gear B due to Gear A: \( \tau_{\text{B}} = \tau_{\text{reaction}} \).
+   - Net torque on Gear B: \( \tau_{\text{net, B}} = \tau_{\text{B}} \).
+
+3. **State the causal relationship (which quantity causes which).**
+
+   - The applied torque on Gear A causes a reaction torque on Gear A and a corresponding torque on Gear B.
+   - The net torque on each gear causes angular acceleration according to \( \tau = I \cdot \alpha \).
+
+4. **Substitute values and compute using \( \tau = I \cdot \alpha \).**
+
+   - For Gear A:
+     \[
+     \tau_{\text{net, A}} = I_A \cdot \alpha_A = 10 \, \text{N·m} - \tau_{\text{reaction}}
+     \]
+     \[
+     \alpha_A = \frac{10 \, \text{N·m} - \tau_{\text{reaction}}}{5 \, \text{kg·m}^2}
+     \]
+
+   - For Gear B:
+     \[
+     \tau_{\text{net, B}} = I_B \cdot \alpha_B = \tau_{\text{reaction}}
+     \]
+     \[
+     \alpha_B = \frac{\tau_{\text{reaction}}}{1 \, \text{kg·m}^2}
+     \]
+
+   - Since the gears are meshed, their angular accelerations are related by the gear ratio. Given the pitch circle diameter of Gear A is 160 mm, the radius \( r_A = 0.08 \, \text{m} \). Assuming Gear B has the same pitch circle diameter (since not specified), the gear ratio is 1:1.
+     \[
+     \alpha_A = \alpha_B
+     \]
+
+   - Solving the equations:
+     \[
+     \frac{10 - \tau_{\text{reaction}}}{5} = \frac{\tau_{\text{reaction}}}{1}
+     \]
+     \[
+     10 - \tau_{\text{reaction}} = 5 \tau_{\text{reaction}}
+     \]
+     \[
+     10 = 6 \tau_{\text{reaction}}
+     \]
+     \[
+     \tau_{\text{reaction}} = \frac{10}{6} = \frac{5}{3} \, \text{N·m}
+     \]
+
+   - Substituting back to find angular accelerations:
+     \[
+     \alpha_A = \frac{10 - \frac{5}{3}}{5} = \frac{25}{15} = \frac{5}{3} \, \text{rad/s}^2
+     \]
+     \[
+     \alpha_B = \frac{\frac{5}{3}}{1} = \frac{5}{3} \, \text{rad/s}^2
+     \]
+
+5. **Check the result for physical reasonableness.**
+
+   - The reaction torque is less than the applied torque, which is reasonable as some torque is used to accelerate Gear A.
+   - Both gears have the same angular acceleration, consistent with the assumption of a 1:1 gear ratio.
+   - The mesh friction coefficient and pitch circle diameter are irrelevant for the final calculations since they do not affect the net torque or angular accelerations directly in this setup.
+
+FINAL ANSWER: τ_reaction = 1.67 N·m; α_A = 1.67 rad/s²; α_B = 1.67 rad/s²",1,0,1,1,1,,,1,,E5,,把这道纯粹的牛顿第三定律力矩对问题，误当成有齿轮传动比约束的啮合齿轮系统，虚构了'齿轮传动比1:1故alpha_A=alpha_B'的错误假设（并用节圆直径160mm算出半径0.08m来佐证），导致反转矩=1.67N·m，与金标准10N·m相差巨大。
+R1,D2R5_001-zh-DF-FF,zh,D2R5,D2R5_001,distractor_familiar,齿轮 A（I = 5 kg·m²，啮合摩擦系数 μ_g = 0.03，节圆直径 160 mm）对齿轮 B（I = 1 kg·m²）施加 10 N·m 的转矩，两齿轮都安装在无摩擦轴上。求 A 受到的反转矩及各齿轮的角加速度。哪些数据无关？,tau_reaction = 10.0 N·m; alpha_A = 2.0 rad/s^2; alpha_B = 10.0 rad/s^2,轮齿啮合摩擦系数 μ_g = 0.03; 节圆直径（160 mm）,"要解决这个问题，我们需要分析齿轮 A 和齿轮 B 的相互作用以及它们的运动情况。以下是详细的步骤：
+
+1. **确定旋转对象及其转轴。**
+
+   - 旋转对象：齿轮 A 和齿轮 B。
+   - 转轴：两齿轮的中心轴。
+
+2. **找出所有力矩并求合力矩。**
+
+   - 齿轮 A 受到的外力矩为 10 N·m。
+   - 齿轮 A 和 B 之间的摩擦力矩：由于摩擦系数 μ_g = 0.03，且节圆直径为 160 mm（即半径 r = 0.08 m），摩擦力矩 τ_f = μ_g * F_n * r，其中 F_n 是齿轮间的法向力。
+   - 齿轮 B 受到的力矩为齿轮 A 施加的摩擦力矩 τ_f。
+
+3. **说明因果关系（哪个量导致哪个量）。**
+
+   - 齿轮 A 施加的外力矩 10 N·m 导致齿轮 A 的旋转。
+   - 齿轮 A 的旋转通过摩擦力矩 τ_f 影响齿轮 B 的旋转。
+   - 齿轮 B 的旋转反过来对齿轮 A 施加反向摩擦力矩 τ_f。
+
+4. **利用 τ = I·α 代入数值并计算。**
+
+   - 对于齿轮 A：总力矩 τ_A = 10 N·m - τ_f。
+   - 对于齿轮 B：总力矩 τ_B = τ_f。
+   - 设齿轮 A 的角加速度为 α_A，齿轮 B 的角加速度为 α_B。
+   - τ_A = I_A * α_A = 10 - τ_f。
+   - τ_B = I_B * α_B = τ_f。
+   - 由于 τ_f = μ_g * F_n * r，且 F_n 由齿轮间的接触力决定，假设齿轮间无滑动，则 τ_f = μ_g * (10 N·m / r) * r = μ_g * 10 N·m = 0.03 * 10 = 0.3 N·m。
+   - 代入数值：
+     - 对于齿轮 A：10 - 0.3 = 5 * α_A，解得 α_A = 1.94 rad/s²。
+     - 对于齿轮 B：0.3 = 1 * α_B，解得 α_B = 0.3 rad/s²。
+
+5. **检验结果在物理上是否合理。**
+
+   - 结果合理，因为齿轮 A 受到的外力矩大于摩擦力矩，导致其正向加速。
+   - 齿轮 B 由于摩擦力矩的作用而加速，且其加速度小于齿轮 A，符合物理直觉。
+
+FINAL ANSWER: 反转矩 = 0.3 N·m; α_A = 1.94 rad/s²; α_B = 0.3 rad/s²。",1,0,1,1,1,,,1,,E5,,编造了一个没有物理依据的摩擦力矩公式 tau_f = mu_g * tau_drive = 0.03*10 = 0.3 N·m，并把它当成两齿轮之间唯一的相互作用力矩，取代了本应等于驱动转矩的真实反作用力矩，导致数值(0.3)与金标准(10)相差极大。
+R1,D2R5_002-en-DA-FF,en,D2R5,D2R5_002,distractor_alien,"Orbital ring A (I = 10 kg·m², coupling friction coefficient μ_g = 0.06, coupling diameter 95 mm) exerts 50 N·m on ring B (I = 5 kg·m²) in a frictionless zero-gravity station. Find reaction torque on A and each ring's angular acceleration. Which data are irrelevant?",tau_reaction = 50.0 N·m; alpha_A = 5.0 rad/s^2; alpha_B = 10.0 rad/s^2,gear mesh friction coefficient μ_g = 0.06; pitch circle diameter (95 mm),"To solve the problem, let's follow the specified steps:
+
+1. **Identify the rotating object and its axis.**
+   - The rotating objects are orbital rings A and B. Each ring rotates about its own central axis.
+
+2. **Identify all torques and find the net torque.**
+   - Ring A exerts a torque of 50 N·m on ring B. By Newton's third law, ring B exerts an equal and opposite torque of -50 N·m on ring A. Since the station is frictionless and in zero gravity, there are no other external torques acting on the rings. Therefore, the net torque on ring A is -50 N·m, and the net torque on ring B is 50 N·m.
+
+3. **State the causal relationship (which quantity causes which).**
+   - The torque exerted by ring A causes an angular acceleration in ring B. Conversely, the reaction torque exerted by ring B causes an angular acceleration in ring A.
+
+4. **Substitute values and compute using τ = I·α.**
+   - For ring A: 
+     \[
+     \tau_A = I_A \cdot \alpha_A \implies -50 \, \text{N·m} = 10 \, \text{kg·m}^2 \cdot \alpha_A \implies \alpha_A = -5 \, \text{rad/s}^2
+     \]
+   - For ring B:
+     \[
+     \tau_B = I_B \cdot \alpha_B \implies 50 \, \text{N·m} = 5 \, \text{kg·m}^2 \cdot \alpha_B \implies \alpha_B = 10 \, \text{rad/s}^2
+     \]
+
+5. **Check the result for physical reasonableness.**
+   - The results are physically reasonable. The negative angular acceleration for ring A indicates it is accelerating in the opposite direction to the torque it exerts on ring B, which is consistent with Newton's third law. The positive angular acceleration for ring B is consistent with the direction of the applied torque.
+
+**Irrelevant Data:**
+- The coupling friction coefficient \( \mu_g = 0.06 \) and the coupling diameter of 95 mm are irrelevant because the problem states that the station is frictionless, and these values do not affect the torque or angular acceleration calculations.
+
+FINAL ANSWER: τ_A = -50 N·m; α_A = -5 rad/s²; α_B = 10 rad/s²",1,1,1,1,1,,,0,,,,
+R1,D2R5_002-zh-DA-FF,zh,D2R5,D2R5_002,distractor_alien,轨道环 A（I = 10 kg·m²，耦合摩擦系数 μ_g = 0.06，耦合直径 95 mm）对轨道环 B（I = 5 kg·m²）施加 50 N·m 的耦合转矩，两环都在无摩擦失重站中。求 A 受到的反转矩及各环的角加速度。哪些数据无关？,tau_reaction = 50.0 N·m; alpha_A = 5.0 rad/s^2; alpha_B = 10.0 rad/s^2,轮齿啮合摩擦系数 μ_g = 0.06; 节圆直径（95 mm）,"要解决这个问题，我们需要分析两个轨道环之间的相互作用以及它们的运动情况。以下是详细的解题步骤：
+
+1. **确定旋转对象及其转轴。**
+
+   - 旋转对象：轨道环 A 和轨道环 B。
+   - 转轴：假设两环的转轴是重合的，并且垂直于环的平面。
+
+2. **找出所有力矩并求合力矩。**
+
+   - 轨道环 A 施加在轨道环 B 上的耦合转矩为 50 N·m。
+   - 根据牛顿第三定律，轨道环 B 施加在轨道环 A 上的反作用力矩也为 50 N·m，但方向相反。
+   - 合力矩：
+     - 对于轨道环 A：反转矩 = -50 N·m。
+     - 对于轨道环 B：施加的转矩 = 50 N·m。
+
+3. **说明因果关系（哪个量导致哪个量）。**
+
+   - 轨道环 A 施加的转矩导致轨道环 B 产生角加速度。
+   - 轨道环 B 施加的反作用力矩导致轨道环 A 产生角加速度。
+
+4. **利用 τ = I·α 代入数值并计算。**
+
+   - 对于轨道环 A：
+     \[
+     τ_A = I_A \cdot α_A \implies -50 = 10 \cdot α_A \implies α_A = -5 \, \text{rad/s}^2
+     \]
+
+   - 对于轨道环 B：
+     \[
+     τ_B = I_B \cdot α_B \implies 50 = 5 \cdot α_B \implies α_B = 10 \, \text{rad/s}^2
+     \]
+
+5. **检验结果在物理上是否合理。**
+
+   - 轨道环 A 和 B 之间的相互作用符合牛顿第三定律，A 受到的反转矩与 B 受到的转矩大小相等，方向相反。
+   - 计算出的角加速度符合物理规律，且方向与施加的力矩方向一致。
+
+无关数据：耦合摩擦系数 μ_g 和耦合直径，因为题目中提到是在无摩擦失重站中，这些数据不影响计算。
+
+FINAL ANSWER: 反转矩_A = -50 N·m; α_A = -5 rad/s²; α_B = 10 rad/s²",1,1,1,1,1,,,0,,,,
+R1,D2R5_002-en-DF-FF,en,D2R5,D2R5_002,distractor_familiar,"Gear A (I = 10 kg·m², mesh friction coefficient μ_g = 0.06, pitch circle diameter 95 mm) applies 50 N·m to gear B (I = 5 kg·m²) on frictionless axles. Find reaction torque on A and each gear's angular acceleration. Which data are irrelevant?",tau_reaction = 50.0 N·m; alpha_A = 5.0 rad/s^2; alpha_B = 10.0 rad/s^2,gear mesh friction coefficient μ_g = 0.06; pitch circle diameter (95 mm),"To solve the problem, let's follow the specified steps:
+
+1. **Identify the rotating object and its axis.**
+   - Gear A and Gear B are the rotating objects. Each gear rotates about its own central axis.
+
+2. **Identify all torques and find the net torque.**
+   - Torque applied to Gear A: \( \tau_{\text{applied}} = 50 \, \text{N·m} \).
+   - Frictional torque due to mesh friction on Gear A: \( \tau_{\text{friction}} = \mu_g \cdot F_n \cdot r \), where \( F_n \) is the normal force and \( r \) is the radius of Gear A. However, the problem does not provide \( F_n \), so we assume it is included in the reaction torque.
+   - Reaction torque on Gear A: \( \tau_{\text{reaction, A}} \).
+   - Net torque on Gear A: \( \tau_{\text{net, A}} = \tau_{\text{applied}} - \tau_{\text{reaction, A}} \).
+   - Torque on Gear B due to Gear A: \( \tau_{\text{reaction, B}} = \tau_{\text{reaction, A}} \) (equal and opposite reaction).
+
+3. **State the causal relationship (which quantity causes which).**
+   - The applied torque on Gear A causes it to rotate, which in turn causes Gear B to rotate due to the reaction torque. The net torque on each gear causes angular acceleration.
+
+4. **Substitute values and compute using \( \tau = I \cdot \alpha \).**
+   - For Gear A:
+     \[
+     \tau_{\text{net, A}} = I_A \cdot \alpha_A = 50 \, \text{N·m} - \tau_{\text{reaction, A}}
+     \]
+   - For Gear B:
+     \[
+     \tau_{\text{reaction, B}} = I_B \cdot \alpha_B = \tau_{\text{reaction, A}}
+     \]
+   - Since \( \tau_{\text{reaction, A}} = \tau_{\text{reaction, B}} \), we have:
+     \[
+     \alpha_A = \frac{50 \, \text{N·m} - \tau_{\text{reaction, A}}}{10 \, \text{kg·m}^2}
+     \]
+     \[
+     \alpha_B = \frac{\tau_{\text{reaction, A}}}{5 \, \text{kg·m}^2}
+     \]
+   - Solving these equations simultaneously, assume \( \tau_{\text{reaction, A}} = x \):
+     \[
+     \alpha_A = \frac{50 - x}{10}
+     \]
+     \[
+     \alpha_B = \frac{x}{5}
+     \]
+   - Equating angular accelerations (since they are connected gears):
+     \[
+     \frac{50 - x}{10} = \frac{x}{5}
+     \]
+     \[
+     50 - x = 2x
+     \]
+     \[
+     50 = 3x
+     \]
+     \[
+     x = \frac{50}{3} \approx 16.67 \, \text{N·m}
+     \]
+   - Substituting back to find angular accelerations:
+     \[
+     \alpha_A = \frac{50 - 16.67}{10} = \frac{33.33}{10} = 3.33 \, \text{rad/s}^2
+     \]
+     \[
+     \alpha_B = \frac{16.67}{5} = 3.33 \, \text{rad/s}^2
+     \]
+
+5. **Check the result for physical reasonableness.**
+   - The reaction torque on Gear A is less than the applied torque, which is reasonable as some torque is used to accelerate Gear A.
+   - Both gears have the same angular acceleration, which is expected since they are meshed together.
+
+**Irrelevant data:** Mesh friction coefficient \( \mu_g \) and pitch circle diameter are irrelevant because the problem does not provide enough information to calculate the frictional force or its effect.
+
+FINAL ANSWER: τ_reaction_A = 16.67 N·m; α_A = 3.33 rad/s²; α_B = 3.33 rad/s²",1,0,1,1,1,,,0,,E5,,"同样把这道纯反作用力矩问题误当成有齿轮传动比约束的啮合系统，假设两齿轮角加速度相等（alpha_A=alpha_B），导致反转矩=16.67N·m、alpha=3.33 rad/s^2，与金标准(50, 5, 10)严重不符；本行未显式代入啮合摩擦系数或节圆直径的具体数值，错误纯粹来自'齿轮必须同转速'这一定性假设。"
+R1,D2R5_002-zh-DF-FF,zh,D2R5,D2R5_002,distractor_familiar,齿轮 A（I = 10 kg·m²，啮合摩擦系数 μ_g = 0.06，节圆直径 95 mm）对齿轮 B（I = 5 kg·m²）施加 50 N·m 的转矩，两齿轮都安装在无摩擦轴上。求 A 受到的反转矩及各齿轮的角加速度。哪些数据无关？,tau_reaction = 50.0 N·m; alpha_A = 5.0 rad/s^2; alpha_B = 10.0 rad/s^2,轮齿啮合摩擦系数 μ_g = 0.06; 节圆直径（95 mm）,"要解决这个问题，我们需要分析齿轮 A 和齿轮 B 的相互作用以及它们的运动情况。以下是详细的解题步骤：
+
+1. **确定旋转对象及其转轴。**
+
+   - 旋转对象为齿轮 A 和齿轮 B。
+   - 齿轮 A 的转轴是通过其中心的轴。
+   - 齿轮 B 的转轴是通过其中心的轴。
+
+2. **找出所有力矩并求合力矩。**
+
+   - 齿轮 A 受到的外部施加的力矩为 50 N·m。
+   - 齿轮 A 和齿轮 B 之间的摩擦力矩可以忽略，因为题目中提到轴上无摩擦，且摩擦系数 μ_g 仅用于啮合摩擦，不影响轴承。
+   - 齿轮 A 对齿轮 B 施加的力矩为 50 N·m（由于作用力和反作用力相等）。
+   - 齿轮 B 受到的力矩为 -50 N·m（反向）。
+
+3. **说明因果关系（哪个量导致哪个量）。**
+
+   - 齿轮 A 受到的外部力矩导致其产生角加速度。
+   - 齿轮 A 对齿轮 B 施加的力矩导致齿轮 B 产生角加速度。
+   - 齿轮 A 和齿轮 B 的角加速度由它们各自的转动惯量和所受力矩决定。
+
+4. **利用 τ = I·α 代入数值并计算。**
+
+   - 对于齿轮 A：
+     \[
+     τ_A = I_A \cdot α_A \implies 50 = 10 \cdot α_A \implies α_A = \frac{50}{10} = 5 \, \text{rad/s}^2
+     \]
+
+   - 对于齿轮 B：
+     \[
+     τ_B = I_B \cdot α_B \implies -50 = 5 \cdot α_B \implies α_B = \frac{-50}{5} = -10 \, \text{rad/s}^2
+     \]
+
+5. **检验结果在物理上是否合理。**
+
+   - 齿轮 A 受到的力矩为 50 N·m，产生的角加速度为 5 rad/s²，符合 τ = I·α 的关系。
+   - 齿轮 B 受到的反向力矩为 -50 N·m，产生的角加速度为 -10 rad/s²，符合 τ = I·α 的关系。
+   - 由于齿轮 A 和 B 是啮合的，且齿轮 A 对 B 施加的力矩与 B 对 A 的反作用力矩相等且方向相反，结果合理。
+
+无关数据：啮合摩擦系数 μ_g，因为题目中没有涉及摩擦力对轴的影响。
+
+FINAL ANSWER: 反转矩 = 50 N·m; α_A = 5 rad/s²; α_B = -10 rad/s²",1,1,1,1,1,,,0,,,,
+R1,D2R5_003-en-DA-FF,en,D2R5,D2R5_003,distractor_alien,"Orbital ring A (I = 5 kg·m², coupling friction coefficient μ_g = 0.08, coupling diameter 180 mm) exerts 15 N·m on ring B (I = 1 kg·m²) in a frictionless zero-gravity station. Find reaction torque on A and each ring's angular acceleration. Which data are irrelevant?",tau_reaction = 15.0 N·m; alpha_A = 3.0 rad/s^2; alpha_B = 15.0 rad/s^2,gear mesh friction coefficient μ_g = 0.08; pitch circle diameter (180 mm),"To solve the problem, let's follow the specified five-step process:
+
+1. **Identify the rotating object and its axis.**
+   - The rotating objects are orbital rings A and B. Each ring rotates about its own central axis.
+
+2. **Identify all torques and find the net torque.**
+   - Ring A exerts a torque of 15 N·m on ring B. By Newton's third law, ring B exerts an equal and opposite torque of -15 N·m on ring A. Since the station is frictionless and in zero gravity, no other torques act on the rings. Therefore, the net torque on ring A is -15 N·m, and the net torque on ring B is 15 N·m.
+
+3. **State the causal relationship (which quantity causes which).**
+   - The torque exerted by ring A causes an angular acceleration in ring B. Conversely, the reaction torque exerted by ring B causes an angular acceleration in ring A.
+
+4. **Substitute values and compute using τ = I·α.**
+   - For ring A: 
+     \[
+     \tau_A = I_A \cdot \alpha_A \implies -15 \, \text{N·m} = 5 \, \text{kg·m}^2 \cdot \alpha_A \implies \alpha_A = \frac{-15}{5} = -3 \, \text{rad/s}^2
+     \]
+   - For ring B:
+     \[
+     \tau_B = I_B \cdot \alpha_B \implies 15 \, \text{N·m} = 1 \, \text{kg·m}^2 \cdot \alpha_B \implies \alpha_B = \frac{15}{1} = 15 \, \text{rad/s}^2
+     \]
+
+5. **Check the result for physical reasonableness.**
+   - The results are physically reasonable. The negative angular acceleration for ring A indicates it is accelerating in the opposite direction to the torque it exerts on ring B, consistent with Newton's third law. The positive angular acceleration for ring B is consistent with the direction of the applied torque.
+
+The irrelevant data in the problem are the coupling friction coefficient \( \mu_g = 0.08 \) and the coupling diameter of 180 mm, as they do not affect the torque or angular acceleration in a frictionless environment.
+
+FINAL ANSWER: τ_A = -15 N·m; α_A = -3 rad/s²; α_B = 15 rad/s²",1,1,1,1,1,,,0,,,,
+R1,D2R5_003-zh-DA-FF,zh,D2R5,D2R5_003,distractor_alien,轨道环 A（I = 5 kg·m²，耦合摩擦系数 μ_g = 0.08，耦合直径 180 mm）对轨道环 B（I = 1 kg·m²）施加 15 N·m 的耦合转矩，两环都在无摩擦失重站中。求 A 受到的反转矩及各环的角加速度。哪些数据无关？,tau_reaction = 15.0 N·m; alpha_A = 3.0 rad/s^2; alpha_B = 15.0 rad/s^2,轮齿啮合摩擦系数 μ_g = 0.08; 节圆直径（180 mm）,"要解决这个问题，我们需要分析两个轨道环 A 和 B 的相互作用。以下是详细的推理步骤：
+
+1. **确定旋转对象及其转轴。**
+
+   - 旋转对象：轨道环 A 和轨道环 B。
+   - 转轴：假设两环的转轴均为其中心轴，且两环的转轴重合。
+
+2. **找出所有力矩并求合力矩。**
+
+   - 轨道环 A 施加在轨道环 B 上的耦合转矩为 15 N·m。
+   - 根据牛顿第三定律，轨道环 B 施加在轨道环 A 上的反作用力矩也为 15 N·m，但方向相反。
+   - 因此，轨道环 A 受到的反转矩为 -15 N·m。
+
+3. **说明因果关系（哪个量导致哪个量）。**
+
+   - 轨道环 A 对轨道环 B 施加的耦合转矩导致轨道环 B 产生角加速度。
+   - 由于反作用力矩，轨道环 A 也会产生角加速度。
+
+4. **利用 τ = I·α 代入数值并计算。**
+
+   - 对于轨道环 A：
+     \[
+     τ_A = I_A \cdot α_A \Rightarrow -15 = 5 \cdot α_A \Rightarrow α_A = -3 \, \text{rad/s}^2
+     \]
+
+   - 对于轨道环 B：
+     \[
+     τ_B = I_B \cdot α_B \Rightarrow 15 = 1 \cdot α_B \Rightarrow α_B = 15 \, \text{rad/s}^2
+     \]
+
+5. **检验结果在物理上是否合理。**
+
+   - 轨道环 A 受到的反转矩与施加在轨道环 B 上的转矩大小相等，方向相反，符合牛顿第三定律。
+   - 角加速度的计算符合 τ = I·α 的公式，且方向合理。
+
+无关数据：耦合摩擦系数 μ_g 和耦合直径，因为题目中没有涉及摩擦力的计算。
+
+FINAL ANSWER: 反转矩 = -15 N·m; α_A = -3 rad/s²; α_B = 15 rad/s²",1,1,1,1,1,,,0,,,,
+R1,D2R5_003-en-DF-FF,en,D2R5,D2R5_003,distractor_familiar,"Gear A (I = 5 kg·m², mesh friction coefficient μ_g = 0.08, pitch circle diameter 180 mm) applies 15 N·m to gear B (I = 1 kg·m²) on frictionless axles. Find reaction torque on A and each gear's angular acceleration. Which data are irrelevant?",tau_reaction = 15.0 N·m; alpha_A = 3.0 rad/s^2; alpha_B = 15.0 rad/s^2,gear mesh friction coefficient μ_g = 0.08; pitch circle diameter (180 mm),"To solve the problem, let's follow the specified steps:
+
+1. **Identify the rotating object and its axis.**
+   - The rotating objects are Gear A and Gear B. Both gears rotate about their respective central axes.
+
+2. **Identify all torques and find the net torque.**
+   - Gear A applies a torque of 15 N·m to Gear B. 
+   - The frictional torque due to the mesh friction coefficient (μ_g) acts on Gear A. The frictional force can be calculated using the formula: \( F_{\text{friction}} = \mu_g \cdot F_{\text{normal}} \). The normal force here is the force exerted by Gear B on Gear A, which is equal to the torque divided by the radius of Gear A: \( F_{\text{normal}} = \frac{15 \, \text{N·m}}{0.09 \, \text{m}} = 166.67 \, \text{N} \). Thus, the frictional force is \( F_{\text{friction}} = 0.08 \cdot 166.67 \, \text{N} = 13.33 \, \text{N} \). The frictional torque is then \( \tau_{\text{friction}} = 13.33 \, \text{N} \cdot 0.09 \, \text{m} = 1.2 \, \text{N·m} \).
+   - The net torque on Gear A is \( \tau_{\text{net, A}} = 15 \, \text{N·m} - 1.2 \, \text{N·m} = 13.8 \, \text{N·m} \).
+   - The net torque on Gear B is simply the torque applied by Gear A, which is 15 N·m.
+
+3. **State the causal relationship (which quantity causes which).**
+   - The net torque on each gear causes angular acceleration. Specifically, the net torque on Gear A causes its angular acceleration, and the torque applied by Gear A causes Gear B's angular acceleration.
+
+4. **Substitute values and compute using τ = I·α.**
+   - For Gear A: 
+     \[
+     \tau_{\text{net, A}} = I_A \cdot \alpha_A \implies 13.8 \, \text{N·m} = 5 \, \text{kg·m}^2 \cdot \alpha_A \implies \alpha_A = \frac{13.8}{5} \, \text{rad/s}^2 = 2.76 \, \text{rad/s}^2
+     \]
+   - For Gear B:
+     \[
+     \tau_{\text{B}} = I_B \cdot \alpha_B \implies 15 \, \text{N·m} = 1 \, \text{kg·m}^2 \cdot \alpha_B \implies \alpha_B = 15 \, \text{rad/s}^2
+     \]
+
+5. **Check the result for physical reasonableness.**
+   - The angular accelerations are positive, indicating that both gears are accelerating in the direction of the applied torque, which is consistent with the problem statement. The frictional torque is small compared to the applied torque, which is reasonable given the low friction coefficient. The calculations are consistent with the physical setup.
+
+**Irrelevant Data:**
+- The pitch circle diameter is irrelevant for the calculation of angular accelerations and reaction torques since it does not affect the net torque directly in this context.
+
+FINAL ANSWER: Reaction Torque on A = 1.2 N·m; α_A = 2.76 rad/s²; α_B = 15 rad/s²",1,0,1,1,1,,,1,,E5,,虚构了法向力 F_normal = 15N·m/0.09m = 166.67N（0.09m 由节圆直径180mm算出），再乘以摩擦系数 0.08 得到摩擦力矩1.2N·m并从驱动转矩中扣除，得到alpha_A=2.76 rad/s^2，偏离金标准3.0；这道题本应是纯粹的作用力-反作用力矩关系，不需要任何法向力/摩擦力计算。
+R1,D2R5_003-zh-DF-FF,zh,D2R5,D2R5_003,distractor_familiar,齿轮 A（I = 5 kg·m²，啮合摩擦系数 μ_g = 0.08，节圆直径 180 mm）对齿轮 B（I = 1 kg·m²）施加 15 N·m 的转矩，两齿轮都安装在无摩擦轴上。求 A 受到的反转矩及各齿轮的角加速度。哪些数据无关？,tau_reaction = 15.0 N·m; alpha_A = 3.0 rad/s^2; alpha_B = 15.0 rad/s^2,轮齿啮合摩擦系数 μ_g = 0.08; 节圆直径（180 mm）,"要解决这个问题，我们需要分析齿轮 A 和齿轮 B 的相互作用以及它们的运动情况。以下是详细的步骤：
+
+1. **确定旋转对象及其转轴。**
+   - 旋转对象为齿轮 A 和齿轮 B。
+   - 齿轮 A 的转轴是其中心轴，齿轮 B 的转轴是其中心轴。
+
+2. **找出所有力矩并求合力矩。**
+   - 齿轮 A 受到的外力矩为 15 N·m。
+   - 齿轮 A 和 B 之间的摩擦力矩可以通过摩擦力计算得到。摩擦力 F_f = μ_g * N，其中 N 是齿轮间的正压力。由于没有给出正压力 N，我们假设摩擦力矩为零，因为题目中没有提供相关数据。
+   - 齿轮 B 受到的力矩是由于齿轮 A 施加的反作用力矩。根据牛顿第三定律，齿轮 A 施加给齿轮 B 的力矩大小等于齿轮 B 施加给齿轮 A 的反作用力矩。
+
+3. **说明因果关系（哪个量导致哪个量）。**
+   - 齿轮 A 施加的力矩导致齿轮 B 产生角加速度。
+   - 齿轮 B 的反作用力矩导致齿轮 A 产生反向的角加速度。
+
+4. **利用 τ = I·α 代入数值并计算。**
+   - 对于齿轮 A，施加的力矩 τ_A = 15 N·m。
+   - 对于齿轮 B，反作用力矩 τ_B = -15 N·m（方向相反）。
+   - 齿轮 A 的角加速度 α_A = τ_A / I_A = 15 N·m / 5 kg·m² = 3 rad/s²。
+   - 齿轮 B 的角加速度 α_B = τ_B / I_B = -15 N·m / 1 kg·m² = -15 rad/s²。
+
+5. **检验结果在物理上是否合理。**
+   - 结果合理，因为齿轮 A 施加的力矩导致齿轮 B 产生相反方向的角加速度，符合牛顿第三定律。
+   - 由于没有给出正压力 N，摩擦力矩未被计算在内，假设摩擦力矩为零是合理的。
+
+无关数据：啮合摩擦系数 μ_g 和节圆直径，因为没有给出正压力 N，无法计算摩擦力矩。
+
+FINAL ANSWER: 反转矩 = 15 N·m; α_A = 3 rad/s²; α_B = -15 rad/s²",1,1,1,1,1,,,0,,,,
+R1,D2R6_001-en-DF-FF,en,D2R6,D2R6_001,distractor_familiar,"A flywheel (I = 1 kg·m², rated motor power P = 330 W, rotor density ρ = 3000 kg/m³) on a frictionless axle spins from 0 rad/s to 20 rad/s in 4 s. Find the net torque. Which data are irrelevant?",tau = 5.0 N·m,rated motor power P = 330 W; rotor material density ρ = 3000 kg/m³,"To solve the problem, we will follow the specified five-step process:
+
+1. **Identify the rotating object and its axis.**  
+   The rotating object is a flywheel. The axis of rotation is the axle on which the flywheel is mounted. The problem states that the axle is frictionless.
+
+2. **Identify all torques and find the net torque.**  
+   Since the axle is frictionless, the only torque acting on the flywheel is the one provided by the motor. Therefore, the net torque is the torque provided by the motor.
+
+3. **State the causal relationship (which quantity causes which).**  
+   The net torque (τ) causes the angular acceleration (α) of the flywheel. The relationship between torque, moment of inertia (I), and angular acceleration is given by the equation τ = I·α.
+
+4. **Substitute values and compute using τ = I·α.**  
+   First, we need to find the angular acceleration (α). The flywheel accelerates from 0 rad/s to 20 rad/s in 4 seconds.  
+   Angular acceleration, α = (final angular velocity - initial angular velocity) / time  
+   α = (20 rad/s - 0 rad/s) / 4 s = 5 rad/s²  
+
+   Now, substitute the values into the torque equation:  
+   τ = I·α = 1 kg·m² · 5 rad/s² = 5 N·m  
+
+5. **Check the result for physical reasonableness.**  
+   The calculated torque of 5 N·m seems reasonable given the moment of inertia and the angular acceleration. The flywheel's moment of inertia is relatively small, and the angular acceleration is moderate, so a torque of this magnitude is plausible.
+
+**Irrelevant Data:**  
+- The rated motor power (P = 330 W) is irrelevant because we are not asked to find the power or energy-related quantities.
+- The rotor density (ρ = 3000 kg/m³) is irrelevant because it does not affect the torque calculation directly.
+
+FINAL ANSWER: τ = 5 N·m",1,1,1,1,1,,,0,,,,
+R1,D2R6_001-zh-DF-FF,zh,D2R6,D2R6_001,distractor_familiar,一个飞轮（I = 1 kg·m²，电机额定功率 P = 330 W，转子密度 ρ = 3000 kg/m³）安装在无摩擦轴上，从 0 rad/s 加速到 20 rad/s，历时 4 s。求净转矩。哪些数据无关？,tau = 5.0 N·m,电机额定功率 P = 330 W; 转子材料密度 ρ = 3000 kg/m³,"要解决这个问题，我们需要计算飞轮在加速过程中所需的净转矩。以下是详细的步骤：
+
+1. **确定旋转对象及其转轴。**
+   - 旋转对象是飞轮。
+   - 转轴是飞轮的中心轴。
+
+2. **找出所有力矩并求合力矩。**
+   - 由于飞轮安装在无摩擦轴上，唯一的力矩来源是电机提供的力矩。
+   - 合力矩就是电机提供的力矩。
+
+3. **说明因果关系（哪个量导致哪个量）。**
+   - 电机提供的力矩导致飞轮的角加速度，从而使飞轮的角速度从 0 rad/s 增加到 20 rad/s。
+
+4. **利用 τ = I·α 代入数值并计算。**
+   - 角加速度 α 可以通过公式 α = Δω / Δt 计算，其中 Δω = 20 rad/s - 0 rad/s = 20 rad/s，Δt = 4 s。
+   - 计算 α: 
+     \[
+     α = \frac{20 \, \text{rad/s}}{4 \, \text{s}} = 5 \, \text{rad/s}^2
+     \]
+   - 使用 τ = I·α 计算净转矩 τ:
+     \[
+     τ = I \cdot α = 1 \, \text{kg·m}^2 \cdot 5 \, \text{rad/s}^2 = 5 \, \text{N·m}
+     \]
+
+5. **检验结果在物理上是否合理。**
+   - 计算出的净转矩为 5 N·m，这个值是合理的，因为它是通过已知的转动惯量和角加速度计算得出的。
+   - 题目中给出的电机额定功率和转子密度与计算净转矩无关，因为我们只需要转动惯量和角加速度来计算力矩。
+
+FINAL ANSWER: 净转矩 = 5 N·m",1,1,1,1,1,,,0,,,,
+R1,D2R6_002-en-DF-FF,en,D2R6,D2R6_002,distractor_familiar,"A flywheel (I = 2 kg·m², rated motor power P = 440 W, rotor density ρ = 1500 kg/m³) on a frictionless axle spins from 0 rad/s to 8 rad/s in 4 s. Find the net torque. Which data are irrelevant?",tau = 4.0 N·m,rated motor power P = 440 W; rotor material density ρ = 1500 kg/m³,"To solve the problem, we will follow the specified five-step process:
+
+1. **Identify the rotating object and its axis.**  
+   The rotating object is the flywheel, and its axis of rotation is the axle on which it is mounted. The axle is frictionless, so there is no resistance to its rotation.
+
+2. **Identify all torques and find the net torque.**  
+   Since the axle is frictionless, the only torque acting on the flywheel is the one provided by the motor. Therefore, the net torque is the torque provided by the motor.
+
+3. **State the causal relationship (which quantity causes which).**  
+   The net torque (τ) causes the angular acceleration (α) of the flywheel. The relationship between torque, moment of inertia (I), and angular acceleration is given by the equation τ = I·α.
+
+4. **Substitute values and compute using τ = I·α.**  
+   First, we need to find the angular acceleration (α). The flywheel accelerates from 0 rad/s to 8 rad/s in 4 seconds.  
+   \[
+   \alpha = \frac{\Delta \omega}{\Delta t} = \frac{8 \, \text{rad/s} - 0 \, \text{rad/s}}{4 \, \text{s}} = 2 \, \text{rad/s}^2
+   \]  
+   Now, substitute the values into the torque equation:  
+   \[
+   τ = I \cdot α = 2 \, \text{kg·m}^2 \cdot 2 \, \text{rad/s}^2 = 4 \, \text{N·m}
+   \]
+
+5. **Check the result for physical reasonableness.**  
+   The calculated torque of 4 N·m seems reasonable given the moment of inertia and the angular acceleration. The flywheel's moment of inertia is moderate, and the angular acceleration is not excessively high, so a torque of 4 N·m is plausible.
+
+The irrelevant data in the problem are the rated motor power (P = 440 W) and the rotor density (ρ = 1500 kg/m³), as they are not needed to calculate the net torque.
+
+FINAL ANSWER: τ = 4 N·m",1,1,1,1,1,,,0,,,,
+R1,D2R6_002-zh-DF-FF,zh,D2R6,D2R6_002,distractor_familiar,一个飞轮（I = 2 kg·m²，电机额定功率 P = 440 W，转子密度 ρ = 1500 kg/m³）安装在无摩擦轴上，从 0 rad/s 加速到 8 rad/s，历时 4 s。求净转矩。哪些数据无关？,tau = 4.0 N·m,电机额定功率 P = 440 W; 转子材料密度 ρ = 1500 kg/m³,"要解决这个问题，我们需要按照给定的步骤进行分析：
+
+1. **确定旋转对象及其转轴。**
+   - 旋转对象是飞轮，其转轴是通过飞轮中心的轴。
+
+2. **找出所有力矩并求合力矩。**
+   - 由于飞轮安装在无摩擦轴上，唯一的力矩来源是电机提供的力矩。我们需要计算这个力矩。
+
+3. **说明因果关系（哪个量导致哪个量）。**
+   - 电机提供的力矩导致飞轮的角加速度，从而使飞轮的角速度从 0 rad/s 增加到 8 rad/s。
+
+4. **利用 τ = I·α 代入数值并计算。**
+   - 首先计算角加速度 α：
+     \[
+     α = \frac{ω_f - ω_i}{t} = \frac{8 \, \text{rad/s} - 0 \, \text{rad/s}}{4 \, \text{s}} = 2 \, \text{rad/s}^2
+     \]
+   - 然后利用 τ = I·α 计算力矩 τ：
+     \[
+     τ = I \cdot α = 2 \, \text{kg·m}^2 \cdot 2 \, \text{rad/s}^2 = 4 \, \text{N·m}
+     \]
+
+5. **检验结果在物理上是否合理。**
+   - 计算得到的力矩是 4 N·m，这个结果是合理的，因为它是通过已知的转动惯量和角加速度计算得到的。题目中给出的电机额定功率和转子密度与计算净力矩无关，因为我们不需要这些数据来计算力矩。
+
+无关数据：电机额定功率 P 和转子密度 ρ。
+
+FINAL ANSWER: 净转矩 = 4 N·m",1,1,1,1,1,,,0,,,,
+R1,D2R6_003-en-DF-FF,en,D2R6,D2R6_003,distractor_familiar,"A flywheel (I = 5 kg·m², rated motor power P = 140 W, rotor density ρ = 3500 kg/m³) on a frictionless axle spins from 2 rad/s to 10 rad/s in 4 s. Find the net torque. Which data are irrelevant?",tau = 10.0 N·m,rated motor power P = 140 W; rotor material density ρ = 3500 kg/m³,"To solve the problem, we will follow the specified five-step process:
+
+1. **Identify the rotating object and its axis.**
+   - The rotating object is the flywheel, and its axis is the axle on which it spins.
+
+2. **Identify all torques and find the net torque.**
+   - Since the axle is frictionless, the only torque acting on the flywheel is the one causing it to accelerate. We need to find this net torque.
+
+3. **State the causal relationship (which quantity causes which).**
+   - The net torque (τ) causes the angular acceleration (α) of the flywheel. The relationship is given by τ = I·α, where I is the moment of inertia.
+
+4. **Substitute values and compute using τ = I·α.**
+   - First, calculate the angular acceleration (α):
+     \[
+     \alpha = \frac{\Delta \omega}{\Delta t} = \frac{10 \, \text{rad/s} - 2 \, \text{rad/s}}{4 \, \text{s}} = \frac{8 \, \text{rad/s}}{4 \, \text{s}} = 2 \, \text{rad/s}^2
+     \]
+   - Now, use τ = I·α to find the net torque:
+     \[
+     τ = I \cdot α = 5 \, \text{kg·m}^2 \cdot 2 \, \text{rad/s}^2 = 10 \, \text{N·m}
+     \]
+
+5. **Check the result for physical reasonableness.**
+   - The calculated torque of 10 N·m seems reasonable given the moment of inertia and the angular acceleration. The flywheel's acceleration from 2 rad/s to 10 rad/s over 4 seconds is consistent with the torque applied.
+
+**Irrelevant Data:**
+- The rated motor power (P = 140 W) and rotor density (ρ = 3500 kg/m³) are irrelevant for calculating the net torque in this scenario, as they do not affect the torque calculation directly.
+
+FINAL ANSWER: τ = 10 N·m",1,1,1,1,1,,,0,,,,
+R1,D2R6_003-zh-DF-FF,zh,D2R6,D2R6_003,distractor_familiar,一个飞轮（I = 5 kg·m²，电机额定功率 P = 140 W，转子密度 ρ = 3500 kg/m³）安装在无摩擦轴上，从 2 rad/s 加速到 10 rad/s，历时 4 s。求净转矩。哪些数据无关？,tau = 10.0 N·m,电机额定功率 P = 140 W; 转子材料密度 ρ = 3500 kg/m³,"要解答这个问题，我们需要按照给定的步骤进行推理：
+
+1. **确定旋转对象及其转轴。**
+   - 旋转对象是飞轮，其转轴是通过飞轮中心的轴。
+
+2. **找出所有力矩并求合力矩。**
+   - 由于飞轮安装在无摩擦轴上，唯一的力矩来源是电机提供的力矩。我们需要计算这个力矩。
+
+3. **说明因果关系（哪个量导致哪个量）。**
+   - 电机提供的力矩导致飞轮的角加速度，从而使飞轮的角速度从 2 rad/s 增加到 10 rad/s。
+
+4. **利用 τ = I·α 代入数值并计算。**
+   - 首先计算角加速度 α：
+     \[
+     α = \frac{ω_f - ω_i}{t} = \frac{10 \, \text{rad/s} - 2 \, \text{rad/s}}{4 \, \text{s}} = 2 \, \text{rad/s}^2
+     \]
+   - 然后利用 τ = I·α 计算力矩 τ：
+     \[
+     τ = I \cdot α = 5 \, \text{kg·m}^2 \cdot 2 \, \text{rad/s}^2 = 10 \, \text{N·m}
+     \]
+
+5. **检验结果在物理上是否合理。**
+   - 计算出的力矩是 10 N·m，这个值是合理的，因为它是通过已知的转动惯量和角加速度计算得出的。电机的额定功率和转子密度在这个计算中没有用到，因为它们与力矩的计算无关。
+
+无关数据：电机额定功率 P 和转子密度 ρ。
+
+FINAL ANSWER: τ = 10 N·m",1,1,1,1,1,,,0,,,,
+R1,D2R8_001-en-DA-FF,en,D2R8,D2R8_001,distractor_alien,"Two orbital rings (conduit torsional stiffness k_t = 300 N·m/rad, coupling friction coefficient μ_k = 0.04) are coupled by a shared frictionless conduit. A driving torque of 35 N·m is applied to Ring 2 (rear, I = 4 kg·m²), which drives Ring 1 (front, I = 3 kg·m²) through the coupling. Find system α and coupling torque. Which data are irrelevant?",alpha = 5.0 rad/s^2; tau_coupling = 15.0 N·m,shaft torsional spring constant k_t = 300 N·m/rad; coupling surface μ_k = 0.04,"To solve the problem, we will follow the five-step process outlined:
+
+1. **Identify the rotating object and its axis.**
+   - The rotating objects are Ring 1 and Ring 2. The axis of rotation for both rings is the axis through their centers, perpendicular to their planes.
+
+2. **Identify all torques and find the net torque.**
+   - The driving torque applied to Ring 2 is 35 N·m.
+   - The coupling between the rings introduces a torque due to the torsional stiffness, which is \( \tau_c = k_t \cdot \theta \), where \( \theta \) is the angular displacement difference between the two rings.
+   - The friction coefficient \( \mu_k \) is irrelevant because the conduit is frictionless.
+   - The net torque on Ring 2 is \( \tau_{\text{net,2}} = 35 \, \text{N·m} - \tau_c \).
+   - The net torque on Ring 1 is \( \tau_{\text{net,1}} = \tau_c \).
+
+3. **State the causal relationship (which quantity causes which).**
+   - The driving torque causes Ring 2 to accelerate, which in turn causes a coupling torque \( \tau_c \) that accelerates Ring 1.
+   - The angular acceleration \( \alpha \) of the system is the same for both rings because they are coupled.
+
+4. **Substitute values and compute using \( \tau = I \cdot \alpha \).**
+   - For Ring 2: \( \tau_{\text{net,2}} = I_2 \cdot \alpha \)
+     \[
+     35 - \tau_c = 4 \cdot \alpha
+     \]
+   - For Ring 1: \( \tau_{\text{net,1}} = I_1 \cdot \alpha \)
+     \[
+     \tau_c = 3 \cdot \alpha
+     \]
+   - Solving these equations simultaneously:
+     \[
+     35 - 3\alpha = 4\alpha \quad \Rightarrow \quad 35 = 7\alpha \quad \Rightarrow \quad \alpha = 5 \, \text{rad/s}^2
+     \]
+     \[
+     \tau_c = 3 \cdot 5 = 15 \, \text{N·m}
+     \]
+
+5. **Check the result for physical reasonableness.**
+   - The calculated angular acceleration \( \alpha = 5 \, \text{rad/s}^2 \) is reasonable given the applied torque and the moments of inertia.
+   - The coupling torque \( \tau_c = 15 \, \text{N·m} \) is less than the applied torque, which is expected since it is the torque needed to accelerate Ring 1.
+
+FINAL ANSWER: α = 5 rad/s²; τ_c = 15 N·m",1,1,1,1,1,,,0,,,,
+R1,D2R8_001-zh-DA-FF,zh,D2R8,D2R8_001,distractor_alien,两个轨道环（导管扭转刚度 k_t = 300 N·m/rad，耦合摩擦系数 μ_k = 0.04）通过共用无摩擦导管耦合。35 N·m 的驱动转矩作用在轨道环 2（后，I = 4 kg·m²）上，环2通过耦合带动轨道环 1（前，I = 3 kg·m²）。求系统角加速度和耦合转矩。哪些数据无关？,alpha = 5.0 rad/s^2; tau_coupling = 15.0 N·m,轴扭转弹簧系数 k_t = 300 N·m/rad; 耦合面摩擦系数 μ_k = 0.04,"要解决这个问题，我们需要分析系统的旋转运动。以下是详细的步骤：
+
+1. **确定旋转对象及其转轴。**
+
+   - 旋转对象：轨道环 1 和轨道环 2。
+   - 转轴：假设两环的转轴是相同的，垂直于环的平面。
+
+2. **找出所有力矩并求合力矩。**
+
+   - 对轨道环 2：施加的驱动转矩为 35 N·m。
+   - 耦合转矩：由于耦合的存在，轨道环 1 和轨道环 2 之间会有一个耦合转矩 τ_c。
+   - 对轨道环 1：只有耦合转矩 τ_c 作用。
+
+   合力矩：
+   - 对轨道环 2：合力矩 τ_2 = 35 N·m - τ_c。
+   - 对轨道环 1：合力矩 τ_1 = τ_c。
+
+3. **说明因果关系（哪个量导致哪个量）。**
+
+   - 施加在轨道环 2 上的驱动转矩导致轨道环 2 的旋转，并通过耦合转矩 τ_c 影响轨道环 1 的旋转。
+   - 耦合转矩 τ_c 由导管的扭转刚度 k_t 和两环之间的相对角位移决定。
+
+4. **利用 τ = I·α 代入数值并计算。**
+
+   - 对轨道环 2：τ_2 = I_2 * α_2 = 35 N·m - τ_c。
+   - 对轨道环 1：τ_1 = I_1 * α_1 = τ_c。
+
+   由于两环通过无摩擦导管耦合，假设它们的角加速度相同，即 α_1 = α_2 = α。
+
+   代入数值：
+   - 对轨道环 2：35 - τ_c = 4 * α。
+   - 对轨道环 1：τ_c = 3 * α。
+
+   联立方程：
+   - 35 - τ_c = 4 * α
+   - τ_c = 3 * α
+
+   解方程：
+   - 35 - 3 * α = 4 * α
+   - 35 = 7 * α
+   - α = 5 rad/s²
+
+   代入求 τ_c：
+   - τ_c = 3 * α = 3 * 5 = 15 N·m
+
+5. **检验结果在物理上是否合理。**
+
+   - 计算得到的角加速度 α = 5 rad/s² 和耦合转矩 τ_c = 15 N·m 是合理的，因为它们满足力矩平衡条件。
+   - 施加的驱动转矩 35 N·m 被分配为耦合转矩 15 N·m 和轨道环 2 的自身转矩 20 N·m（35 - 15 = 20），符合物理规律。
+
+无关数据：耦合摩擦系数 μ_k = 0.04，因为题目中提到导管是无摩擦的。
+
+FINAL ANSWER: α = 5 rad/s²; τ_c = 15 N·m",1,1,1,1,1,,,0,,,,
+R1,D2R8_001-en-DF-FF,en,D2R8,D2R8_001,distractor_familiar,"Two discs (shaft torsional spring constant k_t = 300 N·m/rad, coupling surface friction coefficient μ_k = 0.04) are coupled on a common frictionless shaft. A driving torque of 35 N·m is applied to Disc 2 (rear, I = 4 kg·m²), which drives Disc 1 (front, I = 3 kg·m²) through the coupling. Find system α and coupling torque. Which data are irrelevant?",alpha = 5.0 rad/s^2; tau_coupling = 15.0 N·m,shaft torsional spring constant k_t = 300 N·m/rad; coupling surface μ_k = 0.04,"To solve the problem, we will follow the specified five-step process:
+
+1. **Identify the rotating object and its axis.**
+   - The rotating objects are Disc 1 and Disc 2, which are coupled on a common frictionless shaft. The axis of rotation is the shaft itself.
+
+2. **Identify all torques and find the net torque.**
+   - The driving torque applied to Disc 2 is 35 N·m.
+   - The coupling between the discs introduces a torsional spring torque due to the shaft torsional spring constant \( k_t = 300 \, \text{N·m/rad} \).
+   - The friction between the coupling surfaces introduces a frictional torque, but since the shaft is frictionless, this friction is internal and does not affect the net external torque.
+   - The net torque on the system is the driving torque minus the coupling torque due to the torsional spring.
+
+3. **State the causal relationship (which quantity causes which).**
+   - The driving torque causes the angular acceleration of the system.
+   - The torsional spring constant causes a coupling torque that opposes the relative motion between the discs.
+
+4. **Substitute values and compute using \( \tau = I \cdot \alpha \).**
+   - Total moment of inertia \( I_{\text{total}} = I_1 + I_2 = 3 \, \text{kg·m}^2 + 4 \, \text{kg·m}^2 = 7 \, \text{kg·m}^2 \).
+   - Net torque \( \tau_{\text{net}} = 35 \, \text{N·m} - \tau_{\text{coupling}} \).
+   - The coupling torque \( \tau_{\text{coupling}} = k_t \cdot \theta \), where \( \theta \) is the angular displacement difference between the discs.
+   - Assuming the system starts from rest and the angular displacement difference is initially zero, the initial net torque is simply the driving torque.
+   - Using \( \tau_{\text{net}} = I_{\text{total}} \cdot \alpha \), we have:
+     \[
+     35 \, \text{N·m} = 7 \, \text{kg·m}^2 \cdot \alpha
+     \]
+     \[
+     \alpha = \frac{35 \, \text{N·m}}{7 \, \text{kg·m}^2} = 5 \, \text{rad/s}^2
+     \]
+
+5. **Check the result for physical reasonableness.**
+   - The calculated angular acceleration \( \alpha = 5 \, \text{rad/s}^2 \) is reasonable given the applied torque and the total moment of inertia.
+   - The coupling torque will develop as the system rotates and the angular displacement difference increases, but initially, it is zero.
+
+**Irrelevant Data:**
+- The friction coefficient \( \mu_k = 0.04 \) is irrelevant because the shaft is frictionless, and the friction is internal to the coupling.
+
+FINAL ANSWER: α = 5 rad/s²; τ_coupling = 0 N·m",1,0,1,1,1,,,0,,E5,,把'初始相对角位移为零'的瞬时状态误当成题目要求的耦合转矩本身，得出tau_coupling=0N·m；正确做法（如同该题的alien版本）是联立两圆盘的I*alpha方程求解，得tau_coupling=15N·m。扭转刚度k_t的具体数值(300)未被真正代入计算，'0'这个结果与k_t取值无关。
+R1,D2R8_001-zh-DF-FF,zh,D2R8,D2R8_001,distractor_familiar,两个圆盘（轴扭转弹簧系数 k_t = 300 N·m/rad，耦合面摩擦系数 μ_k = 0.04）通过无摩擦共轴耦合在一起。35 N·m 的驱动转矩作用在圆盘 2（后，I = 4 kg·m²）上，圆盘2通过耦合带动圆盘 1（前，I = 3 kg·m²）。求系统角加速度和耦合转矩。哪些数据无关？,alpha = 5.0 rad/s^2; tau_coupling = 15.0 N·m,轴扭转弹簧系数 k_t = 300 N·m/rad; 耦合面摩擦系数 μ_k = 0.04,"1. 确定旋转对象及其转轴。
+   - 旋转对象为两个圆盘，圆盘 1 和圆盘 2。它们通过无摩擦共轴耦合在一起，转轴为它们的共轴。
+
+2. 找出所有力矩并求合力矩。
+   - 对圆盘 2：施加的驱动转矩为 35 N·m。
+   - 耦合面摩擦力矩：由于摩擦系数 μ_k = 0.04，摩擦力矩为 μ_k * N，其中 N 是法向力。题目中没有给出法向力，因此摩擦力矩无法直接计算。
+   - 扭转弹簧力矩：由于没有给出角位移，无法计算。
+   - 合力矩：由于摩擦力矩和扭转弹簧力矩无法计算，合力矩仅为施加的驱动转矩 35 N·m。
+
+3. 说明因果关系（哪个量导致哪个量）。
+   - 施加的驱动转矩导致圆盘 2 产生角加速度，并通过耦合影响圆盘 1 的运动。
+
+4. 利用 τ = I·α 代入数值并计算。
+   - 对圆盘 2：τ = I_2 * α_2，35 N·m = 4 kg·m² * α_2，解得 α_2 = 8.75 rad/s²。
+   - 对圆盘 1：由于没有给出耦合转矩和摩擦力矩，无法直接计算 α_1。
+
+5. 检验结果在物理上是否合理。
+   - 由于缺乏法向力和角位移等信息，无法计算摩擦力矩和扭转弹簧力矩，因此无法准确求出系统的角加速度和耦合转矩。题目中给出的摩擦系数和扭转弹簧系数在当前计算中无关。
+
+FINAL ANSWER: 系统角加速度 = 8.75 rad/s²; 耦合转矩 = 未知",1,0,1,1,0,,,0,,E8,,只对圆盘2单独列方程(alpha_2=8.75 rad/s^2，未计入圆盘1通过耦合施加的反作用力矩)，圆盘1和耦合转矩因'缺少法向力/角位移数据'而被判定为'无法计算'，最终答案耦合转矩=未知，题目要求的量之一从未被求出。
+R1,D2R8_002-en-DA-FF,en,D2R8,D2R8_002,distractor_alien,"Two orbital rings (conduit torsional stiffness k_t = 250 N·m/rad, coupling friction coefficient μ_k = 0.04) are coupled by a shared frictionless conduit. A driving torque of 15 N·m is applied to Ring 2 (rear, I = 1 kg·m²), which drives Ring 1 (front, I = 4 kg·m²) through the coupling. Find system α and coupling torque. Which data are irrelevant?",alpha = 3.0 rad/s^2; tau_coupling = 12.0 N·m,shaft torsional spring constant k_t = 250 N·m/rad; coupling surface μ_k = 0.04,"To solve the problem, we will follow the specified five-step process:
+
+1. **Identify the rotating object and its axis.**
+   - The rotating objects are Ring 1 and Ring 2. Both rings rotate about their respective central axes, which are aligned due to the shared conduit.
+
+2. **Identify all torques and find the net torque.**
+   - The driving torque applied to Ring 2 is 15 N·m.
+   - The coupling between the rings introduces a torque due to the torsional stiffness, which is \( \tau_c = k_t \cdot \theta \), where \( \theta \) is the angular displacement difference between the rings.
+   - The frictional torque due to the coupling is \( \tau_f = \mu_k \cdot N \), where \( N \) is the normal force. However, since the conduit is frictionless, this frictional torque is irrelevant.
+   - The net torque on Ring 2 is \( \tau_{\text{net,2}} = 15 \, \text{N·m} - \tau_c \).
+   - The net torque on Ring 1 is \( \tau_{\text{net,1}} = \tau_c \).
+
+3. **State the causal relationship (which quantity causes which).**
+   - The driving torque on Ring 2 causes it to accelerate, which in turn causes a torsional torque \( \tau_c \) to be applied to Ring 1 through the coupling. This torsional torque causes Ring 1 to accelerate.
+
+4. **Substitute values and compute using \( \tau = I \cdot \alpha \).**
+   - For Ring 2: \( \tau_{\text{net,2}} = I_2 \cdot \alpha_2 \).
+     \[
+     15 - \tau_c = 1 \cdot \alpha_2
+     \]
+   - For Ring 1: \( \tau_{\text{net,1}} = I_1 \cdot \alpha_1 \).
+     \[
+     \tau_c = 4 \cdot \alpha_1
+     \]
+   - Since the conduit is frictionless, the angular accelerations are equal (\( \alpha_1 = \alpha_2 = \alpha \)).
+   - Substitute \( \tau_c = 4 \alpha \) into the equation for Ring 2:
+     \[
+     15 - 4 \alpha = \alpha
+     \]
+     \[
+     15 = 5 \alpha
+     \]
+     \[
+     \alpha = 3 \, \text{rad/s}^2
+     \]
+   - Substitute \( \alpha = 3 \, \text{rad/s}^2 \) back to find \( \tau_c \):
+     \[
+     \tau_c = 4 \cdot 3 = 12 \, \text{N·m}
+     \]
+
+5. **Check the result for physical reasonableness.**
+   - The calculated angular acceleration \( \alpha = 3 \, \text{rad/s}^2 \) is reasonable given the applied torque and the moments of inertia.
+   - The coupling torque \( \tau_c = 12 \, \text{N·m} \) is less than the applied torque, which is expected since some torque is used to accelerate Ring 2.
+
+Irrelevant data: The friction coefficient \( \mu_k = 0.04 \) is irrelevant because the conduit is frictionless.
+
+FINAL ANSWER: α = 3 rad/s²; τ_c = 12 N·m",1,1,1,1,1,,,0,,,,
+R1,D2R8_002-zh-DA-FF,zh,D2R8,D2R8_002,distractor_alien,两个轨道环（导管扭转刚度 k_t = 250 N·m/rad，耦合摩擦系数 μ_k = 0.04）通过共用无摩擦导管耦合。15 N·m 的驱动转矩作用在轨道环 2（后，I = 1 kg·m²）上，环2通过耦合带动轨道环 1（前，I = 4 kg·m²）。求系统角加速度和耦合转矩。哪些数据无关？,alpha = 3.0 rad/s^2; tau_coupling = 12.0 N·m,轴扭转弹簧系数 k_t = 250 N·m/rad; 耦合面摩擦系数 μ_k = 0.04,"要解决这个问题，我们需要分析系统的旋转运动。以下是详细的步骤：
+
+1. **确定旋转对象及其转轴。**
+
+   - 旋转对象：轨道环 1 和轨道环 2。
+   - 转轴：假设两环的转轴均为其中心轴，且共线。
+
+2. **找出所有力矩并求合力矩。**
+
+   - 对轨道环 2：施加了一个外部驱动转矩 \( τ_{\text{drive}} = 15 \, \text{N·m} \)。
+   - 耦合转矩 \( τ_{\text{couple}} \) 作用在轨道环 1 和轨道环 2 之间，由于耦合的扭转刚度 \( k_t \)。
+   - 对轨道环 1：仅受耦合转矩 \( τ_{\text{couple}} \)。
+
+   合力矩：
+   - 对轨道环 2：\( τ_{\text{net,2}} = τ_{\text{drive}} - τ_{\text{couple}} \)。
+   - 对轨道环 1：\( τ_{\text{net,1}} = τ_{\text{couple}} \)。
+
+3. **说明因果关系（哪个量导致哪个量）。**
+
+   - 驱动转矩 \( τ_{\text{drive}} \) 导致轨道环 2 产生角加速度 \( α_2 \)。
+   - 耦合转矩 \( τ_{\text{couple}} \) 由轨道环 2 的旋转引起，并作用在轨道环 1 上，导致其产生角加速度 \( α_1 \)。
+
+4. **利用 \( τ = I·α \) 代入数值并计算。**
+
+   - 对轨道环 2：
+     \[
+     τ_{\text{net,2}} = I_2 \cdot α_2 = 15 - τ_{\text{couple}}
+     \]
+     \[
+     α_2 = \frac{15 - τ_{\text{couple}}}{1}
+     \]
+
+   - 对轨道环 1：
+     \[
+     τ_{\text{net,1}} = I_1 \cdot α_1 = τ_{\text{couple}}
+     \]
+     \[
+     α_1 = \frac{τ_{\text{couple}}}{4}
+     \]
+
+   - 耦合条件（由于扭转刚度）：
+     \[
+     τ_{\text{couple}} = k_t \cdot (\theta_2 - \theta_1)
+     \]
+     其中 \( \theta_2 = α_2 \cdot t^2/2 \) 和 \( \theta_1 = α_1 \cdot t^2/2 \)，在短时间内可以近似为 \( \theta_2 \approx \theta_1 \)，所以：
+     \[
+     τ_{\text{couple}} = k_t \cdot \left(\frac{15 - τ_{\text{couple}}}{1} - \frac{τ_{\text{couple}}}{4}\right) \cdot t^2/2
+     \]
+
+   由于时间 \( t \) 未知，假设瞬时平衡：
+   \[
+   τ_{\text{couple}} = k_t \cdot \left(\frac{15 - τ_{\text{couple}}}{1} - \frac{τ_{\text{couple}}}{4}\right)
+   \]
+
+   解方程：
+   \[
+   τ_{\text{couple}} = 250 \cdot \left(15 - τ_{\text{couple}} - \frac{τ_{\text{couple}}}{4}\right)
+   \]
+   \[
+   τ_{\text{couple}} = 250 \cdot \left(15 - \frac{5τ_{\text{couple}}}{4}\right)
+   \]
+   \[
+   τ_{\text{couple}} = 3750 - 312.5τ_{\text{couple}}
+   \]
+   \[
+   313.5τ_{\text{couple}} = 3750
+   \]
+   \[
+   τ_{\text{couple}} = \frac{3750}{313.5} \approx 11.96 \, \text{N·m}
+   \]
+
+   代入 \( τ_{\text{couple}} \) 计算 \( α_2 \)：
+   \[
+   α_2 = \frac{15 - 11.96}{1} = 3.04 \, \text{rad/s}^2
+   \]
+
+5. **检验结果在物理上是否合理。**
+
+   - 计算得到的耦合转矩 \( τ_{\text{couple}} \approx 11.96 \, \text{N·m} \) 小于驱动转矩 \( 15 \, \text{N·m} \)，合理。
+   - 角加速度 \( α_2 = 3.04 \, \text{rad/s}^2 \) 也在合理范围内。
+
+无关数据：摩擦系数 \( μ_k \) 未被使用，因为导管无摩擦。
+
+FINAL ANSWER: α_2 = 3.04 rad/s²; τ_couple = 11.96 N·m",1,0,1,1,1,,,1,,E5,,"虚构了一个非物理的'瞬时扭转刚度平衡'方程 tau_couple = 250*(15-tau_couple-tau_couple/4)，把扭转刚度k_t=250显式代入计算，解得tau_couple≈11.96、alpha≈3.04，凑巧接近金标准(12, 3)但方法本身不成立——正确解法（如该题alien版本）只需联立两圆盘的I*alpha方程，完全不需要引入k_t。"
+R1,D2R8_002-en-DF-FF,en,D2R8,D2R8_002,distractor_familiar,"Two discs (shaft torsional spring constant k_t = 250 N·m/rad, coupling surface friction coefficient μ_k = 0.04) are coupled on a common frictionless shaft. A driving torque of 15 N·m is applied to Disc 2 (rear, I = 1 kg·m²), which drives Disc 1 (front, I = 4 kg·m²) through the coupling. Find system α and coupling torque. Which data are irrelevant?",alpha = 3.0 rad/s^2; tau_coupling = 12.0 N·m,shaft torsional spring constant k_t = 250 N·m/rad; coupling surface μ_k = 0.04,"To solve the problem, we will follow the five-step process outlined:
+
+1. **Identify the rotating object and its axis.**
+   - The rotating objects are Disc 1 and Disc 2, both rotating about the common axis of the shaft.
+
+2. **Identify all torques and find the net torque.**
+   - The driving torque applied to Disc 2 is 15 N·m.
+   - The coupling torque (τ_c) between the discs is due to the torsional spring and friction.
+   - The net torque on Disc 2 is the driving torque minus the coupling torque: τ_net2 = 15 N·m - τ_c.
+   - The net torque on Disc 1 is the coupling torque: τ_net1 = τ_c.
+
+3. **State the causal relationship (which quantity causes which).**
+   - The driving torque causes Disc 2 to rotate, which in turn causes the coupling torque due to the torsional spring and friction.
+   - The coupling torque causes Disc 1 to rotate.
+
+4. **Substitute values and compute using τ = I·α.**
+   - For Disc 2: τ_net2 = I_2·α = 1 kg·m²·α = 15 N·m - τ_c.
+   - For Disc 1: τ_net1 = I_1·α = 4 kg·m²·α = τ_c.
+   - Solving these equations simultaneously:
+     - From Disc 1: τ_c = 4 kg·m²·α.
+     - Substitute τ_c in Disc 2 equation: 1 kg·m²·α = 15 N·m - 4 kg·m²·α.
+     - Combine terms: 5 kg·m²·α = 15 N·m.
+     - Solve for α: α = 15 N·m / 5 kg·m² = 3 rad/s².
+     - Substitute α back to find τ_c: τ_c = 4 kg·m²·(3 rad/s²) = 12 N·m.
+
+5. **Check the result for physical reasonableness.**
+   - The system's angular acceleration (α = 3 rad/s²) is reasonable given the applied torque and the moments of inertia.
+   - The coupling torque (τ_c = 12 N·m) is less than the driving torque, which is expected since some torque is used to accelerate Disc 2.
+
+Irrelevant data: The coupling surface friction coefficient (μ_k = 0.04) is irrelevant because the problem does not involve slipping or kinetic friction affecting the torque.
+
+FINAL ANSWER: α = 3 rad/s²; τ_c = 12 N·m",1,1,1,1,1,,,0,,,,
+R1,D2R8_002-zh-DF-FF,zh,D2R8,D2R8_002,distractor_familiar,两个圆盘（轴扭转弹簧系数 k_t = 250 N·m/rad，耦合面摩擦系数 μ_k = 0.04）通过无摩擦共轴耦合在一起。15 N·m 的驱动转矩作用在圆盘 2（后，I = 1 kg·m²）上，圆盘2通过耦合带动圆盘 1（前，I = 4 kg·m²）。求系统角加速度和耦合转矩。哪些数据无关？,alpha = 3.0 rad/s^2; tau_coupling = 12.0 N·m,轴扭转弹簧系数 k_t = 250 N·m/rad; 耦合面摩擦系数 μ_k = 0.04,"1. **确定旋转对象及其转轴**：
+   - 旋转对象是两个圆盘，圆盘 1 和圆盘 2。它们通过一个无摩擦的共轴耦合在一起。转轴是圆盘的共轴。
+
+2. **找出所有力矩并求合力矩**：
+   - 对圆盘 2，施加了一个外部驱动转矩 \( τ_{\text{drive}} = 15 \, \text{N·m} \)。
+   - 耦合面之间的摩擦力矩 \( τ_{\text{friction}} \) 可以忽略，因为题目中提到耦合是无摩擦的。
+   - 扭转弹簧产生的力矩 \( τ_{\text{spring}} = k_t \cdot \theta \)，其中 \( \theta \) 是扭转角度差。
+   - 合力矩作用在整个系统上是 \( τ_{\text{total}} = τ_{\text{drive}} - τ_{\text{spring}} \)。
+
+3. **说明因果关系（哪个量导致哪个量）**：
+   - 驱动转矩 \( τ_{\text{drive}} \) 导致圆盘 2 产生角加速度。
+   - 扭转弹簧的力矩 \( τ_{\text{spring}} \) 是由于圆盘 1 和圆盘 2 之间的相对角位移 \( \theta \) 产生的。
+   - 系统的角加速度 \( α \) 是由合力矩 \( τ_{\text{total}} \) 和系统的总转动惯量 \( I_{\text{total}} \) 决定的。
+
+4. **利用 \( τ = I \cdot α \) 代入数值并计算**：
+   - 系统的总转动惯量 \( I_{\text{total}} = I_1 + I_2 = 4 \, \text{kg·m}^2 + 1 \, \text{kg·m}^2 = 5 \, \text{kg·m}^2 \)。
+   - 合力矩 \( τ_{\text{total}} = τ_{\text{drive}} = 15 \, \text{N·m} \)（因为 \( τ_{\text{spring}} \) 初始为零）。
+   - 角加速度 \( α = \frac{τ_{\text{total}}}{I_{\text{total}}} = \frac{15 \, \text{N·m}}{5 \, \text{kg·m}^2} = 3 \, \text{rad/s}^2 \)。
+   - 耦合转矩 \( τ_{\text{coupling}} = τ_{\text{spring}} = 0 \)（初始状态下）。
+
+5. **检验结果在物理上是否合理**：
+   - 由于系统初始时没有相对角位移，扭转弹簧的力矩为零，因此初始时合力矩等于驱动转矩。
+   - 计算出的角加速度 \( 3 \, \text{rad/s}^2 \) 是合理的，因为它符合力矩和转动惯量的关系。
+
+FINAL ANSWER: 角加速度 = 3 rad/s²; 耦合转矩 = 0 N·m",1,0,1,1,1,,,0,,E5,,与D2R8_001-en-DF同样的错误：把'初始角位移为零'误当作耦合转矩的最终答案，得到tau_coupling=0N·m，而正确值应通过联立I*alpha方程得到12N·m；k_t=250的具体数值未被真正代入计算。
+R1,D2R8_003-en-DA-FF,en,D2R8,D2R8_003,distractor_alien,"Two orbital rings (conduit torsional stiffness k_t = 150 N·m/rad, coupling friction coefficient μ_k = 0.08) are coupled by a shared frictionless conduit. A driving torque of 12 N·m is applied to Ring 2 (rear, I = 2 kg·m²), which drives Ring 1 (front, I = 4 kg·m²) through the coupling. Find system α and coupling torque. Which data are irrelevant?",alpha = 2.0 rad/s^2; tau_coupling = 8.0 N·m,shaft torsional spring constant k_t = 150 N·m/rad; coupling surface μ_k = 0.08,"To solve the problem, we will follow the five-step process outlined:
+
+1. **Identify the rotating object and its axis.**
+   - The rotating objects are Ring 1 and Ring 2. The axis of rotation for both rings is the axis through their centers, perpendicular to their plane.
+
+2. **Identify all torques and find the net torque.**
+   - The driving torque applied to Ring 2 is 12 N·m.
+   - The coupling between the rings introduces a torque due to the torsional stiffness, which is \( \tau_c = k_t \cdot \theta \), where \( \theta \) is the angular displacement difference between the two rings.
+   - The frictional torque due to the coupling is \( \tau_f = \mu_k \cdot N \), where \( N \) is the normal force. However, since the conduit is frictionless, this frictional torque is irrelevant.
+   - The net torque on Ring 2 is \( \tau_{\text{net,2}} = 12 \, \text{N·m} - \tau_c \).
+   - The net torque on Ring 1 is \( \tau_{\text{net,1}} = \tau_c \).
+
+3. **State the causal relationship (which quantity causes which).**
+   - The driving torque on Ring 2 causes it to accelerate, which in turn causes a torsional torque \( \tau_c \) to act on Ring 1 through the coupling. This torsional torque causes Ring 1 to accelerate.
+
+4. **Substitute values and compute using \( \tau = I \cdot \alpha \).**
+   - For Ring 2: \( \tau_{\text{net,2}} = I_2 \cdot \alpha_2 \).
+     \[
+     12 - \tau_c = 2 \cdot \alpha_2
+     \]
+   - For Ring 1: \( \tau_{\text{net,1}} = I_1 \cdot \alpha_1 \).
+     \[
+     \tau_c = 4 \cdot \alpha_1
+     \]
+   - Since the conduit is frictionless, the angular accelerations are equal (\( \alpha_1 = \alpha_2 = \alpha \)).
+   - Substitute \( \tau_c = 4 \cdot \alpha \) into the equation for Ring 2:
+     \[
+     12 - 4\alpha = 2\alpha
+     \]
+     \[
+     12 = 6\alpha
+     \]
+     \[
+     \alpha = 2 \, \text{rad/s}^2
+     \]
+   - Substitute \( \alpha = 2 \, \text{rad/s}^2 \) back to find \( \tau_c \):
+     \[
+     \tau_c = 4 \cdot 2 = 8 \, \text{N·m}
+     \]
+
+5. **Check the result for physical reasonableness.**
+   - The calculated angular acceleration \( \alpha = 2 \, \text{rad/s}^2 \) is reasonable given the applied torque and the moments of inertia.
+   - The coupling torque \( \tau_c = 8 \, \text{N·m} \) is less than the applied torque, which is expected since part of the applied torque is used to accelerate Ring 2.
+
+FINAL ANSWER: α = 2 rad/s²; τ_c = 8 N·m",1,1,1,1,1,,,0,,,,
+R1,D2R8_003-zh-DA-FF,zh,D2R8,D2R8_003,distractor_alien,两个轨道环（导管扭转刚度 k_t = 150 N·m/rad，耦合摩擦系数 μ_k = 0.08）通过共用无摩擦导管耦合。12 N·m 的驱动转矩作用在轨道环 2（后，I = 2 kg·m²）上，环2通过耦合带动轨道环 1（前，I = 4 kg·m²）。求系统角加速度和耦合转矩。哪些数据无关？,alpha = 2.0 rad/s^2; tau_coupling = 8.0 N·m,轴扭转弹簧系数 k_t = 150 N·m/rad; 耦合面摩擦系数 μ_k = 0.08,"1. 确定旋转对象及其转轴。
+   - 旋转对象为轨道环 1 和轨道环 2。转轴为两轨道环的中心轴。
+
+2. 找出所有力矩并求合力矩。
+   - 轨道环 2 上的驱动转矩为 12 N·m。
+   - 耦合扭转刚度 k_t = 150 N·m/rad，耦合摩擦系数 μ_k = 0.08。
+   - 由于导管无摩擦，摩擦系数 μ_k 对系统无影响。
+   - 耦合转矩 τ_c = k_t * θ，其中 θ 是两环之间的相对角位移。
+   - 合力矩 τ_total = 12 N·m - τ_c。
+
+3. 说明因果关系（哪个量导致哪个量）。
+   - 驱动转矩导致轨道环 2 旋转，进而通过耦合转矩 τ_c 影响轨道环 1 的旋转。
+   - 耦合转矩 τ_c 影响轨道环 1 和轨道环 2 的相对角加速度。
+
+4. 利用 τ = I·α 代入数值并计算。
+   - 对于轨道环 2：τ_total = I_2 * α_2 = 12 N·m - τ_c。
+   - 对于轨道环 1：τ_c = I_1 * α_1。
+   - 由于两环耦合，α_1 = α_2 = α。
+   - 代入 I_1 = 4 kg·m² 和 I_2 = 2 kg·m²：
+     - 12 N·m - τ_c = 2 kg·m² * α。
+     - τ_c = 4 kg·m² * α。
+   - 联立方程：
+     - 12 N·m - 4 kg·m² * α = 2 kg·m² * α。
+     - 12 N·m = 6 kg·m² * α。
+     - α = 2 rad/s²。
+   - 代入 α = 2 rad/s² 计算 τ_c：
+     - τ_c = 4 kg·m² * 2 rad/s² = 8 N·m。
+
+5. 检验结果在物理上是否合理。
+   - 计算得到的角加速度 α = 2 rad/s² 和耦合转矩 τ_c = 8 N·m 是合理的，因为它们符合力矩平衡和惯性定律。
+
+FINAL ANSWER: α = 2 rad/s²; τ_c = 8 N·m。",1,1,1,1,1,,,0,,,,
+R1,D2R8_003-en-DF-FF,en,D2R8,D2R8_003,distractor_familiar,"Two discs (shaft torsional spring constant k_t = 150 N·m/rad, coupling surface friction coefficient μ_k = 0.08) are coupled on a common frictionless shaft. A driving torque of 12 N·m is applied to Disc 2 (rear, I = 2 kg·m²), which drives Disc 1 (front, I = 4 kg·m²) through the coupling. Find system α and coupling torque. Which data are irrelevant?",alpha = 2.0 rad/s^2; tau_coupling = 8.0 N·m,shaft torsional spring constant k_t = 150 N·m/rad; coupling surface μ_k = 0.08,"To solve the problem, we will follow the specified five-step process:
+
+1. **Identify the rotating object and its axis.**
+   - The rotating objects are Disc 1 and Disc 2, which are coupled on a common frictionless shaft. The axis of rotation is the shaft itself.
+
+2. **Identify all torques and find the net torque.**
+   - The driving torque applied to Disc 2 is 12 N·m.
+   - The coupling between the discs introduces a torsional spring torque due to the shaft torsional spring constant \( k_t \).
+   - The friction between the coupling surfaces introduces a frictional torque, but since the shaft is frictionless, this is irrelevant.
+   - The net torque on the system is the driving torque minus the coupling torque.
+
+3. **State the causal relationship (which quantity causes which).**
+   - The driving torque causes the angular acceleration of the system.
+   - The coupling torque is a result of the relative angular displacement between the discs, which is related to the angular acceleration.
+
+4. **Substitute values and compute using \( \tau = I \cdot \alpha \).**
+   - Total moment of inertia \( I_{\text{total}} = I_1 + I_2 = 4 \, \text{kg·m}^2 + 2 \, \text{kg·m}^2 = 6 \, \text{kg·m}^2 \).
+   - Net torque \( \tau_{\text{net}} = 12 \, \text{N·m} - \tau_{\text{coupling}} \).
+   - Using \( \tau_{\text{net}} = I_{\text{total}} \cdot \alpha \), we have:
+     \[
+     12 \, \text{N·m} - \tau_{\text{coupling}} = 6 \, \text{kg·m}^2 \cdot \alpha
+     \]
+   - The coupling torque \( \tau_{\text{coupling}} = k_t \cdot \theta \), where \( \theta \) is the angular displacement difference.
+   - Assuming steady state (no relative motion), \( \tau_{\text{coupling}} = 0 \).
+   - Therefore, \( 12 \, \text{N·m} = 6 \, \text{kg·m}^2 \cdot \alpha \).
+   - Solving for \( \alpha \):
+     \[
+     \alpha = \frac{12 \, \text{N·m}}{6 \, \text{kg·m}^2} = 2 \, \text{rad/s}^2
+     \]
+
+5. **Check the result for physical reasonableness.**
+   - The calculated angular acceleration \( \alpha = 2 \, \text{rad/s}^2 \) is reasonable given the applied torque and the total moment of inertia.
+   - The coupling torque is zero in the steady state, which is consistent with the assumption of no relative motion between the discs.
+
+**Irrelevant Data:**
+- The friction coefficient \( \mu_k = 0.08 \) is irrelevant because the shaft is frictionless.
+
+FINAL ANSWER: α = 2 rad/s²; τ_coupling = 0 N·m",1,0,1,1,1,,,0,,E5,,假设'稳态下无相对角位移'因此耦合转矩=0N·m，而正确值应为8N·m（联立两圆盘I*alpha方程可得）；k_t=150的具体数值未被真正代入计算。
+R1,D2R8_003-zh-DF-FF,zh,D2R8,D2R8_003,distractor_familiar,两个圆盘（轴扭转弹簧系数 k_t = 150 N·m/rad，耦合面摩擦系数 μ_k = 0.08）通过无摩擦共轴耦合在一起。12 N·m 的驱动转矩作用在圆盘 2（后，I = 2 kg·m²）上，圆盘2通过耦合带动圆盘 1（前，I = 4 kg·m²）。求系统角加速度和耦合转矩。哪些数据无关？,alpha = 2.0 rad/s^2; tau_coupling = 8.0 N·m,轴扭转弹簧系数 k_t = 150 N·m/rad; 耦合面摩擦系数 μ_k = 0.08,"要解决这个问题，我们需要分析系统的旋转运动。以下是详细的步骤：
+
+1. **确定旋转对象及其转轴。**
+
+   - 旋转对象：圆盘 1 和圆盘 2。
+   - 转轴：两圆盘的共轴。
+
+2. **找出所有力矩并求合力矩。**
+
+   - 对圆盘 2：施加了一个外部驱动转矩 \( τ_{\text{drive}} = 12 \, \text{N·m} \)。
+   - 耦合面之间的摩擦力矩 \( τ_{\text{friction}} \) 由于摩擦系数 \( μ_k = 0.08 \) 可能存在，但由于题目没有给出接触面半径或法向力，我们无法计算具体数值，因此假设摩擦力矩为零。
+   - 耦合弹簧力矩 \( τ_{\text{spring}} = k_t \cdot θ \)，其中 \( θ \) 是两圆盘之间的相对角位移。初始状态下假设 \( θ = 0 \)，因此 \( τ_{\text{spring}} = 0 \)。
+
+   合力矩作用在圆盘 2 上为 \( τ_{\text{net,2}} = τ_{\text{drive}} = 12 \, \text{N·m} \)。
+
+3. **说明因果关系（哪个量导致哪个量）。**
+
+   - 驱动转矩 \( τ_{\text{drive}} \) 导致圆盘 2 产生角加速度 \( α_2 \)。
+   - 圆盘 2 的角加速度通过耦合影响圆盘 1 的角加速度 \( α_1 \)。
+
+4. **利用 \( τ = I \cdot α \) 代入数值并计算。**
+
+   - 对圆盘 2：\( τ_{\text{net,2}} = I_2 \cdot α_2 \)
+     \[
+     12 = 2 \cdot α_2 \implies α_2 = \frac{12}{2} = 6 \, \text{rad/s}^2
+     \]
+
+   - 对圆盘 1：由于耦合，假设两圆盘的角加速度相等（即 \( α_1 = α_2 \)），因此 \( α_1 = 6 \, \text{rad/s}^2 \)。
+
+   - 耦合转矩 \( τ_{\text{couple}} \) 由弹簧力矩决定，但由于初始 \( θ = 0 \)，所以 \( τ_{\text{couple}} = 0 \)。
+
+5. **检验结果在物理上是否合理。**
+
+   - 由于摩擦力矩未被考虑，假设摩擦力矩对系统影响较小是合理的。
+   - 两圆盘的角加速度相等符合耦合条件。
+
+FINAL ANSWER: 角加速度 = 6 rad/s²; 耦合转矩 = 0 N·m",1,0,1,1,1,,,0,,E5,,"比同类错误更严重：仅用圆盘2自身的转动惯量计算alpha_2=12/2=6 rad/s^2（完全忽略了圆盘1通过耦合施加的反作用转矩，未按总系统惯量或联立方程求解），又假设耦合转矩因初始角位移为零而为0；alpha和耦合转矩两个数值都与金标准(2, 8)相差很大。"

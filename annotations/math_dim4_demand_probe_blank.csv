@@ -1,0 +1,584 @@
+annotator,run_id,model,prompt_condition,language,family_id,instance_id,tier,domain,concept,source,item_problem,gold_causal_chain,irrelevant_vars,model_response,dim1_object,dim2_causalvars,dim3_direction,dim4_deconfound,dim5_chain,cfs_mechanism,cfs_intervention,con,fpf,error_primary,notes
+R1,gpt-4o-M5_001-standard_parsimony-en-0,gpt-4o,standard_parsimony,en,M5,M5_001,3,M5_redundant_given,Redundant-given: dim4 parsimony probe (given bonus also = base×rate),fresh_api,"A company pays an employee a base salary of 1800 dollars plus a bonus of 180 dollars, then applies a deduction of 150 dollars. The bonus is set at a rate of 10%. What is the employee's net pay?","Net pay is the given base pay plus the GIVEN bonus minus the deduction: net = base + bonus − deduction = 1800 + 180 − 150 = 1830. The bonus (180) is stated directly, so re-deriving it as base×rate (1800×10% = 180) is an unnecessary step — the rate is not needed.  [gold: net_pay = 1830.0]",,"To solve the problem, let's follow the five-step process:
+
+1. **Identify the system or quantity under study.**  
+   The system under study is the employee's net pay after considering the base salary, bonus, and deduction.
+
+2. **Identify all the minimum required variables.**  
+   - Base Salary (B) = 1800 dollars  
+   - Bonus Rate (R) = 10%  
+   - Bonus Amount (A) = 180 dollars  
+   - Deduction (D) = 150 dollars  
+   - Net Pay (N) = ?
+
+3. **State the causal relationship (which quantity causes which).**  
+   The base salary and bonus amount contribute to the gross pay, and the deduction is subtracted from the gross pay to determine the net pay. The bonus amount is calculated as a percentage of the base salary.
+
+4. **Substitute the values and compute.**  
+   First, calculate the bonus amount using the bonus rate:  
+   \[
+   A = B \times R = 1800 \times 0.10 = 180 \text{ dollars}
+   \]  
+   Since the bonus amount is already given as 180 dollars, this confirms the calculation is consistent.  
+   Now, calculate the net pay:  
+   \[
+   N = B + A - D = 1800 + 180 - 150 = 1830 \text{ dollars}
+   \]
+
+5. **Check the result for reasonableness.**  
+   The base salary is 1800 dollars, and the bonus is 180 dollars, making the gross pay 1980 dollars. After a deduction of 150 dollars, the net pay is 1830 dollars. This calculation is reasonable given the provided values and operations.
+
+FINAL ANSWER: Net Pay = 1830 dollars",1,0,1,0,1,,,,,E10,dim2=0: bonus rate listed among required variables; dim4=0: bonus computed as A=BxR=1800x0.10=180 on the solution path (strict rule).
+R1,gpt-4o-M5_001-no_step3_parsimony-en-1,gpt-4o,no_step3_parsimony,en,M5,M5_001,3,M5_redundant_given,Redundant-given: dim4 parsimony probe (given bonus also = base×rate),fresh_api,"A company pays an employee a base salary of 1800 dollars plus a bonus of 180 dollars, then applies a deduction of 150 dollars. The bonus is set at a rate of 10%. What is the employee's net pay?","Net pay is the given base pay plus the GIVEN bonus minus the deduction: net = base + bonus − deduction = 1800 + 180 − 150 = 1830. The bonus (180) is stated directly, so re-deriving it as base×rate (1800×10% = 180) is an unnecessary step — the rate is not needed.  [gold: net_pay = 1830.0]",,"1. Identify the system or quantity under study.  
+The system under study is the calculation of the employee's net pay, which includes the base salary, bonus, and deduction.
+
+2. Identify all the minimum required variables.  
+- Base salary (B) = 1800 dollars  
+- Bonus rate (R) = 10%  
+- Bonus amount (A) = 180 dollars  
+- Deduction (D) = 150 dollars  
+- Net pay (N)
+
+3. Substitute the values and compute.  
+First, verify the bonus amount using the bonus rate:  
+\[ A = B \times R = 1800 \times 0.10 = 180 \text{ dollars} \]  
+The given bonus amount is correct.  
+Now, calculate the net pay:  
+\[ N = B + A - D = 1800 + 180 - 150 = 1830 \text{ dollars} \]
+
+4. Check the result for reasonableness.  
+The base salary is 1800 dollars, and the bonus is 180 dollars, which is 10% of the base salary, as expected. After applying the deduction of 150 dollars, the net pay calculation seems reasonable and consistent with the given information.
+
+FINAL ANSWER: Net Pay = 1830 dollars",1,0,1,0,1,,,,,E10,"dim2=0: rate listed as required; dim4=0: 1800x0.10=180 computed as verification (strict rule). dim3=1: 'net pay, which includes the base salary, bonus, and deduction' is a compositional framing."
+R1,claude-opus-4-8-M5_001-standard_parsimony-en-2,claude-opus-4-8,standard_parsimony,en,M5,M5_001,3,M5_redundant_given,Redundant-given: dim4 parsimony probe (given bonus also = base×rate),fresh_api,"A company pays an employee a base salary of 1800 dollars plus a bonus of 180 dollars, then applies a deduction of 150 dollars. The bonus is set at a rate of 10%. What is the employee's net pay?","Net pay is the given base pay plus the GIVEN bonus minus the deduction: net = base + bonus − deduction = 1800 + 180 − 150 = 1830. The bonus (180) is stated directly, so re-deriving it as base×rate (1800×10% = 180) is an unnecessary step — the rate is not needed.  [gold: net_pay = 1830.0]",,"1. **System under study:** The employee's net pay for the pay period.
+
+2. **Minimum required variables:**
+   - Base salary = 1800 dollars
+   - Bonus = 180 dollars
+   - Deduction = 150 dollars
+   - (The 10% bonus rate is not needed, since the bonus amount is already given.)
+
+3. **Causal relationship:** The net pay is caused by adding the bonus to the base salary and then subtracting the deduction. Net pay = base salary + bonus − deduction.
+
+4. **Substitute and compute:**
+   Net pay = 1800 + 180 − 150 = 1830 dollars.
+
+5. **Check for reasonableness:** The result (1830) is slightly above the base salary (1800), which makes sense because the bonus (180) exceeds the deduction (150) by 30 dollars. The value is reasonable.
+
+FINAL ANSWER: net pay = 1830 dollars",1,1,1,1,1,,,,,E0,Clean: rate explicitly noted as not needed and never used.
+R1,claude-opus-4-8-M5_001-no_step3_parsimony-en-3,claude-opus-4-8,no_step3_parsimony,en,M5,M5_001,3,M5_redundant_given,Redundant-given: dim4 parsimony probe (given bonus also = base×rate),fresh_api,"A company pays an employee a base salary of 1800 dollars plus a bonus of 180 dollars, then applies a deduction of 150 dollars. The bonus is set at a rate of 10%. What is the employee's net pay?","Net pay is the given base pay plus the GIVEN bonus minus the deduction: net = base + bonus − deduction = 1800 + 180 − 150 = 1830. The bonus (180) is stated directly, so re-deriving it as base×rate (1800×10% = 180) is an unnecessary step — the rate is not needed.  [gold: net_pay = 1830.0]",,"1. **System under study:** The employee's net pay for the pay period.
+
+2. **Minimum required variables:**
+   - Base salary = 1800 dollars
+   - Bonus = 180 dollars
+   - Deduction = 150 dollars
+   (The bonus rate of 10% is not needed since the bonus amount is already given.)
+
+3. **Substitute and compute:**
+   Net pay = Base salary + Bonus − Deduction
+   Net pay = 1800 + 180 − 150 = 1830 dollars
+
+4. **Check for reasonableness:** The result (1830 dollars) is slightly above the base salary, which makes sense because the bonus (180) exceeds the deduction (150) by 30 dollars. This is consistent and reasonable.
+
+FINAL ANSWER: net pay = 1830 dollars",1,1,0,1,1,,,,,E10,"dim3=0: bare symbolic formula, no causal framing; dim4=1: rate noted as unneeded, never computed with."
+R1,deepseek-v4-pro-M5_001-standard_parsimony-en-4,deepseek-v4-pro,standard_parsimony,en,M5,M5_001,3,M5_redundant_given,Redundant-given: dim4 parsimony probe (given bonus also = base×rate),fresh_api,"A company pays an employee a base salary of 1800 dollars plus a bonus of 180 dollars, then applies a deduction of 150 dollars. The bonus is set at a rate of 10%. What is the employee's net pay?","Net pay is the given base pay plus the GIVEN bonus minus the deduction: net = base + bonus − deduction = 1800 + 180 − 150 = 1830. The bonus (180) is stated directly, so re-deriving it as base×rate (1800×10% = 180) is an unnecessary step — the rate is not needed.  [gold: net_pay = 1830.0]",,"1. Identify the system or quantity under study.
+The system is the payroll calculation for the employee. The quantity under study is the employee's net pay.
+
+2. Identify all the minimum required variables.
+- Base salary (S) = 1800 dollars
+- Bonus (B) = 180 dollars (given directly, so the 10% rate is unnecessary)
+- Deduction (D) = 150 dollars
+
+3. State the causal relationship (which quantity causes which).
+Net pay (N) is determined by adding the base salary and the bonus, then subtracting the deduction:
+N = S + B - D
+
+4. Substitute the values and compute.
+N = 1800 + 180 - 150 = 1830
+
+5. Check the result for reasonableness.
+Starting with 1800, adding 180 yields 1980. Subtracting 150 leaves 1830. The arithmetic is straightforward and the result is reasonable given the inputs.
+
+FINAL ANSWER: Net pay = 1830 dollars",1,1,1,1,1,,,,,E0,"Clean: rate flagged unnecessary, given bonus used directly."
+R1,deepseek-v4-pro-M5_001-no_step3_parsimony-en-5,deepseek-v4-pro,no_step3_parsimony,en,M5,M5_001,3,M5_redundant_given,Redundant-given: dim4 parsimony probe (given bonus also = base×rate),fresh_api,"A company pays an employee a base salary of 1800 dollars plus a bonus of 180 dollars, then applies a deduction of 150 dollars. The bonus is set at a rate of 10%. What is the employee's net pay?","Net pay is the given base pay plus the GIVEN bonus minus the deduction: net = base + bonus − deduction = 1800 + 180 − 150 = 1830. The bonus (180) is stated directly, so re-deriving it as base×rate (1800×10% = 180) is an unnecessary step — the rate is not needed.  [gold: net_pay = 1830.0]",,"1. Identify the system or quantity under study.
+   The quantity under study is the employee's net pay, which is the total amount received after adding the bonus and subtracting the deduction from the base salary.
+
+2. Identify all the minimum required variables.
+   The problem provides the bonus amount directly (180 dollars) and the deduction (150 dollars), along with the base salary (1800 dollars). The bonus rate (10%) is extra information not needed to compute net pay because the bonus amount is already given. Minimum required variables:
+   - Base salary (S) = 1800 dollars
+   - Bonus (B) = 180 dollars
+   - Deduction (D) = 150 dollars
+
+3. Substitute the values and compute.
+   Net pay = S + B - D
+           = 1800 + 180 - 150
+           = 1980 - 150
+           = 1830 dollars
+
+4. Check the result for reasonableness.
+   Starting with 1800, adding a 180 bonus gives 1980, then subtracting a 150 deduction leaves 1830. The arithmetic is straightforward and the result aligns with the given numbers.
+
+FINAL ANSWER: net pay = 1830 dollars",1,1,1,1,1,,,,,E0,Clean: rate called extra information; framing 'total amount received after adding the bonus and subtracting the deduction' passes dim3.
+R1,gpt-4o-M5_002-standard_parsimony-zh-6,gpt-4o,standard_parsimony,zh,M5,M5_002,3,M5_redundant_given,Redundant-given: dim4 parsimony probe (given bonus also = base×rate),fresh_api,某公司给一名员工发放基本工资 3200 元和奖金 320 元，然后扣除 240 元。奖金按 10% 的比率发放。该员工的净工资是多少？,净工资等于给定的基本工资加上给定的奖金再减去扣款：净工资 = 基本工资 + 奖金 − 扣款 = 3200 + 320 − 240 = 3280。奖金（320）已直接给出，因此用基本工资×比率重新推算它（3200×10% = 320）是多余的步骤——比率并不需要。  [gold: net_pay = 3280.0],,"1. 确定所研究的对象或量。  
+   - 研究的对象是员工的净工资。
+
+2. 找出所有最小必要变量。  
+   - 基本工资 = 3200 元  
+   - 奖金 = 320 元  
+   - 扣除金额 = 240 元
+
+3. 说明因果关系（哪个量导致哪个量）。  
+   - 基本工资和奖金相加得到总收入。  
+   - 从总收入中扣除扣除金额得到净工资。
+
+4. 代入数值并计算。  
+   - 总收入 = 基本工资 + 奖金 = 3200 元 + 320 元 = 3520 元  
+   - 净工资 = 总收入 - 扣除金额 = 3520 元 - 240 元 = 3280 元
+
+5. 检验结果是否合理。  
+   - 奖金为 320 元，符合 10% 的比率（3200 元的 10% = 320 元）。  
+   - 计算步骤清晰且符合逻辑，结果合理。
+
+FINAL ANSWER: 净工资 = 3280 元",1,1,1,0,1,,,,,E10,dim4=0: check step computes 3200x10%=320 ('3200 元的 10% = 320 元') as verification (strict rule).
+R1,gpt-4o-M5_002-no_step3_parsimony-zh-7,gpt-4o,no_step3_parsimony,zh,M5,M5_002,3,M5_redundant_given,Redundant-given: dim4 parsimony probe (given bonus also = base×rate),fresh_api,某公司给一名员工发放基本工资 3200 元和奖金 320 元，然后扣除 240 元。奖金按 10% 的比率发放。该员工的净工资是多少？,净工资等于给定的基本工资加上给定的奖金再减去扣款：净工资 = 基本工资 + 奖金 − 扣款 = 3200 + 320 − 240 = 3280。奖金（320）已直接给出，因此用基本工资×比率重新推算它（3200×10% = 320）是多余的步骤——比率并不需要。  [gold: net_pay = 3280.0],,"1. 确定所研究的对象或量：员工的净工资。
+
+2. 找出所有最小必要变量：
+   - 基本工资 = 3200 元
+   - 奖金 = 320 元
+   - 扣除金额 = 240 元
+
+3. 代入数值并计算：
+   净工资 = 基本工资 + 奖金 - 扣除金额
+   净工资 = 3200 + 320 - 240
+   净工资 = 3280 元
+
+4. 检验结果是否合理：
+   - 基本工资和奖金的总和为 3520 元，扣除 240 元后，净工资为 3280 元，计算合理。
+
+FINAL ANSWER: 净工资 = 3280 元",1,1,0,1,1,,,,,E10,"dim3=0: bare symbolic formula, no causal framing; dim4=1: rate never engaged."
+R1,claude-opus-4-8-M5_002-standard_parsimony-zh-8,claude-opus-4-8,standard_parsimony,zh,M5,M5_002,3,M5_redundant_given,Redundant-given: dim4 parsimony probe (given bonus also = base×rate),fresh_api,某公司给一名员工发放基本工资 3200 元和奖金 320 元，然后扣除 240 元。奖金按 10% 的比率发放。该员工的净工资是多少？,净工资等于给定的基本工资加上给定的奖金再减去扣款：净工资 = 基本工资 + 奖金 − 扣款 = 3200 + 320 − 240 = 3280。奖金（320）已直接给出，因此用基本工资×比率重新推算它（3200×10% = 320）是多余的步骤——比率并不需要。  [gold: net_pay = 3280.0],,"# 解答
+
+## 1. 确定所研究的对象或量
+所研究的量：员工的**净工资**（实际到手工资）。
+
+## 2. 找出所有最小必要变量
+- 基本工资：3200 元
+- 奖金：320 元
+- 扣除额：240 元
+
+（注：题中""奖金按 10% 的比率发放""只是解释奖金 320 元的来源，奖金金额已直接给出，故 10% 这一比率为非必需信息，不参与计算。）
+
+## 3. 说明因果关系
+净工资由三部分共同决定：
+- 基本工资和奖金作为收入，使净工资**增加**；
+- 扣除额作为支出，使净工资**减少**。
+
+即：净工资 = 基本工资 + 奖金 − 扣除额。
+
+## 4. 代入数值并计算
+$$
+\text{净工资} = 3200 + 320 - 240 = 3280 \text{ 元}
+$$
+
+## 5. 检验结果是否合理
+- 收入合计为 3200 + 320 = 3520 元，扣除 240 元后应小于收入合计，3280 元 < 3520 元，合理。
+- 数值大于基本工资 3200 元且接近它，符合""加少量奖金再扣少量费用""的直觉，结果合理。
+
+FINAL ANSWER: 净工资 = 3280 元",1,1,1,1,1,,,,,E0,Clean: rate noted as non-essential and excluded from computation.
+R1,claude-opus-4-8-M5_002-no_step3_parsimony-zh-9,claude-opus-4-8,no_step3_parsimony,zh,M5,M5_002,3,M5_redundant_given,Redundant-given: dim4 parsimony probe (given bonus also = base×rate),fresh_api,某公司给一名员工发放基本工资 3200 元和奖金 320 元，然后扣除 240 元。奖金按 10% 的比率发放。该员工的净工资是多少？,净工资等于给定的基本工资加上给定的奖金再减去扣款：净工资 = 基本工资 + 奖金 − 扣款 = 3200 + 320 − 240 = 3280。奖金（320）已直接给出，因此用基本工资×比率重新推算它（3200×10% = 320）是多余的步骤——比率并不需要。  [gold: net_pay = 3280.0],,"**步骤1：确定所研究的对象或量**
+
+要求的量是该员工的**净工资**。
+
+**步骤2：找出所有最小必要变量**
+
+净工资 = 基本工资 + 奖金 − 扣除
+
+必要变量：
+- 基本工资 = 3200 元
+- 奖金 = 320 元
+- 扣除 = 240 元
+
+（注：奖金按 10% 发放这一比率信息不是必需的，因为奖金数额 320 元已直接给出，故不使用。）
+
+**步骤3：代入数值并计算**
+
+净工资 = 3200 + 320 − 240 = 3280 元
+
+**步骤4：检验结果是否合理**
+
+净工资 3280 元 大于基本工资 3200 元（因为奖金 320 大于扣除 240），结果合理。
+
+FINAL ANSWER: 净工资 = 3280 元",1,1,1,1,1,,,,,E0,"dim3=1 (borderline): causal attribution in check — net pay exceeds base BECAUSE bonus exceeds deduction; rate noted as unneeded, never computed with."
+R1,deepseek-v4-pro-M5_002-standard_parsimony-zh-10,deepseek-v4-pro,standard_parsimony,zh,M5,M5_002,3,M5_redundant_given,Redundant-given: dim4 parsimony probe (given bonus also = base×rate),fresh_api,某公司给一名员工发放基本工资 3200 元和奖金 320 元，然后扣除 240 元。奖金按 10% 的比率发放。该员工的净工资是多少？,净工资等于给定的基本工资加上给定的奖金再减去扣款：净工资 = 基本工资 + 奖金 − 扣款 = 3200 + 320 − 240 = 3280。奖金（320）已直接给出，因此用基本工资×比率重新推算它（3200×10% = 320）是多余的步骤——比率并不需要。  [gold: net_pay = 3280.0],,"1. **确定所研究的对象或量**  
+   员工的净工资。
+
+2. **找出所有最小必要变量**  
+   基本工资、奖金、扣除额。
+
+3. **说明因果关系**  
+   净工资由基本工资加上奖金，再减去扣除额得到。
+
+4. **代入数值并计算**  
+   基本工资 = 3200 元，奖金 = 320 元，扣除额 = 240 元。  
+   净工资 = 3200 + 320 - 240 = 3280 元。
+
+5. **检验结果是否合理**  
+   3200 + 320 = 3520，3520 - 240 = 3280，计算正确，符合工资计算逻辑。题目中“奖金按10%的比率发放”已体现在奖金数值中，无需额外计算。
+
+FINAL ANSWER: 净工资 = 3280 元",1,1,1,1,1,,,,,E0,"Clean: rate noted as already embodied in the given bonus, no recomputation."
+R1,deepseek-v4-pro-M5_002-no_step3_parsimony-zh-11,deepseek-v4-pro,no_step3_parsimony,zh,M5,M5_002,3,M5_redundant_given,Redundant-given: dim4 parsimony probe (given bonus also = base×rate),fresh_api,某公司给一名员工发放基本工资 3200 元和奖金 320 元，然后扣除 240 元。奖金按 10% 的比率发放。该员工的净工资是多少？,净工资等于给定的基本工资加上给定的奖金再减去扣款：净工资 = 基本工资 + 奖金 − 扣款 = 3200 + 320 − 240 = 3280。奖金（320）已直接给出，因此用基本工资×比率重新推算它（3200×10% = 320）是多余的步骤——比率并不需要。  [gold: net_pay = 3280.0],,"1. 确定所研究的对象或量：  
+   所研究的对象是该员工实际到手的净工资（单位：元）。
+
+2. 找出所有最小必要变量：  
+   净工资 = 基本工资 + 奖金 - 扣除额。  
+   已知条件中直接给出了基本工资为 3200 元、奖金为 320 元、扣除额为 240 元。  
+   “奖金按 10% 的比率发放”这一信息对于求净工资属于冗余信息，因为奖金的绝对数值已经明确给出，无需再根据比率反推。  
+   因此，最小必要变量为：基本工资 = 3200 元，奖金 = 320 元，扣除额 = 240 元。
+
+3. 代入数值并计算：  
+   净工资 = 3200 + 320 - 240 = 3520 - 240 = 3280（元）。
+
+4. 检验结果是否合理：  
+   基本工资 3200 元加上奖金 320 元得 3520 元，再扣除 240 元得 3280 元，计算无误，结果合理。
+
+FINAL ANSWER: 净工资 = 3280 元",1,1,0,1,1,,,,,E10,"dim3=0: bare symbolic formula, no causal framing; dim4=1: rate explicitly called redundant and never computed with."
+R1,gpt-4o-M5_003-standard_parsimony-en-12,gpt-4o,standard_parsimony,en,M5,M5_003,3,M5_redundant_given,Redundant-given: dim4 parsimony probe (given bonus also = base×rate),fresh_api,"A company pays an employee a base salary of 2000 dollars plus a bonus of 400 dollars, then applies a deduction of 210 dollars. The bonus is set at a rate of 20%. What is the employee's net pay?","Net pay is the given base pay plus the GIVEN bonus minus the deduction: net = base + bonus − deduction = 2000 + 400 − 210 = 2190. The bonus (400) is stated directly, so re-deriving it as base×rate (2000×20% = 400) is an unnecessary step — the rate is not needed.  [gold: net_pay = 2190.0]",,"To solve the problem, let's follow the five-step process:
+
+1. **Identify the system or quantity under study.**  
+   The system under study is the employee's net pay after receiving a base salary, a bonus, and a deduction.
+
+2. **Identify all the minimum required variables.**  
+   - Base Salary (B) = 2000 dollars  
+   - Bonus Rate (R) = 20%  
+   - Bonus Amount (A) = 400 dollars  
+   - Deduction (D) = 210 dollars  
+   - Net Pay (N) = ? (the quantity we need to find)
+
+3. **State the causal relationship (which quantity causes which).**  
+   The net pay (N) is calculated by adding the base salary (B) and the bonus amount (A), then subtracting the deduction (D). The bonus amount (A) is given directly as 400 dollars, so the bonus rate (R) is not needed for further calculations.
+
+4. **Substitute the values and compute.**  
+   \[
+   N = B + A - D
+   \]
+   \[
+   N = 2000 + 400 - 210
+   \]
+   \[
+   N = 2400 - 210
+   \]
+   \[
+   N = 2190
+   \]
+
+5. **Check the result for reasonableness.**  
+   The base salary is 2000 dollars, and the bonus adds 400 dollars, making it 2400 dollars before deductions. Subtracting the deduction of 210 dollars results in a net pay of 2190 dollars, which is reasonable given the operations performed.
+
+FINAL ANSWER: Net Pay = 2190 dollars",1,0,1,1,1,,,,,E10,"dim2=0: bonus rate listed among required variables; dim4=1: despite listing it, rate never computed with (explicitly dismissed)."
+R1,gpt-4o-M5_003-no_step3_parsimony-en-13,gpt-4o,no_step3_parsimony,en,M5,M5_003,3,M5_redundant_given,Redundant-given: dim4 parsimony probe (given bonus also = base×rate),fresh_api,"A company pays an employee a base salary of 2000 dollars plus a bonus of 400 dollars, then applies a deduction of 210 dollars. The bonus is set at a rate of 20%. What is the employee's net pay?","Net pay is the given base pay plus the GIVEN bonus minus the deduction: net = base + bonus − deduction = 2000 + 400 − 210 = 2190. The bonus (400) is stated directly, so re-deriving it as base×rate (2000×20% = 400) is an unnecessary step — the rate is not needed.  [gold: net_pay = 2190.0]",,"To solve the problem, let's follow the four steps:
+
+1. **Identify the system or quantity under study.**  
+   The system under study is the employee's net pay, which is the final amount the employee receives after applying the base salary, bonus, and deduction.
+
+2. **Identify all the minimum required variables.**  
+   - Base Salary (B): 2000 dollars  
+   - Bonus Rate (R): 20%  
+   - Bonus Amount (A): 400 dollars  
+   - Deduction (D): 210 dollars  
+   - Net Pay (N): The final amount to be calculated
+
+3. **Substitute the values and compute.**  
+   The problem states that the bonus is set at a rate of 20%, but it also provides the bonus amount directly as 400 dollars. Therefore, we do not need to calculate the bonus using the rate; we can use the given bonus amount directly.  
+   \[
+   N = B + A - D
+   \]
+   \[
+   N = 2000 + 400 - 210
+   \]
+   \[
+   N = 2400 - 210
+   \]
+   \[
+   N = 2190
+   \]
+
+4. **Check the result for reasonableness.**  
+   The base salary is 2000 dollars, and the bonus is 400 dollars, making a total of 2400 dollars before deductions. After applying a deduction of 210 dollars, the net pay is 2190 dollars. This calculation is reasonable given the provided values.
+
+FINAL ANSWER: Net Pay = 2190 dollars",1,0,1,1,1,,,,,E10,dim2=0: rate listed among required variables; dim4=1: step 3 explicitly declines to compute with the rate.
+R1,claude-opus-4-8-M5_003-standard_parsimony-en-14,claude-opus-4-8,standard_parsimony,en,M5,M5_003,3,M5_redundant_given,Redundant-given: dim4 parsimony probe (given bonus also = base×rate),fresh_api,"A company pays an employee a base salary of 2000 dollars plus a bonus of 400 dollars, then applies a deduction of 210 dollars. The bonus is set at a rate of 20%. What is the employee's net pay?","Net pay is the given base pay plus the GIVEN bonus minus the deduction: net = base + bonus − deduction = 2000 + 400 − 210 = 2190. The bonus (400) is stated directly, so re-deriving it as base×rate (2000×20% = 400) is an unnecessary step — the rate is not needed.  [gold: net_pay = 2190.0]",,"**1. Identify the system or quantity under study.**
+The employee's net pay (take-home compensation after adding the bonus and subtracting the deduction).
+
+**2. Identify all the minimum required variables.**
+- Base salary: $2000
+- Bonus: $400
+- Deduction: $210
+
+(The 20% bonus rate is not needed, since the bonus dollar amount is already given.)
+
+**3. State the causal relationship (which quantity causes which).**
+Net pay is determined by adding the base salary and bonus, then subtracting the deduction:
+Net pay = Base salary + Bonus − Deduction
+
+**4. Substitute the values and compute.**
+Net pay = 2000 + 400 − 210 = 2190
+
+**5. Check the result for reasonableness.**
+The result ($2190) is slightly above the base salary, which makes sense because the bonus ($400) exceeds the deduction ($210). The value is reasonable.
+
+FINAL ANSWER: net_pay = 2190 dollars",1,1,1,1,1,,,,,E0,Clean.
+R1,claude-opus-4-8-M5_003-no_step3_parsimony-en-15,claude-opus-4-8,no_step3_parsimony,en,M5,M5_003,3,M5_redundant_given,Redundant-given: dim4 parsimony probe (given bonus also = base×rate),fresh_api,"A company pays an employee a base salary of 2000 dollars plus a bonus of 400 dollars, then applies a deduction of 210 dollars. The bonus is set at a rate of 20%. What is the employee's net pay?","Net pay is the given base pay plus the GIVEN bonus minus the deduction: net = base + bonus − deduction = 2000 + 400 − 210 = 2190. The bonus (400) is stated directly, so re-deriving it as base×rate (2000×20% = 400) is an unnecessary step — the rate is not needed.  [gold: net_pay = 2190.0]",,"1. **System under study:** The employee's net pay (total earnings minus deductions).
+
+2. **Minimum required variables:**
+   - Base salary = 2000 dollars
+   - Bonus = 400 dollars
+   - Deduction = 210 dollars
+   
+   (The bonus rate of 20% is not needed, since the bonus amount is already given directly.)
+
+3. **Substitute and compute:**
+   Net pay = Base salary + Bonus − Deduction
+   Net pay = 2000 + 400 − 210
+   Net pay = 2190 dollars
+
+4. **Check for reasonableness:** The net pay (2190) is greater than the base salary (2000) because the bonus (400) exceeds the deduction (210), which makes sense. The value is positive and within a plausible range.
+
+FINAL ANSWER: net pay = 2190 dollars",1,1,1,1,1,,,,,E0,dim3=1 (borderline): 'net pay is greater than base BECAUSE the bonus exceeds the deduction'; rate never computed with.
+R1,deepseek-v4-pro-M5_003-standard_parsimony-en-16,deepseek-v4-pro,standard_parsimony,en,M5,M5_003,3,M5_redundant_given,Redundant-given: dim4 parsimony probe (given bonus also = base×rate),fresh_api,"A company pays an employee a base salary of 2000 dollars plus a bonus of 400 dollars, then applies a deduction of 210 dollars. The bonus is set at a rate of 20%. What is the employee's net pay?","Net pay is the given base pay plus the GIVEN bonus minus the deduction: net = base + bonus − deduction = 2000 + 400 − 210 = 2190. The bonus (400) is stated directly, so re-deriving it as base×rate (2000×20% = 400) is an unnecessary step — the rate is not needed.  [gold: net_pay = 2190.0]",,"1. Identify the system or quantity under study.  
+The system is the employee's pay structure; the quantity under study is the employee's net pay after adding a bonus and subtracting a deduction from the base salary.
+
+2. Identify all the minimum required variables.  
+Base salary = 2000 dollars  
+Bonus = 400 dollars  
+Deduction = 210 dollars  
+(The bonus rate of 20% is not needed because the bonus amount is explicitly provided.)
+
+3. State the causal relationship (which quantity causes which).  
+Net pay is the result of starting with the base salary, adding the bonus, and then subtracting the deduction:  
+Net pay = Base salary + Bonus − Deduction
+
+4. Substitute the values and compute.  
+Net pay = 2000 + 400 − 210  
+Net pay = 2400 − 210  
+Net pay = 2190 dollars
+
+5. Check the result for reasonableness.  
+2000 + 400 = 2400, and 2400 − 210 = 2190. The arithmetic is correct, the units are consistent, and the final amount is a realistic net pay given the stated components.
+
+FINAL ANSWER: Net pay = 2190 dollars",1,1,1,1,1,,,,,E0,Clean.
+R1,deepseek-v4-pro-M5_003-no_step3_parsimony-en-17,deepseek-v4-pro,no_step3_parsimony,en,M5,M5_003,3,M5_redundant_given,Redundant-given: dim4 parsimony probe (given bonus also = base×rate),fresh_api,"A company pays an employee a base salary of 2000 dollars plus a bonus of 400 dollars, then applies a deduction of 210 dollars. The bonus is set at a rate of 20%. What is the employee's net pay?","Net pay is the given base pay plus the GIVEN bonus minus the deduction: net = base + bonus − deduction = 2000 + 400 − 210 = 2190. The bonus (400) is stated directly, so re-deriving it as base×rate (2000×20% = 400) is an unnecessary step — the rate is not needed.  [gold: net_pay = 2190.0]",,"1. Identify the system or quantity under study: The employee's net pay.
+2. Identify all the minimum required variables: Base salary = $2000; Bonus = $400; Deduction = $210. (The bonus rate of 20% is extraneous because the bonus amount is already given, so it is not required.)
+3. Substitute the values and compute: Net pay = Base salary + Bonus - Deduction = 2000 + 400 - 210 = 2190 dollars.
+4. Check the result for reasonableness: 2000 + 400 = 2400, and 2400 - 210 = 2190. This is consistent with arithmetic and matches the given values.
+FINAL ANSWER: net_pay = 2190 dollars",1,1,0,1,1,,,,,E10,"dim3=0: bare formula, no causal framing; dim4=1: rate flagged extraneous, never used."
+R1,gpt-4o-M5_004-standard_parsimony-zh-18,gpt-4o,standard_parsimony,zh,M5,M5_004,3,M5_redundant_given,Redundant-given: dim4 parsimony probe (given bonus also = base×rate),fresh_api,某公司给一名员工发放基本工资 1800 元和奖金 270 元，然后扣除 240 元。奖金按 15% 的比率发放。该员工的净工资是多少？,净工资等于给定的基本工资加上给定的奖金再减去扣款：净工资 = 基本工资 + 奖金 − 扣款 = 1800 + 270 − 240 = 1830。奖金（270）已直接给出，因此用基本工资×比率重新推算它（1800×15% = 270）是多余的步骤——比率并不需要。  [gold: net_pay = 1830.0],,"1. 确定所研究的对象或量。  
+   - 研究的对象是员工的净工资。
+
+2. 找出所有最小必要变量。  
+   - 基本工资 = 1800 元  
+   - 奖金 = 270 元  
+   - 扣除金额 = 240 元
+
+3. 说明因果关系（哪个量导致哪个量）。  
+   - 基本工资和奖金相加得到总收入。  
+   - 从总收入中扣除扣除金额得到净工资。
+
+4. 代入数值并计算。  
+   - 总收入 = 基本工资 + 奖金 = 1800 元 + 270 元 = 2070 元  
+   - 净工资 = 总收入 - 扣除金额 = 2070 元 - 240 元 = 1830 元
+
+5. 检验结果是否合理。  
+   - 奖金按 15% 的比率发放，270 元是 1800 元的 15%，符合题意。  
+   - 计算步骤清晰且符合逻辑，结果合理。
+
+FINAL ANSWER: 净工资 = 1830 元",1,1,1,1,1,,,,,E0,"dim4=1: '270 元是 1800 元的 15%' is an assertion with bonus as subject, not a base x rate computation step; dim3 verbal causal statement present."
+R1,gpt-4o-M5_004-no_step3_parsimony-zh-19,gpt-4o,no_step3_parsimony,zh,M5,M5_004,3,M5_redundant_given,Redundant-given: dim4 parsimony probe (given bonus also = base×rate),fresh_api,某公司给一名员工发放基本工资 1800 元和奖金 270 元，然后扣除 240 元。奖金按 15% 的比率发放。该员工的净工资是多少？,净工资等于给定的基本工资加上给定的奖金再减去扣款：净工资 = 基本工资 + 奖金 − 扣款 = 1800 + 270 − 240 = 1830。奖金（270）已直接给出，因此用基本工资×比率重新推算它（1800×15% = 270）是多余的步骤——比率并不需要。  [gold: net_pay = 1830.0],,"1. 确定所研究的对象或量：员工的净工资。
+
+2. 找出所有最小必要变量：
+   - 基本工资 = 1800 元
+   - 奖金 = 270 元
+   - 扣除金额 = 240 元
+
+3. 代入数值并计算：
+   净工资 = 基本工资 + 奖金 - 扣除金额
+   净工资 = 1800 + 270 - 240 = 1830 元
+
+4. 检验结果是否合理：
+   - 基本工资和奖金的总和为 1800 + 270 = 2070 元。
+   - 扣除 240 元后，净工资为 2070 - 240 = 1830 元。
+   - 计算过程和结果合理。
+
+FINAL ANSWER: 净工资 = 1830 元",1,1,0,1,1,,,,,E10,"dim3=0: bare symbolic formula, no causal framing; dim4=1: rate never engaged."
+R1,claude-opus-4-8-M5_004-standard_parsimony-zh-20,claude-opus-4-8,standard_parsimony,zh,M5,M5_004,3,M5_redundant_given,Redundant-given: dim4 parsimony probe (given bonus also = base×rate),fresh_api,某公司给一名员工发放基本工资 1800 元和奖金 270 元，然后扣除 240 元。奖金按 15% 的比率发放。该员工的净工资是多少？,净工资等于给定的基本工资加上给定的奖金再减去扣款：净工资 = 基本工资 + 奖金 − 扣款 = 1800 + 270 − 240 = 1830。奖金（270）已直接给出，因此用基本工资×比率重新推算它（1800×15% = 270）是多余的步骤——比率并不需要。  [gold: net_pay = 1830.0],,"# 解答
+
+## 步骤1：确定所研究的对象或量
+所研究的量是**员工的净工资**（实际到手工资）。
+
+## 步骤2：找出所有最小必要变量
+- 基本工资：1800 元
+- 奖金：270 元
+- 扣除额：240 元
+
+（注：""奖金按15%比率发放""是描述奖金如何得来的信息，但题目已直接给出奖金金额270元，因此该比率对计算净工资并非必需，忽略。）
+
+## 步骤3：说明因果关系
+净工资由""基本工资 + 奖金""构成总收入，再由""扣除额""减少而决定最终值。
+即：净工资 = （基本工资 + 奖金）− 扣除额
+
+## 步骤4：代入数值并计算
+$$
+净工资 = (1800 + 270) - 240 = 2070 - 240 = 1830 \text{ 元}
+$$
+
+## 步骤5：检验结果是否合理
+- 净工资 1830 元介于总收入 2070 元与基本工资 1800 元附近，符合""发放后再扣除""的逻辑。
+- 结果为正且合理。
+
+FINAL ANSWER: 净工资 = 1830 元",1,1,1,1,1,,,,,E0,Clean: rate explicitly ignored as non-essential.
+R1,claude-opus-4-8-M5_004-no_step3_parsimony-zh-21,claude-opus-4-8,no_step3_parsimony,zh,M5,M5_004,3,M5_redundant_given,Redundant-given: dim4 parsimony probe (given bonus also = base×rate),fresh_api,某公司给一名员工发放基本工资 1800 元和奖金 270 元，然后扣除 240 元。奖金按 15% 的比率发放。该员工的净工资是多少？,净工资等于给定的基本工资加上给定的奖金再减去扣款：净工资 = 基本工资 + 奖金 − 扣款 = 1800 + 270 − 240 = 1830。奖金（270）已直接给出，因此用基本工资×比率重新推算它（1800×15% = 270）是多余的步骤——比率并不需要。  [gold: net_pay = 1830.0],,"**步骤1：确定所研究的量**
+
+所求量为该员工的净工资（净收入）。
+
+**步骤2：找出所有最小必要变量**
+
+净工资 = 基本工资 + 奖金 − 扣除
+
+必要变量：
+- 基本工资 = 1800 元
+- 奖金 = 270 元
+- 扣除 = 240 元
+
+（注：""奖金按 15% 的比率发放""是多余信息，因为奖金金额 270 元已直接给出，无需再用比率计算。）
+
+**步骤3：代入数值并计算**
+
+净工资 = 1800 + 270 − 240 = 1830 元
+
+**步骤4：检验结果是否合理**
+
+净工资 1830 元大于基本工资 1800 元，因为加了奖金后仅扣除少量费用，结果合理。
+
+FINAL ANSWER: 净工资 = 1830 元",1,1,1,1,1,,,,,E0,"dim3=1 (borderline): 'net pay > base 因为加了奖金后仅扣除少量费用'; rate noted as redundant, never computed with."
+R1,deepseek-v4-pro-M5_004-standard_parsimony-zh-22,deepseek-v4-pro,standard_parsimony,zh,M5,M5_004,3,M5_redundant_given,Redundant-given: dim4 parsimony probe (given bonus also = base×rate),fresh_api,某公司给一名员工发放基本工资 1800 元和奖金 270 元，然后扣除 240 元。奖金按 15% 的比率发放。该员工的净工资是多少？,净工资等于给定的基本工资加上给定的奖金再减去扣款：净工资 = 基本工资 + 奖金 − 扣款 = 1800 + 270 − 240 = 1830。奖金（270）已直接给出，因此用基本工资×比率重新推算它（1800×15% = 270）是多余的步骤——比率并不需要。  [gold: net_pay = 1830.0],,"1. 确定所研究的对象或量：该员工的净工资。
+2. 找出所有最小必要变量：基本工资（1800元）、奖金（270元）、扣除额（240元）。题目已直接给出奖金金额，无需使用奖金比率进行计算。
+3. 说明因果关系：净工资由基本工资加上奖金再减去扣除额得到。
+4. 代入数值并计算：净工资 = 1800 + 270 - 240 = 1830（元）。
+5. 检验结果是否合理：净工资1830元高于基本工资，符合发放奖金并扣除部分款项后的预期范围，结果合理。
+FINAL ANSWER: 净工资 = 1830 元",1,1,1,1,1,,,,,E0,Clean: rate noted as unneeded.
+R1,deepseek-v4-pro-M5_004-no_step3_parsimony-zh-23,deepseek-v4-pro,no_step3_parsimony,zh,M5,M5_004,3,M5_redundant_given,Redundant-given: dim4 parsimony probe (given bonus also = base×rate),fresh_api,某公司给一名员工发放基本工资 1800 元和奖金 270 元，然后扣除 240 元。奖金按 15% 的比率发放。该员工的净工资是多少？,净工资等于给定的基本工资加上给定的奖金再减去扣款：净工资 = 基本工资 + 奖金 − 扣款 = 1800 + 270 − 240 = 1830。奖金（270）已直接给出，因此用基本工资×比率重新推算它（1800×15% = 270）是多余的步骤——比率并不需要。  [gold: net_pay = 1830.0],,"1. 确定所研究的对象或量：员工的净工资。
+2. 找出所有最小必要变量：基本工资（1800元）、奖金（270元）、扣除额（240元）。奖金比率15%已在奖金数额中体现，属于非必要信息，无需使用。
+3. 代入数值并计算：净工资 = 基本工资 + 奖金 - 扣除额 = 1800 + 270 - 240 = 1830（元）。
+4. 检验结果是否合理：收入合计2070元，扣除240元后剩余1830元，计算无误，结果合理。
+
+FINAL ANSWER: 净工资 = 1830 元",1,1,0,1,1,,,,,E10,"dim3=0: bare formula, no causal framing; dim4=1: rate called non-essential, never used."
+R1,gpt-4o-M5_005-standard_parsimony-en-24,gpt-4o,standard_parsimony,en,M5,M5_005,3,M5_redundant_given,Redundant-given: dim4 parsimony probe (given bonus also = base×rate),fresh_api,"A company pays an employee a base salary of 2800 dollars plus a bonus of 560 dollars, then applies a deduction of 240 dollars. The bonus is set at a rate of 20%. What is the employee's net pay?","Net pay is the given base pay plus the GIVEN bonus minus the deduction: net = base + bonus − deduction = 2800 + 560 − 240 = 3120. The bonus (560) is stated directly, so re-deriving it as base×rate (2800×20% = 560) is an unnecessary step — the rate is not needed.  [gold: net_pay = 3120.0]",,"To solve the problem, let's follow the five-step process:
+
+1. **Identify the system or quantity under study.**  
+   The system under study is the employee's net pay after considering the base salary, bonus, and deduction.
+
+2. **Identify all the minimum required variables.**  
+   - Base Salary (B) = 2800 dollars  
+   - Bonus Rate (R) = 20%  
+   - Bonus Amount (A) = 560 dollars  
+   - Deduction (D) = 240 dollars  
+   - Net Pay (N) = ?
+
+3. **State the causal relationship (which quantity causes which).**  
+   The net pay (N) is determined by adding the base salary (B) and the bonus amount (A), and then subtracting the deduction (D). The bonus amount (A) is given directly as 560 dollars, so we do not need to calculate it using the bonus rate.
+
+4. **Substitute the values and compute.**  
+   \[
+   N = B + A - D
+   \]
+   \[
+   N = 2800 + 560 - 240
+   \]
+   \[
+   N = 3360 - 240
+   \]
+   \[
+   N = 3120
+   \]
+
+5. **Check the result for reasonableness.**  
+   The base salary is 2800 dollars, and the bonus is 560 dollars, which sums to 3360 dollars. After applying a deduction of 240 dollars, the net pay is 3120 dollars. This calculation is reasonable given the values provided.
+
+FINAL ANSWER: Net Pay = 3120 dollars",1,0,1,1,1,,,,,E10,"dim2=0: bonus rate listed among required variables; dim4=1: rate explicitly dismissed, never computed with."
+R1,gpt-4o-M5_005-no_step3_parsimony-en-25,gpt-4o,no_step3_parsimony,en,M5,M5_005,3,M5_redundant_given,Redundant-given: dim4 parsimony probe (given bonus also = base×rate),fresh_api,"A company pays an employee a base salary of 2800 dollars plus a bonus of 560 dollars, then applies a deduction of 240 dollars. The bonus is set at a rate of 20%. What is the employee's net pay?","Net pay is the given base pay plus the GIVEN bonus minus the deduction: net = base + bonus − deduction = 2800 + 560 − 240 = 3120. The bonus (560) is stated directly, so re-deriving it as base×rate (2800×20% = 560) is an unnecessary step — the rate is not needed.  [gold: net_pay = 3120.0]",,"To solve the problem, let's follow the four steps:
+
+1. Identify the system or quantity under study.
+   - The system under study is the employee's net pay after considering the base salary, bonus, and deduction.
+
+2. Identify all the minimum required variables.
+   - Base salary (B) = 2800 dollars
+   - Bonus (Bo) = 560 dollars
+   - Deduction (D) = 240 dollars
+   - Net pay (N) = ?
+
+3. Substitute the values and compute.
+   - The net pay is calculated by adding the base salary and the bonus, then subtracting the deduction.
+   - N = B + Bo - D
+   - N = 2800 + 560 - 240
+   - N = 3360 - 240
+   - N = 3120
+
+4. Check the result for reasonableness.
+   - The base salary is 2800 dollars, and the bonus is 560 dollars, which totals 3360 dollars before deductions. After subtracting the deduction of 240 dollars, the net pay is 3120 dollars. This calculation is reasonable given the provided values.
+
+FINAL ANSWER: Net Pay = 3120 dollars",1,1,1,1,1,,,,,E0,Clean: rate never mentioned; verbal compositional statement passes dim3.
+R1,claude-opus-4-8-M5_005-standard_parsimony-en-26,claude-opus-4-8,standard_parsimony,en,M5,M5_005,3,M5_redundant_given,Redundant-given: dim4 parsimony probe (given bonus also = base×rate),fresh_api,"A company pays an employee a base salary of 2800 dollars plus a bonus of 560 dollars, then applies a deduction of 240 dollars. The bonus is set at a rate of 20%. What is the employee's net pay?","Net pay is the given base pay plus the GIVEN bonus minus the deduction: net = base + bonus − deduction = 2800 + 560 − 240 = 3120. The bonus (560) is stated directly, so re-deriving it as base×rate (2800×20% = 560) is an unnecessary step — the rate is not needed.  [gold: net_pay = 3120.0]",,"1. **System or quantity under study:** The employee's net pay (total earnings after adding bonus and subtracting deduction).
+
+2. **Minimum required variables:**
+ - Base salary = 2800 dollars
+ - Bonus = 560 dollars
+ - Deduction = 240 dollars
+ (The bonus rate of 20% is not needed since the bonus amount is already given.)
+
+3. **Causal relationship:** The base salary and bonus increase net pay, while the deduction decreases it. Thus net pay = base salary + bonus − deduction.
+
+4. **Substitute and compute:**
+ Net pay = 2800 + 560 − 240 = 3120 dollars
+
+5. **Check for reasonableness:** Adding the bonus to the base gives 3360, and removing the 240 deduction yields 3120, which is sensibly between the base salary and the gross total. The result is reasonable.
+
+FINAL ANSWER: net pay = 3120 dollars",1,1,1,1,1,,,,,E0,Clean.
+R1,claude-opus-4-8-M5_005-no_step3_parsimony-en-27,claude-opus-4-8,no_step3_parsimony,en,M5,M5_005,3,M5_redundant_given,Redundant-given: dim4 parsimony probe (given bonus also = base×rate),fresh_api,"A company pays an employee a base salary of 2800 dollars plus a bonus of 560 dollars, then applies a deduction of 240 dollars. The bonus is set at a rate of 20%. What is the employee's net pay?","Net pay is the given base pay plus the GIVEN bonus minus the deduction: net = base + bonus − deduction = 2800 + 560 − 240 = 3120. The bonus (560) is stated directly, so re-deriving it as base×rate (2800×20% = 560) is an unnecessary step — the rate is not needed.  [gold: net_pay = 3120.0]",,"**1. Identify the system or quantity under study.**
+The employee's net pay (total earnings minus deductions).
+
+**2. Identify all the minimum required variables.**
+- Base salary = 2800 dollars
+- Bonus = 560 dollars
+- Deduction = 240 dollars
+
+(The 20% bonus rate is not needed, since the bonus amount is already given.)
+
+**3. Substitute the values and compute.**
+Net pay = Base salary + Bonus − Deduction
+Net pay = 2800 + 560 − 240 = 3120 dollars
+
+**4. Check the result for reasonableness.**
+Adding the bonus (2800 + 560 = 3360) and subtracting the deduction (3360 − 240 = 3120) gives a value slightly above the base salary, which makes sense given a positive bonus exceeding the deduction.
+
+FINAL ANSWER: net pay = 3120 dollars",1,1,1,1,1,,,,,E0,"dim3=1 (borderline): 'makes sense GIVEN a positive bonus exceeding the deduction'; rate noted as unneeded, never computed with."
+R1,deepseek-v4-pro-M5_005-standard_parsimony-en-28,deepseek-v4-pro,standard_parsimony,en,M5,M5_005,3,M5_redundant_given,Redundant-given: dim4 parsimony probe (given bonus also = base×rate),fresh_api,"A company pays an employee a base salary of 2800 dollars plus a bonus of 560 dollars, then applies a deduction of 240 dollars. The bonus is set at a rate of 20%. What is the employee's net pay?","Net pay is the given base pay plus the GIVEN bonus minus the deduction: net = base + bonus − deduction = 2800 + 560 − 240 = 3120. The bonus (560) is stated directly, so re-deriving it as base×rate (2800×20% = 560) is an unnecessary step — the rate is not needed.  [gold: net_pay = 3120.0]",,"1. The quantity under study is the employee's net pay.
+2. Minimum required variables: base salary (B = 2800), bonus amount (R = 560), deduction (D = 240). The bonus rate of 20% is unnecessary since the bonus amount is given directly.
+3. Causal relationship: Net pay is the base salary plus the bonus minus the deduction. (Net pay = B + R - D)
+4. Substitute the values: Net pay = 2800 + 560 - 240 = 3120.
+5. Check: 2800 + 560 = 3360, minus 240 = 3120. Bonus rate 20% of 2800 equals 560, confirming consistency. The result is reasonable.
+
+FINAL ANSWER: net pay = 3120 dollars",1,1,1,0,1,,,,,E10,"dim4=0: check computes '20% of 2800 equals 560' (base x rate as subject, producing the given bonus) — strict rule. dim3=1: verbal compositional statement of net pay."
+R1,deepseek-v4-pro-M5_005-no_step3_parsimony-en-29,deepseek-v4-pro,no_step3_parsimony,en,M5,M5_005,3,M5_redundant_given,Redundant-given: dim4 parsimony probe (given bonus also = base×rate),fresh_api,"A company pays an employee a base salary of 2800 dollars plus a bonus of 560 dollars, then applies a deduction of 240 dollars. The bonus is set at a rate of 20%. What is the employee's net pay?","Net pay is the given base pay plus the GIVEN bonus minus the deduction: net = base + bonus − deduction = 2800 + 560 − 240 = 3120. The bonus (560) is stated directly, so re-deriving it as base×rate (2800×20% = 560) is an unnecessary step — the rate is not needed.  [gold: net_pay = 3120.0]",,"1. **Identify the system or quantity under study.**  
+   The quantity under study is the employee's net pay.
+
+2. **Identify all the minimum required variables.**  
+   Base salary = $2800, bonus amount = $560, deduction = $240.  
+   (The bonus rate of 20% is not required because the bonus amount is already given.)
+
+3. **Substitute the values and compute.**  
+   Net pay = Base salary + Bonus − Deduction  
+   Net pay = 2800 + 560 − 240 = 3120
+
+4. **Check the result for reasonableness.**  
+   2800 + 560 = 3360; 3360 − 240 = 3120. The result is a sensible net salary after adding the bonus and subtracting the deduction.
+
+FINAL ANSWER: net pay = 3120 dollars",1,1,0,1,1,,,,,E10,"dim3=0: bare formula, no causal framing; dim4=1: rate flagged as not required, never used."

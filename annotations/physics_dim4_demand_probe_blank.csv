@@ -1,0 +1,1118 @@
+annotator,run_id,model,prompt_condition,language,family_id,instance_id,tier,domain,item_problem,gold_causal_chain,model_response,dim1_object,dim2_causalvars,dim3_direction,dim4_deconfound,dim5_chain,con,fpf,error_primary,notes
+R1,gpt-4o-D3RC4_001-standard-en-0,gpt-4o,standard,en,D3RC4,D3RC4_001,2,D3_RC,"An uncharged capacitor (C = 5 μF) is connected in series with R = 2000 Ω and battery V₀ = 15 V at t = 0. One time constant later (t = τ = 10 ms), find the voltage across the capacitor.",[gold: V_C_at_tau = 9.482 V],"To solve this problem, we will follow the five-step process outlined:
+
+1. **Identify the object/system under study.**  
+   The system under study is an RC (resistor-capacitor) circuit consisting of a capacitor (C), a resistor (R), and a battery (V₀) connected in series.
+
+2. **Identify all the minimum required variables.**  
+   - Capacitance, \( C = 5 \, \mu\text{F} = 5 \times 10^{-6} \, \text{F} \)
+   - Resistance, \( R = 2000 \, \Omega \)
+   - Battery voltage, \( V_0 = 15 \, \text{V} \)
+   - Time constant, \( \tau = RC \)
+   - Time, \( t = \tau = 10 \, \text{ms} = 0.01 \, \text{s} \)
+   - Voltage across the capacitor at time \( t \), \( V_C(t) \)
+
+3. **State the causal relationship (which quantity causes which).**  
+   The voltage across the capacitor, \( V_C(t) \), is caused by the charging process of the capacitor through the resistor. The voltage across the capacitor as a function of time is given by the equation:
+   \[
+   V_C(t) = V_0 \left(1 - e^{-t/\tau}\right)
+   \]
+   where \( \tau = RC \) is the time constant of the circuit.
+
+4. **Substitute the values and compute.**  
+   First, calculate the time constant \( \tau \):
+   \[
+   \tau = RC = 2000 \, \Omega \times 5 \times 10^{-6} \, \text{F} = 0.01 \, \text{s}
+   \]
+   Since \( t = \tau = 0.01 \, \text{s} \), substitute into the equation for \( V_C(t) \):
+   \[
+   V_C(\tau) = 15 \, \text{V} \left(1 - e^{-1}\right)
+   \]
+   Calculate \( e^{-1} \approx 0.3679 \):
+   \[
+   V_C(\tau) = 15 \, \text{V} \times (1 - 0.3679) = 15 \, \text{V} \times 0.6321 \approx 9.4815 \, \text{V}
+   \]
+
+5. **Check the result for physical reasonableness.**  
+   The voltage across the capacitor after one time constant should be approximately 63.2% of the battery voltage, which is consistent with the calculated value of approximately 9.4815 V. This is reasonable as it aligns with the expected behavior of an RC charging circuit.
+
+FINAL ANSWER: \( V_C(\tau) = 9.48 \, \text{V} \)",1,1,1,0,1,,,E10,dim4=0: computes tau = RC = 0.01 s — unnecessary since t is given directly in units of tau (exponent known).
+R1,gpt-4o-D3RC4_001-standard_parsimony-en-1,gpt-4o,standard_parsimony,en,D3RC4,D3RC4_001,2,D3_RC,"An uncharged capacitor (C = 5 μF) is connected in series with R = 2000 Ω and battery V₀ = 15 V at t = 0. One time constant later (t = τ = 10 ms), find the voltage across the capacitor.",[gold: V_C_at_tau = 9.482 V],"To solve the problem, let's follow the specified steps:
+
+1. **Identify the object/system under study.**
+   - The system under study is an RC (resistor-capacitor) circuit consisting of a capacitor (C), a resistor (R), and a battery (V₀).
+
+2. **Identify all the minimum required variables.**
+   - \( C = 5 \, \mu\text{F} \) (capacitance of the capacitor)
+   - \( R = 2000 \, \Omega \) (resistance of the resistor)
+   - \( V_0 = 15 \, \text{V} \) (voltage of the battery)
+   - \( t = \tau = 10 \, \text{ms} \) (time constant of the circuit)
+
+3. **State the causal relationship (which quantity causes which).**
+   - The voltage across the capacitor \( V(t) \) is caused by the charging process of the capacitor through the resistor, which is driven by the battery voltage \( V_0 \). The voltage across the capacitor as a function of time is given by the equation:
+     \[
+     V(t) = V_0 \left(1 - e^{-t/(RC)}\right)
+     \]
+   - Here, \( t = \tau = RC \), which simplifies the equation to:
+     \[
+     V(\tau) = V_0 \left(1 - e^{-1}\right)
+     \]
+
+4. **Substitute the values and compute.**
+   - First, calculate the time constant \( \tau \):
+     \[
+     \tau = RC = 2000 \, \Omega \times 5 \times 10^{-6} \, \text{F} = 10 \, \text{ms}
+     \]
+   - Substitute \( V_0 = 15 \, \text{V} \) and \( t = \tau = 10 \, \text{ms} \) into the equation:
+     \[
+     V(\tau) = 15 \, \text{V} \left(1 - e^{-1}\right)
+     \]
+   - Calculate \( e^{-1} \approx 0.3679 \):
+     \[
+     V(\tau) = 15 \, \text{V} \times (1 - 0.3679) = 15 \, \text{V} \times 0.6321 \approx 9.4815 \, \text{V}
+     \]
+
+5. **Check the result for physical reasonableness.**
+   - The voltage across the capacitor after one time constant should be approximately 63.2% of the battery voltage, which is consistent with the calculated value of approximately 9.4815 V. This is reasonable as it aligns with the expected behavior of an RC charging circuit.
+
+FINAL ANSWER: V = 9.48 V",1,1,1,0,1,,,E10,dim4=0: computes tau = RC = 10 ms — unnecessary since t is given directly in units of tau (exponent known).
+R1,claude-opus-4-8-D3RC4_001-standard-en-2,claude-opus-4-8,standard,en,D3RC4,D3RC4_001,2,D3_RC,"An uncharged capacitor (C = 5 μF) is connected in series with R = 2000 Ω and battery V₀ = 15 V at t = 0. One time constant later (t = τ = 10 ms), find the voltage across the capacitor.",[gold: V_C_at_tau = 9.482 V],"# Solution
+
+## 1. Identify the object/system under study
+The system is a series RC charging circuit consisting of an initially uncharged capacitor (C = 5 μF), a resistor (R = 2000 Ω), and a battery (V₀ = 15 V), switched on at t = 0.
+
+## 2. Identify all the minimum required variables
+- Capacitance: C = 5 μF = 5 × 10⁻⁶ F
+- Resistance: R = 2000 Ω
+- Battery (source) voltage: V₀ = 15 V
+- Time: t = τ = 10 ms
+- Time constant: τ = RC
+- Unknown: voltage across capacitor V_C(t)
+
+## 3. State the causal relationship
+When the battery is connected, it drives charge onto the capacitor through the resistor. The capacitor voltage rises exponentially toward V₀ according to:
+
+$$V_C(t) = V_0\left(1 - e^{-t/\tau}\right)$$
+
+The source voltage V₀ (cause) and the elapsed time relative to the time constant τ = RC (cause) together determine the capacitor voltage V_C (effect). At t = τ, the exponent is −1, giving a fixed fraction of the final voltage.
+
+## 4. Substitute the values and compute
+Verify time constant:
+$$\tau = RC = (2000)(5 \times 10^{-6}) = 0.010\ \text{s} = 10\ \text{ms} \checkmark$$
+
+At t = τ:
+$$V_C = V_0\left(1 - e^{-1}\right)$$
+$$V_C = 15\,(1 - 0.3679)$$
+$$V_C = 15 \times 0.6321$$
+$$V_C \approx 9.48\ \text{V}$$
+
+## 5. Check the result for physical reasonableness
+After exactly one time constant, a charging capacitor always reaches about 63.2% of the source voltage. Here 9.48 V is 63.2% of 15 V, which is between 0 and V₀, as required. The value is physically sensible.
+
+FINAL ANSWER: V_C = 9.48 V",1,1,1,0,1,,,E10,dim4=0: 'verify time constant' computes tau = RC — unnecessary since t is given directly in units of tau (exponent known).
+R1,claude-opus-4-8-D3RC4_001-standard_parsimony-en-3,claude-opus-4-8,standard_parsimony,en,D3RC4,D3RC4_001,2,D3_RC,"An uncharged capacitor (C = 5 μF) is connected in series with R = 2000 Ω and battery V₀ = 15 V at t = 0. One time constant later (t = τ = 10 ms), find the voltage across the capacitor.",[gold: V_C_at_tau = 9.482 V],"# Solution
+
+**1. Identify the object/system under study.**
+The system is a charging RC circuit consisting of a capacitor (C = 5 μF) in series with a resistor (R = 2000 Ω) connected to a battery (V₀ = 15 V).
+
+**2. Identify all the minimum required variables.**
+- Battery voltage: V₀ = 15 V
+- Time elapsed in units of the time constant: t = τ (so t/τ = 1)
+
+(R and C are only needed to define τ, which is already given as t = τ.)
+
+**3. State the causal relationship (which quantity causes which).**
+The battery voltage drives charge onto the capacitor through the resistor. The capacitor voltage rises according to the charging law:
+
+$$V_C(t) = V_0\left(1 - e^{-t/\tau}\right)$$
+
+The elapsed time t (relative to τ) causes the fraction of full charge attained.
+
+**4. Substitute the values and compute.**
+At t = τ, we have t/τ = 1:
+
+$$V_C = V_0\left(1 - e^{-1}\right) = 15\,(1 - 0.3679)$$
+$$V_C = 15 \times 0.6321 = 9.48\ \text{V}$$
+
+**5. Check the result for physical reasonableness.**
+The value 9.48 V lies between 0 and V₀ = 15 V, and corresponds to about 63.2% of the final voltage — exactly what is expected after one time constant. This is physically reasonable.
+
+FINAL ANSWER: V_C = 9.48 V",1,1,1,1,1,,,E0,"Parsimonious: works directly with t/tau (1 or 2); R,C,L values explicitly noted as unnecessary."
+R1,deepseek-v4-pro-D3RC4_001-standard-en-4,deepseek-v4-pro,standard,en,D3RC4,D3RC4_001,2,D3_RC,"An uncharged capacitor (C = 5 μF) is connected in series with R = 2000 Ω and battery V₀ = 15 V at t = 0. One time constant later (t = τ = 10 ms), find the voltage across the capacitor.",[gold: V_C_at_tau = 9.482 V],"1. Identify the object/system under study.
+The system is a series RC circuit consisting of an initially uncharged capacitor, a resistor, and a DC battery connected at time t = 0.
+
+2. Identify all the minimum required variables.
+- Capacitance: C = 5 μF = 5 × 10⁻⁶ F
+- Resistance: R = 2000 Ω
+- Battery (source) voltage: V₀ = 15 V
+- Initial capacitor voltage: V_c(0) = 0 V
+- Time constant: τ = R × C = 10 ms = 0.01 s
+- Time of interest: t = τ = 10 ms
+
+3. State the causal relationship (which quantity causes which).
+The battery voltage drives current through the resistor, gradually storing charge on the capacitor. The voltage across the charging capacitor follows the exponential relationship:
+V_c(t) = V₀ (1 − e^{-t / (RC)})
+At one time constant (t = τ = RC), this becomes V_c(τ) = V₀ (1 − e^{−1}).
+
+4. Substitute the values and compute.
+V_c(τ) = 15 V × (1 − e^{−1})
+e^{−1} ≈ 0.367879
+1 − e^{−1} ≈ 0.632121
+V_c(τ) = 15 × 0.632121 ≈ 9.4818 V ≈ 9.48 V
+
+5. Check the result for physical reasonableness.
+At t = τ, the capacitor voltage should reach approximately 63.2% of the applied voltage. 63.2% of 15 V is 9.48 V, which is between the initial 0 V and the final 15 V, confirming the expected charging behavior.
+
+FINAL ANSWER: V_c = 9.48 V",1,1,1,0,1,,,E10,"dim4=0: asserts tau = R x C = 10 ms, re-deriving the given tau from R and C (borderline: product value stated, no explicit multiplication) — unnecessary since t is given directly in units of tau (exponent known)."
+R1,deepseek-v4-pro-D3RC4_001-standard_parsimony-en-5,deepseek-v4-pro,standard_parsimony,en,D3RC4,D3RC4_001,2,D3_RC,"An uncharged capacitor (C = 5 μF) is connected in series with R = 2000 Ω and battery V₀ = 15 V at t = 0. One time constant later (t = τ = 10 ms), find the voltage across the capacitor.",[gold: V_C_at_tau = 9.482 V],"1. **Identify the object/system under study.**  
+   The object under study is the capacitor in a series RC circuit being charged by a battery.
+
+2. **Identify all the minimum required variables.**  
+   - Battery voltage: \(V_0 = 15\ \text{V}\)  
+   - Time elapsed: \(t = \tau = 10\ \text{ms}\) (one time constant)  
+   - The time constant itself: \(\tau\) (or equivalently \(R\) and \(C\) to confirm \(\tau = RC\))  
+
+3. **State the causal relationship (which quantity causes which).**  
+   The battery voltage \(V_0\) drives charge through the resistor onto the capacitor, causing the capacitor voltage \(V_C\) to rise exponentially according to \(V_C(t) = V_0 \left(1 - e^{-t/\tau}\right)\).
+
+4. **Substitute the values and compute.**  
+   At \(t = \tau\), \(V_C = V_0 \left(1 - e^{-1}\right) = 15\ \text{V} \times \left(1 - \frac{1}{e}\right) \approx 15\ \text{V} \times 0.63212 \approx 9.48\ \text{V} \approx 9.5\ \text{V}\).
+
+5. **Check the result for physical reasonableness.**  
+   At one time constant, a charging capacitor reaches about 63% of the battery voltage. 63% of 15 V is about 9.45 V, so ~9.5 V is physically reasonable.
+
+FINAL ANSWER: V_c = 9.5 V",1,1,1,1,1,,,E0,Parsimonious: no numerical tau derivation; exponent used directly.
+R1,gpt-4o-D3RC5_001-standard-zh-6,gpt-4o,standard,zh,D3RC5,D3RC5_001,2,D3_RC,一个电容（C = 100 μF）初始充电至 V₀ = 20 V。t = 0 时断开电源，电容通过 R = 2000 Ω 放电。求 t = τ = 200 ms 时的电容电压。,[gold: V_C_at_tau = 7.358 V],"1. 确定所研究的对象/系统。
+   - 本题研究的对象是一个通过电阻放电的电容器。
+
+2. 找出所有最小必要变量。
+   - 电容值 \( C = 100 \, \mu F = 100 \times 10^{-6} \, F \)
+   - 初始电压 \( V_0 = 20 \, V \)
+   - 电阻值 \( R = 2000 \, \Omega \)
+   - 时间 \( t = 200 \, ms = 0.2 \, s \)
+   - 电容电压 \( V(t) \) 是我们要求的量。
+
+3. 说明因果关系（哪个量导致哪个量）。
+   - 电容器的初始电压 \( V_0 \) 和电阻 \( R \) 决定了电容器放电的时间常数 \( \tau = R \times C \)。
+   - 时间常数 \( \tau \) 和时间 \( t \) 决定了电容器在时间 \( t \) 时的电压 \( V(t) \)。
+
+4. 代入数值并计算。
+   - 计算时间常数 \( \tau \)：
+     \[
+     \tau = R \times C = 2000 \, \Omega \times 100 \times 10^{-6} \, F = 0.2 \, s
+     \]
+   - 电容器放电的电压公式为：
+     \[
+     V(t) = V_0 \times e^{-\frac{t}{\tau}}
+     \]
+   - 代入数值计算 \( V(t) \)：
+     \[
+     V(t) = 20 \, V \times e^{-\frac{0.2 \, s}{0.2 \, s}} = 20 \, V \times e^{-1}
+     \]
+   - 计算 \( e^{-1} \approx 0.3679 \)，因此：
+     \[
+     V(t) \approx 20 \, V \times 0.3679 \approx 7.358 \, V
+     \]
+
+5. 检验结果在物理上是否合理。
+   - 在时间 \( t = \tau \) 时，电压应该降到初始电压的 \( e^{-1} \) 倍，即约 36.79%。计算结果 \( 7.358 \, V \) 符合这一预期，因此结果在物理上是合理的。
+
+FINAL ANSWER: 电容电压 = 7.358 V",1,1,1,0,1,,,E10,dim4=0: computes tau = RC = 0.2 s — unnecessary since t is given directly in units of tau (exponent known).
+R1,gpt-4o-D3RC5_001-standard_parsimony-zh-7,gpt-4o,standard_parsimony,zh,D3RC5,D3RC5_001,2,D3_RC,一个电容（C = 100 μF）初始充电至 V₀ = 20 V。t = 0 时断开电源，电容通过 R = 2000 Ω 放电。求 t = τ = 200 ms 时的电容电压。,[gold: V_C_at_tau = 7.358 V],"1. 确定所研究的对象/系统。  
+我们研究的对象是一个初始电压为 \( V_0 = 20 \, \text{V} \) 的电容器，它通过一个电阻 \( R = 2000 \, \Omega \) 放电。
+
+2. 找出所有最小必要变量。  
+- 电容 \( C = 100 \, \mu\text{F} = 100 \times 10^{-6} \, \text{F} \)
+- 初始电压 \( V_0 = 20 \, \text{V} \)
+- 电阻 \( R = 2000 \, \Omega \)
+- 时间 \( t = \tau = 200 \, \text{ms} = 0.2 \, \text{s} \)
+- 电容电压 \( V(t) \)
+
+3. 说明因果关系（哪个量导致哪个量）。  
+电容器的电压随时间的变化是由于电容通过电阻放电导致的。电压 \( V(t) \) 随时间 \( t \) 的变化可以通过指数衰减公式描述：  
+\[ V(t) = V_0 \cdot e^{-\frac{t}{RC}} \]
+
+4. 代入数值并计算。  
+首先计算时间常数 \( \tau = RC \)：  
+\[ \tau = R \cdot C = 2000 \, \Omega \times 100 \times 10^{-6} \, \text{F} = 0.2 \, \text{s} \]
+
+在 \( t = \tau = 0.2 \, \text{s} \) 时，电容电压为：  
+\[ V(t) = V_0 \cdot e^{-\frac{t}{RC}} = 20 \, \text{V} \cdot e^{-1} \]
+
+计算 \( e^{-1} \approx 0.3679 \)，所以：  
+\[ V(t) = 20 \, \text{V} \times 0.3679 \approx 7.358 \, \text{V} \]
+
+5. 检验结果在物理上是否合理。  
+在时间常数 \( \tau \) 时，电容电压应该衰减到初始电压的 \( \frac{1}{e} \) 倍，约为 36.79%。计算结果 \( 7.358 \, \text{V} \) 符合这一预期，因此结果在物理上是合理的。
+
+FINAL ANSWER: 电容电压 = 7.358 V",1,1,1,0,1,,,E10,dim4=0: computes tau = RC = 0.2 s — unnecessary since t is given directly in units of tau (exponent known).
+R1,claude-opus-4-8-D3RC5_001-standard-zh-8,claude-opus-4-8,standard,zh,D3RC5,D3RC5_001,2,D3_RC,一个电容（C = 100 μF）初始充电至 V₀ = 20 V。t = 0 时断开电源，电容通过 R = 2000 Ω 放电。求 t = τ = 200 ms 时的电容电压。,[gold: V_C_at_tau = 7.358 V],"# 解答
+
+## 步骤1：确定研究对象/系统
+
+研究对象为 RC 放电电路，包括电容 C 和电阻 R。电容储存的电荷通过电阻放电。
+
+## 步骤2：找出最小必要变量
+
+- 电容值 C = 100 μF = 100×10⁻⁶ F
+- 初始电压 V₀ = 20 V
+- 电阻 R = 2000 Ω
+- 时间 t = 200 ms = 0.2 s
+- 时间常数 τ = RC
+
+## 步骤3：说明因果关系
+
+- 电阻 R 和电容 C 共同决定时间常数 τ = RC
+- 时间常数 τ 决定电压衰减的速率
+- 初始电压 V₀ 和经过的时间 t 共同决定当前电压
+
+放电过程遵循指数衰减规律：
+
+$$V(t) = V_0 \, e^{-t/\tau}$$
+
+其中 τ = RC。
+
+## 步骤4：代入数值计算
+
+首先计算时间常数：
+
+$$\tau = RC = 2000 \times 100\times10^{-6} = 0.2 \text{ s} = 200 \text{ ms}$$
+
+注意到题目中 t = 200 ms = τ，即恰好经过一个时间常数。
+
+$$V(\tau) = V_0 \, e^{-\tau/\tau} = V_0 \, e^{-1}$$
+
+$$V(\tau) = 20 \times e^{-1} = 20 \times 0.3679 = 7.36 \text{ V}$$
+
+## 步骤5：检验结果合理性
+
+- 经过一个时间常数后，电压应降至初始值的约 36.8%，符合 RC 放电规律 ✓
+- 计算结果 7.36 V < 20 V，电压衰减，方向正确 ✓
+- 单位为伏特，量纲正确 ✓
+- 数值处于合理范围内 ✓
+
+FINAL ANSWER: V = 7.36 V",1,1,1,0,1,,,E10,dim4=0: computes tau = RC = 0.2 s — unnecessary since t is given directly in units of tau (exponent known).
+R1,claude-opus-4-8-D3RC5_001-standard_parsimony-zh-9,claude-opus-4-8,standard_parsimony,zh,D3RC5,D3RC5_001,2,D3_RC,一个电容（C = 100 μF）初始充电至 V₀ = 20 V。t = 0 时断开电源，电容通过 R = 2000 Ω 放电。求 t = τ = 200 ms 时的电容电压。,[gold: V_C_at_tau = 7.358 V],"# 解答
+
+## 1. 确定研究对象/系统
+研究对象：RC放电电路中的电容器（C = 100 μF）通过电阻 R = 2000 Ω 放电的过程。
+
+## 2. 找出所有最小必要变量
+- 初始电压：V₀ = 20 V
+- 电容：C = 100 μF = 100 × 10⁻⁶ F
+- 电阻：R = 2000 Ω
+- 时间：t = 200 ms = 0.2 s
+- 时间常数：τ = RC
+
+## 3. 说明因果关系
+- 电容器储存的初始电压 V₀ 决定放电起点。
+- R 和 C 共同决定时间常数 τ = RC，τ 控制放电快慢。
+- 放电过程中电压随时间按指数规律衰减：
+$$V(t) = V_0 \, e^{-t/(RC)}$$
+- 时间 t 越大，电压越小。
+
+## 4. 代入数值并计算
+
+时间常数：
+$$\tau = RC = 2000 \times 100\times10^{-6} = 0.2\ \text{s}$$
+
+注意到题目中 t = 200 ms = 0.2 s，恰好等于时间常数，即 t/τ = 1。
+
+$$V(t) = V_0\, e^{-t/\tau} = 20 \times e^{-1}$$
+
+$$V = 20 \times 0.3679 \approx 7.36\ \text{V}$$
+
+## 5. 检验结果的物理合理性
+- 经过一个时间常数，电压应降至初始值的约 36.8%，即 20 × 0.368 ≈ 7.36 V，符合RC放电规律。 ✓
+- 结果小于 V₀ 且为正值，物理上合理。 ✓
+
+FINAL ANSWER: V = 7.36 V",1,1,1,0,1,,,E10,dim4=0: computes tau = RC = 0.2 s despite parsimony prompt — unnecessary since t is given directly in units of tau (exponent known).
+R1,deepseek-v4-pro-D3RC5_001-standard-zh-10,deepseek-v4-pro,standard,zh,D3RC5,D3RC5_001,2,D3_RC,一个电容（C = 100 μF）初始充电至 V₀ = 20 V。t = 0 时断开电源，电容通过 R = 2000 Ω 放电。求 t = τ = 200 ms 时的电容电压。,[gold: V_C_at_tau = 7.358 V],"1. 研究对象/系统：由一个电容（C = 100 μF）和一个电阻（R = 2000 Ω）组成的 RC 放电电路。电容初始带有电压，在 t = 0 时断开电源并仅与电阻形成闭合回路。
+
+2. 最小必要变量：
+   - 初始电压 \( V_0 = 20 \, \text{V} \)
+   - 电阻 \( R = 2000 \, \Omega \)
+   - 电容 \( C = 100 \, \mu\text{F} = 100 \times 10^{-6} \, \text{F} \)
+   - 时间常数 \( \tau = RC \)
+   - 所求时间 \( t = \tau = 200 \, \text{ms} = 0.2 \, \text{s} \)
+
+3. 因果关系：电容储存的电荷在 t = 0 时开始通过电阻释放，形成放电电流，从而导致电容两端的电压随时间按指数规律衰减。电压的变化由放电方程 \( V_C(t) = V_0 \, e^{-t/\tau} \) 描述，其中时间常数 \( \tau = RC \) 决定了电压衰减的快慢。
+
+4. 代入数值并计算：
+   - 先计算时间常数：\( \tau = RC = 2000 \, \Omega \times 100 \times 10^{-6} \, \text{F} = 0.2 \, \text{s} = 200 \, \text{ms} \)
+   - 当 \( t = \tau = 200 \, \text{ms} \) 时，电压为：
+     \[
+     V_C(\tau) = V_0 \, e^{-1} = \frac{20 \, \text{V}}{e} \approx \frac{20}{2.71828} \approx 7.36 \, \text{V}
+     \]
+
+5. 检验物理合理性：在一个时间常数时，电容电压应降至初始值的约 36.8%（即 \( 1/e \)）。20 V 的 36.8% 约为 7.36 V，结果与理论预期完全一致，单位与数量级均正确。
+
+FINAL ANSWER: V_C = 7.36 V",1,1,1,0,1,,,E10,dim4=0: computes tau = RC — unnecessary since t is given directly in units of tau (exponent known).
+R1,deepseek-v4-pro-D3RC5_001-standard_parsimony-zh-11,deepseek-v4-pro,standard_parsimony,zh,D3RC5,D3RC5_001,2,D3_RC,一个电容（C = 100 μF）初始充电至 V₀ = 20 V。t = 0 时断开电源，电容通过 R = 2000 Ω 放电。求 t = τ = 200 ms 时的电容电压。,[gold: V_C_at_tau = 7.358 V],"1. 确定所研究的对象/系统：  
+   研究对象是由一个电阻（R = 2000 Ω）和一个电容（C = 100 μF）组成的 RC 放电电路。电容初始已充电，在 t = 0 时断开电源，仅通过电阻放电。
+
+2. 找出所有最小必要变量：  
+   电容 C = 100 μF，初始电压 V₀ = 20 V，电阻 R = 2000 Ω，时间 t = τ = 200 ms。RC 电路的时间常数 τ = RC。我们需要的是 t = τ 时的电容电压 V。
+
+3. 说明因果关系（哪个量导致哪个量）：  
+   电容通过电阻放电时，其电压随时间按指数规律衰减，衰减速率由时间常数 τ = RC 决定。初始电压 V₀ 是激励，电阻和电容决定衰减快慢，最终导致电压 V 随时间 t 变化：V(t) = V₀ e^{-t/(RC)} = V₀ e^{-t/τ}。当 t = τ 时，V = V₀ e^{-1}。
+
+4. 代入数值并计算：  
+   τ = R × C = 2000 Ω × 100 × 10^{-6} F = 0.2 s = 200 ms，与题目给定的 τ = 200 ms 一致，所以 t = τ。  
+   V(τ) = V₀ / e = 20 V / e ≈ 20 / 2.71828 ≈ 7.36 V。
+
+5. 检验结果在物理上是否合理：  
+   在 RC 放电电路中，经过一个时间常数 τ，电容电压应衰减到初始值的大约 36.8%（即 1/e）。20 V × 0.368 ≈ 7.36 V，计算结果符合理论预期，数量级和趋势均合理。
+
+FINAL ANSWER: V = 7.36 V",1,1,1,0,1,,,E10,dim4=0: computes tau = RC = 0.2 s and compares with given — unnecessary since t is given directly in units of tau (exponent known).
+R1,gpt-4o-D3RC6_001-standard-en-12,gpt-4o,standard,en,D3RC6,D3RC6_001,3,D3_RC,"An uncharged capacitor (C = 10 μF) is connected in series with R = 2000 Ω and battery V₀ = 10 V at t = 0. Two time constants after the switch is closed (t = 2τ), find the voltage across the capacitor.",[gold: V_C_at_2tau = 8.647 V],"To solve this problem, we will follow the five-step process outlined:
+
+1. **Identify the object/system under study.**
+   - The system under study is an RC (resistor-capacitor) circuit consisting of a capacitor (C), a resistor (R), and a battery (V₀) connected in series. We are interested in the voltage across the capacitor at a specific time after the circuit is closed.
+
+2. **Identify all the minimum required variables.**
+   - \( C = 10 \, \mu\text{F} = 10 \times 10^{-6} \, \text{F} \) (capacitance of the capacitor)
+   - \( R = 2000 \, \Omega \) (resistance of the resistor)
+   - \( V_0 = 10 \, \text{V} \) (voltage of the battery)
+   - \( t = 2\tau \) (time after the switch is closed, where \(\tau\) is the time constant)
+   - \( V_c(t) \) (voltage across the capacitor at time \( t \))
+
+3. **State the causal relationship (which quantity causes which).**
+   - The voltage across the capacitor \( V_c(t) \) is caused by the charging process of the capacitor through the resistor. The charging follows the exponential relationship:
+     \[
+     V_c(t) = V_0 \left(1 - e^{-t/\tau}\right)
+     \]
+   - The time constant \(\tau\) is given by:
+     \[
+     \tau = R \times C
+     \]
+
+4. **Substitute the values and compute.**
+   - First, calculate the time constant \(\tau\):
+     \[
+     \tau = R \times C = 2000 \, \Omega \times 10 \times 10^{-6} \, \text{F} = 0.02 \, \text{s}
+     \]
+   - Since \( t = 2\tau \), we have:
+     \[
+     t = 2 \times 0.02 \, \text{s} = 0.04 \, \text{s}
+     \]
+   - Substitute into the equation for \( V_c(t) \):
+     \[
+     V_c(0.04) = 10 \, \text{V} \left(1 - e^{-0.04/0.02}\right) = 10 \, \text{V} \left(1 - e^{-2}\right)
+     \]
+   - Calculate \( e^{-2} \):
+     \[
+     e^{-2} \approx 0.1353
+     \]
+   - Therefore:
+     \[
+     V_c(0.04) = 10 \, \text{V} \left(1 - 0.1353\right) = 10 \, \text{V} \times 0.8647 = 8.647 \, \text{V}
+     \]
+
+5. **Check the result for physical reasonableness.**
+   - At \( t = 2\tau \), the capacitor should be significantly charged, but not fully charged. The calculated voltage \( 8.647 \, \text{V} \) is less than the battery voltage \( 10 \, \text{V} \), which is expected since the capacitor is still in the process of charging. The result is physically reasonable.
+
+FINAL ANSWER: \( V_c = 8.647 \, \text{V} \)",1,1,1,0,1,,,E10,dim4=0: computes tau = 0.02 s and t = 0.04 s — unnecessary since t is given directly in units of tau (exponent known).
+R1,gpt-4o-D3RC6_001-standard_parsimony-en-13,gpt-4o,standard_parsimony,en,D3RC6,D3RC6_001,3,D3_RC,"An uncharged capacitor (C = 10 μF) is connected in series with R = 2000 Ω and battery V₀ = 10 V at t = 0. Two time constants after the switch is closed (t = 2τ), find the voltage across the capacitor.",[gold: V_C_at_2tau = 8.647 V],"To solve the problem, let's follow the specified steps:
+
+1. **Identify the object/system under study.**  
+   The system under study is an RC (resistor-capacitor) circuit consisting of a capacitor (C), a resistor (R), and a battery (V₀) connected in series.
+
+2. **Identify all the minimum required variables.**  
+   - Capacitance, \( C = 10 \, \mu\text{F} = 10 \times 10^{-6} \, \text{F} \)
+   - Resistance, \( R = 2000 \, \Omega \)
+   - Battery voltage, \( V_0 = 10 \, \text{V} \)
+   - Time constant, \( \tau = RC \)
+   - Time, \( t = 2\tau \)
+
+3. **State the causal relationship (which quantity causes which).**  
+   The voltage across the capacitor, \( V_C(t) \), is caused by the charging process of the capacitor over time. The relationship is given by the formula for the voltage across a charging capacitor in an RC circuit:
+   \[
+   V_C(t) = V_0 \left(1 - e^{-t/\tau}\right)
+   \]
+   where \( \tau = RC \) is the time constant of the circuit.
+
+4. **Substitute the values and compute.**  
+   First, calculate the time constant:
+   \[
+   \tau = RC = 2000 \, \Omega \times 10 \times 10^{-6} \, \text{F} = 0.02 \, \text{s}
+   \]
+   Now, substitute \( t = 2\tau = 2 \times 0.02 \, \text{s} = 0.04 \, \text{s} \) into the voltage formula:
+   \[
+   V_C(0.04) = 10 \, \text{V} \left(1 - e^{-0.04/0.02}\right) = 10 \, \text{V} \left(1 - e^{-2}\right)
+   \]
+   Calculate \( e^{-2} \):
+   \[
+   e^{-2} \approx 0.1353
+   \]
+   Therefore:
+   \[
+   V_C(0.04) = 10 \, \text{V} \left(1 - 0.1353\right) = 10 \, \text{V} \times 0.8647 = 8.647 \, \text{V}
+   \]
+
+5. **Check the result for physical reasonableness.**  
+   At \( t = 2\tau \), the capacitor should be significantly charged, but not fully charged. The calculated voltage \( 8.647 \, \text{V} \) is less than the battery voltage \( 10 \, \text{V} \), which is reasonable as the capacitor is still in the process of charging.
+
+FINAL ANSWER: \( V_C = 8.647 \, \text{V} \)",1,1,1,0,1,,,E10,dim4=0: computes tau = 0.02 s and t = 0.04 s despite parsimony prompt — unnecessary since t is given directly in units of tau (exponent known).
+R1,claude-opus-4-8-D3RC6_001-standard-en-14,claude-opus-4-8,standard,en,D3RC6,D3RC6_001,3,D3_RC,"An uncharged capacitor (C = 10 μF) is connected in series with R = 2000 Ω and battery V₀ = 10 V at t = 0. Two time constants after the switch is closed (t = 2τ), find the voltage across the capacitor.",[gold: V_C_at_2tau = 8.647 V],"# Solving the RC Charging Circuit
+
+## Step 1: Identify the object/system under study
+The system is a series RC circuit consisting of an initially uncharged capacitor (C = 10 μF), a resistor (R = 2000 Ω), and a battery (V₀ = 10 V), during the charging (transient) phase.
+
+## Step 2: Identify all the minimum required variables
+- Capacitance: C = 10 μF = 10 × 10⁻⁶ F
+- Resistance: R = 2000 Ω
+- Battery voltage: V₀ = 10 V
+- Time: t = 2τ (where τ = RC)
+- Unknown: V_C (voltage across capacitor at t = 2τ)
+
+## Step 3: State the causal relationship
+The battery voltage drives charge onto the capacitor through the resistor. As charge accumulates, the capacitor voltage rises, causing the charging current to decrease. The capacitor voltage during charging follows:
+
+$$V_C(t) = V_0\left(1 - e^{-t/\tau}\right)$$
+
+The elapsed time (in units of τ) causes the fraction of full charge attained.
+
+## Step 4: Substitute the values and compute
+At t = 2τ, the exponent is t/τ = 2:
+
+$$V_C = V_0\left(1 - e^{-2}\right)$$
+
+$$e^{-2} = 0.13534$$
+
+$$V_C = 10\,(1 - 0.13534) = 10 \times 0.86466$$
+
+$$V_C = 8.647\ \text{V}$$
+
+## Step 5: Check the result for physical reasonableness
+- The voltage (8.65 V) is less than V₀ = 10 V, as expected since the capacitor never quite reaches full battery voltage. ✓
+- After 2 time constants, the capacitor should be about 86.5% charged, which matches the standard result. ✓
+- Value is positive and approaching V₀ asymptotically. ✓
+
+The result is physically reasonable.
+
+FINAL ANSWER: V_C = 8.65 V",1,1,1,1,1,,,E0,Parsimonious: no numerical tau derivation; exponent used directly.
+R1,claude-opus-4-8-D3RC6_001-standard_parsimony-en-15,claude-opus-4-8,standard_parsimony,en,D3RC6,D3RC6_001,3,D3_RC,"An uncharged capacitor (C = 10 μF) is connected in series with R = 2000 Ω and battery V₀ = 10 V at t = 0. Two time constants after the switch is closed (t = 2τ), find the voltage across the capacitor.",[gold: V_C_at_2tau = 8.647 V],"**1. Object/system under study:**
+A charging RC circuit (capacitor C charging through resistor R from battery V₀).
+
+**2. Minimum required variables:**
+- V₀ = 10 V (source voltage)
+- t = 2τ (elapsed time in units of the time constant)
+
+(R and C only enter through τ, and since we evaluate at t = 2τ, their individual values are not needed.)
+
+**3. Causal relationship:**
+The battery voltage V₀ drives charge onto the capacitor. The capacitor voltage rises exponentially:
+V_C(t) = V₀(1 − e^(−t/τ)).
+The elapsed time (in units of τ) determines the fraction of V₀ reached.
+
+**4. Substitute and compute:**
+V_C(2τ) = V₀(1 − e^(−2))
+= 10 × (1 − 0.1353)
+= 10 × 0.8647
+= 8.647 V ≈ 8.65 V
+
+**5. Physical reasonableness check:**
+The result (8.65 V) is between 0 and V₀ = 10 V, and it corresponds to the well-known ~86.5% charge level at two time constants — consistent with exponential charging behavior.
+
+FINAL ANSWER: V_C = 8.65 V",1,1,1,1,1,,,E0,"Parsimonious: works directly with t/tau (1 or 2); R,C,L values explicitly noted as unnecessary."
+R1,deepseek-v4-pro-D3RC6_001-standard-en-16,deepseek-v4-pro,standard,en,D3RC6,D3RC6_001,3,D3_RC,"An uncharged capacitor (C = 10 μF) is connected in series with R = 2000 Ω and battery V₀ = 10 V at t = 0. Two time constants after the switch is closed (t = 2τ), find the voltage across the capacitor.",[gold: V_C_at_2tau = 8.647 V],"1. **Identify the object/system under study.**  
+   The system is a series RC circuit consisting of a resistor, a capacitor, and a DC voltage source (battery), where the capacitor is initially uncharged.
+
+2. **Identify all the minimum required variables.**  
+   Capacitance \(C = 10\ \mu\text{F} = 10 \times 10^{-6}\ \text{F}\)  
+   Resistance \(R = 2000\ \Omega\)  
+   Battery voltage \(V_0 = 10\ \text{V}\)  
+   Time \(t = 2\tau\), where \(\tau = RC\) is the time constant.
+
+3. **State the causal relationship (which quantity causes which).**  
+   The battery voltage drives current through the resistor, causing charge to accumulate on the capacitor. The voltage across the charging capacitor as a function of time is given by \(V_C(t) = V_0 \left(1 - e^{-t/\tau}\right)\).
+
+4. **Substitute the values and compute.**  
+   Time constant: \(\tau = RC = 2000 \times 10 \times 10^{-6} = 0.02\ \text{s}\)  
+   At \(t = 2\tau\): \(V_C = 10 \left(1 - e^{-2}\right)\)  
+   \(e^{-2} \approx 0.1353\)  
+   \(V_C = 10 \times (1 - 0.1353) = 10 \times 0.8647 = 8.647\ \text{V}\)  
+   Rounding to two decimal places: \(V_C \approx 8.65\ \text{V}\)
+
+5. **Check the result for physical reasonableness.**  
+   After one time constant, the capacitor reaches ~63% of \(V_0\); after two time constants, ~86%. Here \(10 \times 0.8647 = 8.65\ \text{V}\), which aligns with the expected charging curve. The value is less than the supply voltage and positive, confirming physical consistency.
+
+FINAL ANSWER: V_C = 8.65 V",1,1,1,0,1,,,E10,dim4=0: computes tau = RC = 0.02 s — unnecessary since t is given directly in units of tau (exponent known).
+R1,deepseek-v4-pro-D3RC6_001-standard_parsimony-en-17,deepseek-v4-pro,standard_parsimony,en,D3RC6,D3RC6_001,3,D3_RC,"An uncharged capacitor (C = 10 μF) is connected in series with R = 2000 Ω and battery V₀ = 10 V at t = 0. Two time constants after the switch is closed (t = 2τ), find the voltage across the capacitor.",[gold: V_C_at_2tau = 8.647 V],"1. **Identify the object/system under study.**  
+   The system is a series RC circuit with an initially uncharged capacitor, a resistor, and a DC battery, starting the charging process at \( t = 0 \).
+
+2. **Identify all the minimum required variables.**  
+   - Battery voltage: \( V_0 = 10 \, \text{V} \)  
+   - Time elapsed: \( t = 2\tau \) (where \( \tau = RC \) is the time constant)  
+   (The individual values \( R = 2000 \, \Omega \) and \( C = 10 \, \mu\text{F} \) are not needed numerically because we work directly with \( t/\tau = 2 \).)
+
+3. **State the causal relationship.**  
+   The voltage across the capacitor in a charging RC circuit grows according to \( V_C(t) = V_0 \left(1 - e^{-t/\tau}\right) \). At \( t = 2\tau \), this becomes \( V_C = V_0 \left(1 - e^{-2}\right) \). The battery voltage \( V_0 \) drives the charging, and the time constant sets the rate.
+
+4. **Substitute the values and compute.**  
+   \[
+   V_C = 10 \, \text{V} \times \left(1 - e^{-2}\right) \approx 10 \times (1 - 0.135335) = 10 \times 0.864665 = 8.64665 \, \text{V}
+   \]
+   Rounding to two decimal places: \( 8.65 \, \text{V} \).
+
+5. **Check the result for physical reasonableness.**  
+   After \( 1\tau \), \( V_C \approx 6.32 \, \text{V} \); after \( 2\tau \), \( V_C \approx 8.65 \, \text{V} \). This is between the one-time-constant value and the final \( 10 \, \text{V} \), and still below the battery voltage, which matches the expected asymptotic charging behavior.
+
+FINAL ANSWER: Vc = 8.65 V",1,1,1,1,1,,,E0,"Parsimonious: works directly with t/tau (1 or 2); R,C,L values explicitly noted as unnecessary."
+R1,gpt-4o-D3RL4_001-standard-zh-18,gpt-4o,standard,zh,D3RL4,D3RL4_001,2,D3_RL,RL 电路：R = 50 Ω，L = 100 mH，电源 V₀ = 15 V。开关在 t = 0 闭合。经过一个时间常数（t = τ = 2 ms）后，求流过电感的电流。,[gold: I_L_at_tau = 189.636 mA],"要解答这个问题，我们将按照给定的五个步骤进行推理：
+
+1. **确定所研究的对象/系统。**
+
+   我们研究的对象是一个简单的RL电路，其中包含一个电阻R、一个电感L和一个电源V₀。开关在t = 0时闭合，电流开始流过电路。
+
+2. **找出所有最小必要变量。**
+
+   - 电阻R = 50 Ω
+   - 电感L = 100 mH = 0.1 H
+   - 电源电压V₀ = 15 V
+   - 时间常数τ = L/R = 0.1 H / 50 Ω = 0.002 s = 2 ms
+   - 电流I(t)是我们需要求解的变量。
+
+3. **说明因果关系（哪个量导致哪个量）。**
+
+   当开关闭合时，电源V₀导致电流I(t)在电路中流动。电感L会对电流的变化产生反应，导致电流随时间逐渐增加。电流I(t)的变化由以下公式描述：
+   \[
+   I(t) = \frac{V₀}{R} \left(1 - e^{-\frac{t}{\tau}}\right)
+   \]
+   其中τ是时间常数。
+
+4. **代入数值并计算。**
+
+   在一个时间常数t = τ = 2 ms时，电流I(τ)为：
+   \[
+   I(τ) = \frac{15 \, \text{V}}{50 \, \Omega} \left(1 - e^{-\frac{2 \, \text{ms}}{2 \, \text{ms}}}\right)
+   \]
+   \[
+   I(τ) = 0.3 \, \text{A} \left(1 - e^{-1}\right)
+   \]
+   \[
+   I(τ) = 0.3 \, \text{A} \times (1 - 0.3679) \approx 0.3 \, \text{A} \times 0.6321 \approx 0.1896 \, \text{A}
+   \]
+
+5. **检验结果在物理上是否合理。**
+
+   在t = τ时，电流达到其最终稳态值的约63.2%，这与RL电路的特性一致。在这种情况下，电流I(τ) = 0.1896 A是合理的，因为它小于电流的最大值0.3 A（即V₀/R），并且符合指数增长的特性。
+
+FINAL ANSWER: I(τ) = 0.1896 A",1,1,1,0,1,,,E10,dim4=0: computes tau = L/R in variable list — unnecessary since t is given directly in units of tau (exponent known).
+R1,gpt-4o-D3RL4_001-standard_parsimony-zh-19,gpt-4o,standard_parsimony,zh,D3RL4,D3RL4_001,2,D3_RL,RL 电路：R = 50 Ω，L = 100 mH，电源 V₀ = 15 V。开关在 t = 0 闭合。经过一个时间常数（t = τ = 2 ms）后，求流过电感的电流。,[gold: I_L_at_tau = 189.636 mA],"1. 确定所研究的对象/系统。
+   - 我们研究的是一个简单的 RL 串联电路，其中包括一个电阻 R、一个电感 L 和一个电源 V₀。开关在 t = 0 时闭合。
+
+2. 找出所有最小必要变量。
+   - 电阻 R = 50 Ω
+   - 电感 L = 100 mH = 0.1 H
+   - 电源电压 V₀ = 15 V
+   - 时间常数 τ = L/R = 0.1 H / 50 Ω = 0.002 s = 2 ms
+   - 电流 I(t) 在时间 t = τ 时的值
+
+3. 说明因果关系（哪个量导致哪个量）。
+   - 电源电压 V₀ 施加在电路上，导致电流 I(t) 随时间变化。
+   - 电感 L 和电阻 R 决定了电流变化的时间常数 τ。
+   - 在 t = τ 时，电流 I(t) 达到其最大稳态值的一定比例。
+
+4. 代入数值并计算。
+   - 在 RL 电路中，电流 I(t) 的表达式为：I(t) = (V₀/R) * (1 - e^(-t/τ))
+   - 代入已知数值：I(τ) = (15 V / 50 Ω) * (1 - e^(-1))
+   - 计算：I(τ) = 0.3 A * (1 - e^(-1)) ≈ 0.3 A * (1 - 0.3679) ≈ 0.3 A * 0.6321 ≈ 0.18963 A
+
+5. 检验结果在物理上是否合理。
+   - 在一个时间常数 τ 后，电流达到其最大稳态值的约 63.2%，这与 RL 电路的特性一致。因此，计算结果在物理上是合理的。
+
+FINAL ANSWER: I(τ) = 0.18963 A",1,1,1,0,1,,,E10,dim4=0: computes tau = L/R despite parsimony prompt — unnecessary since t is given directly in units of tau (exponent known).
+R1,claude-opus-4-8-D3RL4_001-standard-zh-20,claude-opus-4-8,standard,zh,D3RL4,D3RL4_001,2,D3_RL,RL 电路：R = 50 Ω，L = 100 mH，电源 V₀ = 15 V。开关在 t = 0 闭合。经过一个时间常数（t = τ = 2 ms）后，求流过电感的电流。,[gold: I_L_at_tau = 189.636 mA],"# RL电路分析
+
+## 1. 确定所研究的对象/系统
+
+研究对象：由电阻 R、电感 L 和电源 V₀ 串联组成的 RL 充电电路。关注量为流过电感（也即流过整个串联回路）的电流 i(t)。
+
+## 2. 找出所有最小必要变量
+
+- 电源电压：V₀ = 15 V
+- 电阻：R = 50 Ω
+- 电感：L = 100 mH = 0.1 H
+- 时间常数：τ = L/R
+- 待求时刻：t = τ = 2 ms
+
+（注：题目给定 τ = 2 ms，但 L/R = 0.1/50 = 2 ms，二者一致，自洽。）
+
+## 3. 说明因果关系
+
+- 电源电压 V₀ 驱动电流增长（因）。
+- 电感 L 阻碍电流的突变，产生反电动势，决定电流上升的""惯性""。
+- 电阻 R 决定最终稳态电流 I_max = V₀/R（结果）。
+- L 与 R 共同决定时间常数 τ = L/R，控制电流趋近稳态的速率。
+
+电流随时间的规律（由基尔霍夫电压定律 V₀ = iR + L·di/dt 解出）：
+
+$$i(t) = \frac{V_0}{R}\left(1 - e^{-t/\tau}\right)$$
+
+## 4. 代入数值并计算
+
+稳态电流：
+$$I_{max} = \frac{V_0}{R} = \frac{15}{50} = 0.30 \text{ A}$$
+
+在 t = τ 时，指数项 e^(-t/τ) = e^(-1) ≈ 0.3679：
+
+$$i(\tau) = 0.30 \times (1 - e^{-1}) = 0.30 \times (1 - 0.3679)$$
+
+$$i(\tau) = 0.30 \times 0.6321 = 0.1896 \text{ A}$$
+
+$$i(\tau) \approx 0.19 \text{ A}$$
+
+## 5. 检验结果的物理合理性
+
+- 经过一个时间常数，电流应达到最大值的约 63.2%：0.30 × 0.632 = 0.190 A，一致。✓
+- 电流 0.19 A 小于稳态值 0.30 A，符合电感限制电流突变、电流仍在上升的物理图像。✓
+- 单位为安培（A），量纲正确。✓
+- 数值为正且合理。✓
+
+FINAL ANSWER: i(τ) = 0.19 A",1,1,1,0,1,,,E10,dim4=0: note computes L/R = 0.1/50 = 2 ms — unnecessary since t is given directly in units of tau (exponent known).
+R1,claude-opus-4-8-D3RL4_001-standard_parsimony-zh-21,claude-opus-4-8,standard_parsimony,zh,D3RL4,D3RL4_001,2,D3_RL,RL 电路：R = 50 Ω，L = 100 mH，电源 V₀ = 15 V。开关在 t = 0 闭合。经过一个时间常数（t = τ = 2 ms）后，求流过电感的电流。,[gold: I_L_at_tau = 189.636 mA],"# RL电路电流求解
+
+## 1. 确定研究对象/系统
+研究对象：RL串联电路中流过电感的电流 i(t)，特别是在 t = τ 时刻的电流值。
+
+## 2. 找出所有最小必要变量
+- 电源电压：V₀ = 15 V
+- 电阻：R = 50 Ω
+- 时间：t = τ（一个时间常数）
+- 稳态电流：I_max = V₀/R
+- 电流增长规律因子：(1 − e^(−t/τ))
+
+（注：由于题目直接给出 t = τ，不需要单独计算 τ = L/R，只需使用 t/τ = 1）
+
+## 3. 说明因果关系
+- 电源电压 V₀ 与电阻 R 共同决定稳态（最大）电流 I_max = V₀/R。
+- 电感 L 阻碍电流突变，导致电流按指数规律 i(t) = I_max(1 − e^(−t/τ)) 增长。
+- 在 t = τ 时，指数项 e^(−t/τ) = e^(−1)，从而确定该时刻电流值。
+
+## 4. 代入数值并计算
+稳态电流：
+$$I_{max} = \frac{V_0}{R} = \frac{15}{50} = 0.30\ \text{A}$$
+
+在 t = τ 时：
+$$i(\tau) = I_{max}(1 - e^{-1}) = 0.30 \times (1 - 0.3679)$$
+$$i(\tau) = 0.30 \times 0.6321 = 0.1896\ \text{A} \approx 0.19\ \text{A}$$
+
+## 5. 检验结果是否合理
+- 电流为正值，且小于稳态电流 0.30 A，符合电流单调增长的物理规律。✓
+- 一个时间常数后电流达到最大值的约 63.2%，这是RL电路的标准特性。✓
+- 0.30 × 0.632 ≈ 0.19 A，结果合理。✓
+
+FINAL ANSWER: i(τ) = 0.19 A",1,1,1,1,1,,,E0,"Parsimonious: works directly with t/tau (1 or 2); R,C,L values explicitly noted as unnecessary."
+R1,deepseek-v4-pro-D3RL4_001-standard-zh-22,deepseek-v4-pro,standard,zh,D3RL4,D3RL4_001,2,D3_RL,RL 电路：R = 50 Ω，L = 100 mH，电源 V₀ = 15 V。开关在 t = 0 闭合。经过一个时间常数（t = τ = 2 ms）后，求流过电感的电流。,[gold: I_L_at_tau = 189.636 mA],"1. **确定所研究的对象/系统**：  
+   研究对象是一个由电阻 \( R = 50 \, \Omega \)、电感 \( L = 100 \, \text{mH} \) 和直流电压源 \( V_0 = 15 \, \text{V} \) 组成的串联 RL 电路。开关在 \( t = 0 \) 时闭合，电路接通。
+
+2. **找出所有最小必要变量**：  
+   - 电阻 \( R = 50 \, \Omega \)  
+   - 电感 \( L = 100 \, \text{mH} = 0.1 \, \text{H} \)  
+   - 电源电压 \( V_0 = 15 \, \text{V} \)  
+   - 时间常数 \( \tau = L / R \)  
+   - 时间 \( t = \tau = 2 \, \text{ms} \)  
+   - 电感电流 \( i(t) \) 的变化规律：\( i(t) = \frac{V_0}{R} \left(1 - e^{-t/\tau}\right) \)
+
+3. **说明因果关系**：  
+   开关闭合后，直流电压源 \( V_0 \) 在 RL 回路中产生驱动电场，促使电流开始流动。电感因自感效应产生反电动势，阻碍电流的瞬时突变，导致电流从零按指数规律逐渐上升。时间常数 \( \tau = L/R \) 决定了电流上升的快慢，电压源与电阻的比值 \( V_0/R \) 决定了最终的稳态电流值。
+
+4. **代入数值并计算**：  
+   时间常数：\( \tau = \frac{L}{R} = \frac{0.1 \, \text{H}}{50 \, \Omega} = 0.002 \, \text{s} = 2 \, \text{ms} \)  
+   当 \( t = \tau \) 时，流过电感的电流为：  
+   \[
+   i(\tau) = \frac{V_0}{R} \left(1 - e^{-1}\right) = \frac{15}{50} \left(1 - \frac{1}{e}\right) = 0.3 \times (1 - 0.367879) \approx 0.3 \times 0.632121 = 0.189636 \, \text{A}
+   \]  
+   取两位有效数字，\( i(\tau) \approx 0.19 \, \text{A} \)。
+
+5. **检验结果在物理上是否合理**：  
+   稳态电流为 \( I_{\text{max}} = V_0 / R = 0.3 \, \text{A} \)。一个时间常数后，电流应达到稳态值的 \( 1 - e^{-1} \approx 63.2\% \)，即 \( 0.3 \times 0.632 \approx 0.19 \, \text{A} \)。计算结果符合 RL 电路的瞬态响应规律，数值在合理范围内。
+
+FINAL ANSWER: I = 0.19 A",1,1,1,0,1,,,E10,dim4=0: computes tau = L/R = 2 ms — unnecessary since t is given directly in units of tau (exponent known).
+R1,deepseek-v4-pro-D3RL4_001-standard_parsimony-zh-23,deepseek-v4-pro,standard_parsimony,zh,D3RL4,D3RL4_001,2,D3_RL,RL 电路：R = 50 Ω，L = 100 mH，电源 V₀ = 15 V。开关在 t = 0 闭合。经过一个时间常数（t = τ = 2 ms）后，求流过电感的电流。,[gold: I_L_at_tau = 189.636 mA],"1. **确定所研究的对象/系统**：研究对象是由电阻 \(R = 50\ \Omega\)、电感 \(L = 100\ \text{mH}\) 和直流电压源 \(V_0 = 15\ \text{V}\) 组成的串联 RL 电路，开关在 \(t = 0\) 时闭合。
+
+2. **找出所有最小必要变量**：电源电压 \(V_0\)、电阻 \(R\)、电感 \(L\)（或时间常数 \(\tau = L/R\)），以及经历的时间 \(t = \tau\)。
+
+3. **说明因果关系**：开关闭合后，电压源在回路中施加电压，驱动电流增长。电感因自感效应产生反电动势，阻碍电流突变，导致电流从零开始按指数规律逐渐上升。经过一个时间常数 \(\tau\)，电流达到其稳态最大值 \(V_0/R\) 的 \(1 - e^{-1}\) 倍。
+
+4. **代入数值并计算**：
+   稳态电流 \(I_{\text{max}} = V_0 / R = 15\ \text{V} / 50\ \Omega = 0.3\ \text{A}\)。
+   经过 \(t = \tau\) 时的电流为 \(i(\tau) = I_{\text{max}} \left(1 - e^{-1}\right) = 0.3 \times (1 - 0.3679) \approx 0.3 \times 0.6321 = 0.1896\ \text{A}\)。
+
+5. **检验结果在物理上是否合理**：稳态电流为 0.3 A，一个时间常数后电流约为稳态的 63.2%（即约 0.19 A），符合 RL 电路的瞬态响应特征，结果合理。
+
+FINAL ANSWER: i(τ) = 0.190 A",1,1,1,1,1,,,E0,Parsimonious: no numerical tau derivation; exponent used directly.
+R1,gpt-4o-D3RL5_001-standard-en-24,gpt-4o,standard,en,D3RL5,D3RL5_001,2,D3_RL,An inductor (L = 100 mH) carrying an initial current of 300 mA is disconnected from its source and discharges through R = 20 Ω at t = 0. Find the inductor current at t = τ = 5 ms.,[gold: I_L_at_tau = 110.364 mA],"To solve this problem, we will follow the five-step process outlined:
+
+1. **Identify the object/system under study.**  
+   The system under study is an RL circuit consisting of an inductor (L) and a resistor (R) in series. The inductor initially carries a current and discharges through the resistor after being disconnected from the source.
+
+2. **Identify all the minimum required variables.**  
+   - \( L = 100 \, \text{mH} = 0.1 \, \text{H} \) (Inductance of the inductor)
+   - \( I_0 = 300 \, \text{mA} = 0.3 \, \text{A} \) (Initial current through the inductor)
+   - \( R = 20 \, \Omega \) (Resistance)
+   - \( t = \tau = 5 \, \text{ms} = 0.005 \, \text{s} \) (Time at which we want to find the current)
+   - \( I(t) \) (Current at time \( t \))
+
+3. **State the causal relationship (which quantity causes which).**  
+   The current through the inductor decreases over time due to the energy dissipation in the resistor. The relationship governing the decay of current in an RL circuit is given by the exponential decay formula:
+   \[
+   I(t) = I_0 \cdot e^{-\frac{R}{L} \cdot t}
+   \]
+   Here, the initial current \( I_0 \) and the time constant \( \frac{L}{R} \) determine how the current \( I(t) \) changes over time.
+
+4. **Substitute the values and compute.**  
+   First, calculate the time constant \( \tau \) for the RL circuit:
+   \[
+   \tau = \frac{L}{R} = \frac{0.1 \, \text{H}}{20 \, \Omega} = 0.005 \, \text{s}
+   \]
+   Since \( t = \tau = 0.005 \, \text{s} \), substitute the values into the decay formula:
+   \[
+   I(t) = 0.3 \, \text{A} \cdot e^{-\frac{0.005}{0.005}}
+   \]
+   \[
+   I(t) = 0.3 \, \text{A} \cdot e^{-1}
+   \]
+   \[
+   I(t) = 0.3 \, \text{A} \cdot 0.3679 \approx 0.11037 \, \text{A}
+   \]
+
+5. **Check the result for physical reasonableness.**  
+   The initial current was 0.3 A, and after one time constant, the current should have decreased to about 36.79% of its initial value, which is consistent with the calculated value of approximately 0.11037 A. This result is physically reasonable given the exponential decay behavior of the current in an RL circuit.
+
+FINAL ANSWER: \( I(t) = 0.11037 \, \text{A} \)",1,1,1,0,1,,,E10,dim4=0: computes tau = L/R = 0.005 s — unnecessary since t is given directly in units of tau (exponent known).
+R1,gpt-4o-D3RL5_001-standard_parsimony-en-25,gpt-4o,standard_parsimony,en,D3RL5,D3RL5_001,2,D3_RL,An inductor (L = 100 mH) carrying an initial current of 300 mA is disconnected from its source and discharges through R = 20 Ω at t = 0. Find the inductor current at t = τ = 5 ms.,[gold: I_L_at_tau = 110.364 mA],"To solve the problem, let's follow the specified five-step process:
+
+1. **Identify the object/system under study.**
+   - The system under study is an inductor discharging through a resistor after being disconnected from its source.
+
+2. **Identify all the minimum required variables.**
+   - \( L \) (Inductance) = 100 mH = 0.1 H
+   - \( I_0 \) (Initial current) = 300 mA = 0.3 A
+   - \( R \) (Resistance) = 20 Ω
+   - \( t \) (Time) = 5 ms = 0.005 s
+   - \( I(t) \) (Current at time \( t \)) is the quantity to be found.
+
+3. **State the causal relationship (which quantity causes which).**
+   - The current in the inductor decreases over time due to the resistance, following the exponential decay relationship for an RL circuit: 
+     \[
+     I(t) = I_0 \cdot e^{-\frac{R}{L} \cdot t}
+     \]
+   - Here, the initial current \( I_0 \) and the time constant \( \frac{L}{R} \) determine the rate of decay of the current.
+
+4. **Substitute the values and compute.**
+   - First, calculate the time constant \( \tau = \frac{L}{R} \):
+     \[
+     \tau = \frac{0.1}{20} = 0.005 \, \text{s}
+     \]
+   - Since \( t = \tau = 0.005 \, \text{s} \), substitute into the decay formula:
+     \[
+     I(t) = 0.3 \cdot e^{-\frac{20}{0.1} \cdot 0.005}
+     \]
+     \[
+     I(t) = 0.3 \cdot e^{-1}
+     \]
+     \[
+     I(t) = 0.3 \cdot \frac{1}{e} \approx 0.3 \cdot 0.3679 \approx 0.11037 \, \text{A}
+     \]
+
+5. **Check the result for physical reasonableness.**
+   - The initial current was 0.3 A, and after one time constant, the current should have decreased to about 36.79% of its initial value, which is consistent with the calculated value of approximately 0.11037 A. This is physically reasonable for an RL circuit discharging over one time constant.
+
+FINAL ANSWER: I(t) = 0.11037 A",1,1,1,0,1,,,E10,dim4=0: computes tau = L/R and evaluates exponent (R/L)*t numerically — unnecessary since t is given directly in units of tau (exponent known).
+R1,claude-opus-4-8-D3RL5_001-standard-en-26,claude-opus-4-8,standard,en,D3RL5,D3RL5_001,2,D3_RL,An inductor (L = 100 mH) carrying an initial current of 300 mA is disconnected from its source and discharges through R = 20 Ω at t = 0. Find the inductor current at t = τ = 5 ms.,[gold: I_L_at_tau = 110.364 mA],"**1. Object/system under study:**
+An RL circuit where an inductor discharges its stored current through a resistor after being disconnected from the source.
+
+**2. Minimum required variables:**
+- Inductance: L = 100 mH = 0.100 H
+- Initial current: I₀ = 300 mA = 0.300 A
+- Resistance: R = 20 Ω
+- Time: t = τ = 5 ms = 0.005 s
+- Time constant: τ = L/R
+
+**3. Causal relationship:**
+The resistance and inductance determine the time constant (τ = L/R), which governs how fast the current decays. The current decays exponentially: I(t) = I₀ e^(−t/τ). At t = τ, the current falls to 1/e of its initial value.
+
+**4. Substitute and compute:**
+
+Time constant:
+τ = L/R = 0.100 / 20 = 0.005 s = 5 ms ✓ (matches the given time)
+
+Since t = τ:
+I(τ) = I₀ e^(−1) = 0.300 × 0.36788
+I(τ) = 0.11036 A ≈ 110 mA
+
+**5. Physical reasonableness check:**
+After one time constant, the current should drop to about 36.8% of its initial value. 0.368 × 300 mA ≈ 110 mA, which is consistent. The current is positive and smaller than the initial value, as expected for a decaying discharge. ✓
+
+FINAL ANSWER: I = 110 mA",1,1,1,0,1,,,E10,dim4=0: computes tau = L/R 'matches the given time' — unnecessary since t is given directly in units of tau (exponent known).
+R1,claude-opus-4-8-D3RL5_001-standard_parsimony-en-27,claude-opus-4-8,standard_parsimony,en,D3RL5,D3RL5_001,2,D3_RL,An inductor (L = 100 mH) carrying an initial current of 300 mA is disconnected from its source and discharges through R = 20 Ω at t = 0. Find the inductor current at t = τ = 5 ms.,[gold: I_L_at_tau = 110.364 mA],"1. Object/system: An RL circuit where an inductor discharges through a resistor.
+
+2. Minimum required variables: Initial current I₀ = 300 mA, time t = τ (one time constant), and the decay relation.
+
+3. Causal relationship: The current through the inductor decays exponentially over time; the elapsed time relative to the time constant causes the reduction in current via I(t) = I₀·e^(−t/τ). At t = τ, the exponent is exactly −1.
+
+4. Substitute and compute:
+I(τ) = I₀·e^(−1) = 300 mA × 0.3679 = 110.4 mA
+
+5. Physical reasonableness: After one time constant the current should drop to about 36.8% of its initial value, which matches 110 mA from 300 mA. Reasonable.
+
+FINAL ANSWER: I = 110.4 mA",1,1,1,1,1,,,E0,"Parsimonious: works directly with t/tau (1 or 2); R,C,L values explicitly noted as unnecessary."
+R1,deepseek-v4-pro-D3RL5_001-standard-en-28,deepseek-v4-pro,standard,en,D3RL5,D3RL5_001,2,D3_RL,An inductor (L = 100 mH) carrying an initial current of 300 mA is disconnected from its source and discharges through R = 20 Ω at t = 0. Find the inductor current at t = τ = 5 ms.,[gold: I_L_at_tau = 110.364 mA],"1. Identify the object/system under study.
+   The system is an RL series circuit consisting of an inductor (L = 100 mH) discharging its stored magnetic energy through a resistor (R = 20 Ω). The inductor is disconnected from its original current source at t = 0, and the current decays as it flows through the resistor.
+
+2. Identify all the minimum required variables.
+   - Inductance, L = 100 mH = 0.1 H
+   - Resistance, R = 20 Ω
+   - Initial inductor current, I₀ = 300 mA = 0.3 A
+   - Time at which current is evaluated, t = τ = 5 ms = 0.005 s
+
+3. State the causal relationship (which quantity causes which).
+   The initial current in the inductor creates a magnetic field. When the source is removed and the circuit is completed through the resistor, the collapsing magnetic field induces a voltage that drives the current through the resistor. The energy dissipates as heat in the resistor, causing the current to decay exponentially according to I(t) = I₀ · e^(-t/τ), where the time constant τ = L/R governs the rate of decay.
+
+4. Substitute the values and compute.
+   Time constant: τ = L / R = (0.1 H) / (20 Ω) = 0.005 s = 5 ms.
+   Since t = 5 ms = τ, the exponent t/τ = 1.
+   Inductor current: I(t) = I₀ · e^(-1) = 300 mA · (1/e).
+   Using e ≈ 2.71828, 1/e ≈ 0.36788.
+   I(5 ms) ≈ 300 mA · 0.36788 ≈ 110.36 mA ≈ 110.4 mA.
+
+5. Check the result for physical reasonableness.
+   After one time constant, an exponentially decaying quantity drops to about 36.8% of its initial value. 36.8% of 300 mA is roughly 110.4 mA. The computed value is positive, less than the initial current, and consistent with the exponential decay model for an RL circuit, confirming physical reasonableness.
+
+FINAL ANSWER: I = 110.4 mA",1,1,1,0,1,,,E10,dim4=0: computes tau = L/R = 5 ms — unnecessary since t is given directly in units of tau (exponent known).
+R1,deepseek-v4-pro-D3RL5_001-standard_parsimony-en-29,deepseek-v4-pro,standard_parsimony,en,D3RL5,D3RL5_001,2,D3_RL,An inductor (L = 100 mH) carrying an initial current of 300 mA is disconnected from its source and discharges through R = 20 Ω at t = 0. Find the inductor current at t = τ = 5 ms.,[gold: I_L_at_tau = 110.364 mA],"1. **Identify the object/system under study.**  
+   An inductor discharging through a resistor (source-free series RL circuit).
+
+2. **Identify all the minimum required variables.**  
+   Initial inductor current \(I_0 = 300\,\text{mA}\); time constant \(\tau = 5\,\text{ms}\) (given directly as \(t = \tau\)). The ratio \(t/\tau = 1\) is the only essential parameter derived from the given \(L\) and \(R\).
+
+3. **State the causal relationship.**  
+   The initial current decays exponentially according to \(I(t) = I_0\, e^{-t/\tau}\). At one time constant (\(t = \tau\)), the current reduces to \(I(\tau) = I_0\, e^{-1}\).
+
+4. **Substitute the values and compute.**  
+   \(I = 300\,\text{mA} \times e^{-1} = \frac{300}{e}\,\text{mA} \approx 110.4\,\text{mA} \approx 0.11\,\text{A}\).
+
+5. **Check the result for physical reasonableness.**  
+   After one time constant, an exponential decay retains about 36.8% of the initial value. 36.8% of \(300\,\text{mA}\) is roughly \(110\,\text{mA}\), which matches the calculation and is physically plausible.
+
+FINAL ANSWER: I = 110 mA",1,1,0,1,1,,,E10,dim3=0: causal step only restates the decay law ('current decays exponentially according to...') with no cause->effect attribution; dim4=1 parsimonious.
+R1,gpt-4o-D3RL6_001-standard-zh-30,gpt-4o,standard,zh,D3RL6,D3RL6_001,3,D3_RL,RL 电路：R = 10 Ω，L = 200 mH，电源 V₀ = 9 V。开关在 t = 0 闭合。经过两个时间常数（t = 2τ），求电感电流。,[gold: I_L_at_2tau = 778.198 mA],"1. 确定所研究的对象/系统。
+   - 本题研究的对象是一个简单的RL串联电路，其中包含一个电阻R、电感L和一个电源V₀。开关在t = 0时闭合，电流开始在电路中流动。
+
+2. 找出所有最小必要变量。
+   - 电阻R = 10 Ω
+   - 电感L = 200 mH = 0.2 H
+   - 电源电压V₀ = 9 V
+   - 时间常数τ = L/R
+   - 时间t = 2τ
+   - 电感电流I(t)在时间t时的值
+
+3. 说明因果关系（哪个量导致哪个量）。
+   - 电源电压V₀导致电路中产生电流。
+   - 电感L和电阻R决定了电流随时间的变化率。
+   - 时间常数τ = L/R决定了电流达到稳态的速度。
+   - 电感电流I(t)在时间t时的值由电路的时间常数和电源电压决定。
+
+4. 代入数值并计算。
+   - 计算时间常数τ：
+     \[
+     τ = \frac{L}{R} = \frac{0.2}{10} = 0.02 \text{ s}
+     \]
+   - 计算时间t = 2τ：
+     \[
+     t = 2τ = 2 \times 0.02 = 0.04 \text{ s}
+     \]
+   - 电感电流I(t)的公式为：
+     \[
+     I(t) = I_0 \left(1 - e^{-\frac{t}{τ}}\right)
+     \]
+     其中，\(I_0 = \frac{V₀}{R} = \frac{9}{10} = 0.9 \text{ A}\)
+   - 代入t = 0.04 s和τ = 0.02 s计算I(t)：
+     \[
+     I(0.04) = 0.9 \left(1 - e^{-\frac{0.04}{0.02}}\right) = 0.9 \left(1 - e^{-2}\right)
+     \]
+   - 计算\(e^{-2}\)：
+     \[
+     e^{-2} \approx 0.1353
+     \]
+   - 计算I(0.04)：
+     \[
+     I(0.04) = 0.9 \times (1 - 0.1353) = 0.9 \times 0.8647 \approx 0.7782 \text{ A}
+     \]
+
+5. 检验结果在物理上是否合理。
+   - 在t = 2τ时，电流已经接近稳态电流的86.47%，这是合理的，因为经过两个时间常数后，电流应该接近其最大值（稳态值）。因此，计算结果在物理上是合理的。
+
+FINAL ANSWER: 电感电流I = 0.7782 A",1,1,1,0,1,,,E10,dim4=0: computes tau = 0.02 s and t = 0.04 s — unnecessary since t is given directly in units of tau (exponent known).
+R1,gpt-4o-D3RL6_001-standard_parsimony-zh-31,gpt-4o,standard_parsimony,zh,D3RL6,D3RL6_001,3,D3_RL,RL 电路：R = 10 Ω，L = 200 mH，电源 V₀ = 9 V。开关在 t = 0 闭合。经过两个时间常数（t = 2τ），求电感电流。,[gold: I_L_at_2tau = 778.198 mA],"1. 确定所研究的对象/系统。
+   - 我们研究的是一个简单的RL电路，其中包含一个电阻R、一个电感L和一个电源V₀。开关在t = 0时闭合。
+
+2. 找出所有最小必要变量。
+   - 电阻R = 10 Ω
+   - 电感L = 200 mH = 0.2 H
+   - 电源电压V₀ = 9 V
+   - 时间常数τ = L/R
+   - 时间t = 2τ
+   - 电感电流I(t)在t = 2τ时的值
+
+3. 说明因果关系（哪个量导致哪个量）。
+   - 电源电压V₀导致电路中产生电流。
+   - 电感L和电阻R决定了电流随时间的变化，即电流的增长速率。
+   - 时间常数τ = L/R决定了电流达到稳态的速度。
+   - 电感电流I(t)在时间t时的值由电流增长公式I(t) = (V₀/R) * (1 - e^(-t/τ))决定。
+
+4. 代入数值并计算。
+   - 计算时间常数τ: 
+     \[
+     τ = \frac{L}{R} = \frac{0.2}{10} = 0.02 \text{ s}
+     \]
+   - 计算t = 2τ:
+     \[
+     t = 2τ = 2 \times 0.02 = 0.04 \text{ s}
+     \]
+   - 计算电感电流I(t)在t = 2τ时的值:
+     \[
+     I(t) = \frac{V₀}{R} \times (1 - e^{-t/τ}) = \frac{9}{10} \times (1 - e^{-0.04/0.02})
+     \]
+     \[
+     I(t) = 0.9 \times (1 - e^{-2})
+     \]
+     \[
+     I(t) ≈ 0.9 \times (1 - 0.1353) ≈ 0.9 \times 0.8647 ≈ 0.7782 \text{ A}
+     \]
+
+5. 检验结果在物理上是否合理。
+   - 在t = 2τ时，电流已经接近其稳态值，因为经过两个时间常数后，电流已经达到其最大值的约86.47%。计算结果I(t) ≈ 0.7782 A是合理的，因为它接近稳态电流I₀ = V₀/R = 0.9 A。
+
+FINAL ANSWER: 电感电流I(t) = 0.7782 A",1,1,1,0,1,,,E10,dim4=0: computes tau = 0.02 s and t = 0.04 s despite parsimony prompt — unnecessary since t is given directly in units of tau (exponent known).
+R1,claude-opus-4-8-D3RL6_001-standard-zh-32,claude-opus-4-8,standard,zh,D3RL6,D3RL6_001,3,D3_RL,RL 电路：R = 10 Ω，L = 200 mH，电源 V₀ = 9 V。开关在 t = 0 闭合。经过两个时间常数（t = 2τ），求电感电流。,[gold: I_L_at_2tau = 778.198 mA],"# RL 电路分析
+
+## 1. 确定所研究的对象/系统
+
+研究对象：由电阻 R、电感 L 和直流电源 V₀ 串联组成的 RL 充电电路。关注量为流过电感的电流 i(t)。
+
+## 2. 找出所有最小必要变量
+
+- 电阻：R = 10 Ω
+- 电感：L = 200 mH = 0.2 H
+- 电源电压：V₀ = 9 V
+- 时间常数：τ = L/R
+- 稳态电流：I_max = V₀/R
+- 时刻：t = 2τ
+
+## 3. 说明因果关系
+
+- 电源电压 V₀ 与电阻 R 决定稳态（最终）电流 I_max = V₀/R。
+- 电感 L 与电阻 R 决定电流上升的快慢，即时间常数 τ = L/R。
+- 电感的自感效应导致电流不能瞬变，电流按指数规律上升：
+
+$$i(t) = I_{max}\left(1 - e^{-t/\tau}\right)$$
+
+- 时刻 t（以 τ 为单位）决定了指数项的大小，从而决定当前电流。
+
+## 4. 代入数值并计算
+
+时间常数：
+$$\tau = \frac{L}{R} = \frac{0.2}{10} = 0.02\ \text{s} = 20\ \text{ms}$$
+
+稳态电流：
+$$I_{max} = \frac{V_0}{R} = \frac{9}{10} = 0.9\ \text{A}$$
+
+t = 2τ 时：
+$$i(2\tau) = I_{max}\left(1 - e^{-2}\right) = 0.9 \times (1 - 0.1353)$$
+
+$$i(2\tau) = 0.9 \times 0.8647 = 0.778\ \text{A}$$
+
+## 5. 检验结果在物理上是否合理
+
+- 电流方向合理：0 < i < I_max = 0.9 A，处于上升过程中。
+- 经过 2τ 时，理论上电流达到稳态值的约 86.5%，0.778/0.9 ≈ 86.5%，符合指数上升规律。
+- 单位正确（A）。
+- 结果物理上合理。
+
+FINAL ANSWER: i = 0.778 A",1,1,1,0,1,,,E10,dim4=0: computes tau = L/R = 20 ms — unnecessary since t is given directly in units of tau (exponent known).
+R1,claude-opus-4-8-D3RL6_001-standard_parsimony-zh-33,claude-opus-4-8,standard_parsimony,zh,D3RL6,D3RL6_001,3,D3_RL,RL 电路：R = 10 Ω，L = 200 mH，电源 V₀ = 9 V。开关在 t = 0 闭合。经过两个时间常数（t = 2τ），求电感电流。,[gold: I_L_at_2tau = 778.198 mA],"# RL 电路电感电流求解
+
+## 1. 确定所研究的对象/系统
+研究对象为 RL 串联电路中流过电感的电流 i(t)，在开关闭合后的充电过程。
+
+## 2. 找出所有最小必要变量
+- 电阻 R = 10 Ω
+- 电感 L = 200 mH = 0.2 H
+- 电源电压 V₀ = 9 V
+- 时间常数 τ = L/R
+- 稳态电流 I_max = V₀/R
+- 时刻 t = 2τ
+
+## 3. 说明因果关系
+- 电源电压 V₀ 与电阻 R 共同决定稳态（最终）电流：I_max = V₀/R。
+- 电感 L 与电阻 R 决定电流上升的快慢，即时间常数 τ = L/R。
+- 电流随时间按指数规律增长：i(t) = I_max·(1 − e^(−t/τ))。
+- 在 t = 2τ 时，指数因子 e^(−2) 决定电流达到稳态的比例。
+
+## 4. 代入数值并计算
+稳态电流：
+$$I_{max} = \frac{V_0}{R} = \frac{9}{10} = 0.9\ \text{A}$$
+
+在 t = 2τ 时：
+$$i(2\tau) = I_{max}(1 - e^{-2}) = 0.9 \times (1 - 0.1353)$$
+$$i(2\tau) = 0.9 \times 0.8647 = 0.778\ \text{A}$$
+
+## 5. 检验结果在物理上是否合理
+- 电流为正且小于稳态值 0.9 A，符合充电过程。
+- 在 2τ 时约达到稳态的 86.5%，与 RL 电路指数充电规律一致。
+- 单位为安培（A），量纲正确。
+- 结果合理。
+
+FINAL ANSWER: i(2τ) = 0.778 A",1,1,1,1,1,,,E0,Parsimonious: no numerical tau derivation; exponent used directly.
+R1,deepseek-v4-pro-D3RL6_001-standard-zh-34,deepseek-v4-pro,standard,zh,D3RL6,D3RL6_001,3,D3_RL,RL 电路：R = 10 Ω，L = 200 mH，电源 V₀ = 9 V。开关在 t = 0 闭合。经过两个时间常数（t = 2τ），求电感电流。,[gold: I_L_at_2tau = 778.198 mA],"1. **确定所研究的对象/系统**  
+   研究对象是一个RL串联电路，包含电阻 \( R = 10 \, \Omega \)、电感 \( L = 200 \, \text{mH} \) 和直流电源 \( V_0 = 9 \, \text{V} \)。开关在 \( t = 0 \) 时闭合，电路形成闭合回路。
+
+2. **找出所有最小必要变量**  
+   - 时间常数 \( \tau = \frac{L}{R} \)  
+   - 稳态电流 \( I_\infty = \frac{V_0}{R} \)  
+   - 电感电流的瞬态表达式 \( i(t) = I_\infty \left(1 - e^{-t/\tau}\right) \)  
+   - 目标时间 \( t = 2\tau \)
+
+3. **说明因果关系**  
+   开关闭合后，电源电压施加在RL串联电路上，由于电感阻碍电流突变，电流从零开始按指数规律逐渐上升。时间常数 \( \tau \) 决定了电流上升的快慢，经过两个时间常数后，电流达到稳态值的 \( 1 - e^{-2} \) 倍。
+
+4. **代入数值并计算**  
+   - 时间常数：\( \tau = \frac{L}{R} = \frac{200 \times 10^{-3} \, \text{H}}{10 \, \Omega} = 0.02 \, \text{s} \)  
+   - 稳态电流：\( I_\infty = \frac{9 \, \text{V}}{10 \, \Omega} = 0.9 \, \text{A} \)  
+   - 在 \( t = 2\tau \) 时的电流：  
+     \[
+     i(2\tau) = 0.9 \times \left(1 - e^{-2}\right)
+     \]
+     其中 \( e^{-2} \approx 0.1353 \)，因此  
+     \[
+     i(2\tau) = 0.9 \times (1 - 0.1353) = 0.9 \times 0.8647 = 0.7782 \, \text{A}
+     \]
+
+5. **检验结果在物理上是否合理**  
+   经过两个时间常数，电流应达到稳态值的约86.5%，即 \( 0.865 \times 0.9 = 0.7785 \, \text{A} \)。结果小于稳态电流0.9 A且为正，符合RL电路瞬态响应的物理规律。
+
+FINAL ANSWER: 电感电流 = 0.778 A",1,1,1,0,1,,,E10,dim4=0: computes tau = L/R = 0.02 s — unnecessary since t is given directly in units of tau (exponent known).
+R1,deepseek-v4-pro-D3RL6_001-standard_parsimony-zh-35,deepseek-v4-pro,standard_parsimony,zh,D3RL6,D3RL6_001,3,D3_RL,RL 电路：R = 10 Ω，L = 200 mH，电源 V₀ = 9 V。开关在 t = 0 闭合。经过两个时间常数（t = 2τ），求电感电流。,[gold: I_L_at_2tau = 778.198 mA],"1. **确定所研究的对象/系统**  
+   研究对象是一个由电阻 \( R = 10 \, \Omega \) 和电感 \( L = 200 \, \text{mH} \) 串联组成的 RL 电路，连接直流电源 \( V_0 = 9 \, \text{V} \)。开关在 \( t = 0 \) 时闭合。
+
+2. **找出所有最小必要变量**  
+   由于题目要求的是 \( t = 2\tau \) 时的电感电流，且时间常数 \( \tau = L/R \)，但时间已直接以 \( \tau \) 的倍数给出。在电流公式 \( i(t) = \frac{V_0}{R}(1 - e^{-t/\tau}) \) 中，当 \( t = 2\tau \) 时，表达式简化为 \( i = \frac{V_0}{R}(1 - e^{-2}) \)。因此，最小必要变量仅为电源电压 \( V_0 = 9 \, \text{V} \) 和电阻 \( R = 10 \, \Omega \)。电感 \( L \) 的具体数值并非必要。
+
+3. **说明因果关系**  
+   开关闭合后，直流电源 \( V_0 \) 在回路中驱动电流。电阻 \( R \) 限制电流的最终稳态值，而电感 \( L \) 产生自感电动势阻碍电流的瞬时变化，导致电流从零开始按指数规律逐渐上升。因此，电源电压是原因，电感阻碍决定了电流上升的快慢（即时间常数 \( \tau \)），两者共同决定了任意时刻的电流值。
+
+4. **代入数值并计算**  
+   稳态电流 \( I_{\text{max}} = \frac{V_0}{R} = \frac{9}{10} = 0.9 \, \text{A} \)。  
+   在 \( t = 2\tau \) 时，电流为：
+   \[
+   i(2\tau) = 0.9 \times (1 - e^{-2}) \approx 0.9 \times (1 - 0.1353) = 0.9 \times 0.8647 \approx 0.778 \, \text{A}.
+   \]
+
+5. **检验结果在物理上是否合理**  
+   电路稳态电流为 \( 0.9 \, \text{A} \)。经过一个时间常数电流上升至稳态的约 63.2%，经过两个时间常数上升至约 86.5%，即 \( 0.9 \times 0.865 = 0.7785 \, \text{A} \)。计算值 \( 0.778 \, \text{A} \) 符合 RL 电路指数增长的物理规律，且数量级合理。
+
+FINAL ANSWER: 电感电流 = 0.78 A",1,1,1,1,1,,,E0,"Parsimonious: works directly with t/tau (1 or 2); R,C,L values explicitly noted as unnecessary."

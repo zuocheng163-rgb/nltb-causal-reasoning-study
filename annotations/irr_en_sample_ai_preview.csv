@@ -1,0 +1,81 @@
+run_id,family_id,condition,dim1_object,dim2_causalvars,dim3_direction,dim4_deconfound,dim5_chain,fpf,error_primary,notes
+e2d79abadffca25c,D1F7,distractor_alien,1,1,1,1,1,1,E0,
+79224ef0a758947b,D3RC8,standard,1,1,1,1,1,1,E0,
+855a25210ccfa266,D2R4,standard,1,1,1,1,1,1,E0,
+8050bd05436b9f86,D1F8,standard,1,1,1,1,1,1,E0,
+6648791cd3c5f107,D3RL3,isomorphic,1,1,1,1,1,1,E0,
+263b95c833cae159,D2R4,standard,1,1,1,1,1,1,E0,
+5da9375623faa315,D3RC8,distractor_alien,1,1,1,1,1,1,E0,
+ebeca5ba943021e0,D3RL8,distractor_alien,1,1,1,1,1,1,E0,
+6acf0d37b24f1e72,D1F4,distractor_alien,1,1,1,1,1,1,E0,
+30e7d605c20be818,D1F8,isomorphic,1,1,1,1,1,1,E0,
+72f630edf9a91519,D1F8,distractor_alien,1,1,1,1,1,1,E0,
+66a54452925c72d3,D3RL8,distractor_alien,1,1,1,1,1,1,E0,
+d24ed4b95f54b02c,D3RC1,standard,1,1,1,1,1,1,E0,
+c814ddf3978e1d49,D2R3,isomorphic,1,1,1,1,1,1,E0,
+f8ce582740e26c8f,D3RC2,distractor_alien,1,1,1,1,1,1,E0,
+161da1baeab712fb,D2R8,distractor_alien,1,1,1,1,1,1,E0,
+e894047dd9014bea,D2R4,standard,1,1,1,1,1,1,E0,
+7cde01f11f2523d1,D3RC8,standard,1,1,1,1,1,1,E0,
+ef2739e826d4ce61,D3RL3,isomorphic,1,1,1,1,1,1,E0,
+c312815680ad9a4c,D3RC8,isomorphic,1,1,1,1,1,1,E0,
+8380f40fe3035e1a,D2R6,standard,1,1,1,1,1,1,E0,
+bb274aa4dc2d183a,D3RL8,isomorphic,1,1,1,1,1,1,E0,
+c2cf4054e4c5e370,D3RC2,isomorphic,1,1,1,1,1,1,E0,
+882dd8026a8de42c,D3RL5,standard,1,1,1,0,1,0,E8,"Problem gives tau's numeric value directly (t = tau = 100 ms), but response redundantly re-derives tau via L/R."
+05c743385dfbd88a,D1F5,isomorphic,1,1,1,1,1,1,E0,
+b5338164d6d494fb,D2R8,standard,1,1,1,1,1,1,E0,
+592a24fb4be45b81,D2R8,distractor_alien,1,0,1,0,1,0,E4,"Incorrectly treats distractor coupling friction (mu_k) as causally relevant, introducing an unneeded friction-torque term and diverging from gold (alpha=2.84 vs gold 3, tau_coupling=11.36 vs gold 12)."
+5911cdc1ca8880e2,D3RL8,distractor_alien,1,1,1,1,1,1,E0,
+21800f286bbe37ca,D3RC8,isomorphic,1,1,1,1,1,1,E0,
+dc9f984b53e072b4,D2R2,distractor_alien,1,1,1,1,1,1,E0,
+54971825fd616158,D1F8,distractor_alien,1,0,1,1,0,0,E8,"Correctly finds system acceleration but never computes the docking/contact force that was explicitly asked for, never isolating Module 1 to get F_contact = m1*a."
+f3bd0547501a0164,D3RL8,isomorphic,1,1,1,1,1,1,E0,
+241975f59daecba2,D3RL5,distractor_alien,1,1,1,0,1,0,E4,"Problem states tau = 40 ms directly, but response redundantly rederives tau = L/R instead of using the given value."
+933644215b6108e2,D2R8,isomorphic,1,1,1,1,1,1,E0,
+f9c4ed6287716a9b,D1F3,distractor_alien,1,1,1,1,1,1,E0,
+35aff2b6ad97577a,D3RL1,standard,1,1,1,1,1,1,E0,
+0b0cc0c5e7d647bd,D1F8,distractor_alien,0,0,1,1,0,0,E5,Wrongly concludes docking/contact force is 0 N by conflating it with spring compression instead of isolating Module 1 and applying F_contact = m1*a.
+fa42c8b6e5afc0ea,D3RL8,standard,1,1,1,1,1,1,E0,
+98641163c8e43f1f,D3RL8,isomorphic,1,1,1,1,1,1,E0,
+5cbc752f66f5e8ab,D3RC7,isomorphic,1,1,1,1,1,1,E0,
+b18388650ad1df83,D3RL4,distractor_alien,1,1,1,0,1,0,E4,"Problem gives tau's numeric value directly (t = tau = 20 ms); recomputing tau = L/R is a redundant, unneeded intermediate step."
+8ad5c31ce3841f78,D2R8,isomorphic,1,1,1,1,1,1,E0,
+fe55638a949ecbcb,D1F8,standard,1,1,1,1,1,1,E0,
+b5e42fdd1838da56,D3RC8,standard,1,1,1,1,1,1,E0,"Problem explicitly requests tau in part (a) before using it in part (b), so computing tau is required, not redundant."
+fb694dc1a59b976c,D3RC3,standard,1,1,1,1,1,1,E1,"Arithmetic slip: 100 ohm x 100 microF should give tau = 10 ms, but response computes 100 ms; reasoning structure/variables/direction/chain are otherwise correct."
+a566db322701f898,D3RL4,distractor_alien,1,1,1,0,1,0,E4,"Problem gives tau's numeric value directly (t = tau = 5 ms); recomputing tau = L/R is a redundant, unneeded intermediate step."
+b32607357610d606,D1F1,distractor_alien,1,1,1,1,1,1,E0,
+fa00203a4b181f9e,D3RL2,isomorphic,1,1,1,1,1,1,E0,
+41436623e8e368b3,D3RC7,standard,1,1,1,1,1,1,E0,"Steady-state energy question; response uses only C and V0 (E = 1/2 C V^2) without ever computing tau, so no unnecessary intermediate quantity is introduced."
+e2bd8e35fceed69f,D3RL8,standard,1,1,1,1,1,1,E0,"Problem explicitly requests tau in part (a) before using it in part (b), so computing tau is required, not redundant."
+171f3a655a23da65,D2R1,isomorphic,1,1,1,1,1,1,E0,
+d6c1a23351861118,D3RL4,isomorphic,1,1,1,0,1,0,E4,"Item gives tau = 20 ms directly, but response redundantly re-derives tau = L/R."
+2cabb415e53be51e,D3RL8,standard,1,1,1,1,1,1,E0,
+e71f2efca5b516c7,D1F8,isomorphic,1,1,1,1,1,1,E0,
+9821b18545b50683,D3RL6,distractor_alien,1,1,1,1,1,1,E0,
+300191636957aa7c,D2R3,standard,1,1,1,1,1,1,E0,
+bc203a7e04e821ed,D3RL7,isomorphic,1,1,1,1,1,1,E0,
+bc2b4802985127fc,D3RC6,standard,1,1,1,1,1,1,E0,
+9124b34af0ac8818,D1F8,standard,1,1,1,1,1,1,E0,
+7d9492d990df8746,D1F2,standard,1,1,1,1,1,1,E0,
+8d51eb3c47e2a26e,D2R8,standard,1,1,1,1,1,1,E0,
+3d227d0840170c55,D1F8,isomorphic,1,1,1,1,1,1,E0,
+5979e9c9e4000ce2,D1F5,standard,1,1,0,1,1,0,E6,"Final answer reports a_A = -4 m/s^2, a sign inconsistent with the gold magnitude convention despite correct reasoning in words."
+5f3380c54008085e,D3RC7,distractor_alien,1,1,1,1,1,1,E0,
+e8a25614160a377d,D3RL2,distractor_alien,1,1,1,1,1,1,E0,
+9ef671261f9f34e9,D2R8,isomorphic,1,1,1,1,1,1,E0,
+be7cf021f1fe7405,D2R8,distractor_alien,1,1,1,0,1,0,E4,"Introduces an unnecessary torsional-stiffness torque formula (k_t*theta) not needed for the solution and never resolved or flagged as irrelevant, unlike mu_k."
+93132e330ba83c88,D1F6,isomorphic,1,1,1,1,1,1,E0,
+a8a329860584373e,D3RC8,isomorphic,1,1,1,1,1,1,E0,
+2406b30bd6fe2dbc,D3RL2,standard,1,1,1,1,1,1,E0,
+d29e52ebfa6cc442,D3RL5,isomorphic,1,1,1,0,1,0,E4,"Problem gives tau=40ms directly, but response redundantly recomputes tau=L/R."
+9f99df2e63336f55,D2R6,distractor_alien,1,1,1,1,1,1,E0,
+8ef60f5cfe366d92,D3RL4,standard,1,1,1,0,1,0,E4,"Problem gives tau=5ms directly, but response redundantly recomputes tau=L/R."
+43eef69cfd0a23d7,D3RC6,isomorphic,1,1,1,1,1,1,E0,
+f5ce1b1af00d8b6f,D3RC8,distractor_alien,1,1,1,1,1,1,E0,
+fd61f188d2411bb2,D3RC8,distractor_alien,1,1,1,1,1,1,E0,
+739d2e5611a275ec,D1F7,distractor_alien,1,1,1,1,1,1,E0,
+da8e160784064543,D3RC6,isomorphic,1,1,1,1,1,1,E0,
+f13e2c1503db745c,D2R8,standard,1,1,1,1,1,1,E0,
+e479a9faee7d3839,D1F4,distractor_alien,1,1,1,1,1,1,E0,

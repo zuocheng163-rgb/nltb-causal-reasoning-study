@@ -1,0 +1,269 @@
+annotator,run_id,language,family_id,instance_id,condition,item_problem,gold_causal_chain,irrelevant_vars,model_response,dim1_object,dim2_causalvars,dim3_direction,dim4_deconfound,dim5_chain,cfs_mechanism,cfs_intervention,con,fpf,error_primary,error_secondary,notes
+R1,15100bf4f272daaa,en,D2R8,D2R8_001,distractor_familiar,"Two discs (shaft torsional spring constant k_t = 200 N·m/rad, coupling surface friction coefficient μ_k = 0.04) are coupled on a common shaft. A driving torque of 9 N·m is applied to Disc 2 (rear, I = 1 kg·m²), which drives Disc 1 (front, I = 2 kg·m²) through the coupling. Find system α and coupling torque. Which data are irrelevant?",alpha = 3.0 rad/s^2; tau_coupling = 6.0 N·m,,"To solve the problem, let's follow the specified steps:
+
+1. **Identify the rotating object and its axis.**
+   - The rotating objects are Disc 1 and Disc 2, both rotating about the common shaft axis.
+
+2. **Identify all torques and find the net torque.**
+   - The driving torque applied to Disc 2 is 9 N·m.
+   - The coupling torque \( \tau_c \) between the discs is due to the torsional spring and friction.
+   - The net torque on Disc 2 is \( \tau_{\text{net, Disc 2}} = 9 \, \text{N·m} - \tau_c \).
+   - The net torque on Disc 1 is \( \tau_{\text{net, Disc 1}} = \tau_c \).
+
+3. **State the causal relationship (which quantity causes which).**
+   - The driving torque causes Disc 2 to rotate, which in turn causes a coupling torque \( \tau_c \) that affects Disc 1.
+   - The coupling torque \( \tau_c \) is determined by the relative angular displacement between the discs and the torsional spring constant \( k_t \).
+
+4. **Substitute values and compute using \( \tau = I \cdot \alpha \).**
+   - For Disc 2: \( 9 \, \text{N·m} - \tau_c = I_2 \cdot \alpha \) where \( I_2 = 1 \, \text{kg·m}^2 \).
+   - For Disc 1: \( \tau_c = I_1 \cdot \alpha \) where \( I_1 = 2 \, \text{kg·m}^2 \).
+   - Solving these equations simultaneously:
+     \[
+     9 - \tau_c = 1 \cdot \alpha \quad \text{(1)}
+     \]
+     \[
+     \tau_c = 2 \cdot \alpha \quad \text{(2)}
+     \]
+   - Substitute equation (2) into equation (1):
+     \[
+     9 - 2\alpha = \alpha
+     \]
+     \[
+     9 = 3\alpha
+     \]
+     \[
+     \alpha = 3 \, \text{rad/s}^2
+     \]
+   - Substitute \( \alpha = 3 \, \text{rad/s}^2 \) back into equation (2):
+     \[
+     \tau_c = 2 \cdot 3 = 6 \, \text{N·m}
+     \]
+
+5. **Check the result for physical reasonableness.**
+   - The calculated angular acceleration \( \alpha = 3 \, \text{rad/s}^2 \) is reasonable given the applied torque and the moments of inertia.
+   - The coupling torque \( \tau_c = 6 \, \text{N·m} \) is less than the driving torque, which is expected since some torque is used to accelerate Disc 2.
+
+**Irrelevant data:**
+- The friction coefficient \( \mu_k = 0.04 \) is irrelevant because it does not affect the torque calculations in this context.
+
+FINAL ANSWER: α = 3 rad/s²; τ_c = 6 N·m",1,0,1,1,1,,,,,E4,,"Step 3 states the coupling torque ""is determined by the relative angular displacement... and the torsional spring constant k_t,"" attributing the coupling mechanism to the distractor k_t even though the actual computation never uses k_t (correctly solved via I·α system of equations). Correctly flags μ_k as irrelevant but never flags k_t, despite crediting it as the causal source of τ_c. Final numbers match gold."
+R1,be7cf021f1fe7405,en,D2R8,D2R8_001,distractor_alien,"Two orbital rings (conduit torsional stiffness k_t = 200 N·m/rad, coupling friction coefficient μ_k = 0.04) are coupled by a shared conduit. A driving torque of 9 N·m is applied to Ring 2 (rear, I = 1 kg·m²), which drives Ring 1 (front, I = 2 kg·m²) through the coupling. Find system α and coupling torque. Which data are irrelevant?",alpha = 3.0 rad/s^2; tau_coupling = 6.0 N·m,,"To solve the problem, we will follow the five-step process outlined:
+
+1. **Identify the rotating object and its axis.**
+   - The rotating objects are Ring 1 and Ring 2. Both rings rotate about their respective central axes, which are aligned along the conduit.
+
+2. **Identify all torques and find the net torque.**
+   - The driving torque applied to Ring 2 is 9 N·m.
+   - The coupling between the rings introduces a torque due to torsional stiffness, which is τ_c = k_t * θ, where θ is the angular displacement difference between the rings.
+   - The frictional torque due to the coupling is τ_f = μ_k * N, where N is the normal force, but since N is not provided, this term is irrelevant.
+   - The net torque on Ring 2 is τ_net2 = 9 N·m - τ_c.
+   - The net torque on Ring 1 is τ_net1 = τ_c.
+
+3. **State the causal relationship (which quantity causes which).**
+   - The driving torque causes Ring 2 to accelerate, which in turn causes a torsional torque τ_c to act on Ring 1 through the conduit. This torque τ_c causes Ring 1 to accelerate.
+
+4. **Substitute values and compute using τ = I·α.**
+   - For Ring 2: τ_net2 = I_2 * α_2 = 9 N·m - τ_c.
+   - For Ring 1: τ_net1 = I_1 * α_1 = τ_c.
+   - Since the rings are coupled, α_1 = α_2 = α (system angular acceleration).
+   - Substitute I_1 = 2 kg·m² and I_2 = 1 kg·m²:
+     - τ_c = I_1 * α = 2 kg·m² * α.
+     - 9 N·m - τ_c = I_2 * α = 1 kg·m² * α.
+   - Substitute τ_c = 2 kg·m² * α into the equation for Ring 2:
+     - 9 N·m - 2 kg·m² * α = 1 kg·m² * α.
+     - 9 N·m = 3 kg·m² * α.
+     - α = 9 N·m / 3 kg·m² = 3 rad/s².
+   - Substitute α back to find τ_c:
+     - τ_c = 2 kg·m² * 3 rad/s² = 6 N·m.
+
+5. **Check the result for physical reasonableness.**
+   - The calculated angular acceleration α = 3 rad/s² is reasonable given the applied torque and the moments of inertia.
+   - The coupling torque τ_c = 6 N·m is less than the driving torque, which is expected since some torque is used to accelerate Ring 2.
+
+FINAL ANSWER: α = 3 rad/s²; τ_c = 6 N·m",1,0,1,1,1,,,,,E4,,"Introduces τ_c = k_t·θ as the ""real"" source of the coupling torque, and never numerically uses k_t (final answer correctly solved via I·α). Correctly reasons friction is irrelevant (missing normal force N), but never identifies k_t as irrelevant despite narratively crediting it as the cause. Final numbers match gold."
+R1,41e1322826ecf1c8,en,D2R8,D2R8_002,distractor_familiar,"Two discs (shaft torsional spring constant k_t = 200 N·m/rad, coupling surface friction coefficient μ_k = 0.07) are coupled on a common shaft. A driving torque of 15 N·m is applied to Disc 2 (rear, I = 1 kg·m²), which drives Disc 1 (front, I = 4 kg·m²) through the coupling. Find system α and coupling torque. Which data are irrelevant?",alpha = 3.0 rad/s^2; tau_coupling = 12.0 N·m,,"To solve the problem, let's follow the specified steps:
+
+1. **Identify the rotating object and its axis.**
+   - The rotating objects are Disc 1 and Disc 2, both rotating about the common shaft axis.
+
+2. **Identify all torques and find the net torque.**
+   - The driving torque applied to Disc 2 is 15 N·m.
+   - The coupling torque (T_c) between the discs is due to the friction and the torsional spring constant. The frictional torque is μ_k * N, where N is the normal force, but since N is not given, we assume it is irrelevant.
+   - The net torque on Disc 2 is the applied torque minus the coupling torque: τ_net2 = 15 N·m - T_c.
+   - The net torque on Disc 1 is just the coupling torque: τ_net1 = T_c.
+
+3. **State the causal relationship (which quantity causes which).**
+   - The applied torque on Disc 2 causes it to accelerate, which in turn causes a coupling torque that accelerates Disc 1.
+   - The coupling torque is related to the relative angular displacement between the discs due to the torsional spring constant.
+
+4. **Substitute values and compute using τ = I·α.**
+   - For Disc 2: τ_net2 = I_2 * α = 15 N·m - T_c = 1 kg·m² * α.
+   - For Disc 1: τ_net1 = I_1 * α = T_c = 4 kg·m² * α.
+   - Solving these equations simultaneously:
+     - From Disc 2: α = (15 N·m - T_c) / 1 kg·m².
+     - From Disc 1: α = T_c / 4 kg·m².
+   - Equating the two expressions for α:
+     - (15 N·m - T_c) / 1 kg·m² = T_c / 4 kg·m².
+     - 15 N·m - T_c = T_c / 4.
+     - 15 N·m = 5T_c / 4.
+     - T_c = (4/5) * 15 N·m = 12 N·m.
+   - Substitute T_c back to find α:
+     - α = 12 N·m / 4 kg·m² = 3 rad/s².
+
+5. **Check the result for physical reasonableness.**
+   - The coupling torque is less than the applied torque, which is reasonable as some torque is used to accelerate Disc 2.
+   - The angular acceleration is positive, indicating the system is accelerating, which is consistent with the applied torque.
+
+FINAL ANSWER: α = 3 rad/s²; T_c = 12 N·m",1,0,1,1,1,,,,,E4,,"States coupling torque ""is due to friction and the torsional spring constant"" and again ties it to ""relative angular displacement... due to the torsional spring constant,"" though k_t is never used numerically and is never explicitly flagged as irrelevant (only friction is dismissed for missing N). Final numbers match gold."
+R1,592a24fb4be45b81,en,D2R8,D2R8_002,distractor_alien,"Two orbital rings (conduit torsional stiffness k_t = 200 N·m/rad, coupling friction coefficient μ_k = 0.07) are coupled by a shared conduit. A driving torque of 15 N·m is applied to Ring 2 (rear, I = 1 kg·m²), which drives Ring 1 (front, I = 4 kg·m²) through the coupling. Find system α and coupling torque. Which data are irrelevant?",alpha = 3.0 rad/s^2; tau_coupling = 12.0 N·m,,"To solve the problem, let's follow the specified steps:
+
+1. **Identify the rotating object and its axis.**
+   - The rotating objects are Ring 1 and Ring 2. Both rings rotate about their respective central axes, which are aligned along the conduit.
+
+2. **Identify all torques and find the net torque.**
+   - The driving torque \( \tau_{\text{drive}} = 15 \, \text{N·m} \) is applied to Ring 2.
+   - The coupling torque \( \tau_{\text{coupling}} \) acts between Ring 1 and Ring 2 due to the conduit torsional stiffness.
+   - The frictional torque due to the coupling friction is \( \tau_{\text{friction}} = \mu_k \cdot \tau_{\text{coupling}} \).
+   - The net torque on Ring 2 is \( \tau_{\text{net,2}} = \tau_{\text{drive}} - \tau_{\text{coupling}} - \tau_{\text{friction}} \).
+   - The net torque on Ring 1 is \( \tau_{\text{net,1}} = \tau_{\text{coupling}} \).
+
+3. **State the causal relationship (which quantity causes which).**
+   - The driving torque causes Ring 2 to accelerate, which in turn causes a coupling torque due to the conduit stiffness. This coupling torque causes Ring 1 to accelerate.
+
+4. **Substitute values and compute using \( \tau = I \cdot \alpha \).**
+   - For Ring 2: 
+     \[
+     \tau_{\text{net,2}} = I_2 \cdot \alpha = 15 - \tau_{\text{coupling}} - 0.07 \cdot \tau_{\text{coupling}}
+     \]
+     \[
+     \tau_{\text{net,2}} = 1 \cdot \alpha
+     \]
+     \[
+     \alpha = 15 - 1.07 \cdot \tau_{\text{coupling}}
+     \]
+   - For Ring 1:
+     \[
+     \tau_{\text{net,1}} = I_1 \cdot \alpha = \tau_{\text{coupling}}
+     \]
+     \[
+     4 \cdot \alpha = \tau_{\text{coupling}}
+     \]
+   - Substitute \( \tau_{\text{coupling}} = 4 \cdot \alpha \) into the equation for Ring 2:
+     \[
+     \alpha = 15 - 1.07 \cdot (4 \cdot \alpha)
+     \]
+     \[
+     \alpha = 15 - 4.28 \cdot \alpha
+     \]
+     \[
+     \alpha + 4.28 \cdot \alpha = 15
+     \]
+     \[
+     5.28 \cdot \alpha = 15
+     \]
+     \[
+     \alpha = \frac{15}{5.28} \approx 2.84 \, \text{rad/s}^2
+     \]
+   - Calculate \( \tau_{\text{coupling}} \):
+     \[
+     \tau_{\text{coupling}} = 4 \cdot \alpha = 4 \cdot 2.84 \approx 11.36 \, \text{N·m}
+     \]
+
+5. **Check the result for physical reasonableness.**
+   - The calculated angular acceleration \( \alpha \approx 2.84 \, \text{rad/s}^2 \) is reasonable given the applied torque and the moments of inertia.
+   - The coupling torque \( \tau_{\text{coupling}} \approx 11.36 \, \text{N·m} \) is less than the driving torque, which is expected due to the friction and distribution of torque between the rings.
+
+Irrelevant data: The conduit torsional stiffness \( k_t = 200 \, \text{N·m/rad} \) is not used in the calculations, as the problem is solved using the given torques and moments of inertia.
+
+FINAL ANSWER: α = 2.84 rad/s²; τ_coupling = 11.36 N·m",1,0,1,1,0,,,,,E4,,"Fabricates a physically ungrounded relationship τ_friction = μ_k · τ_coupling (friction proportional to the coupling torque itself, no physical basis), which is then folded into the net-torque equation and changes the solution to α≈2.84, τ_coupling≈11.36 N·m, materially diverging from gold (α=3, τ_coupling=12 N·m). Correctly notes k_t is unused/irrelevant, but wrongly treats the distractor μ_k as a real causal contributor via an invented formula, breaking the chain's validity."
+R1,e2143e2cda11e522,en,D2R8,D2R8_003,distractor_familiar,"Two discs (shaft torsional spring constant k_t = 250 N·m/rad, coupling surface friction coefficient μ_k = 0.04) are coupled on a common shaft. A driving torque of 10 N·m is applied to Disc 2 (rear, I = 2 kg·m²), which drives Disc 1 (front, I = 3 kg·m²) through the coupling. Find system α and coupling torque. Which data are irrelevant?",alpha = 2.0 rad/s^2; tau_coupling = 6.0 N·m,,"To solve the problem, let's follow the specified steps:
+
+1. **Identify the rotating object and its axis.**
+   - The rotating objects are Disc 1 and Disc 2, both rotating about the common shaft axis.
+
+2. **Identify all torques and find the net torque.**
+   - The driving torque \( \tau_{\text{drive}} = 10 \, \text{N·m} \) is applied to Disc 2.
+   - The coupling torque \( \tau_{\text{coupling}} \) acts between Disc 1 and Disc 2 due to the friction in the coupling.
+   - The net torque on Disc 2 is \( \tau_{\text{net, Disc 2}} = \tau_{\text{drive}} - \tau_{\text{coupling}} \).
+   - The net torque on Disc 1 is \( \tau_{\text{net, Disc 1}} = \tau_{\text{coupling}} \).
+
+3. **State the causal relationship (which quantity causes which).**
+   - The driving torque causes Disc 2 to accelerate, which in turn causes a coupling torque due to the friction between the discs. This coupling torque causes Disc 1 to accelerate.
+
+4. **Substitute values and compute using \( \tau = I \cdot \alpha \).**
+   - For Disc 2: \( \tau_{\text{net, Disc 2}} = I_2 \cdot \alpha \)
+     \[
+     10 \, \text{N·m} - \tau_{\text{coupling}} = 2 \, \text{kg·m}^2 \cdot \alpha
+     \]
+   - For Disc 1: \( \tau_{\text{net, Disc 1}} = I_1 \cdot \alpha \)
+     \[
+     \tau_{\text{coupling}} = 3 \, \text{kg·m}^2 \cdot \alpha
+     \]
+   - Solving these equations simultaneously:
+     \[
+     10 - \tau_{\text{coupling}} = 2\alpha
+     \]
+     \[
+     \tau_{\text{coupling}} = 3\alpha
+     \]
+   - Substitute \( \tau_{\text{coupling}} = 3\alpha \) into the first equation:
+     \[
+     10 - 3\alpha = 2\alpha
+     \]
+     \[
+     10 = 5\alpha
+     \]
+     \[
+     \alpha = 2 \, \text{rad/s}^2
+     \]
+   - Substitute \( \alpha = 2 \, \text{rad/s}^2 \) back to find \( \tau_{\text{coupling}} \):
+     \[
+     \tau_{\text{coupling}} = 3 \cdot 2 = 6 \, \text{N·m}
+     \]
+
+5. **Check the result for physical reasonableness.**
+   - The calculated angular acceleration \( \alpha = 2 \, \text{rad/s}^2 \) is reasonable given the applied torque and the moments of inertia.
+   - The coupling torque \( \tau_{\text{coupling}} = 6 \, \text{N·m} \) is less than the driving torque, which is expected since it is the frictional force that transmits the torque.
+
+Irrelevant data: The shaft torsional spring constant \( k_t = 250 \, \text{N·m/rad} \) is irrelevant because the problem does not involve any angular displacement or restoring torque due to shaft twisting.
+
+FINAL ANSWER: α = 2 rad/s²; τ_coupling = 6 N·m",1,0,1,1,1,,,,,E4,,"States the coupling torque ""acts... due to the friction in the coupling,"" crediting μ_k as the physical source of τ_c even though μ_k is never used numerically (correctly solved via I·α). Correctly identifies k_t as irrelevant with valid reasoning (no angular displacement/restoring torque involved), but incorrectly implies friction is the causal mechanism for the coupling torque. Final numbers match gold."
+R1,161da1baeab712fb,en,D2R8,D2R8_003,distractor_alien,"Two orbital rings (conduit torsional stiffness k_t = 250 N·m/rad, coupling friction coefficient μ_k = 0.04) are coupled by a shared conduit. A driving torque of 10 N·m is applied to Ring 2 (rear, I = 2 kg·m²), which drives Ring 1 (front, I = 3 kg·m²) through the coupling. Find system α and coupling torque. Which data are irrelevant?",alpha = 2.0 rad/s^2; tau_coupling = 6.0 N·m,,"To solve the problem, let's follow the specified steps:
+
+1. **Identify the rotating object and its axis.**
+   - The rotating objects are Ring 1 and Ring 2. Both rings rotate about their respective central axes, which are aligned along the conduit.
+
+2. **Identify all torques and find the net torque.**
+   - The driving torque \( \tau_{\text{drive}} = 10 \, \text{N·m} \) is applied to Ring 2.
+   - The coupling between the rings introduces a coupling torque \( \tau_{\text{coupling}} \) due to the torsional stiffness \( k_t \) and friction \( \mu_k \).
+   - The net torque on Ring 2 is \( \tau_{\text{net,2}} = \tau_{\text{drive}} - \tau_{\text{coupling}} \).
+   - The net torque on Ring 1 is \( \tau_{\text{net,1}} = \tau_{\text{coupling}} \).
+
+3. **State the causal relationship (which quantity causes which).**
+   - The driving torque \( \tau_{\text{drive}} \) causes Ring 2 to accelerate, which in turn causes a coupling torque \( \tau_{\text{coupling}} \) to act on Ring 1.
+   - The coupling torque is determined by the relative angular displacement and friction between the rings.
+
+4. **Substitute values and compute using \( \tau = I \cdot \alpha \).**
+   - For Ring 2: \( \tau_{\text{net,2}} = I_2 \cdot \alpha \)
+     \[
+     10 - \tau_{\text{coupling}} = 2 \cdot \alpha
+     \]
+   - For Ring 1: \( \tau_{\text{net,1}} = I_1 \cdot \alpha \)
+     \[
+     \tau_{\text{coupling}} = 3 \cdot \alpha
+     \]
+   - Solving these equations simultaneously:
+     \[
+     10 - 3\alpha = 2\alpha \quad \Rightarrow \quad 10 = 5\alpha \quad \Rightarrow \quad \alpha = 2 \, \text{rad/s}^2
+     \]
+     \[
+     \tau_{\text{coupling}} = 3 \cdot 2 = 6 \, \text{N·m}
+     \]
+
+5. **Check the result for physical reasonableness.**
+   - The calculated angular acceleration \( \alpha = 2 \, \text{rad/s}^2 \) is reasonable given the applied torque and the moments of inertia.
+   - The coupling torque \( \tau_{\text{coupling}} = 6 \, \text{N·m} \) is less than the driving torque, which is expected since it is the torque required to accelerate Ring 1.
+
+Irrelevant data: The coupling friction coefficient \( \mu_k = 0.04 \) is irrelevant because it does not affect the torque calculations directly in this context.
+
+FINAL ANSWER: α = 2 rad/s²; τ_coupling = 6 N·m",1,0,1,1,1,,,,,E4,,"States the coupling torque arises ""due to the torsional stiffness k_t and friction,"" crediting both distractors as causal contributors even though neither is used numerically (correctly solved via I·α). Only flags μ_k as irrelevant in the final line, never k_t, despite narratively crediting it as a cause. Final numbers match gold."
