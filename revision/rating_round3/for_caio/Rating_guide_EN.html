@@ -1,0 +1,30 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>Rating guide: statements of causal direction</title><style>body{font:16px/1.55 system-ui,sans-serif;max-width:860px;margin:0 auto;padding:20px;color:#1c1c1c;background:#fff}h1{font-size:24px}h2{font-size:18px;margin:22px 0 6px}
+table{border-collapse:collapse;width:100%}td,th{border-bottom:1px solid #ddd;padding:7px 8px;text-align:left;vertical-align:top}td:nth-child(2){font-weight:700;text-align:center}
+.key{background:#eef4fb;padding:12px 14px;border-radius:6px}.box{white-space:pre-wrap;overflow-wrap:anywhere;border:1px solid #ccc;border-radius:6px;padding:12px 14px}
+.ans{white-space:normal}.ans p{margin:8px 0}.ans h1,.ans h2,.ans h3,.ans h4{font-size:17px;margin:12px 0 4px}math{font-size:1.12em}math[display=block]{margin:10px 0;overflow-x:auto}
+.bar{position:sticky;top:0;background:#fff;padding:10px 0;border-bottom:1px solid #ddd;display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+button{font:inherit;padding:6px 13px;border:1px solid #888;border-radius:6px;background:#f6f6f6;cursor:pointer}button.on{background:#1d5fa8;color:#fff;border-color:#1d5fa8}
+.score button{font-size:20px;width:70px}textarea,select{font:inherit;width:100%;box-sizing:border-box}label{display:block;margin:12px 0 4px}summary{cursor:pointer;font-weight:600}#msg{color:#a33;min-height:24px}</style></head><body><h1>Rating guide: statements of causal direction</h1><p>Thank you for doing this. You will read answers to physics problems and give each one a score of <b>0</b> or <b>1</b>. There are 286 answers, all in English: 96 in part 1 and 190 in part 2.</p>
+<h2>The question</h2>
+<p class=key>Does the answer say <b>in words</b> which physical quantity affects which, <b>in the correct direction</b>?</p>
+<p><b>1</b> = yes, at least one sentence anywhere in the answer does this. <b>0</b> = no such sentence.</p>
+<p>You are <b>not</b> judging whether the final number is right, whether the physics is good, or whether the answer is well written.</p>
+<h2>Examples</h2><table><tr><th>The answer says</th><th>Score</th><th>Why</th></tr><tr><td>The net force causes the acceleration.</td><td>1</td><td>States cause and effect</td></tr><tr><td>A torque of 6 N·m produces a small angular acceleration.</td><td>1</td><td>A verb of effect; it counts even in a final check</td></tr><tr><td>The larger L is, the larger τ is.</td><td>1</td><td>Says how one quantity changes with another</td></tr><tr><td>The energy is proportional to the voltage squared.</td><td>1</td><td>Same</td></tr><tr><td>The steady-state current is determined by V₀ and R.</td><td>1</td><td>“Determines” / “is determined by” counts</td></tr><tr><td>Because the net torque is zero, the angular acceleration is zero.</td><td>1</td><td>Reasons from cause to effect</td></tr><tr><td>Causal chain: force → acceleration.</td><td>1</td><td>The arrow is labelled as causal</td></tr><tr><td>τ depends only on L and R.</td><td>0</td><td>Does not say how; “depends on” alone does not count</td></tr><tr><td>The angular velocity is constant, so the net torque is zero.</td><td>0</td><td>Reasons back from effect to cause</td></tr><tr><td>The current increases with time.</td><td>0</td><td>Time is not a physical cause</td></tr><tr><td>The resistance does not affect the final energy.</td><td>0</td><td>Says only that there is no effect</td></tr><tr><td>There is no friction, so no force is needed to keep it moving.</td><td>0</td><td>Says only that something is not needed</td></tr><tr><td>By Newton&#x27;s second law, F = ma, so a = 4 m/s².</td><td>0</td><td>Names a law and calculates</td></tr><tr><td>τ = Iα → α = τ/I</td><td>0</td><td>Here the arrow is a step of algebra</td></tr><tr><td>State the causal relationship: (heading only)</td><td>0</td><td>A heading is not a statement</td></tr><tr><td>The acceleration causes the net force.</td><td>0</td><td>The direction is reversed</td></tr></table>
+<h2>Other rules</h2><ul>
+<li>Read the whole answer, including the final check.</li>
+<li>Score what is written. Do not give credit for what the writer probably meant.</li>
+<li>The sentence must be about physical quantities in the problem (force, torque, voltage, resistance, energy and so on).</li>
+<li>If one sentence is correct and another reverses the same relationship, score 0 and explain in the notes.</li>
+<li>If no example fits, choose the closer score, tick “Not sure”, and explain in the notes. Do not leave it blank.</li></ul>
+<h2>How to work</h2><ol>
+<li>Open <b>rating_page_caio.html</b> in Chrome or Edge on a computer. It works offline, and nothing is uploaded.</li>
+<li>Choose 0 or 1 for each answer. For a 1, select the sentence with the mouse and click <b>Use selected text</b>. The page accepts only text that appears in the answer. If a formula looks wrong, tick <b>Show original text</b>.</li>
+<li>Work is saved in that browser. At each break, also click <b>Save file</b> to keep a backup. To continue from a backup, click <b>Open saved file</b>. (<b>Export CSV</b> is only for viewing in Excel. Please send the file from <b>Save file</b>.)</li>
+<li>After part 1, answer the questions at the bottom, click <b>Save file</b>, and send the file to Cheng. Then continue with part 2 in the same page, and send the file again when everything is scored.</li></ol>
+<p>Please take breaks. It is fine to spread the work over several days, and you may change earlier scores until you send the file.</p>
+<h2>Please keep the rating independent</h2><ul>
+<li>Do not discuss any answer or score with Cheng or anyone else until both of you have finished.</li>
+<li>Do not use ChatGPT, Claude or any other AI tool to score or to interpret an answer.</li>
+<li>You may recognise some answers. Please score them again from the beginning, without looking at your earlier file.</li>
+<li>Please do not read the paper or its results before you finish.</li>
+<li>If a rule is unclear, ask Cheng about the rule in general, without quoting an answer. Any clarification will be sent to both raters.</li></ul></body></html>

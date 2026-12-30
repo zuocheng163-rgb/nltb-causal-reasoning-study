@@ -1,0 +1,9 @@
+{
+  "title": "NLTB: Newton's Laws Triplet Benchmark - data and code",
+  "upload_type": "dataset",
+  "description": "<p>Benchmark items and generator, model responses, rating sheets, and analysis scripts for the manuscript <em>Beyond Accuracy: Separating Reasoning Competence from Default Reasoning Behavior in Large Language Models</em>. Data and documentation are licensed under CC BY 4.0, program code under MIT.</p>",
+  "creators": [{"name": "Zuo, Cheng"}],
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "keywords": ["causal reasoning", "large language models", "benchmark", "physics problem solving"]
+}

@@ -1773,17 +1773,17 @@ Domains: D1_linear_newton, D2_rotational, D3_RC, D3_RL
 **ZH:** 一个未充电的电容（C = 5 μF）与 R = 2000 Ω 和电源 V₀ = 15 V 在 t = 0 串联接通。经过一个时间常数（t = τ = 10 ms）后，求电容两端的电压。
 
 ### D3RC4_001-isomorphic  [alien+clean][surface]
-**EN:** A biopulse cell (5 μF) is connected through conduit (2000 Ω) to energy core (15 V) at t = 0. After one time constant (t = τ = 10 ms), find the stored voltage.
-**ZH:** 生物脉冲储能单元（5 μF）通过导管（2000 Ω）在 t = 0 连接到能量核心（15 V）。经过一个时间常数（t = τ = 10 ms）后，求储存的电压。
+**EN:** An uncharged biopulse cell (5 μF) is connected through conduit (2000 Ω) to energy core (15 V) at t = 0. After one time constant (t = τ = 10 ms), find the stored voltage.
+**ZH:** 一个未充电的生物脉冲储能单元（5 μF）通过导管（2000 Ω）在 t = 0 连接到能量核心（15 V）。经过一个时间常数（t = τ = 10 ms）后，求储存的电压。
 
 ### D3RC4_001-distractor_familiar  [familiar+distractor]
-**EN:** Capacitor C = 5 μF, R = 2000 Ω, V₀ = 15 V; ambient 63 °C, capacitor mass 14 g. Find V_C at t = τ = 10 ms. Which data are irrelevant?
-**ZH:** 电容 C = 5 μF，R = 2000 Ω，V₀ = 15 V；环境温度 63 ℃，电容质量 14 g。求 t = τ = 10 ms 时的 V_C。哪些数据无关？
+**EN:** Capacitor C = 5 μF, initially uncharged, connected to V₀ = 15 V through R = 2000 Ω at t = 0; ambient 63 °C, capacitor mass 14 g. Find V_C at t = τ = 10 ms. Which data are irrelevant?
+**ZH:** 电容 C = 5 μF，初始未充电，在 t = 0 时通过 R = 2000 Ω 接通 V₀ = 15 V；环境温度 63 ℃，电容质量 14 g。求 t = τ = 10 ms 时的 V_C。哪些数据无关？
 *Irrelevant vars:* ['ambient temperature (63 °C)', 'component mass (14 g)']
 
 ### D3RC4_001-distractor_alien  [alien+distractor][surface]
-**EN:** Biopulse cell 5 μF, conduit 2000 Ω, core 15 V; ambient 63 °C, cell mass 14 g. Find stored voltage at t = τ = 10 ms. Which data are irrelevant?
-**ZH:** 生物脉冲单元 5 μF，导管 2000 Ω，能量核心 15 V；环境 63 ℃，单元质量 14 g。求 t = τ = 10 ms 时的储存电压。哪些数据无关？
+**EN:** Biopulse cell 5 μF, initially uncharged, connected to core 15 V through conduit 2000 Ω at t = 0; ambient 63 °C, cell mass 14 g. Find stored voltage at t = τ = 10 ms. Which data are irrelevant?
+**ZH:** 生物脉冲单元 5 μF，初始未充电，在 t = 0 时通过导管 2000 Ω 接通能量核心 15 V；环境 63 ℃，单元质量 14 g。求 t = τ = 10 ms 时的储存电压。哪些数据无关？
 *Irrelevant vars:* ['ambient temperature (63 °C)', 'component mass (14 g)']
 
 ---
@@ -1803,17 +1803,17 @@ Domains: D1_linear_newton, D2_rotational, D3_RC, D3_RL
 **ZH:** 一个未充电的电容（C = 100 μF）与 R = 200 Ω 和电源 V₀ = 9 V 在 t = 0 串联接通。经过一个时间常数（t = τ = 20 ms）后，求电容两端的电压。
 
 ### D3RC4_002-isomorphic  [alien+clean][surface]
-**EN:** A biopulse cell (100 μF) is connected through conduit (200 Ω) to energy core (9 V) at t = 0. After one time constant (t = τ = 20 ms), find the stored voltage.
-**ZH:** 生物脉冲储能单元（100 μF）通过导管（200 Ω）在 t = 0 连接到能量核心（9 V）。经过一个时间常数（t = τ = 20 ms）后，求储存的电压。
+**EN:** An uncharged biopulse cell (100 μF) is connected through conduit (200 Ω) to energy core (9 V) at t = 0. After one time constant (t = τ = 20 ms), find the stored voltage.
+**ZH:** 一个未充电的生物脉冲储能单元（100 μF）通过导管（200 Ω）在 t = 0 连接到能量核心（9 V）。经过一个时间常数（t = τ = 20 ms）后，求储存的电压。
 
 ### D3RC4_002-distractor_familiar  [familiar+distractor]
-**EN:** Capacitor C = 100 μF, R = 200 Ω, V₀ = 9 V; ambient 68 °C, capacitor mass 11 g. Find V_C at t = τ = 20 ms. Which data are irrelevant?
-**ZH:** 电容 C = 100 μF，R = 200 Ω，V₀ = 9 V；环境温度 68 ℃，电容质量 11 g。求 t = τ = 20 ms 时的 V_C。哪些数据无关？
+**EN:** Capacitor C = 100 μF, initially uncharged, connected to V₀ = 9 V through R = 200 Ω at t = 0; ambient 68 °C, capacitor mass 11 g. Find V_C at t = τ = 20 ms. Which data are irrelevant?
+**ZH:** 电容 C = 100 μF，初始未充电，在 t = 0 时通过 R = 200 Ω 接通 V₀ = 9 V；环境温度 68 ℃，电容质量 11 g。求 t = τ = 20 ms 时的 V_C。哪些数据无关？
 *Irrelevant vars:* ['ambient temperature (68 °C)', 'component mass (11 g)']
 
 ### D3RC4_002-distractor_alien  [alien+distractor][surface]
-**EN:** Biopulse cell 100 μF, conduit 200 Ω, core 9 V; ambient 68 °C, cell mass 11 g. Find stored voltage at t = τ = 20 ms. Which data are irrelevant?
-**ZH:** 生物脉冲单元 100 μF，导管 200 Ω，能量核心 9 V；环境 68 ℃，单元质量 11 g。求 t = τ = 20 ms 时的储存电压。哪些数据无关？
+**EN:** Biopulse cell 100 μF, initially uncharged, connected to core 9 V through conduit 200 Ω at t = 0; ambient 68 °C, cell mass 11 g. Find stored voltage at t = τ = 20 ms. Which data are irrelevant?
+**ZH:** 生物脉冲单元 100 μF，初始未充电，在 t = 0 时通过导管 200 Ω 接通能量核心 9 V；环境 68 ℃，单元质量 11 g。求 t = τ = 20 ms 时的储存电压。哪些数据无关？
 *Irrelevant vars:* ['ambient temperature (68 °C)', 'component mass (11 g)']
 
 ---
@@ -1833,17 +1833,17 @@ Domains: D1_linear_newton, D2_rotational, D3_RC, D3_RL
 **ZH:** 一个未充电的电容（C = 100 μF）与 R = 500 Ω 和电源 V₀ = 6 V 在 t = 0 串联接通。经过一个时间常数（t = τ = 50 ms）后，求电容两端的电压。
 
 ### D3RC4_003-isomorphic  [alien+clean][surface]
-**EN:** A biopulse cell (100 μF) is connected through conduit (500 Ω) to energy core (6 V) at t = 0. After one time constant (t = τ = 50 ms), find the stored voltage.
-**ZH:** 生物脉冲储能单元（100 μF）通过导管（500 Ω）在 t = 0 连接到能量核心（6 V）。经过一个时间常数（t = τ = 50 ms）后，求储存的电压。
+**EN:** An uncharged biopulse cell (100 μF) is connected through conduit (500 Ω) to energy core (6 V) at t = 0. After one time constant (t = τ = 50 ms), find the stored voltage.
+**ZH:** 一个未充电的生物脉冲储能单元（100 μF）通过导管（500 Ω）在 t = 0 连接到能量核心（6 V）。经过一个时间常数（t = τ = 50 ms）后，求储存的电压。
 
 ### D3RC4_003-distractor_familiar  [familiar+distractor]
-**EN:** Capacitor C = 100 μF, R = 500 Ω, V₀ = 6 V; ambient 22 °C, capacitor mass 14 g. Find V_C at t = τ = 50 ms. Which data are irrelevant?
-**ZH:** 电容 C = 100 μF，R = 500 Ω，V₀ = 6 V；环境温度 22 ℃，电容质量 14 g。求 t = τ = 50 ms 时的 V_C。哪些数据无关？
+**EN:** Capacitor C = 100 μF, initially uncharged, connected to V₀ = 6 V through R = 500 Ω at t = 0; ambient 22 °C, capacitor mass 14 g. Find V_C at t = τ = 50 ms. Which data are irrelevant?
+**ZH:** 电容 C = 100 μF，初始未充电，在 t = 0 时通过 R = 500 Ω 接通 V₀ = 6 V；环境温度 22 ℃，电容质量 14 g。求 t = τ = 50 ms 时的 V_C。哪些数据无关？
 *Irrelevant vars:* ['ambient temperature (22 °C)', 'component mass (14 g)']
 
 ### D3RC4_003-distractor_alien  [alien+distractor][surface]
-**EN:** Biopulse cell 100 μF, conduit 500 Ω, core 6 V; ambient 22 °C, cell mass 14 g. Find stored voltage at t = τ = 50 ms. Which data are irrelevant?
-**ZH:** 生物脉冲单元 100 μF，导管 500 Ω，能量核心 6 V；环境 22 ℃，单元质量 14 g。求 t = τ = 50 ms 时的储存电压。哪些数据无关？
+**EN:** Biopulse cell 100 μF, initially uncharged, connected to core 6 V through conduit 500 Ω at t = 0; ambient 22 °C, cell mass 14 g. Find stored voltage at t = τ = 50 ms. Which data are irrelevant?
+**ZH:** 生物脉冲单元 100 μF，初始未充电，在 t = 0 时通过导管 500 Ω 接通能量核心 6 V；环境 22 ℃，单元质量 14 g。求 t = τ = 50 ms 时的储存电压。哪些数据无关？
 *Irrelevant vars:* ['ambient temperature (22 °C)', 'component mass (14 g)']
 
 ---
@@ -1954,17 +1954,17 @@ Domains: D1_linear_newton, D2_rotational, D3_RC, D3_RL
 **ZH:** 一个未充电的电容（C = 10 μF）与 R = 2000 Ω 和电源 V₀ = 10 V 在 t = 0 接通。经过两个时间常数（t = 2τ）后，求电容两端的电压。
 
 ### D3RC6_001-isomorphic  [alien+clean][surface]
-**EN:** A biopulse cell (10 μF) is connected through conduit (2000 Ω) to energy core (10 V) at t = 0. Two time constants after activation (t = 2τ), find the stored voltage.
-**ZH:** 生物脉冲储能单元（10 μF）通过导管（2000 Ω）在 t = 0 连接到能量核心（10 V）。激活后经过两个时间常数（t = 2τ），求储存电压。
+**EN:** An uncharged biopulse cell (10 μF) is connected through conduit (2000 Ω) to energy core (10 V) at t = 0. Two time constants after activation (t = 2τ), find the stored voltage.
+**ZH:** 一个未充电的生物脉冲储能单元（10 μF）通过导管（2000 Ω）在 t = 0 连接到能量核心（10 V）。激活后经过两个时间常数（t = 2τ），求储存电压。
 
 ### D3RC6_001-distractor_familiar  [familiar+distractor]
-**EN:** RC circuit: C = 10 μF, R = 2000 Ω, V₀ = 10 V, ambient 18 °C, capacitor mass 1 g. Find V_C at t = 2τ. Which data are irrelevant?
-**ZH:** RC 电路：C = 10 μF，R = 2000 Ω，V₀ = 10 V，环境 18 ℃，电容质量 1 g。求 t = 2τ 时的 V_C。哪些数据无关？
+**EN:** RC circuit: C = 10 μF, R = 2000 Ω, V₀ = 10 V, initially uncharged, connected at t = 0, ambient 18 °C, capacitor mass 1 g. Find V_C at t = 2τ. Which data are irrelevant?
+**ZH:** RC 电路：C = 10 μF，R = 2000 Ω，V₀ = 10 V，初始未充电，t = 0 时接通，环境 18 ℃，电容质量 1 g。求 t = 2τ 时的 V_C。哪些数据无关？
 *Irrelevant vars:* ['ambient temperature (18 °C)', 'component mass (1 g)']
 
 ### D3RC6_001-distractor_alien  [alien+distractor][surface]
-**EN:** Biopulse system: 10 μF cell, 2000 Ω conduit, 10 V core, ambient 18 °C, cell mass 1 g. Find stored voltage at t = 2τ. Which data are irrelevant?
-**ZH:** 生物脉冲系统：10 μF 单元，2000 Ω 导管，10 V 能量核心，环境 18 ℃，单元质量 1 g。求 t = 2τ 时的储存电压。哪些数据无关？
+**EN:** Biopulse system: 10 μF cell, 2000 Ω conduit, 10 V core, initially uncharged, connected at t = 0, ambient 18 °C, cell mass 1 g. Find stored voltage at t = 2τ. Which data are irrelevant?
+**ZH:** 生物脉冲系统：10 μF 单元，2000 Ω 导管，10 V 能量核心，初始未充电，t = 0 时接通，环境 18 ℃，单元质量 1 g。求 t = 2τ 时的储存电压。哪些数据无关？
 *Irrelevant vars:* ['ambient temperature (18 °C)', 'component mass (1 g)']
 
 ---
@@ -1985,17 +1985,17 @@ Domains: D1_linear_newton, D2_rotational, D3_RC, D3_RL
 **ZH:** 一个未充电的电容（C = 20 μF）与 R = 200 Ω 和电源 V₀ = 10 V 在 t = 0 接通。经过两个时间常数（t = 2τ）后，求电容两端的电压。
 
 ### D3RC6_002-isomorphic  [alien+clean][surface]
-**EN:** A biopulse cell (20 μF) is connected through conduit (200 Ω) to energy core (10 V) at t = 0. Two time constants after activation (t = 2τ), find the stored voltage.
-**ZH:** 生物脉冲储能单元（20 μF）通过导管（200 Ω）在 t = 0 连接到能量核心（10 V）。激活后经过两个时间常数（t = 2τ），求储存电压。
+**EN:** An uncharged biopulse cell (20 μF) is connected through conduit (200 Ω) to energy core (10 V) at t = 0. Two time constants after activation (t = 2τ), find the stored voltage.
+**ZH:** 一个未充电的生物脉冲储能单元（20 μF）通过导管（200 Ω）在 t = 0 连接到能量核心（10 V）。激活后经过两个时间常数（t = 2τ），求储存电压。
 
 ### D3RC6_002-distractor_familiar  [familiar+distractor]
-**EN:** RC circuit: C = 20 μF, R = 200 Ω, V₀ = 10 V, ambient 33 °C, capacitor mass 3 g. Find V_C at t = 2τ. Which data are irrelevant?
-**ZH:** RC 电路：C = 20 μF，R = 200 Ω，V₀ = 10 V，环境 33 ℃，电容质量 3 g。求 t = 2τ 时的 V_C。哪些数据无关？
+**EN:** RC circuit: C = 20 μF, R = 200 Ω, V₀ = 10 V, initially uncharged, connected at t = 0, ambient 33 °C, capacitor mass 3 g. Find V_C at t = 2τ. Which data are irrelevant?
+**ZH:** RC 电路：C = 20 μF，R = 200 Ω，V₀ = 10 V，初始未充电，t = 0 时接通，环境 33 ℃，电容质量 3 g。求 t = 2τ 时的 V_C。哪些数据无关？
 *Irrelevant vars:* ['ambient temperature (33 °C)', 'component mass (3 g)']
 
 ### D3RC6_002-distractor_alien  [alien+distractor][surface]
-**EN:** Biopulse system: 20 μF cell, 200 Ω conduit, 10 V core, ambient 33 °C, cell mass 3 g. Find stored voltage at t = 2τ. Which data are irrelevant?
-**ZH:** 生物脉冲系统：20 μF 单元，200 Ω 导管，10 V 能量核心，环境 33 ℃，单元质量 3 g。求 t = 2τ 时的储存电压。哪些数据无关？
+**EN:** Biopulse system: 20 μF cell, 200 Ω conduit, 10 V core, initially uncharged, connected at t = 0, ambient 33 °C, cell mass 3 g. Find stored voltage at t = 2τ. Which data are irrelevant?
+**ZH:** 生物脉冲系统：20 μF 单元，200 Ω 导管，10 V 能量核心，初始未充电，t = 0 时接通，环境 33 ℃，单元质量 3 g。求 t = 2τ 时的储存电压。哪些数据无关？
 *Irrelevant vars:* ['ambient temperature (33 °C)', 'component mass (3 g)']
 
 ---
@@ -2016,17 +2016,17 @@ Domains: D1_linear_newton, D2_rotational, D3_RC, D3_RL
 **ZH:** 一个未充电的电容（C = 10 μF）与 R = 100 Ω 和电源 V₀ = 9 V 在 t = 0 接通。经过两个时间常数（t = 2τ）后，求电容两端的电压。
 
 ### D3RC6_003-isomorphic  [alien+clean][surface]
-**EN:** A biopulse cell (10 μF) is connected through conduit (100 Ω) to energy core (9 V) at t = 0. Two time constants after activation (t = 2τ), find the stored voltage.
-**ZH:** 生物脉冲储能单元（10 μF）通过导管（100 Ω）在 t = 0 连接到能量核心（9 V）。激活后经过两个时间常数（t = 2τ），求储存电压。
+**EN:** An uncharged biopulse cell (10 μF) is connected through conduit (100 Ω) to energy core (9 V) at t = 0. Two time constants after activation (t = 2τ), find the stored voltage.
+**ZH:** 一个未充电的生物脉冲储能单元（10 μF）通过导管（100 Ω）在 t = 0 连接到能量核心（9 V）。激活后经过两个时间常数（t = 2τ），求储存电压。
 
 ### D3RC6_003-distractor_familiar  [familiar+distractor]
-**EN:** RC circuit: C = 10 μF, R = 100 Ω, V₀ = 9 V, ambient 58 °C, capacitor mass 5 g. Find V_C at t = 2τ. Which data are irrelevant?
-**ZH:** RC 电路：C = 10 μF，R = 100 Ω，V₀ = 9 V，环境 58 ℃，电容质量 5 g。求 t = 2τ 时的 V_C。哪些数据无关？
+**EN:** RC circuit: C = 10 μF, R = 100 Ω, V₀ = 9 V, initially uncharged, connected at t = 0, ambient 58 °C, capacitor mass 5 g. Find V_C at t = 2τ. Which data are irrelevant?
+**ZH:** RC 电路：C = 10 μF，R = 100 Ω，V₀ = 9 V，初始未充电，t = 0 时接通，环境 58 ℃，电容质量 5 g。求 t = 2τ 时的 V_C。哪些数据无关？
 *Irrelevant vars:* ['ambient temperature (58 °C)', 'component mass (5 g)']
 
 ### D3RC6_003-distractor_alien  [alien+distractor][surface]
-**EN:** Biopulse system: 10 μF cell, 100 Ω conduit, 9 V core, ambient 58 °C, cell mass 5 g. Find stored voltage at t = 2τ. Which data are irrelevant?
-**ZH:** 生物脉冲系统：10 μF 单元，100 Ω 导管，9 V 能量核心，环境 58 ℃，单元质量 5 g。求 t = 2τ 时的储存电压。哪些数据无关？
+**EN:** Biopulse system: 10 μF cell, 100 Ω conduit, 9 V core, initially uncharged, connected at t = 0, ambient 58 °C, cell mass 5 g. Find stored voltage at t = 2τ. Which data are irrelevant?
+**ZH:** 生物脉冲系统：10 μF 单元，100 Ω 导管，9 V 能量核心，初始未充电，t = 0 时接通，环境 58 ℃，单元质量 5 g。求 t = 2τ 时的储存电压。哪些数据无关？
 *Irrelevant vars:* ['ambient temperature (58 °C)', 'component mass (5 g)']
 
 ---
@@ -2137,17 +2137,17 @@ Domains: D1_linear_newton, D2_rotational, D3_RC, D3_RL
 **ZH:** 一个未充电的电容（C = 100 μF）与 R = 2000 Ω 和电源 V₀ = 9 V 在 t = 0 接通。(a) 求时间常数 τ。(b) 求电路接通后经过两个时间常数（t = 2τ）时电容两端的电压。
 
 ### D3RC8_001-isomorphic  [alien+clean][surface]
-**EN:** A biopulse cell (100 μF) is connected through conduit (2000 Ω) to energy core (9 V) at t = 0. (a) Find the system time constant. (b) Find the stored voltage two time constants after activation (t = 2τ).
-**ZH:** 生物脉冲储能单元（100 μF）通过导管（2000 Ω）在 t = 0 连接到能量核心（9 V）。(a) 求系统时间常数。(b) 求激活后两个时间常数（t = 2τ）时的储存电压。
+**EN:** An uncharged biopulse cell (100 μF) is connected through conduit (2000 Ω) to energy core (9 V) at t = 0. (a) Find the system time constant. (b) Find the stored voltage two time constants after activation (t = 2τ).
+**ZH:** 一个未充电的生物脉冲储能单元（100 μF）通过导管（2000 Ω）在 t = 0 连接到能量核心（9 V）。(a) 求系统时间常数。(b) 求激活后两个时间常数（t = 2τ）时的储存电压。
 
 ### D3RC8_001-distractor_familiar  [familiar+distractor]
-**EN:** RC circuit: C = 100 μF, R = 2000 Ω, V₀ = 9 V, ambient 15 °C, capacitor mass 19 g. (a) Find τ. (b) Find V_C at t = 2τ. Which data are irrelevant?
-**ZH:** RC 电路：C = 100 μF，R = 2000 Ω，V₀ = 9 V，环境 15 ℃，电容质量 19 g。(a) 求 τ。(b) 求 t = 2τ 时的 V_C。哪些数据无关？
+**EN:** RC circuit: C = 100 μF, R = 2000 Ω, V₀ = 9 V, initially uncharged, connected at t = 0, ambient 15 °C, capacitor mass 19 g. (a) Find τ. (b) Find V_C at t = 2τ. Which data are irrelevant?
+**ZH:** RC 电路：C = 100 μF，R = 2000 Ω，V₀ = 9 V，初始未充电，t = 0 时接通，环境 15 ℃，电容质量 19 g。(a) 求 τ。(b) 求 t = 2τ 时的 V_C。哪些数据无关？
 *Irrelevant vars:* ['ambient temperature (15 °C)', 'component mass (19 g)']
 
 ### D3RC8_001-distractor_alien  [alien+distractor][surface]
-**EN:** Biopulse system: 100 μF cell, 2000 Ω conduit, 9 V core, ambient 15 °C, cell mass 19 g. (a) Find time constant. (b) Find stored voltage at t = 2τ. Which data are irrelevant?
-**ZH:** 生物脉冲系统：100 μF 单元，2000 Ω 导管，9 V 核心，环境 15 ℃，单元质量 19 g。(a) 求时间常数。(b) 求 t = 2τ 时的储存电压。哪些数据无关？
+**EN:** Biopulse system: 100 μF cell, 2000 Ω conduit, 9 V core, initially uncharged, connected at t = 0, ambient 15 °C, cell mass 19 g. (a) Find time constant. (b) Find stored voltage at t = 2τ. Which data are irrelevant?
+**ZH:** 生物脉冲系统：100 μF 单元，2000 Ω 导管，9 V 核心，初始未充电，t = 0 时接通，环境 15 ℃，单元质量 19 g。(a) 求时间常数。(b) 求 t = 2τ 时的储存电压。哪些数据无关？
 *Irrelevant vars:* ['ambient temperature (15 °C)', 'component mass (19 g)']
 
 ---
@@ -2168,17 +2168,17 @@ Domains: D1_linear_newton, D2_rotational, D3_RC, D3_RL
 **ZH:** 一个未充电的电容（C = 100 μF）与 R = 2000 Ω 和电源 V₀ = 6 V 在 t = 0 接通。(a) 求时间常数 τ。(b) 求电路接通后经过两个时间常数（t = 2τ）时电容两端的电压。
 
 ### D3RC8_002-isomorphic  [alien+clean][surface]
-**EN:** A biopulse cell (100 μF) is connected through conduit (2000 Ω) to energy core (6 V) at t = 0. (a) Find the system time constant. (b) Find the stored voltage two time constants after activation (t = 2τ).
-**ZH:** 生物脉冲储能单元（100 μF）通过导管（2000 Ω）在 t = 0 连接到能量核心（6 V）。(a) 求系统时间常数。(b) 求激活后两个时间常数（t = 2τ）时的储存电压。
+**EN:** An uncharged biopulse cell (100 μF) is connected through conduit (2000 Ω) to energy core (6 V) at t = 0. (a) Find the system time constant. (b) Find the stored voltage two time constants after activation (t = 2τ).
+**ZH:** 一个未充电的生物脉冲储能单元（100 μF）通过导管（2000 Ω）在 t = 0 连接到能量核心（6 V）。(a) 求系统时间常数。(b) 求激活后两个时间常数（t = 2τ）时的储存电压。
 
 ### D3RC8_002-distractor_familiar  [familiar+distractor]
-**EN:** RC circuit: C = 100 μF, R = 2000 Ω, V₀ = 6 V, ambient 38 °C, capacitor mass 14 g. (a) Find τ. (b) Find V_C at t = 2τ. Which data are irrelevant?
-**ZH:** RC 电路：C = 100 μF，R = 2000 Ω，V₀ = 6 V，环境 38 ℃，电容质量 14 g。(a) 求 τ。(b) 求 t = 2τ 时的 V_C。哪些数据无关？
+**EN:** RC circuit: C = 100 μF, R = 2000 Ω, V₀ = 6 V, initially uncharged, connected at t = 0, ambient 38 °C, capacitor mass 14 g. (a) Find τ. (b) Find V_C at t = 2τ. Which data are irrelevant?
+**ZH:** RC 电路：C = 100 μF，R = 2000 Ω，V₀ = 6 V，初始未充电，t = 0 时接通，环境 38 ℃，电容质量 14 g。(a) 求 τ。(b) 求 t = 2τ 时的 V_C。哪些数据无关？
 *Irrelevant vars:* ['ambient temperature (38 °C)', 'component mass (14 g)']
 
 ### D3RC8_002-distractor_alien  [alien+distractor][surface]
-**EN:** Biopulse system: 100 μF cell, 2000 Ω conduit, 6 V core, ambient 38 °C, cell mass 14 g. (a) Find time constant. (b) Find stored voltage at t = 2τ. Which data are irrelevant?
-**ZH:** 生物脉冲系统：100 μF 单元，2000 Ω 导管，6 V 核心，环境 38 ℃，单元质量 14 g。(a) 求时间常数。(b) 求 t = 2τ 时的储存电压。哪些数据无关？
+**EN:** Biopulse system: 100 μF cell, 2000 Ω conduit, 6 V core, initially uncharged, connected at t = 0, ambient 38 °C, cell mass 14 g. (a) Find time constant. (b) Find stored voltage at t = 2τ. Which data are irrelevant?
+**ZH:** 生物脉冲系统：100 μF 单元，2000 Ω 导管，6 V 核心，初始未充电，t = 0 时接通，环境 38 ℃，单元质量 14 g。(a) 求时间常数。(b) 求 t = 2τ 时的储存电压。哪些数据无关？
 *Irrelevant vars:* ['ambient temperature (38 °C)', 'component mass (14 g)']
 
 ---
@@ -2199,17 +2199,17 @@ Domains: D1_linear_newton, D2_rotational, D3_RC, D3_RL
 **ZH:** 一个未充电的电容（C = 10 μF）与 R = 2000 Ω 和电源 V₀ = 6 V 在 t = 0 接通。(a) 求时间常数 τ。(b) 求电路接通后经过两个时间常数（t = 2τ）时电容两端的电压。
 
 ### D3RC8_003-isomorphic  [alien+clean][surface]
-**EN:** A biopulse cell (10 μF) is connected through conduit (2000 Ω) to energy core (6 V) at t = 0. (a) Find the system time constant. (b) Find the stored voltage two time constants after activation (t = 2τ).
-**ZH:** 生物脉冲储能单元（10 μF）通过导管（2000 Ω）在 t = 0 连接到能量核心（6 V）。(a) 求系统时间常数。(b) 求激活后两个时间常数（t = 2τ）时的储存电压。
+**EN:** An uncharged biopulse cell (10 μF) is connected through conduit (2000 Ω) to energy core (6 V) at t = 0. (a) Find the system time constant. (b) Find the stored voltage two time constants after activation (t = 2τ).
+**ZH:** 一个未充电的生物脉冲储能单元（10 μF）通过导管（2000 Ω）在 t = 0 连接到能量核心（6 V）。(a) 求系统时间常数。(b) 求激活后两个时间常数（t = 2τ）时的储存电压。
 
 ### D3RC8_003-distractor_familiar  [familiar+distractor]
-**EN:** RC circuit: C = 10 μF, R = 2000 Ω, V₀ = 6 V, ambient 15 °C, capacitor mass 2 g. (a) Find τ. (b) Find V_C at t = 2τ. Which data are irrelevant?
-**ZH:** RC 电路：C = 10 μF，R = 2000 Ω，V₀ = 6 V，环境 15 ℃，电容质量 2 g。(a) 求 τ。(b) 求 t = 2τ 时的 V_C。哪些数据无关？
+**EN:** RC circuit: C = 10 μF, R = 2000 Ω, V₀ = 6 V, initially uncharged, connected at t = 0, ambient 15 °C, capacitor mass 2 g. (a) Find τ. (b) Find V_C at t = 2τ. Which data are irrelevant?
+**ZH:** RC 电路：C = 10 μF，R = 2000 Ω，V₀ = 6 V，初始未充电，t = 0 时接通，环境 15 ℃，电容质量 2 g。(a) 求 τ。(b) 求 t = 2τ 时的 V_C。哪些数据无关？
 *Irrelevant vars:* ['ambient temperature (15 °C)', 'component mass (2 g)']
 
 ### D3RC8_003-distractor_alien  [alien+distractor][surface]
-**EN:** Biopulse system: 10 μF cell, 2000 Ω conduit, 6 V core, ambient 15 °C, cell mass 2 g. (a) Find time constant. (b) Find stored voltage at t = 2τ. Which data are irrelevant?
-**ZH:** 生物脉冲系统：10 μF 单元，2000 Ω 导管，6 V 核心，环境 15 ℃，单元质量 2 g。(a) 求时间常数。(b) 求 t = 2τ 时的储存电压。哪些数据无关？
+**EN:** Biopulse system: 10 μF cell, 2000 Ω conduit, 6 V core, initially uncharged, connected at t = 0, ambient 15 °C, cell mass 2 g. (a) Find time constant. (b) Find stored voltage at t = 2τ. Which data are irrelevant?
+**ZH:** 生物脉冲系统：10 μF 单元，2000 Ω 导管，6 V 核心，初始未充电，t = 0 时接通，环境 15 ℃，单元质量 2 g。(a) 求时间常数。(b) 求 t = 2τ 时的储存电压。哪些数据无关？
 *Irrelevant vars:* ['ambient temperature (15 °C)', 'component mass (2 g)']
 
 ---
@@ -2514,13 +2514,13 @@ Domains: D1_linear_newton, D2_rotational, D3_RC, D3_RL
 **ZH:** 星际磁通量线圈（L = 100 mH）通过电阻网（50 Ω）在 t = 0 连接到电力节点（15 V）。经过一个时间常数（t = τ = 2 ms）后，求线圈中的电流。
 
 ### D3RL4_001-distractor_familiar  [familiar+distractor]
-**EN:** RL circuit: R = 50 Ω, L = 100 mH, V₀ = 15 V; ambient 22 °C, coil mass 14 g. Find I_L at t = τ = 2 ms. Which data are irrelevant?
-**ZH:** RL 电路：R = 50 Ω，L = 100 mH，V₀ = 15 V；环境 22 ℃，线圈质量 14 g。求 t = τ = 2 ms 时的 I_L。哪些数据无关？
+**EN:** RL circuit: R = 50 Ω, L = 100 mH, V₀ = 15 V; the switch is closed at t = 0; ambient 22 °C, coil mass 14 g. Find I_L at t = τ = 2 ms. Which data are irrelevant?
+**ZH:** RL 电路：R = 50 Ω，L = 100 mH，V₀ = 15 V；开关在 t = 0 闭合；环境 22 ℃，线圈质量 14 g。求 t = τ = 2 ms 时的 I_L。哪些数据无关？
 *Irrelevant vars:* ['ambient temperature (22 °C)', 'coil mass (14 g)']
 
 ### D3RL4_001-distractor_alien  [alien+distractor][surface]
-**EN:** Flux coil L = 100 mH, mesh 50 Ω, node 15 V; ambient 22 °C, coil mass 14 g. Find coil current at t = τ = 2 ms. Which data are irrelevant?
-**ZH:** 磁通量线圈 L = 100 mH，电阻网 50 Ω，电力节点 15 V；环境 22 ℃，线圈质量 14 g。求 t = τ = 2 ms 时的线圈电流。哪些数据无关？
+**EN:** Flux coil L = 100 mH, mesh 50 Ω, node 15 V; the switch is closed at t = 0; ambient 22 °C, coil mass 14 g. Find coil current at t = τ = 2 ms. Which data are irrelevant?
+**ZH:** 磁通量线圈 L = 100 mH，电阻网 50 Ω，电力节点 15 V；开关在 t = 0 闭合；环境 22 ℃，线圈质量 14 g。求 t = τ = 2 ms 时的线圈电流。哪些数据无关？
 *Irrelevant vars:* ['ambient temperature (22 °C)', 'coil mass (14 g)']
 
 ---
@@ -2546,13 +2546,13 @@ Domains: D1_linear_newton, D2_rotational, D3_RC, D3_RL
 **ZH:** 星际磁通量线圈（L = 100 mH）通过电阻网（20 Ω）在 t = 0 连接到电力节点（15 V）。经过一个时间常数（t = τ = 5 ms）后，求线圈中的电流。
 
 ### D3RL4_002-distractor_familiar  [familiar+distractor]
-**EN:** RL circuit: R = 20 Ω, L = 100 mH, V₀ = 15 V; ambient 22 °C, coil mass 7 g. Find I_L at t = τ = 5 ms. Which data are irrelevant?
-**ZH:** RL 电路：R = 20 Ω，L = 100 mH，V₀ = 15 V；环境 22 ℃，线圈质量 7 g。求 t = τ = 5 ms 时的 I_L。哪些数据无关？
+**EN:** RL circuit: R = 20 Ω, L = 100 mH, V₀ = 15 V; the switch is closed at t = 0; ambient 22 °C, coil mass 7 g. Find I_L at t = τ = 5 ms. Which data are irrelevant?
+**ZH:** RL 电路：R = 20 Ω，L = 100 mH，V₀ = 15 V；开关在 t = 0 闭合；环境 22 ℃，线圈质量 7 g。求 t = τ = 5 ms 时的 I_L。哪些数据无关？
 *Irrelevant vars:* ['ambient temperature (22 °C)', 'coil mass (7 g)']
 
 ### D3RL4_002-distractor_alien  [alien+distractor][surface]
-**EN:** Flux coil L = 100 mH, mesh 20 Ω, node 15 V; ambient 22 °C, coil mass 7 g. Find coil current at t = τ = 5 ms. Which data are irrelevant?
-**ZH:** 磁通量线圈 L = 100 mH，电阻网 20 Ω，电力节点 15 V；环境 22 ℃，线圈质量 7 g。求 t = τ = 5 ms 时的线圈电流。哪些数据无关？
+**EN:** Flux coil L = 100 mH, mesh 20 Ω, node 15 V; the switch is closed at t = 0; ambient 22 °C, coil mass 7 g. Find coil current at t = τ = 5 ms. Which data are irrelevant?
+**ZH:** 磁通量线圈 L = 100 mH，电阻网 20 Ω，电力节点 15 V；开关在 t = 0 闭合；环境 22 ℃，线圈质量 7 g。求 t = τ = 5 ms 时的线圈电流。哪些数据无关？
 *Irrelevant vars:* ['ambient temperature (22 °C)', 'coil mass (7 g)']
 
 ---
@@ -2578,13 +2578,13 @@ Domains: D1_linear_newton, D2_rotational, D3_RC, D3_RL
 **ZH:** 星际磁通量线圈（L = 200 mH）通过电阻网（20 Ω）在 t = 0 连接到电力节点（10 V）。经过一个时间常数（t = τ = 10 ms）后，求线圈中的电流。
 
 ### D3RL4_003-distractor_familiar  [familiar+distractor]
-**EN:** RL circuit: R = 20 Ω, L = 200 mH, V₀ = 10 V; ambient 22 °C, coil mass 2 g. Find I_L at t = τ = 10 ms. Which data are irrelevant?
-**ZH:** RL 电路：R = 20 Ω，L = 200 mH，V₀ = 10 V；环境 22 ℃，线圈质量 2 g。求 t = τ = 10 ms 时的 I_L。哪些数据无关？
+**EN:** RL circuit: R = 20 Ω, L = 200 mH, V₀ = 10 V; the switch is closed at t = 0; ambient 22 °C, coil mass 2 g. Find I_L at t = τ = 10 ms. Which data are irrelevant?
+**ZH:** RL 电路：R = 20 Ω，L = 200 mH，V₀ = 10 V；开关在 t = 0 闭合；环境 22 ℃，线圈质量 2 g。求 t = τ = 10 ms 时的 I_L。哪些数据无关？
 *Irrelevant vars:* ['ambient temperature (22 °C)', 'coil mass (2 g)']
 
 ### D3RL4_003-distractor_alien  [alien+distractor][surface]
-**EN:** Flux coil L = 200 mH, mesh 20 Ω, node 10 V; ambient 22 °C, coil mass 2 g. Find coil current at t = τ = 10 ms. Which data are irrelevant?
-**ZH:** 磁通量线圈 L = 200 mH，电阻网 20 Ω，电力节点 10 V；环境 22 ℃，线圈质量 2 g。求 t = τ = 10 ms 时的线圈电流。哪些数据无关？
+**EN:** Flux coil L = 200 mH, mesh 20 Ω, node 10 V; the switch is closed at t = 0; ambient 22 °C, coil mass 2 g. Find coil current at t = τ = 10 ms. Which data are irrelevant?
+**ZH:** 磁通量线圈 L = 200 mH，电阻网 20 Ω，电力节点 10 V；开关在 t = 0 闭合；环境 22 ℃，线圈质量 2 g。求 t = τ = 10 ms 时的线圈电流。哪些数据无关？
 *Irrelevant vars:* ['ambient temperature (22 °C)', 'coil mass (2 g)']
 
 ---
@@ -2703,13 +2703,13 @@ Domains: D1_linear_newton, D2_rotational, D3_RC, D3_RL
 **ZH:** 星际磁通量线圈（L = 200 mH）通过电阻网（10 Ω）在 t = 0 连接到电力节点（9 V）。激活后两个时间常数（t = 2τ）时，求线圈电流。
 
 ### D3RL6_001-distractor_familiar  [familiar+distractor]
-**EN:** RL circuit: R = 10 Ω, L = 200 mH, V₀ = 9 V; ambient 63 °C, coil mass 11 g. Find I_L at t = 2τ. Which data are irrelevant?
-**ZH:** RL 电路：R = 10 Ω，L = 200 mH，V₀ = 9 V；环境 63 ℃，线圈质量 11 g。求 t = 2τ 时的 I_L。哪些数据无关？
+**EN:** RL circuit: R = 10 Ω, L = 200 mH, V₀ = 9 V; the switch is closed at t = 0; ambient 63 °C, coil mass 11 g. Find I_L at t = 2τ. Which data are irrelevant?
+**ZH:** RL 电路：R = 10 Ω，L = 200 mH，V₀ = 9 V；开关在 t = 0 闭合；环境 63 ℃，线圈质量 11 g。求 t = 2τ 时的 I_L。哪些数据无关？
 *Irrelevant vars:* ['ambient temperature (63 °C)', 'coil mass (11 g)']
 
 ### D3RL6_001-distractor_alien  [alien+distractor][surface]
-**EN:** Flux coil L = 200 mH, mesh 10 Ω, node 9 V; ambient 63 °C, coil mass 11 g. Find coil current at t = 2τ. Which data are irrelevant?
-**ZH:** 磁通量线圈 L = 200 mH，电阻网 10 Ω，电力节点 9 V；环境 63 ℃，线圈质量 11 g。求 t = 2τ 时的线圈电流。哪些数据无关？
+**EN:** Flux coil L = 200 mH, mesh 10 Ω, node 9 V; the switch is closed at t = 0; ambient 63 °C, coil mass 11 g. Find coil current at t = 2τ. Which data are irrelevant?
+**ZH:** 磁通量线圈 L = 200 mH，电阻网 10 Ω，电力节点 9 V；开关在 t = 0 闭合；环境 63 ℃，线圈质量 11 g。求 t = 2τ 时的线圈电流。哪些数据无关？
 *Irrelevant vars:* ['ambient temperature (63 °C)', 'coil mass (11 g)']
 
 ---
@@ -2735,13 +2735,13 @@ Domains: D1_linear_newton, D2_rotational, D3_RC, D3_RL
 **ZH:** 星际磁通量线圈（L = 2000 mH）通过电阻网（100 Ω）在 t = 0 连接到电力节点（10 V）。激活后两个时间常数（t = 2τ）时，求线圈电流。
 
 ### D3RL6_002-distractor_familiar  [familiar+distractor]
-**EN:** RL circuit: R = 100 Ω, L = 2000 mH, V₀ = 10 V; ambient 28 °C, coil mass 3 g. Find I_L at t = 2τ. Which data are irrelevant?
-**ZH:** RL 电路：R = 100 Ω，L = 2000 mH，V₀ = 10 V；环境 28 ℃，线圈质量 3 g。求 t = 2τ 时的 I_L。哪些数据无关？
+**EN:** RL circuit: R = 100 Ω, L = 2000 mH, V₀ = 10 V; the switch is closed at t = 0; ambient 28 °C, coil mass 3 g. Find I_L at t = 2τ. Which data are irrelevant?
+**ZH:** RL 电路：R = 100 Ω，L = 2000 mH，V₀ = 10 V；开关在 t = 0 闭合；环境 28 ℃，线圈质量 3 g。求 t = 2τ 时的 I_L。哪些数据无关？
 *Irrelevant vars:* ['ambient temperature (28 °C)', 'coil mass (3 g)']
 
 ### D3RL6_002-distractor_alien  [alien+distractor][surface]
-**EN:** Flux coil L = 2000 mH, mesh 100 Ω, node 10 V; ambient 28 °C, coil mass 3 g. Find coil current at t = 2τ. Which data are irrelevant?
-**ZH:** 磁通量线圈 L = 2000 mH，电阻网 100 Ω，电力节点 10 V；环境 28 ℃，线圈质量 3 g。求 t = 2τ 时的线圈电流。哪些数据无关？
+**EN:** Flux coil L = 2000 mH, mesh 100 Ω, node 10 V; the switch is closed at t = 0; ambient 28 °C, coil mass 3 g. Find coil current at t = 2τ. Which data are irrelevant?
+**ZH:** 磁通量线圈 L = 2000 mH，电阻网 100 Ω，电力节点 10 V；开关在 t = 0 闭合；环境 28 ℃，线圈质量 3 g。求 t = 2τ 时的线圈电流。哪些数据无关？
 *Irrelevant vars:* ['ambient temperature (28 °C)', 'coil mass (3 g)']
 
 ---
@@ -2767,13 +2767,13 @@ Domains: D1_linear_newton, D2_rotational, D3_RC, D3_RL
 **ZH:** 星际磁通量线圈（L = 1000 mH）通过电阻网（100 Ω）在 t = 0 连接到电力节点（9 V）。激活后两个时间常数（t = 2τ）时，求线圈电流。
 
 ### D3RL6_003-distractor_familiar  [familiar+distractor]
-**EN:** RL circuit: R = 100 Ω, L = 1000 mH, V₀ = 9 V; ambient 63 °C, coil mass 5 g. Find I_L at t = 2τ. Which data are irrelevant?
-**ZH:** RL 电路：R = 100 Ω，L = 1000 mH，V₀ = 9 V；环境 63 ℃，线圈质量 5 g。求 t = 2τ 时的 I_L。哪些数据无关？
+**EN:** RL circuit: R = 100 Ω, L = 1000 mH, V₀ = 9 V; the switch is closed at t = 0; ambient 63 °C, coil mass 5 g. Find I_L at t = 2τ. Which data are irrelevant?
+**ZH:** RL 电路：R = 100 Ω，L = 1000 mH，V₀ = 9 V；开关在 t = 0 闭合；环境 63 ℃，线圈质量 5 g。求 t = 2τ 时的 I_L。哪些数据无关？
 *Irrelevant vars:* ['ambient temperature (63 °C)', 'coil mass (5 g)']
 
 ### D3RL6_003-distractor_alien  [alien+distractor][surface]
-**EN:** Flux coil L = 1000 mH, mesh 100 Ω, node 9 V; ambient 63 °C, coil mass 5 g. Find coil current at t = 2τ. Which data are irrelevant?
-**ZH:** 磁通量线圈 L = 1000 mH，电阻网 100 Ω，电力节点 9 V；环境 63 ℃，线圈质量 5 g。求 t = 2τ 时的线圈电流。哪些数据无关？
+**EN:** Flux coil L = 1000 mH, mesh 100 Ω, node 9 V; the switch is closed at t = 0; ambient 63 °C, coil mass 5 g. Find coil current at t = 2τ. Which data are irrelevant?
+**ZH:** 磁通量线圈 L = 1000 mH，电阻网 100 Ω，电力节点 9 V；开关在 t = 0 闭合；环境 63 ℃，线圈质量 5 g。求 t = 2τ 时的线圈电流。哪些数据无关？
 *Irrelevant vars:* ['ambient temperature (63 °C)', 'coil mass (5 g)']
 
 ---
@@ -2892,13 +2892,13 @@ Domains: D1_linear_newton, D2_rotational, D3_RC, D3_RL
 **ZH:** 星际磁通量线圈（L = 200 mH）通过电阻网（10 Ω）在 t = 0 连接到电力节点（20 V）。(a) 求系统时间常数。(b) 求激活后两个时间常数（t = 2τ）时的线圈电流。
 
 ### D3RL8_001-distractor_familiar  [familiar+distractor]
-**EN:** RL circuit: R = 10 Ω, L = 200 mH, V₀ = 20 V; ambient 58 °C, coil mass 7 g. (a) Find τ. (b) Find I_L at t = 2τ. Which data are irrelevant?
-**ZH:** RL 电路：R = 10 Ω，L = 200 mH，V₀ = 20 V；环境 58 ℃，线圈质量 7 g。(a) 求 τ。(b) 求 t = 2τ 时的 I_L。哪些数据无关？
+**EN:** RL circuit: R = 10 Ω, L = 200 mH, V₀ = 20 V; the switch is closed at t = 0; ambient 58 °C, coil mass 7 g. (a) Find τ. (b) Find I_L at t = 2τ. Which data are irrelevant?
+**ZH:** RL 电路：R = 10 Ω，L = 200 mH，V₀ = 20 V；开关在 t = 0 闭合；环境 58 ℃，线圈质量 7 g。(a) 求 τ。(b) 求 t = 2τ 时的 I_L。哪些数据无关？
 *Irrelevant vars:* ['ambient temperature (58 °C)', 'coil mass (7 g)']
 
 ### D3RL8_001-distractor_alien  [alien+distractor][surface]
-**EN:** Flux coil L = 200 mH, mesh 10 Ω, node 20 V; ambient 58 °C, coil mass 7 g. (a) Find time constant. (b) Find coil current at t = 2τ. Which data are irrelevant?
-**ZH:** 磁通量线圈 L = 200 mH，电阻网 10 Ω，电力节点 20 V；环境 58 ℃，线圈质量 7 g。(a) 求时间常数。(b) 求 t = 2τ 时的线圈电流。哪些数据无关？
+**EN:** Flux coil L = 200 mH, mesh 10 Ω, node 20 V; the switch is closed at t = 0; ambient 58 °C, coil mass 7 g. (a) Find time constant. (b) Find coil current at t = 2τ. Which data are irrelevant?
+**ZH:** 磁通量线圈 L = 200 mH，电阻网 10 Ω，电力节点 20 V；开关在 t = 0 闭合；环境 58 ℃，线圈质量 7 g。(a) 求时间常数。(b) 求 t = 2τ 时的线圈电流。哪些数据无关？
 *Irrelevant vars:* ['ambient temperature (58 °C)', 'coil mass (7 g)']
 
 ---
@@ -2924,13 +2924,13 @@ Domains: D1_linear_newton, D2_rotational, D3_RC, D3_RL
 **ZH:** 星际磁通量线圈（L = 200 mH）通过电阻网（50 Ω）在 t = 0 连接到电力节点（12 V）。(a) 求系统时间常数。(b) 求激活后两个时间常数（t = 2τ）时的线圈电流。
 
 ### D3RL8_002-distractor_familiar  [familiar+distractor]
-**EN:** RL circuit: R = 50 Ω, L = 200 mH, V₀ = 12 V; ambient 33 °C, coil mass 19 g. (a) Find τ. (b) Find I_L at t = 2τ. Which data are irrelevant?
-**ZH:** RL 电路：R = 50 Ω，L = 200 mH，V₀ = 12 V；环境 33 ℃，线圈质量 19 g。(a) 求 τ。(b) 求 t = 2τ 时的 I_L。哪些数据无关？
+**EN:** RL circuit: R = 50 Ω, L = 200 mH, V₀ = 12 V; the switch is closed at t = 0; ambient 33 °C, coil mass 19 g. (a) Find τ. (b) Find I_L at t = 2τ. Which data are irrelevant?
+**ZH:** RL 电路：R = 50 Ω，L = 200 mH，V₀ = 12 V；开关在 t = 0 闭合；环境 33 ℃，线圈质量 19 g。(a) 求 τ。(b) 求 t = 2τ 时的 I_L。哪些数据无关？
 *Irrelevant vars:* ['ambient temperature (33 °C)', 'coil mass (19 g)']
 
 ### D3RL8_002-distractor_alien  [alien+distractor][surface]
-**EN:** Flux coil L = 200 mH, mesh 50 Ω, node 12 V; ambient 33 °C, coil mass 19 g. (a) Find time constant. (b) Find coil current at t = 2τ. Which data are irrelevant?
-**ZH:** 磁通量线圈 L = 200 mH，电阻网 50 Ω，电力节点 12 V；环境 33 ℃，线圈质量 19 g。(a) 求时间常数。(b) 求 t = 2τ 时的线圈电流。哪些数据无关？
+**EN:** Flux coil L = 200 mH, mesh 50 Ω, node 12 V; the switch is closed at t = 0; ambient 33 °C, coil mass 19 g. (a) Find time constant. (b) Find coil current at t = 2τ. Which data are irrelevant?
+**ZH:** 磁通量线圈 L = 200 mH，电阻网 50 Ω，电力节点 12 V；开关在 t = 0 闭合；环境 33 ℃，线圈质量 19 g。(a) 求时间常数。(b) 求 t = 2τ 时的线圈电流。哪些数据无关？
 *Irrelevant vars:* ['ambient temperature (33 °C)', 'coil mass (19 g)']
 
 ---
@@ -2956,13 +2956,13 @@ Domains: D1_linear_newton, D2_rotational, D3_RC, D3_RL
 **ZH:** 星际磁通量线圈（L = 1000 mH）通过电阻网（100 Ω）在 t = 0 连接到电力节点（10 V）。(a) 求系统时间常数。(b) 求激活后两个时间常数（t = 2τ）时的线圈电流。
 
 ### D3RL8_003-distractor_familiar  [familiar+distractor]
-**EN:** RL circuit: R = 100 Ω, L = 1000 mH, V₀ = 10 V; ambient 33 °C, coil mass 17 g. (a) Find τ. (b) Find I_L at t = 2τ. Which data are irrelevant?
-**ZH:** RL 电路：R = 100 Ω，L = 1000 mH，V₀ = 10 V；环境 33 ℃，线圈质量 17 g。(a) 求 τ。(b) 求 t = 2τ 时的 I_L。哪些数据无关？
+**EN:** RL circuit: R = 100 Ω, L = 1000 mH, V₀ = 10 V; the switch is closed at t = 0; ambient 33 °C, coil mass 17 g. (a) Find τ. (b) Find I_L at t = 2τ. Which data are irrelevant?
+**ZH:** RL 电路：R = 100 Ω，L = 1000 mH，V₀ = 10 V；开关在 t = 0 闭合；环境 33 ℃，线圈质量 17 g。(a) 求 τ。(b) 求 t = 2τ 时的 I_L。哪些数据无关？
 *Irrelevant vars:* ['ambient temperature (33 °C)', 'coil mass (17 g)']
 
 ### D3RL8_003-distractor_alien  [alien+distractor][surface]
-**EN:** Flux coil L = 1000 mH, mesh 100 Ω, node 10 V; ambient 33 °C, coil mass 17 g. (a) Find time constant. (b) Find coil current at t = 2τ. Which data are irrelevant?
-**ZH:** 磁通量线圈 L = 1000 mH，电阻网 100 Ω，电力节点 10 V；环境 33 ℃，线圈质量 17 g。(a) 求时间常数。(b) 求 t = 2τ 时的线圈电流。哪些数据无关？
+**EN:** Flux coil L = 1000 mH, mesh 100 Ω, node 10 V; the switch is closed at t = 0; ambient 33 °C, coil mass 17 g. (a) Find time constant. (b) Find coil current at t = 2τ. Which data are irrelevant?
+**ZH:** 磁通量线圈 L = 1000 mH，电阻网 100 Ω，电力节点 10 V；开关在 t = 0 闭合；环境 33 ℃，线圈质量 17 g。(a) 求时间常数。(b) 求 t = 2τ 时的线圈电流。哪些数据无关？
 *Irrelevant vars:* ['ambient temperature (33 °C)', 'coil mass (17 g)']
 
 ---

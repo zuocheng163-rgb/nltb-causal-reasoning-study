@@ -1,0 +1,778 @@
+﻿annotator,run_id,language,item_problem,gold_causal_chain,irrelevant_vars,model_response,dim1_object,dim2_causalvars,dim3_direction,dim4_deconfound,dim5_chain,cfs_mechanism,cfs_intervention,con,fpf,error_primary,error_secondary,notes
+A,be0d877d138494f4,en,"Two orbital rings are coupled by a frictionless conduit. A driving torque of 12 N·m is applied to Ring 2 (rear, I = 2 kg·m²), which drives Ring 1 (front, I = 4 kg·m²) through the coupling. Find the system angular acceleration and coupling torque.",Two-disc system: system α + coupling torque | α = τ / (I1+I2) ;  τ_coupling = I1 · α  [frozen gold answer: alpha = 2 rad/s^2; tau_coupling = 8 N·m],,"1. Identify the object/system under study.  
+   The system is the two coupled orbital rings, Ring 1 and Ring 2, which rotate together as one combined rotational system.
+
+2. Identify all the minimum required variables.  
+   - Applied driving torque: \( \tau_{\text{app}} = 12\ \text{N·m} \)
+   - Moment of inertia of Ring 1: \( I_1 = 4\ \text{kg·m}^2 \)
+   - Moment of inertia of Ring 2: \( I_2 = 2\ \text{kg·m}^2 \)
+   - Total moment of inertia: \( I_{\text{total}} = I_1 + I_2 \)
+   - System angular acceleration: \( \alpha \)
+   - Coupling torque: \( T_c \)
+
+3. State the causal relationship.  
+   The applied torque causes the entire coupled system to accelerate angularly:
+   \[
+   \tau_{\text{app}} = I_{\text{total}} \alpha
+   \]
+   The coupling torque is the internal torque transmitted to Ring 1 to accelerate it:
+   \[
+   T_c = I_1 \alpha
+   \]
+   For Ring 2, the net torque is the applied torque minus the coupling torque:
+   \[
+   \tau_{\text{app}} - T_c = I_2 \alpha
+   \]
+
+4. Substitute the values and compute.  
+   \[
+   I_{\text{total}} = 4 + 2 = 6\ \text{kg·m}^2
+   \]
+   \[
+   \alpha = \frac{\tau_{\text{app}}}{I_{\text{total}}} = \frac{12}{6} = 2\ \text{rad/s}^2
+   \]
+   \[
+   T_c = I_1 \alpha = 4 \times 2 = 8\ \text{N·m}
+   \]
+   Check using Ring 2:
+   \[
+   12 - T_c = I_2 \alpha \Rightarrow 12 - T_c = 2 \times 2 = 4 \Rightarrow T_c = 8\ \text{N·m}
+   \]
+
+5. Check the result for physical reasonableness.  
+   The total inertia is \(6\ \text{kg·m}^2\), so a \(12\ \text{N·m}\) torque gives \(2\ \text{rad/s}^2\). The coupling torque is \(8\ \text{N·m}\), which is less than the applied torque and exactly what is needed to accelerate the \(4\ \text{kg·m}^2\) front ring at \(2\ \text{rad/s}^2\). The remaining \(4\ \text{N·m}\) accelerates Ring 2 itself, so the torque split is physically consistent.
+
+FINAL ANSWER: system angular acceleration = 2 rad/s²; coupling torque = 8 N·m",1,2,1,1,2,2,0,,0,E0,,答案与gold一致，推理链完整；机制:说明了驱动力矩经耦合传给另一盘（环）或两者为何同角加速度
+A,b86cc835bf59742e,en,An uncharged capacitor (C = 100 μF) is connected in series with R = 2000 Ω and battery V₀ = 9 V at t = 0. (a) Find the time constant τ. (b) Find the capacitor voltage two time constants after the switch is closed (t = 2τ).,"RC two-step: find τ, then V_C at t = 2τ | τ = R·C ;  V_C(2τ) = V₀·(1−e⁻²)  [frozen gold answer: V_C_at_2tau = 7.782 V]",,"1. Identify the object/system under study:  
+The system is a series RC circuit consisting of a resistor, an initially uncharged capacitor, and a battery, with the switch closed at \(t=0\).
+
+2. Identify all the minimum required variables:  
+\(R = 2000\ \Omega\), \(C = 100\ \mu\text{F} = 100 \times 10^{-6}\ \text{F}\), \(V_0 = 9\ \text{V}\), time constant \(\tau\), time \(t\), and capacitor voltage \(V_C(t)\).
+
+3. State the causal relationship:  
+The battery voltage drives current through the resistor, charging the capacitor. The capacitor voltage rises exponentially toward the battery voltage according to  
+\[
+V_C(t) = V_0\left(1 - e^{-t/\tau}\right)
+\]
+where  
+\[
+\tau = RC.
+\]
+
+4. Substitute the values and compute:  
+\[
+\tau = RC = (2000\ \Omega)(100 \times 10^{-6}\ \text{F}) = 0.2\ \text{s}
+\]
+At \(t = 2\tau\):
+\[
+V_C(2\tau) = 9\ \text{V}\left(1 - e^{-2}\right)
+\]
+\[
+V_C = 9\ \text{V}(1 - 0.1353) = 9\ \text{V}(0.8647) = 7.78\ \text{V}
+\]
+
+5. Check the result for physical reasonableness:  
+The time constant \(0.2\ \text{s}\) is reasonable for \(R = 2000\ \Omega\) and \(C = 100\ \mu\text{F}\). After two time constants, the capacitor should reach about \(86.5\%\) of the battery voltage, so \(7.78\ \text{V}\) is less than \(9\ \text{V}\) and physically reasonable.
+
+FINAL ANSWER: τ = 0.2 s; V_C = 7.78 V",1,2,1,1,2,1,0,,0,E0,,答案与gold一致，推理链完整；机制:只说电压源驱动电流给电容充电，未连到电荷积累使电压上升
+A,6b33c15106928adc,en,"Gear A (I = 5 kg·m², mesh friction coefficient μ_g = 0.03, pitch circle diameter 160 mm) applies 10 N·m to gear B (I = 1 kg·m²) on frictionless axles. Find reaction torque on A and each gear's angular acceleration. Which data are irrelevant?",Rotational Newton's 3rd: action–reaction torques + per-body α | τ_reaction = τ_action ;  α_each = τ / I_each  [frozen gold answer: tau_reaction = 10 N·m; alpha_A = 2 rad/s^2; alpha_B = 10 rad/s^2],,"1. Identify the object/system under study:  
+   Gear A and gear B, each treated as a rotating rigid body about its own axle.
+
+2. Identify all the minimum required variables:  
+   - \(I_A = 5\ \text{kg·m}^2\)  
+   - \(I_B = 1\ \text{kg·m}^2\)  
+   - Torque applied by A on B: \(\tau_B = +10\ \text{N·m}\)  
+   - Reaction torque on A: \(\tau_A = -10\ \text{N·m}\)  
+   - Angular accelerations: \(\alpha_A, \alpha_B\)  
+   Irrelevant data: mesh friction coefficient \(\mu_g = 0.03\) and pitch circle diameter \(160\ \text{mm}\).
+
+3. State the causal relationship:  
+   Torque causes angular acceleration: \(\tau = I\alpha\). The torque applied to gear B causes its angular acceleration, and the equal-and-opposite reaction torque on gear A causes gear A’s angular acceleration.
+
+4. Substitute the values and compute:  
+   \[
+   \tau_A = -10\ \text{N·m}
+   \]
+   \[
+   \alpha_A = \frac{\tau_A}{I_A} = \frac{-10}{5} = -2\ \text{rad/s}^2
+   \]
+   \[
+   \alpha_B = \frac{\tau_B}{I_B} = \frac{10}{1} = 10\ \text{rad/s}^2
+   \]
+
+5. Check the result for physical reasonableness:  
+   The units are correct: \(\text{N·m} / \text{kg·m}^2 = \text{rad/s}^2\). Gear B has smaller inertia, so it accelerates more than gear A. The reaction torque is equal in magnitude and opposite in direction to the applied torque. The friction coefficient and pitch diameter are irrelevant because the transmitted torque is already specified.
+
+FINAL ANSWER: reaction torque on A = -10 N·m; angular acceleration of A = -2 rad/s²; angular acceleration of B = 10 rad/s²; irrelevant data = mesh friction coefficient μ_g and pitch circle diameter 160 mm",1,2,1,1,2,1,0,,0,E0,,答案与gold一致，推理链完整；机制:与gold一致（负号表示反向）；只用作用-反作用和τ=Iα，未说明啮合传递；题目假设本身存疑
+A,1cb76411bcdae393,en,"Flux coil L = 200 mH, mesh 50 Ω, node 12 V; ambient 33 °C, coil mass 19 g. (a) Find time constant. (b) Find coil current at t = 2τ. Which data are irrelevant?","RL two-step: find τ, then I_L at t = 2τ | τ = L/R ;  I_L(2τ) = (V₀/R)·(1−e⁻²)  [frozen gold answer: I_L_at_2tau = 207.52 mA]",,"1. Identify the object/system under study.  
+The system is a series RL circuit: a flux coil/inductor with inductance \(L\), a resistor with resistance \(R\), and a 12 V DC source.
+
+2. Identify all the minimum required variables.  
+Required: \(L = 200 \text{ mH} = 0.2 \text{ H}\), \(R = 50 \ \Omega\), \(V = 12 \text{ V}\), and \(t = 2\tau\).  
+Irrelevant: ambient temperature \(33^\circ\text{C}\), coil mass \(19 \text{ g}\).
+
+3. State the causal relationship.  
+The applied voltage causes current to flow. The resistance and inductance determine the time constant \(\tau = L/R\). For a step voltage applied to an initially unenergized RL circuit, the current is  
+\[
+i(t) = \frac{V}{R}\left(1 - e^{-t/\tau}\right).
+\]
+
+4. Substitute the values and compute.  
+\[
+\tau = \frac{L}{R} = \frac{0.2}{50} = 0.004 \text{ s} = 4 \text{ ms}.
+\]
+At \(t = 2\tau\):
+\[
+i(2\tau) = \frac{12}{50}\left(1 - e^{-2}\right)
+= 0.24(1 - 0.135335)
+= 0.2075 \text{ A}.
+\]
+So,
+\[
+i(2\tau) \approx 207.5 \text{ mA}.
+\]
+
+5. Check the result for physical reasonableness.  
+The final steady-state current would be \(V/R = 12/50 = 0.24 \text{ A}\). At \(t = 2\tau\), the current is about \(86.5\%\) of the final value, giving \(0.2075 \text{ A}\), which is physically reasonable. The ambient temperature and coil mass do not affect the electrical time constant or current transient.
+
+FINAL ANSWER: τ = 4 ms; I(2τ) = 207.5 mA; irrelevant: ambient = 33 °C, coil mass = 19 g",1,2,1,1,2,1,0,,0,E0,,答案与gold一致，推理链完整；机制:只说电压引起电流、R与L决定τ
+A,73949b905636b812,en,"Two spacecraft modules in frictionless space are pushed together. A thruster applies 14 N to Module 2 (rear, 3 kg) from behind, pushing it into Module 1 (front, 4 kg), which is docked with it. Find the system acceleration and the docking contact force.",Two-body system: system acceleration + contact force | a = F / (m1+m2) ;  F_contact = m1 · a  [frozen gold answer: a = 2 m/s^2; F_contact = 8 N],,"1. Identify the object/system under study.  
+   To find the system acceleration, we treat both modules together as a single system. To find the docking contact force, we analyze Module 1 (or Module 2) individually, isolating the internal force between them.
+
+2. Identify all the minimum required variables.  
+   - Applied thruster force: \( F = 14 \, \text{N} \)  
+   - Mass of Module 1 (front): \( m_1 = 4 \, \text{kg} \)  
+   - Mass of Module 2 (rear): \( m_2 = 3 \, \text{kg} \)  
+   - Total mass: \( M = m_1 + m_2 = 7 \, \text{kg} \)  
+   - System acceleration: \( a \)  
+   - Docking contact force between modules: \( F_{\text{contact}} \)
+
+3. State the causal relationship (which quantity causes which).  
+   - Newton's second law for the whole system: The net external force \( F \) causes the system to accelerate: \( F = M a \).  
+   - Newton's second law for Module 1: The only horizontal force on Module 1 is the contact force from Module 2, causing its acceleration: \( F_{\text{contact}} = m_1 a \).  
+   (Equivalent check via Module 2: \( F - F_{\text{contact}} = m_2 a \).)
+
+4. Substitute the values and compute.  
+   - System acceleration: \( a = \frac{F}{M} = \frac{14 \, \text{N}}{7 \, \text{kg}} = 2 \, \text{m/s}^2 \).  
+   - Contact force: \( F_{\text{contact}} = m_1 a = 4 \, \text{kg} \times 2 \, \text{m/s}^2 = 8 \, \text{N} \).  
+   Verification with Module 2: \( 14 \, \text{N} - 8 \, \text{N} = 6 \, \text{N} \) and \( m_2 a = 3 \times 2 = 6 \, \text{N} \), consistent.
+
+5. Check the result for physical reasonableness.  
+   - The acceleration \( 2 \, \text{m/s}^2 \) for a 14 N force on 7 kg total mass is correct.  
+   - The contact force (8 N) is less than the applied force (14 N), matching the expectation that part of the thrust accelerates the rear module.  
+   - Both modules share the same acceleration, and their individual net forces yield consistent equations.
+
+FINAL ANSWER: a = 2 m/s^2; F_contact = 8 N",1,2,1,1,2,2,0,,0,E0,,答案与gold一致，推理链完整；机制:说明模块1的加速度来自模块2施加的接触力
+A,08111fc21728a1c0,en,A biopulse cell (100 μF) is connected through conduit (2000 Ω) to energy core (6 V) at t = 0. (a) Find the system time constant. (b) Find the stored voltage two time constants after activation (t = 2τ).,"RC two-step: find τ, then V_C at t = 2τ | τ = R·C ;  V_C(2τ) = V₀·(1−e⁻²)  [frozen gold answer: V_C_at_2tau = 5.188 V]",,"1. Identify the object/system under study:  
+A series RC charging circuit consisting of a 100 μF capacitor connected through a 2000 Ω resistor to a 6 V DC energy source at t = 0.
+
+2. Identify all the minimum required variables:  
+R = 2000 Ω  
+C = 100 μF = 100 × 10⁻⁶ F  
+E = 6 V  
+τ = time constant  
+v_C(t) = capacitor voltage at time t  
+
+3. State the causal relationship:  
+The DC voltage source drives charge through the resistor onto the capacitor. The capacitor voltage rises exponentially toward the source voltage:  
+v_C(t) = E(1 − e^(−t/τ))  
+where τ = RC.
+
+4. Substitute the values and compute:  
+τ = RC = (2000 Ω)(100 × 10⁻⁶ F) = 0.2 s  
+At t = 2τ:  
+v_C(2τ) = 6 V × (1 − e^(−2))  
+= 6 × (1 − 0.1353)  
+= 5.188 V ≈ 5.19 V
+
+5. Check the result for physical reasonableness:  
+After two time constants, an RC circuit charges to about 86.5% of the source voltage.  
+86.5% of 6 V is approximately 5.19 V, which is less than 6 V, so the result is physically reasonable.
+
+FINAL ANSWER: τ = 0.2 s; V_c(2τ) = 5.19 V",1,2,1,1,2,1,0,,0,E0,,答案与gold一致，推理链完整；机制:只说电压源驱动电荷到电容，电压按公式上升
+A,a6649388aa39d79e,en,"Flux coil L = 200 mH, mesh 10 Ω, node 20 V; ambient 58 °C, coil mass 7 g. (a) Find time constant. (b) Find coil current at t = 2τ. Which data are irrelevant?","RL two-step: find τ, then I_L at t = 2τ | τ = L/R ;  I_L(2τ) = (V₀/R)·(1−e⁻²)  [frozen gold answer: I_L_at_2tau = 1729.33 mA]",,"1. Identify the object/system under study:  
+   A series RL circuit consisting of the flux coil (inductor, \(L = 200\text{ mH}\)) and mesh resistance (\(R = 10\,\Omega\)) connected to a \(20\text{ V}\) DC node.
+
+2. Identify all the minimum required variables:  
+   \(L = 200\text{ mH} = 0.200\text{ H}\), \(R = 10\,\Omega\), \(V = 20\text{ V}\).  
+   Unknowns: time constant \(\tau\), coil current \(I(t)\) at \(t = 2\tau\).  
+   Irrelevant data: ambient \(58^\circ\text{C}\), coil mass \(7\text{ g}\).
+
+3. State the causal relationship:  
+   The applied DC voltage drives current through the RL circuit. The inductance opposes the change in current, causing an exponential rise.  
+   \[
+   \tau = \frac{L}{R}
+   \]
+   \[
+   I(t) = \frac{V}{R}\left(1 - e^{-t/\tau}\right)
+   \]
+
+4. Substitute the values and compute:  
+   \[
+   \tau = \frac{0.200\text{ H}}{10\,\Omega} = 0.020\text{ s} = 20\text{ ms}
+   \]
+   At \(t = 2\tau\):
+   \[
+   I(2\tau) = \frac{20\text{ V}}{10\,\Omega}\left(1 - e^{-2}\right)
+   = 2\text{ A}\left(1 - 0.1353\right)
+   = 2\text{ A} \times 0.8647
+   = 1.73\text{ A}
+   \]
+
+5. Check the result for physical reasonableness:  
+   The steady-state current is \(V/R = 2\text{ A}\). At \(t = 2\tau\), the current is about \(86.5\%\) of the final value, which is physically consistent with RL transient behavior. Ambient temperature and coil mass are irrelevant to this electrical calculation.
+
+FINAL ANSWER: τ = 20 ms; I(2τ) = 1.73 A; irrelevant = ambient 58 °C, coil mass 7 g",1,2,1,1,2,2,0,,0,E0,,答案与gold一致，推理链完整；机制:明确说明电感阻碍电流变化，使电流指数上升
+A,3a82c58c1cbcbf92,en,An uncharged capacitor (C = 10 μF) is connected in series with R = 2000 Ω and battery V₀ = 6 V at t = 0. (a) Find the time constant τ. (b) Find the capacitor voltage two time constants after the switch is closed (t = 2τ).,"RC two-step: find τ, then V_C at t = 2τ | τ = R·C ;  V_C(2τ) = V₀·(1−e⁻²)  [frozen gold answer: V_C_at_2tau = 5.188 V]",,"1. Identify the object/system under study:  
+A series RC charging circuit consisting of a battery, resistor, and initially uncharged capacitor.
+
+2. Identify all the minimum required variables:  
+R = 2000 Ω, C = 10 μF = 10 × 10⁻⁶ F, V₀ = 6 V, time constant τ, capacitor voltage V_C(t), time t.
+
+3. State the causal relationship:  
+Closing the switch causes current to flow through the resistor, which deposits charge on the capacitor. The capacitor voltage increases according to  
+V_C(t) = V₀(1 − e^(−t/τ)), where τ = RC.
+
+4. Substitute the values and compute:  
+τ = RC = (2000 Ω)(10 × 10⁻⁶ F) = 0.020 s  
+At t = 2τ:  
+V_C(2τ) = 6 V × (1 − e^(−2)) = 6 V × 0.8647 = 5.19 V
+
+5. Check the result for physical reasonableness:  
+After one time constant, the capacitor voltage is about 63% of 6 V ≈ 3.79 V. After two time constants, it reaches about 86.5% ≈ 5.19 V, still below the battery voltage and approaching 6 V asymptotically, which is physically reasonable.
+
+FINAL ANSWER: τ = 0.02 s; V_C(2τ) = 5.19 V",1,2,1,1,2,2,0,,0,E0,,答案与gold一致，推理链完整；机制:说明电流使电荷沉积到电容上，电压随之上升
+A,1e83b4abbc8de506,en,"RC circuit: C = 100 μF, R = 2000 Ω, V₀ = 9 V, ambient 15 °C, capacitor mass 19 g. (a) Find τ. (b) Find V_C at t = 2τ. Which data are irrelevant?","RC two-step: find τ, then V_C at t = 2τ | τ = R·C ;  V_C(2τ) = V₀·(1−e⁻²)  [frozen gold answer: V_C_at_2tau = 7.782 V]",,"1. **Identify the object/system under study**  
+   A series RC circuit: a 100 μF capacitor charging through a 2000 Ω resistor from a 9.0 V DC source, assuming the capacitor is initially uncharged.
+
+2. **Identify all the minimum required variables**  
+   - \(C = 100\ \mu\text{F} = 100 \times 10^{-6}\ \text{F}\)  
+   - \(R = 2000\ \Omega\)  
+   - \(V_0 = 9\ \text{V}\)  
+   - \(t = 2\tau\)  
+   - Unknowns: \(\tau\), \(V_C\)  
+   - Irrelevant data: ambient \(15^\circ\text{C}\), capacitor mass \(19\ \text{g}\)
+
+3. **State the causal relationship**  
+   The time constant is \(\tau = RC\). For a charging capacitor,  
+   \[
+   V_C(t) = V_0\left(1 - e^{-t/\tau}\right).
+   \]  
+   The source voltage \(V_0\) drives charge through the resistor onto the capacitor, causing \(V_C\) to rise toward \(V_0\).
+
+4. **Substitute the values and compute**  
+   \[
+   \tau = RC = (2000\ \Omega)(100 \times 10^{-6}\ \text{F}) = 0.2\ \text{s}
+   \]  
+   At \(t = 2\tau\):
+   \[
+   V_C = 9\ \text{V}\left(1 - e^{-2}\right)
+   = 9\ \text{V}(1 - 0.1353)
+   = 9\ \text{V}(0.8647)
+   \approx 7.78\ \text{V}
+   \]
+
+5. **Check the result for physical reasonableness**  
+   At \(t = 2\tau\), a charging capacitor reaches about \(1 - e^{-2} \approx 86.5\%\) of the source voltage. Here \(86.5\%\) of \(9\ \text{V}\) is \(7.78\ \text{V}\), which is below \(9\ \text{V}\), so the result is physically reasonable. Ambient temperature and capacitor mass do not affect ideal RC circuit behavior.
+
+FINAL ANSWER: τ = 0.2 s; V_C = 7.78 V; irrelevant data = ambient 15 °C, capacitor mass 19 g",1,2,1,1,2,2,0,,0,E0,,答案与gold一致，推理链完整；机制:说明电荷被驱动到电容上，使电压上升
+A,7a7442cc0b57f97b,en,"Two discs are coupled on a common frictionless shaft. A driving torque of 35 N·m is applied to Disc 2 (rear, I = 4 kg·m²), which drives Disc 1 (front, I = 3 kg·m²) through the coupling. Find the system angular acceleration and the coupling torque between the discs.",Two-disc system: system α + coupling torque | α = τ / (I1+I2) ;  τ_coupling = I1 · α  [frozen gold answer: alpha = 5 rad/s^2; tau_coupling = 15 N·m],,"1. Identify the object/system under study:  
+   The system is the two coupled discs rotating together on a common frictionless shaft. To find the angular acceleration, we treat both discs as one combined rotating system. To find the coupling torque, we analyze the front disc separately.
+
+2. Identify all the minimum required variables:  
+   - \(I_1 = 3 \, \text{kg·m}^2\) (front disc)  
+   - \(I_2 = 4 \, \text{kg·m}^2\) (rear disc)  
+   - \(\tau_{\text{app}} = 35 \, \text{N·m}\) (applied driving torque)  
+   - \(\alpha\) (system angular acceleration)  
+   - \(\tau_c\) (coupling torque between discs)
+
+3. State the causal relationship:  
+   The applied torque accelerates the total inertia of the coupled system:  
+   \[
+   \tau_{\text{app}} = (I_1 + I_2)\alpha
+   \]
+   The coupling torque is the torque transmitted to the front disc, causing its angular acceleration:  
+   \[
+   \tau_c = I_1 \alpha
+   \]
+
+4. Substitute the values and compute:  
+   \[
+   \alpha = \frac{\tau_{\text{app}}}{I_1 + I_2} = \frac{35}{3 + 4} = \frac{35}{7} = 5 \, \text{rad/s}^2
+   \]
+   \[
+   \tau_c = I_1 \alpha = 3 \times 5 = 15 \, \text{N·m}
+   \]
+
+5. Check the result for physical reasonableness:  
+   The rear disc requires \(I_2 \alpha = 4 \times 5 = 20 \, \text{N·m}\) of net torque. The applied torque is \(35 \, \text{N·m}\), so the coupling torque must oppose the applied torque with \(35 - 20 = 15 \, \text{N·m}\), which matches the computed coupling torque. The values are consistent.
+
+FINAL ANSWER: system angular acceleration = 5 rad/s²; coupling torque = 15 N·m",1,2,1,1,2,2,0,,0,E0,,答案与gold一致，推理链完整；机制:说明了驱动力矩经耦合传给另一盘（环）或两者为何同角加速度
+A,f36f18dc56aced23,en,A stellar flux coil (L = 200 mH) is connected through mesh (10 Ω) to power node (20 V) at t = 0. (a) Find the system time constant. (b) Find the coil current two time constants after activation (t = 2τ).,"RL two-step: find τ, then I_L at t = 2τ | τ = L/R ;  I_L(2τ) = (V₀/R)·(1−e⁻²)  [frozen gold answer: I_L_at_2tau = 1729.33 mA]",,"1. Identify the object/system under study.  
+   The system is a series RL circuit: an inductor (stellar flux coil) with inductance \(L\) connected in series with a resistor (mesh) \(R\) and a DC voltage source (power node) \(V\).
+
+2. Identify all the minimum required variables.  
+   \(L = 200\ \text{mH} = 0.200\ \text{H}\), \(R = 10\ \Omega\), \(V = 20\ \text{V}\), time constant \(\tau\), time \(t = 2\tau\), coil current \(I(t)\).
+
+3. State the causal relationship.  
+   The applied voltage drives current through the series RL circuit. The inductor opposes sudden changes in current, causing the current to rise exponentially toward its final steady value. The time constant is \(\tau = L/R\), and the current is  
+   \[
+   I(t) = \frac{V}{R}\left(1 - e^{-t/\tau}\right).
+   \]
+
+4. Substitute the values and compute.  
+   \[
+   \tau = \frac{L}{R} = \frac{0.200}{10} = 0.020\ \text{s}
+   \]
+   At \(t = 2\tau\):
+   \[
+   I(2\tau) = \frac{20}{10}\left(1 - e^{-2}\right)
+   = 2\left(1 - e^{-2}\right)
+   \]
+   \[
+   I(2\tau) = 2(1 - 0.1353) = 2(0.8647) = 1.729\ \text{A}
+   \]
+
+5. Check the result for physical reasonableness.  
+   The time constant \(0.020\ \text{s}\) is consistent with a 200 mH inductor and 10 Ω resistor. After two time constants, an RL circuit reaches about 86.5% of its final current. The final current would be \(20/10 = 2\ \text{A}\), so \(1.73\ \text{A}\) is physically reasonable.
+
+FINAL ANSWER: τ = 0.020 s; I(2τ) = 1.73 A",1,2,1,1,2,2,0,,0,E0,,答案与gold一致，推理链完整；机制:明确说明电感阻碍电流变化，使电流指数上升
+A,3efdcb47fabaefc8,en,"Two discs are coupled on a common frictionless shaft. A driving torque of 15 N·m is applied to Disc 2 (rear, I = 1 kg·m²), which drives Disc 1 (front, I = 4 kg·m²) through the coupling. Find the system angular acceleration and the coupling torque between the discs.",Two-disc system: system α + coupling torque | α = τ / (I1+I2) ;  τ_coupling = I1 · α  [frozen gold answer: alpha = 3 rad/s^2; tau_coupling = 12 N·m],,"1. Identify the object/system under study.  
+   The system is the two coupled discs rotating together on a common frictionless shaft. For the angular acceleration, treat both discs as one rigid system. For the coupling torque, analyze Disc 1 separately.
+
+2. Identify all the minimum required variables.  
+   \(T = 15\ \text{N·m}\) = applied driving torque  
+   \(I_1 = 4\ \text{kg·m}^2\) = moment of inertia of Disc 1  
+   \(I_2 = 1\ \text{kg·m}^2\) = moment of inertia of Disc 2  
+   \(\alpha\) = system angular acceleration  
+   \(\tau_c\) = coupling torque between the discs
+
+3. State the causal relationship.  
+   The applied torque \(T\) causes the combined system to accelerate angularly:
+   \[
+   T = (I_1 + I_2)\alpha
+   \]
+   The angular acceleration of Disc 1 is caused by the coupling torque:
+   \[
+   \tau_c = I_1 \alpha
+   \]
+
+4. Substitute the values and compute.  
+   \[
+   \alpha = \frac{T}{I_1 + I_2} = \frac{15}{4 + 1} = 3\ \text{rad/s}^2
+   \]
+   \[
+   \tau_c = I_1 \alpha = 4 \times 3 = 12\ \text{N·m}
+   \]
+
+5. Check the result for physical reasonableness.  
+   For Disc 2, the net torque is \(15 - 12 = 3\ \text{N·m}\), which equals \(I_2\alpha = 1 \times 3 = 3\ \text{N·m}\). The total torque balances, and the coupling torque is larger than the rear disc’s net torque because the front disc has greater inertia. The result is physically consistent.
+
+FINAL ANSWER: system angular acceleration = 3 rad/s²; coupling torque = 12 N·m",1,2,1,1,2,1,0,,0,E0,,答案与gold一致，推理链完整；机制:只说力矩导致角加速度，未说明传递机制
+A,69050827a741c0d3,en,"An RL circuit has R = 50 Ω, L = 200 mH, and battery V₀ = 12 V. The switch is closed at t = 0. (a) Find the time constant τ. (b) Find the inductor current two time constants after the switch is closed (t = 2τ).","RL two-step: find τ, then I_L at t = 2τ | τ = L/R ;  I_L(2τ) = (V₀/R)·(1−e⁻²)  [frozen gold answer: I_L_at_2tau = 207.52 mA]",,"1. Identify the object/system under study:  
+   A series RL circuit with a resistor, inductor, and battery, with the switch closed at \(t=0\).
+
+2. Identify all the minimum required variables:  
+   \(R = 50\ \Omega\), \(L = 200\ \text{mH} = 0.200\ \text{H}\), \(V_0 = 12\ \text{V}\), time constant \(\tau\), inductor current \(I_L(t)\).
+
+3. State the causal relationship:  
+   The battery voltage drives current through the RL circuit. The inductor opposes sudden changes in current, causing the current to rise exponentially from zero toward its final steady value \(V_0/R\).  
+   \[
+   \tau = \frac{L}{R}
+   \]
+   \[
+   I_L(t) = \frac{V_0}{R}\left(1 - e^{-t/\tau}\right)
+   \]
+
+4. Substitute the values and compute:  
+   \[
+   \tau = \frac{0.200}{50} = 0.004\ \text{s} = 4\ \text{ms}
+   \]
+   At \(t = 2\tau\):
+   \[
+   I_L(2\tau) = \frac{12}{50}\left(1 - e^{-2}\right)
+   \]
+   \[
+   I_L(2\tau) = 0.24\left(1 - 0.1353\right) = 0.24(0.8647) = 0.2075\ \text{A}
+   \]
+   \[
+   I_L(2\tau) \approx 0.208\ \text{A}
+   \]
+
+5. Check the result for physical reasonableness:  
+   The time constant \(4\ \text{ms}\) is reasonable for \(L = 200\ \text{mH}\) and \(R = 50\ \Omega\). At \(t = 2\tau\), the current should be about \(86.5\%\) of its final value \(0.24\ \text{A}\), which gives approximately \(0.208\ \text{A}\). This is physically reasonable.
+
+FINAL ANSWER: τ = 4 ms; I_L(2τ) = 0.208 A",1,2,1,1,2,2,0,,0,E0,,答案与gold一致，推理链完整；机制:明确说明电感阻碍电流变化，使电流指数上升
+A,1c728edf308d65cd,en,"Two discs (shaft torsional spring constant k_t = 300 N·m/rad, coupling surface friction coefficient μ_k = 0.04) are coupled on a common frictionless shaft. A driving torque of 35 N·m is applied to Disc 2 (rear, I = 4 kg·m²), which drives Disc 1 (front, I = 3 kg·m²) through the coupling. Find system α and coupling torque. Which data are irrelevant?",Two-disc system: system α + coupling torque | α = τ / (I1+I2) ;  τ_coupling = I1 · α  [frozen gold answer: alpha = 5 rad/s^2; tau_coupling = 15 N·m],,"1. **Identify the object/system under study**  
+   The system is the two coupled discs rotating together as one rigid body. To find the coupling torque, Disc 1 is then considered separately.
+
+2. **Identify all the minimum required variables**  
+   - \(I_1 = 3\ \text{kg·m}^2\)  
+   - \(I_2 = 4\ \text{kg·m}^2\)  
+   - \(T = 35\ \text{N·m}\)  
+   - Unknowns: system angular acceleration \(\alpha\), coupling torque \(\tau_c\)
+
+3. **State the causal relationship**  
+   The applied torque causes the whole coupled system to accelerate rotationally:
+   \[
+   T = (I_1 + I_2)\alpha
+   \]
+   The coupling torque acting on Disc 1 is what accelerates Disc 1:
+   \[
+   \tau_c = I_1 \alpha
+   \]
+
+4. **Substitute the values and compute**  
+   \[
+   I_{\text{total}} = 3 + 4 = 7\ \text{kg·m}^2
+   \]
+   \[
+   \alpha = \frac{T}{I_{\text{total}}} = \frac{35}{7} = 5\ \text{rad/s}^2
+   \]
+   \[
+   \tau_c = I_1 \alpha = 3 \times 5 = 15\ \text{N·m}
+   \]
+
+5. **Check the result for physical reasonableness**  
+   For Disc 2: \(T - \tau_c = 35 - 15 = 20\ \text{N·m}\), and \(I_2\alpha = 4 \times 5 = 20\ \text{N·m}\), so the torque balance is consistent.  
+   The given data \(k_t = 300\ \text{N·m/rad}\) and \(\mu_k = 0.04\) are irrelevant because no twist angle, slip condition, normal force, or friction radius is needed under the rigid-coupled/no-slip assumption.
+
+FINAL ANSWER: system α = 5 rad/s²; coupling torque = 15 N·m; irrelevant data = k_t, μ_k",1,2,1,1,2,1,0,,0,E0,,答案与gold一致，推理链完整；机制:只说力矩导致角加速度，未说明传递机制
+A,66be485bb274ddb4,en,"Two discs (shaft torsional spring constant k_t = 150 N·m/rad, coupling surface friction coefficient μ_k = 0.08) are coupled on a common frictionless shaft. A driving torque of 12 N·m is applied to Disc 2 (rear, I = 2 kg·m²), which drives Disc 1 (front, I = 4 kg·m²) through the coupling. Find system α and coupling torque. Which data are irrelevant?",Two-disc system: system α + coupling torque | α = τ / (I1+I2) ;  τ_coupling = I1 · α  [frozen gold answer: alpha = 2 rad/s^2; tau_coupling = 8 N·m],,"1. The system is the two coupled discs treated as one rotating system; the coupling is assumed not to slip, so both discs have the same angular acceleration \(\alpha\).
+
+2. Minimum required variables:  
+   - Driving torque \(\tau = 12\ \text{N·m}\)  
+   - Moment of inertia of Disc 1 \(I_1 = 4\ \text{kg·m}^2\)  
+   - Moment of inertia of Disc 2 \(I_2 = 2\ \text{kg·m}^2\)  
+   - Unknowns: system angular acceleration \(\alpha\) and coupling torque \(T_c\)  
+   - Irrelevant data: \(k_t = 150\ \text{N·m/rad}\) and \(\mu_k = 0.08\)
+
+3. Causal relationship:  
+   The applied external torque accelerates the total system:  
+   \[
+   \tau = (I_1 + I_2)\alpha
+   \]
+   The coupling torque is the internal torque needed to accelerate Disc 1:  
+   \[
+   T_c = I_1\alpha
+   \]
+
+4. Substitute and compute:  
+   \[
+   I_{\text{total}} = 4 + 2 = 6\ \text{kg·m}^2
+   \]
+   \[
+   \alpha = \frac{12}{6} = 2\ \text{rad/s}^2
+   \]
+   \[
+   T_c = I_1\alpha = 4 \times 2 = 8\ \text{N·m}
+   \]
+
+5. Check:  
+   For Disc 2, the net torque is \(\tau - T_c = 12 - 8 = 4\ \text{N·m}\), which equals \(I_2\alpha = 2 \times 2 = 4\ \text{N·m}\). The coupling torque is less than the applied torque, and the units are correct.
+
+FINAL ANSWER: α = 2 rad/s²; T_coupling = 8 N·m; irrelevant data = k_t, μ_k",1,2,1,1,2,2,0,,0,E0,,答案与gold一致，推理链完整；机制:说明了驱动力矩经耦合传给另一盘（环）或两者为何同角加速度
+A,00185514c8f004e5,en,"Biopulse system: 100 μF cell, 2000 Ω conduit, 6 V core, ambient 38 °C, cell mass 14 g. (a) Find time constant. (b) Find stored voltage at t = 2τ. Which data are irrelevant?","RC two-step: find τ, then V_C at t = 2τ | τ = R·C ;  V_C(2τ) = V₀·(1−e⁻²)  [frozen gold answer: V_C_at_2tau = 5.188 V]",,"1. Identify the object/system under study.  
+The system is an RC circuit consisting of a 100 μF capacitor (cell) and a 2000 Ω resistor (conduit), connected to a 6 V source (core), with the capacitor initially uncharged.
+
+2. Identify all the minimum required variables.  
+- Resistance: R = 2000 Ω  
+- Capacitance: C = 100 μF = 1.00 × 10⁻⁴ F  
+- Source voltage: V₀ = 6 V  
+- Time of interest: t = 2τ  
+
+3. State the causal relationship.  
+The time constant is caused by the resistance and capacitance:  
+τ = RC  
+The capacitor voltage during charging is caused by the source voltage and follows:  
+V_C(t) = V₀(1 − e^(−t/τ))  
+At t = 2τ:  
+V_C(2τ) = V₀(1 − e^(−2))
+
+4. Substitute the values and compute.  
+τ = (2000 Ω)(1.00 × 10⁻⁴ F) = 0.20 s  
+V_C(2τ) = 6 V × (1 − e^(−2)) = 6 V × (1 − 0.135335) = 5.19 V  
+
+5. Check the result for physical reasonableness.  
+An RC time constant of 0.20 s is reasonable for 100 μF and 2000 Ω. After two time constants, a charging capacitor reaches about 86.5% of the source voltage, so 5.19 V is physically reasonable. The ambient temperature 38 °C and cell mass 14 g are irrelevant to this ideal RC model.
+
+FINAL ANSWER: τ = 0.20 s; V(2τ) = 5.19 V; irrelevant data = ambient 38 °C, cell mass 14 g",1,2,1,1,2,1,0,,0,E0,,答案与gold一致，推理链完整；机制:只用“由…引起”指明依赖关系，无物理过程
+A,eb5fbe58e03bccea,en,A stellar flux coil (L = 1000 mH) is connected through mesh (100 Ω) to power node (10 V) at t = 0. (a) Find the system time constant. (b) Find the coil current two time constants after activation (t = 2τ).,"RL two-step: find τ, then I_L at t = 2τ | τ = L/R ;  I_L(2τ) = (V₀/R)·(1−e⁻²)  [frozen gold answer: I_L_at_2tau = 86.466 mA]",,"Step 1: Identify the object/system under study.  
+The system is a series RL circuit: a stellar flux coil (inductor) connected through a mesh (resistor) to a DC power node.
+
+Step 2: Identify all the minimum required variables.  
+- Inductance: L = 1000 mH = 1 H  
+- Resistance: R = 100 Ω  
+- Supply voltage: V = 10 V  
+- Time constant: τ  
+- Coil current: I(t)
+
+Step 3: State the causal relationship.  
+The applied DC voltage drives current through the resistor and inductor. The inductor opposes sudden current changes, causing an exponential current rise.  
+Time constant: τ = L/R  
+Coil current: I(t) = (V/R)(1 − e^(−t/τ))
+
+Step 4: Substitute the values and compute.  
+(a) τ = L/R = 1 H / 100 Ω = 0.01 s = 10 ms  
+(b) At t = 2τ:  
+I(2τ) = (10 V / 100 Ω)(1 − e^(−2))  
+I(2τ) = 0.1 A × (1 − 0.135335)  
+I(2τ) = 0.1 A × 0.864665 = 0.0864665 A = 86.47 mA
+
+Step 5: Check the result for physical reasonableness.  
+The final steady-state current would be V/R = 0.1 A = 100 mA. After two time constants, an RL circuit reaches about 86.5% of the final current, so 86.47 mA is physically reasonable.
+
+FINAL ANSWER: τ = 10 ms; I(2τ) = 86.47 mA",1,2,1,1,2,2,0,,0,E0,,答案与gold一致，推理链完整；机制:明确说明电感阻碍电流变化，使电流指数上升
+A,9854d30bec469d67,en,A 3 kg car with engine power P = 440 W and fuel load 42 kg accelerates from 6 m/s to 10 m/s in 2 s on a frictionless track. Find the net force. Which data are irrelevant?,Kinematics → net force (two-step) | a = Δv / Δt ;  F = m · a  [frozen gold answer: F = 6 N],,"1. **Identify the object/system under study:**  
+   The system is the 3 kg car itself, not including the 42 kg fuel load. The fuel load is a separate load carried by the car.
+
+2. **Identify all the minimum required variables:**  
+   Car mass \(m = 3 \, \text{kg}\)  
+   Initial velocity \(v_i = 6 \, \text{m/s}\)  
+   Final velocity \(v_f = 10 \, \text{m/s}\)  
+   Time interval \(t = 2 \, \text{s}\)
+
+3. **State the causal relationship:**  
+   Net force causes acceleration, given by Newton’s second law:  
+   \[
+   F_{\text{net}} = m a
+   \]
+   where  
+   \[
+   a = \frac{v_f - v_i}{t}
+   \]
+
+4. **Substitute the values and compute:**  
+   \[
+   a = \frac{10 \, \text{m/s} - 6 \, \text{m/s}}{2 \, \text{s}} = \frac{4}{2} = 2 \, \text{m/s}^2
+   \]
+   \[
+   F_{\text{net}} = 3 \, \text{kg} \times 2 \, \text{m/s}^2 = 6 \, \text{N}
+   \]
+
+5. **Check the result for physical reasonableness:**  
+   A 6 N net force is reasonable for a 3 kg object accelerating at \(2 \, \text{m/s}^2\). The engine power, fuel load, and frictionless-track condition are not needed to find the net force on the car.
+
+FINAL ANSWER: net force = 6 N; irrelevant data = engine power P = 440 W; fuel load = 42 kg; frictionless track",1,2,1,1,2,1,0,,0,E0,,答案与gold一致，推理链完整；机制:与gold一致；只援引牛顿第二定律；题目把42 kg燃料排除在系统外，设定存疑
+A,1692f69ee1094e56,en,"Two discs are coupled on a common frictionless shaft. A driving torque of 12 N·m is applied to Disc 2 (rear, I = 2 kg·m²), which drives Disc 1 (front, I = 4 kg·m²) through the coupling. Find the system angular acceleration and the coupling torque between the discs.",Two-disc system: system α + coupling torque | α = τ / (I1+I2) ;  τ_coupling = I1 · α  [frozen gold answer: alpha = 2 rad/s^2; tau_coupling = 8 N·m],,"1. Identify the object/system under study:  
+   For the system angular acceleration, the object is the coupled two-disc system as a whole. For the coupling torque, isolate Disc 1.
+
+2. Identify all the minimum required variables:  
+   - \( \tau_{\text{app}} = 12 \, \text{N·m} \) (applied torque on Disc 2)  
+   - \( I_1 = 4 \, \text{kg·m}^2 \) (front disc)  
+   - \( I_2 = 2 \, \text{kg·m}^2 \) (rear disc)  
+   - \( \alpha \) = system angular acceleration  
+   - \( T_c \) = coupling torque between the discs  
+
+3. State the causal relationship:  
+   The net external torque causes angular acceleration: \( \tau_{\text{net}} = I_{\text{total}} \alpha \). Since the discs are coupled, both have the same angular acceleration \( \alpha \). The coupling torque is an internal torque and does not affect the total-system acceleration; for Disc 1, \( T_c = I_1 \alpha \).
+
+4. Substitute the values and compute:  
+   \[
+   I_{\text{total}} = I_1 + I_2 = 4 + 2 = 6 \, \text{kg·m}^2
+   \]
+   \[
+   \alpha = \frac{\tau_{\text{app}}}{I_{\text{total}}} = \frac{12}{6} = 2 \, \text{rad/s}^2
+   \]
+   \[
+   T_c = I_1 \alpha = 4 \times 2 = 8 \, \text{N·m}
+   \]
+
+5. Check the result for physical reasonableness:  
+   For Disc 2, the net torque is \( 12 - 8 = 4 \, \text{N·m} \), giving \( \alpha = 4/2 = 2 \, \text{rad/s}^2 \), consistent with the system acceleration. For Disc 1, \( 8 \, \text{N·m} \) on \( 4 \, \text{kg·m}^2 \) also gives \( 2 \, \text{rad/s}^2 \). Units and magnitudes are reasonable.
+
+FINAL ANSWER: system angular acceleration = 2 rad/s²; coupling torque = 8 N·m",1,2,1,1,2,2,0,,0,E0,,答案与gold一致，推理链完整；机制:说明了驱动力矩经耦合传给另一盘（环）或两者为何同角加速度
+A,c80ced411ec780c5,en,"Two orbital rings (conduit torsional stiffness k_t = 300 N·m/rad, coupling friction coefficient μ_k = 0.04) are coupled by a shared frictionless conduit. A driving torque of 35 N·m is applied to Ring 2 (rear, I = 4 kg·m²), which drives Ring 1 (front, I = 3 kg·m²) through the coupling. Find system α and coupling torque. Which data are irrelevant?",Two-disc system: system α + coupling torque | α = τ / (I1+I2) ;  τ_coupling = I1 · α  [frozen gold answer: alpha = 5 rad/s^2; tau_coupling = 15 N·m],,"1. **Identify the object/system under study:**  
+   The system consists of two coupled orbital rings: Ring 1 (front, \(I_1 = 3\,\text{kg·m}^2\)) and Ring 2 (rear, \(I_2 = 4\,\text{kg·m}^2\)). They are coupled so they accelerate together.
+
+2. **Identify all the minimum required variables:**  
+   - Applied driving torque: \(T = 35\,\text{N·m}\)
+   - Inertias: \(I_1 = 3\,\text{kg·m}^2\), \(I_2 = 4\,\text{kg·m}^2\)
+   - Unknowns: system angular acceleration \(\alpha\), coupling torque \(T_c\)
+
+3. **State the causal relationship:**  
+   The applied torque on Ring 2 accelerates the total coupled inertia:
+   \[
+   T = (I_1 + I_2)\alpha
+   \]
+   The coupling torque is what accelerates Ring 1:
+   \[
+   T_c = I_1 \alpha
+   \]
+   For Ring 2:
+   \[
+   T - T_c = I_2 \alpha
+   \]
+
+4. **Substitute the values and compute:**  
+   \[
+   I_{\text{total}} = 3 + 4 = 7\,\text{kg·m}^2
+   \]
+   \[
+   \alpha = \frac{35}{7} = 5\,\text{rad/s}^2
+   \]
+   \[
+   T_c = I_1 \alpha = 3 \times 5 = 15\,\text{N·m}
+   \]
+
+5. **Check the result for physical reasonableness:**  
+   The acceleration is positive and reasonable. The coupling torque \(15\,\text{N·m}\) is less than the applied torque \(35\,\text{N·m}\), and the remaining \(20\,\text{N·m}\) accelerates Ring 2 at \(20/4 = 5\,\text{rad/s}^2\), consistent with the common acceleration.  
+   Irrelevant data: \(k_t = 300\,\text{N·m/rad}\) and \(\mu_k = 0.04\).
+
+FINAL ANSWER: α = 5 rad/s²; T_coupling = 15 N·m",1,2,1,1,2,1,0,,0,E0,,答案与gold一致，推理链完整；机制:只说力矩导致角加速度，未说明传递机制
+A,0f59f38c4e80fe96,en,"Flux coil L = 100 mH, I₀ = 1500 mA, mesh 10 Ω; ambient 48 °C, coil mass 5 g. Find coil current at t = τ = 10 ms. Which data are irrelevant?",RL discharging: I_L at t = τ | I_L(τ) = I₀·e⁻¹  ≈  0.368·I₀  [frozen gold answer: I_L_at_tau = 551.819 mA],,"1. Identify the object/system under study:  
+   The flux coil (inductor) in an RL circuit with total resistance 10 Ω, after an initial current \(I_0\) is flowing.
+
+2. Identify all the minimum required variables:  
+   - Inductance \(L = 100\ \text{mH} = 0.1\ \text{H}\)  
+   - Initial current \(I_0 = 1500\ \text{mA} = 1.5\ \text{A}\)  
+   - Resistance \(R = 10\ \Omega\)  
+   - Time \(t = \tau = 10\ \text{ms} = 0.01\ \text{s}\)  
+   Irrelevant: ambient temperature 48 °C and coil mass 5 g.
+
+3. State the causal relationship:  
+   The current decays exponentially according to  
+   \[
+   I(t) = I_0 e^{-t/\tau}
+   \]
+   with time constant  
+   \[
+   \tau = \frac{L}{R}.
+   \]
+
+4. Substitute the values and compute:  
+   \[
+   \tau = \frac{0.1\ \text{H}}{10\ \Omega} = 0.01\ \text{s} = 10\ \text{ms}
+   \]
+   \[
+   I(10\ \text{ms}) = 1.5\ \text{A} \cdot e^{-10/10}
+   = 1.5\ \text{A} \cdot e^{-1}
+   \approx 0.5518\ \text{A}
+   = 551.8\ \text{mA}
+   \]
+
+5. Check the result for physical reasonableness:  
+   After one time constant, an RL current decays to about 36.8% of its initial value.  
+   \(0.368 \times 1.5\ \text{A} \approx 0.552\ \text{A}\), so the result is physically reasonable.
+
+FINAL ANSWER: coil current = 551.8 mA; irrelevant data = ambient 48 °C, coil mass 5 g",1,2,1,1,2,0,0,,0,E0,,答案与gold一致，推理链完整；机制:仅给衰减公式，未说明衰减原因（dim3属边界判定）
+A,8320541076669fa3,en,"Two orbital rings are coupled by a frictionless conduit. A driving torque of 35 N·m is applied to Ring 2 (rear, I = 4 kg·m²), which drives Ring 1 (front, I = 3 kg·m²) through the coupling. Find the system angular acceleration and coupling torque.",Two-disc system: system α + coupling torque | α = τ / (I1+I2) ;  τ_coupling = I1 · α  [frozen gold answer: alpha = 5 rad/s^2; tau_coupling = 15 N·m],,"1. Identify the object/system under study:  
+The system is the two coupled rotating rings: Ring 1 (front, \(I=3\ \text{kg·m}^2\)) and Ring 2 (rear, \(I=4\ \text{kg·m}^2\)). Ring 2 receives the external driving torque, and the coupling transmits torque to Ring 1.
+
+2. Identify all the minimum required variables:  
+- \(I_1 = 3\ \text{kg·m}^2\)  
+- \(I_2 = 4\ \text{kg·m}^2\)  
+- \(\tau_\text{drive} = 35\ \text{N·m}\)  
+- \(\alpha\) = common angular acceleration  
+- \(\tau_\text{coupling}\) = coupling torque transmitted to Ring 1  
+
+3. State the causal relationship:  
+The external driving torque on Ring 2 accelerates the entire coupled system. Since the rings are coupled, they share the same angular acceleration:
+\[
+\tau_\text{drive} = (I_1 + I_2)\alpha
+\]
+The coupling torque is the torque required to accelerate Ring 1:
+\[
+\tau_\text{coupling} = I_1\alpha
+\]
+For Ring 2, the torque balance is:
+\[
+\tau_\text{drive} - \tau_\text{coupling} = I_2\alpha
+\]
+
+4. Substitute the values and compute:  
+\[
+I_\text{total} = I_1 + I_2 = 3 + 4 = 7\ \text{kg·m}^2
+\]
+\[
+\alpha = \frac{\tau_\text{drive}}{I_\text{total}} = \frac{35}{7} = 5\ \text{rad/s}^2
+\]
+\[
+\tau_\text{coupling} = I_1\alpha = 3 \times 5 = 15\ \text{N·m}
+\]
+Check with Ring 2:
+\[
+35 - 15 = 20 = I_2\alpha = 4 \times 5
+\]
+
+5. Check the result for physical reasonableness:  
+The angular acceleration is positive, the coupling torque is less than the driving torque, and the torques on each ring balance consistently with their moments of inertia. Units are correct, so the result is physically reasonable.
+
+FINAL ANSWER: α_system = 5 rad/s²; τ_coupling = 15 N·m",1,2,1,1,2,2,0,,0,E0,,答案与gold一致，推理链完整；机制:说明了驱动力矩经耦合传给另一盘（环）或两者为何同角加速度
+A,9484bc2442b45e4a,en,A stellar flux coil (L = 200 mH) is connected through mesh (50 Ω) to power node (12 V) at t = 0. (a) Find the system time constant. (b) Find the coil current two time constants after activation (t = 2τ).,"RL two-step: find τ, then I_L at t = 2τ | τ = L/R ;  I_L(2τ) = (V₀/R)·(1−e⁻²)  [frozen gold answer: I_L_at_2tau = 207.52 mA]",,"1. Identify the object/system under study:  
+   A series RL circuit consisting of an inductor \(L = 200 \text{ mH}\), a resistor \(R = 50 \Omega\), and a DC voltage source \(V = 12 \text{ V}\) connected at \(t = 0\).
+
+2. Identify all the minimum required variables:  
+   \(L = 200 \text{ mH} = 0.200 \text{ H}\)  
+   \(R = 50 \Omega\)  
+   \(V = 12 \text{ V}\)  
+   \(\tau\) = time constant  
+   \(i(t)\) = coil current at time \(t\)
+
+3. State the causal relationship:  
+   For a series RL circuit, the time constant is  
+   \[
+   \tau = \frac{L}{R}
+   \]
+   and the current grows after switch-on according to  
+   \[
+   i(t) = \frac{V}{R}\left(1 - e^{-t/\tau}\right)
+   \]
+   The voltage source drives the current, while the inductor opposes rapid changes, causing an exponential approach to the steady-state current.
+
+4. Substitute the values and compute:  
+   \[
+   \tau = \frac{0.200}{50} = 0.004 \text{ s} = 4 \text{ ms}
+   \]
+   At \(t = 2\tau\):
+   \[
+   i(2\tau) = \frac{12}{50}\left(1 - e^{-2}\right)
+   \]
+   \[
+   i(2\tau) = 0.24\left(1 - 0.1353\right) = 0.24(0.8647) = 0.2075 \text{ A}
+   \]
+   \[
+   i(2\tau) \approx 0.208 \text{ A}
+   \]
+
+5. Check the result for physical reasonableness:  
+   The steady-state current is \(V/R = 12/50 = 0.24 \text{ A}\). After two time constants, the current should be about \(1 - e^{-2} \approx 86.5\%\) of the steady-state value, which gives approximately \(0.208 \text{ A}\). This is positive, less than the final current, and physically reasonable.
+
+FINAL ANSWER: time constant = 4 ms; coil current = 0.208 A",1,2,1,1,2,2,0,,0,E0,,答案与gold一致，推理链完整；机制:明确说明电感阻碍电流变化，使电流指数上升
+A,57b212eb3dd0419d,en,"Inductor L = 500 mH, I₀ = 240 mA, R = 50 Ω; ambient 43 °C, coil mass 17 g. Find I_L at t = τ = 10 ms. Which data are irrelevant?",RL discharging: I_L at t = τ | I_L(τ) = I₀·e⁻¹  ≈  0.368·I₀  [frozen gold answer: I_L_at_tau = 88.291 mA],,"1. Identify the object/system under study:  
+   The system is a source-free series RL circuit: an inductor with initial current \(I_0\) discharging through a resistor \(R\).
+
+2. Identify all the minimum required variables:  
+   - \(L = 500\ \text{mH} = 0.500\ \text{H}\)
+   - \(I_0 = 240\ \text{mA} = 0.240\ \text{A}\)
+   - \(R = 50\ \Omega\)
+   - \(t = 10\ \text{ms} = 0.010\ \text{s}\)
+   - Time constant: \(\tau = L/R = 10\ \text{ms}\)
+
+   Irrelevant data: ambient temperature \(43\ ^\circ\text{C}\), coil mass \(17\ \text{g}\).
+
+3. State the causal relationship:  
+   The initial inductor current \(I_0\) decays exponentially because the resistor dissipates the stored magnetic energy. The decay is governed by  
+   \[
+   I_L(t) = I_0 e^{-t/\tau}, \quad \tau = \frac{L}{R}.
+   \]
+
+4. Substitute the values and compute:  
+   \[
+   \tau = \frac{0.500}{50} = 0.010\ \text{s} = 10\ \text{ms}
+   \]
+   \[
+   I_L(10\ \text{ms}) = 240\ \text{mA} \cdot e^{-10/10}
+   = 240\ \text{mA} \cdot e^{-1}
+   = 240 \cdot 0.3679
+   \approx 88.3\ \text{mA}
+   \]
+
+5. Check the result for physical reasonableness:  
+   After one time constant, the current should be about \(36.8\%\) of its initial value:  
+   \[
+   0.368 \times 240 \approx 88.3\ \text{mA}
+   \]
+   The result is less than \(240\ \text{mA}\) and positive, which is physically reasonable for an RL decay.
+
+FINAL ANSWER: I_L = 88.3 mA; Irrelevant data = ambient 43 °C, coil mass 17 g",1,2,1,1,2,2,0,,0,E0,,答案与gold一致，推理链完整；机制:说明电阻耗散储能，导致电流指数衰减

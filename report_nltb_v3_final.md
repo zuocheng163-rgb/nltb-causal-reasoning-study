@@ -1,3 +1,5 @@
+> **Superseded.** This is the earlier long report, kept as a record. Several figures and conclusions in it were corrected later (scorer errors, item defects, truncated responses, prompt differences). Use the paper and `revision/` for current results; see `generator/CHANGELOG_defects.md`.
+
 # NLTB v3.0: Evaluating Causal Reasoning in GPT-4o, Claude Opus 4.8, and DeepSeek-v4-pro on Newton's Laws
 
 **Newton's Laws Triplet Benchmark — Version 3.0**

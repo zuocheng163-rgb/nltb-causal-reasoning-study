@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this benchmark, data, or code, please cite it as below."
+title: "NLTB: Newton's Laws Triplet Benchmark - data and code"
+type: dataset
+authors:
+  - family-names: Zuo
+    given-names: Cheng
+version: 1.0.0
+license:
+  - CC-BY-4.0
+  - MIT
+repository-code: "https://github.com/zuocheng163-rgb/nltb-causal-reasoning-study"

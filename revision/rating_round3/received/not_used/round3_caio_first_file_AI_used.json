@@ -1,0 +1,1732 @@
+{
+ "format": "nltb-round3-2",
+ "rater": "caio",
+ "started": "2026-12-29T20:50:08.462Z",
+ "saved": "2026-12-29T21:09:19.429Z",
+ "at": 285,
+ "scores": {
+  "E001": {
+   "score": 1,
+   "quote": "net force *causes* acceleration",
+   "unsure": false,
+   "notes": ""
+  },
+  "E002": {
+   "score": 1,
+   "quote": "The time constant τ of an RL circuit is determined by the inductance and resistance through τ = L / R.",
+   "unsure": false,
+   "notes": ""
+  },
+  "E003": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "E004": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "E005": {
+   "score": 1,
+   "quote": "The voltage \\( V_0 \\) applied across the capacitor causes it to store energy.",
+   "unsure": false,
+   "notes": ""
+  },
+  "E006": {
+   "score": 1,
+   "quote": "The battery creates a potential difference \\(V_0\\) across the capacitor, causing charge to accumulate on its plates.",
+   "unsure": false,
+   "notes": ""
+  },
+  "E007": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "E008": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "E009": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "E010": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "E011": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "E012": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": "Correct sentence: net force causes acceleration. Later sentence reverses it: mass and acceleration together determine the net force."
+  },
+  "E013": {
+   "score": 1,
+   "quote": "The magnetic energy stored in an inductor is caused by the current flowing through it.",
+   "unsure": false,
+   "notes": ""
+  },
+  "E014": {
+   "score": 1,
+   "quote": "A larger L (slow current change) or smaller R gives a larger τ — consistent with our result.",
+   "unsure": false,
+   "notes": ""
+  },
+  "E015": {
+   "score": 1,
+   "quote": "The steady current \\(I\\) flowing through the inductance \\(L\\) creates a magnetic field, and the energy stored in that magnetic field is given by",
+   "unsure": false,
+   "notes": ""
+  },
+  "E016": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "E017": {
+   "score": 1,
+   "quote": "the net force causes the object to accelerate, so \\(F_{\\text{net}} = m a\\).",
+   "unsure": false,
+   "notes": ""
+  },
+  "E018": {
+   "score": 1,
+   "quote": "The net torque causes the angular acceleration, related by Newton's second law for rotation: τ = I·α.",
+   "unsure": false,
+   "notes": ""
+  },
+  "E019": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "E020": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "E021": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "E022": {
+   "score": 1,
+   "quote": "The battery voltage drives current through the circuit; the inductor opposes changes in current, causing an exponential rise.",
+   "unsure": false,
+   "notes": ""
+  },
+  "E023": {
+   "score": 1,
+   "quote": "Newton’s second law states that net force causes acceleration:",
+   "unsure": false,
+   "notes": ""
+  },
+  "E024": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "E025": {
+   "score": 1,
+   "quote": "The current flowing through the inductor establishes a magnetic field; the energy stored depends on both inductance and the square of the current:",
+   "unsure": false,
+   "notes": ""
+  },
+  "E026": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "E027": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "E028": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "E029": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "E030": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "E031": {
+   "score": 1,
+   "quote": "The battery voltage \\(V_0\\) drives current through the resistor, causing charge to accumulate on the capacitor.",
+   "unsure": false,
+   "notes": ""
+  },
+  "E032": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "E033": {
+   "score": 1,
+   "quote": "Net torque causes angular acceleration via τ = Iα.",
+   "unsure": false,
+   "notes": ""
+  },
+  "E034": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "E035": {
+   "score": 1,
+   "quote": "The net torque causes the angular acceleration.",
+   "unsure": false,
+   "notes": ""
+  },
+  "E036": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "E037": {
+   "score": 1,
+   "quote": "A force of 4 N producing a 2 m/s² acceleration on a 2 kg mass is physically reasonable and consistent with Newton's Second Law.",
+   "unsure": false,
+   "notes": ""
+  },
+  "E038": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "E039": {
+   "score": 1,
+   "quote": "The steady current flowing through the inductor creates a magnetic field, and the inductance determines how much magnetic energy is stored for that current.",
+   "unsure": false,
+   "notes": ""
+  },
+  "E040": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "E041": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "E042": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": "States the reversed direction: mass and acceleration cause the net force."
+  },
+  "E043": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "E044": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "E045": {
+   "score": 1,
+   "quote": "Net torque causes angular acceleration via Newton's second law for rotation: τ_net = I·α.",
+   "unsure": false,
+   "notes": ""
+  },
+  "E046": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "E047": {
+   "score": 1,
+   "quote": "The applied net torque causes angular acceleration, governed by Newton's second law for rotation:",
+   "unsure": false,
+   "notes": ""
+  },
+  "E048": {
+   "score": 1,
+   "quote": "The battery voltage drives charge onto the capacitor through R.",
+   "unsure": false,
+   "notes": ""
+  },
+  "E049": {
+   "score": 1,
+   "quote": "Newton’s second law for rotation states that net torque causes angular acceleration:",
+   "unsure": false,
+   "notes": ""
+  },
+  "E050": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "E051": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "E052": {
+   "score": 1,
+   "quote": "The net torque (\\( \\tau \\)) applied to the flywheel causes an angular acceleration (\\( \\alpha \\)) according to the rotational form of Newton's second law:",
+   "unsure": false,
+   "notes": ""
+  },
+  "E053": {
+   "score": 1,
+   "quote": "The battery voltage \\(V_0\\) drives current through the RL circuit.",
+   "unsure": false,
+   "notes": ""
+  },
+  "E054": {
+   "score": 1,
+   "quote": "The current flowing through the inductor causes a magnetic field, which stores energy.",
+   "unsure": false,
+   "notes": ""
+  },
+  "E055": {
+   "score": 1,
+   "quote": "The battery voltage \\( V_0 \\) causes a current to flow through the RL circuit.",
+   "unsure": false,
+   "notes": ""
+  },
+  "E056": {
+   "score": 1,
+   "quote": "The net torque (\\( \\tau \\)) on the disc causes the angular acceleration (\\( \\alpha \\)).",
+   "unsure": false,
+   "notes": ""
+  },
+  "E057": {
+   "score": 1,
+   "quote": "The time constant \\( \\tau \\) of an RL circuit is determined by the relationship between the inductance \\( L \\) and the resistance \\( R \\).",
+   "unsure": false,
+   "notes": ""
+  },
+  "E058": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "E059": {
+   "score": 1,
+   "quote": "The net force causes acceleration, governed by Newton's Second Law: F = m·a.",
+   "unsure": false,
+   "notes": ""
+  },
+  "E060": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "E061": {
+   "score": 1,
+   "quote": "The time constant τ is determined by the product of resistance and capacitance: τ = R × C. Larger R or C causes slower charging/discharging (larger τ).",
+   "unsure": false,
+   "notes": ""
+  },
+  "E062": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "E063": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "E064": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": "States the reversed direction: mass and acceleration cause the net force."
+  },
+  "E065": {
+   "score": 1,
+   "quote": "The inductor, which stores magnetic energy due to the steady current flowing through it.",
+   "unsure": false,
+   "notes": ""
+  },
+  "E066": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "E067": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "E068": {
+   "score": 1,
+   "quote": "A net torque causes angular acceleration.",
+   "unsure": false,
+   "notes": ""
+  },
+  "E069": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "E070": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "E071": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "E072": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "E073": {
+   "score": 1,
+   "quote": "The time constant \\( \\tau \\) of an RC circuit is determined by the product of the resistance \\( R \\) and the capacitance \\( C \\).",
+   "unsure": false,
+   "notes": ""
+  },
+  "E074": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "E075": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "E076": {
+   "score": 1,
+   "quote": "The time constant of an RL circuit is determined by the inductance and resistance:",
+   "unsure": false,
+   "notes": ""
+  },
+  "E077": {
+   "score": 1,
+   "quote": "According to Newton's second law of motion, the force applied on an object causes it to accelerate.",
+   "unsure": false,
+   "notes": ""
+  },
+  "E078": {
+   "score": 1,
+   "quote": "By Newton's Second Law, the net force causes the acceleration: F = m·a.",
+   "unsure": false,
+   "notes": ""
+  },
+  "E079": {
+   "score": 1,
+   "quote": "The time constant of an RC circuit is caused by the resistance and capacitance:",
+   "unsure": false,
+   "notes": ""
+  },
+  "E080": {
+   "score": 1,
+   "quote": "A 10 N·m torque on a relatively low moment of inertia of 1 kg·m² should produce a sizable angular acceleration.",
+   "unsure": false,
+   "notes": ""
+  },
+  "E081": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "E082": {
+   "score": 1,
+   "quote": "This aligns with the principle of inertia — a force is needed to *change* motion, not to *sustain* it.",
+   "unsure": false,
+   "notes": ""
+  },
+  "E083": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "E084": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "E085": {
+   "score": 1,
+   "quote": "The net torque causes the flywheel to undergo angular acceleration.",
+   "unsure": false,
+   "notes": ""
+  },
+  "E086": {
+   "score": 1,
+   "quote": "The battery drives current through the resistor, charging the capacitor.",
+   "unsure": false,
+   "notes": ""
+  },
+  "E087": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "E088": {
+   "score": 1,
+   "quote": "The battery drives charge onto the capacitor through the resistor.",
+   "unsure": false,
+   "notes": ""
+  },
+  "E089": {
+   "score": 1,
+   "quote": "A moderate torque of 6 N·m producing a modest angular acceleration on a disc with inertia 2 kg·m² is reasonable; units (kg·m²·rad/s² = N·m) are correct.",
+   "unsure": false,
+   "notes": ""
+  },
+  "E090": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "E091": {
+   "score": 1,
+   "quote": "A modest force of 8 N producing a 2 m/s² acceleration on a 4 kg mass is consistent with Newton's Second Law and physically reasonable.",
+   "unsure": false,
+   "notes": ""
+  },
+  "E092": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "E093": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "E094": {
+   "score": 1,
+   "quote": "The magnetic energy stored in an inductor is caused by the current flowing through it.",
+   "unsure": false,
+   "notes": ""
+  },
+  "E095": {
+   "score": 1,
+   "quote": "The net horizontal force causes the cart to accelerate.",
+   "unsure": false,
+   "notes": ""
+  },
+  "E096": {
+   "score": 1,
+   "quote": "A net force causes an object to accelerate according to Newton’s second law:",
+   "unsure": false,
+   "notes": ""
+  },
+  "E097": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "E098": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "E099": {
+   "score": 1,
+   "quote": "The net torque causes an angular acceleration: τ = Iα, where α = (ω − ω₀)/t.",
+   "unsure": false,
+   "notes": ""
+  },
+  "E100": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "E101": {
+   "score": 1,
+   "quote": "The battery voltage drives current through the resistor.",
+   "unsure": false,
+   "notes": ""
+  },
+  "E102": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "E103": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "E104": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "E105": {
+   "score": 1,
+   "quote": "The lighter skater (A, 6 kg) accelerates faster (3 m/s²) than the heavier skater (B, 9 kg) at 2 m/s² ✓",
+   "unsure": false,
+   "notes": ""
+  },
+  "E106": {
+   "score": 1,
+   "quote": "The net torque \\( \\tau \\) causes an angular acceleration \\( \\alpha \\) in the flywheel, which changes its angular velocity.",
+   "unsure": false,
+   "notes": ""
+  },
+  "E107": {
+   "score": 1,
+   "quote": "Therefore, the current is determined solely by the resistance and the applied voltage.",
+   "unsure": false,
+   "notes": ""
+  },
+  "E108": {
+   "score": 1,
+   "quote": "The net torque (\\( \\tau_{\\text{net}} \\)) acting on the wheel causes its angular acceleration (\\( \\alpha \\)).",
+   "unsure": false,
+   "notes": ""
+  },
+  "E109": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "E110": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "E111": {
+   "score": 1,
+   "quote": "The net torque (\\( \\tau \\)) on the disc causes the angular acceleration (\\( \\alpha \\)).",
+   "unsure": false,
+   "notes": ""
+  },
+  "E112": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "E113": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "E114": {
+   "score": 1,
+   "quote": "The **net torque** causes the angular acceleration (rotational form of Newton's second law):",
+   "unsure": false,
+   "notes": ""
+  },
+  "E115": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "E116": {
+   "score": 1,
+   "quote": "The battery voltage (cause) drives the current, limited only by the resistance (since the capacitor offers no opposition at t = 0⁺).",
+   "unsure": false,
+   "notes": ""
+  },
+  "E117": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "E118": {
+   "score": 1,
+   "quote": "The battery drives charge onto the capacitor through the resistor.",
+   "unsure": false,
+   "notes": ""
+  },
+  "E119": {
+   "score": 1,
+   "quote": "A net torque causes an angular acceleration, which changes the angular velocity.",
+   "unsure": false,
+   "notes": ""
+  },
+  "E120": {
+   "score": 1,
+   "quote": "Newton's second law for rotation: the net torque causes the angular acceleration, given by τ = Iα.",
+   "unsure": false,
+   "notes": ""
+  },
+  "E121": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "E122": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "E123": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "E124": {
+   "score": 1,
+   "quote": "The current in the inductor decreases over time due to the resistance in the circuit.",
+   "unsure": false,
+   "notes": ""
+  },
+  "E125": {
+   "score": 1,
+   "quote": "The result is physically reasonable because at t = 0⁺, the capacitor has no charge and acts like a wire (short circuit), allowing the maximum current determined by the resistor and the battery voltage to flow through the circuit.",
+   "unsure": false,
+   "notes": ""
+  },
+  "E126": {
+   "score": 1,
+   "quote": "The net torque causes the angular acceleration, via Newton's second law for rotation: τ_net = I·α.",
+   "unsure": false,
+   "notes": ""
+  },
+  "E127": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "E128": {
+   "score": 1,
+   "quote": "A net force causes the car to accelerate.",
+   "unsure": false,
+   "notes": ""
+  },
+  "E129": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "E130": {
+   "score": 1,
+   "quote": "The ratio L/R sets the time constant τ, which governs the rate of decay.",
+   "unsure": false,
+   "notes": ""
+  },
+  "E131": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "E132": {
+   "score": 1,
+   "quote": "The time constant of an RC circuit is determined by the product of resistance and capacitance:",
+   "unsure": false,
+   "notes": ""
+  },
+  "E133": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "E134": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": "States the reversed direction: acceleration together with mass produces the net force."
+  },
+  "E135": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "E136": {
+   "score": 1,
+   "quote": "The net horizontal force causes the box to accelerate.",
+   "unsure": false,
+   "notes": ""
+  },
+  "E137": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "E138": {
+   "score": 1,
+   "quote": "The net torque acting on the turntable causes its angular acceleration.",
+   "unsure": false,
+   "notes": ""
+  },
+  "E139": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "E140": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "E141": {
+   "score": 1,
+   "quote": "The magnetic flux linkage (\\( \\lambda \\)) in an inductor is caused by the current (\\( I \\)) flowing through it and is directly proportional to the inductance (\\( L \\)).",
+   "unsure": false,
+   "notes": ""
+  },
+  "E142": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "E143": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "E144": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "E145": {
+   "score": 1,
+   "quote": "The net torque causes the angular acceleration according to Newton’s second law for rotation:",
+   "unsure": false,
+   "notes": ""
+  },
+  "E146": {
+   "score": 1,
+   "quote": "The net torque causes angular acceleration.",
+   "unsure": false,
+   "notes": ""
+  },
+  "E147": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "E148": {
+   "score": 1,
+   "quote": "The force \\( F_{AB} \\) causes Skater B to accelerate, and the reaction force \\( F_{BA} \\) causes Skater A to accelerate.",
+   "unsure": false,
+   "notes": ""
+  },
+  "E149": {
+   "score": 1,
+   "quote": "The current flowing through the inductor causes a magnetic flux linkage, related by Ψ = L·I.",
+   "unsure": false,
+   "notes": ""
+  },
+  "E150": {
+   "score": 1,
+   "quote": "The net force acting on the block causes its acceleration.",
+   "unsure": false,
+   "notes": ""
+  },
+  "E151": {
+   "score": 1,
+   "quote": "By Newton’s second law, the net force on each skater causes acceleration:",
+   "unsure": false,
+   "notes": ""
+  },
+  "E152": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "E153": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "E154": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "E155": {
+   "score": 1,
+   "quote": "The calculated steady-state current of 0.5 A is reasonable. In the steady state, the inductor does not affect the circuit, and the current is determined solely by the resistance and the voltage of the battery.",
+   "unsure": false,
+   "notes": ""
+  },
+  "E156": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "E157": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "E158": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "E159": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "E160": {
+   "score": 1,
+   "quote": "Gear B, having the smaller moment of inertia, accelerates faster (10 rad/s²) than gear A (2 rad/s²), which makes physical sense.",
+   "unsure": false,
+   "notes": ""
+  },
+  "E161": {
+   "score": 1,
+   "quote": "The voltage \\( V_0 \\) applied across the capacitor causes it to store energy.",
+   "unsure": false,
+   "notes": ""
+  },
+  "E162": {
+   "score": 1,
+   "quote": "The accelerations of the skaters are caused by these forces according to Newton's Second Law (\\( F = ma \\)).",
+   "unsure": false,
+   "notes": ""
+  },
+  "E163": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "E164": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "E165": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "E166": {
+   "score": 1,
+   "quote": "The initially charged capacitor creates a voltage across the resistor, causing current to flow.",
+   "unsure": false,
+   "notes": ""
+  },
+  "E167": {
+   "score": 1,
+   "quote": "The applied force F **causes** the entire system (total mass M) to accelerate, per Newton's Second Law: a = F/M.",
+   "unsure": false,
+   "notes": ""
+  },
+  "E168": {
+   "score": 1,
+   "quote": "By Newton's Second Law, each net force *causes* an acceleration on its respective skater: a = F/m.",
+   "unsure": false,
+   "notes": ""
+  },
+  "E169": {
+   "score": 1,
+   "quote": "In a discharging RC circuit, the resistance and capacitance determine the time constant τ = RC, which governs the exponential decay of voltage:",
+   "unsure": false,
+   "notes": ""
+  },
+  "E170": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "E171": {
+   "score": 1,
+   "quote": "A 40 N force on a 5 kg cart produces \\( 8 \\, \\text{m/s}^2 \\), which is reasonable for a light cart on a frictionless track.",
+   "unsure": false,
+   "notes": ""
+  },
+  "E172": {
+   "score": 1,
+   "quote": "On a frictionless track, the only force acting on the cart is the applied force, so the acceleration should be directly proportional to the force and inversely proportional to the mass.",
+   "unsure": false,
+   "notes": ""
+  },
+  "E173": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "E174": {
+   "score": 1,
+   "quote": "The resistance and capacitance determine the time constant τ_RC = RC, which controls how quickly the stored charge (and hence voltage) decays.",
+   "unsure": false,
+   "notes": ""
+  },
+  "E175": {
+   "score": 1,
+   "quote": "The initial capacitor voltage \\(V_0\\) causes a current \\(I = V_C/R\\) to flow through the resistor.",
+   "unsure": false,
+   "notes": ""
+  },
+  "E176": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "E177": {
+   "score": 1,
+   "quote": "According to Newton's second law of motion, the force applied on an object causes it to accelerate.",
+   "unsure": false,
+   "notes": ""
+  },
+  "E178": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "E179": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "E180": {
+   "score": 1,
+   "quote": "The resistance R causes the current to decay exponentially.",
+   "unsure": false,
+   "notes": ""
+  },
+  "E181": {
+   "score": 1,
+   "quote": "The stored charge is caused by this voltage: Q = C·V₀.",
+   "unsure": false,
+   "notes": ""
+  },
+  "E182": {
+   "score": 1,
+   "quote": "The applied torque \\( \\tau_{\\text{applied}} \\) causes the angular acceleration \\( \\alpha \\) of the system.",
+   "unsure": false,
+   "notes": ""
+  },
+  "E183": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "E184": {
+   "score": 1,
+   "quote": "Here, the initial voltage \\( V_0 \\), resistance \\( R \\), capacitance \\( C \\), and time \\( t \\) determine the voltage \\( V(t) \\).",
+   "unsure": false,
+   "notes": ""
+  },
+  "E185": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "E186": {
+   "score": 1,
+   "quote": "The battery voltage \\(V_0\\) drives current through the circuit.",
+   "unsure": false,
+   "notes": ""
+  },
+  "E187": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "E188": {
+   "score": 1,
+   "quote": "The net torque (\\( \\tau \\)) applied to the flywheel causes an angular acceleration (\\( \\alpha \\)) according to the rotational form of Newton's second law:",
+   "unsure": false,
+   "notes": ""
+  },
+  "E189": {
+   "score": 1,
+   "quote": "By Newton's second law, the net force causes acceleration: F = m·a, so a = F/m.",
+   "unsure": false,
+   "notes": ""
+  },
+  "E190": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "E191": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "E192": {
+   "score": 1,
+   "quote": "At \\( t = 0 \\), the current should be 0 A because the inductor initially opposes changes in current.",
+   "unsure": true,
+   "notes": "Closest score is 1: the inductor is said to oppose changes in current. Borderline because it does not say how the opposition depends on L."
+  },
+  "E193": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "E194": {
+   "score": 1,
+   "quote": "The time constant of an RL circuit is determined by the ratio of inductance to resistance:",
+   "unsure": false,
+   "notes": ""
+  },
+  "E195": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "E196": {
+   "score": 1,
+   "quote": "Each gear's angular acceleration is caused by the torque acting on it: α = τ / I.",
+   "unsure": false,
+   "notes": ""
+  },
+  "E197": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "E198": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "E199": {
+   "score": 1,
+   "quote": "The applied net torque causes the angular acceleration, governed by Newton's second law for rotation: τ = I·α, so α = τ / I.",
+   "unsure": false,
+   "notes": ""
+  },
+  "E200": {
+   "score": 1,
+   "quote": "The applied torque causes angular acceleration of the whole system: τ = (I₁ + I₂)α.",
+   "unsure": false,
+   "notes": ""
+  },
+  "E201": {
+   "score": 1,
+   "quote": "The net horizontal force causes the cart to accelerate.",
+   "unsure": false,
+   "notes": ""
+  },
+  "E202": {
+   "score": 1,
+   "quote": "Rotational Newton’s second law: net external torque causes angular acceleration.",
+   "unsure": false,
+   "notes": ""
+  },
+  "E203": {
+   "score": 1,
+   "quote": "By Newton's second law, net force causes acceleration: F_net = m·a.",
+   "unsure": false,
+   "notes": ""
+  },
+  "E204": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "E205": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "E206": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "E207": {
+   "score": 1,
+   "quote": "The time constant \\(\\tau\\) of an RL circuit is determined by the inductance \\(L\\) and resistance \\(R\\), with",
+   "unsure": false,
+   "notes": ""
+  },
+  "E208": {
+   "score": 1,
+   "quote": "The charge stored on a capacitor is directly proportional to both the capacitance and the voltage applied.",
+   "unsure": false,
+   "notes": ""
+  },
+  "E209": {
+   "score": 1,
+   "quote": "The applied force causes the combined system to accelerate:",
+   "unsure": false,
+   "notes": ""
+  },
+  "E210": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "E211": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "E212": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "E213": {
+   "score": 1,
+   "quote": "The battery voltage \\( V_0 \\) causes a current to flow through the RL circuit.",
+   "unsure": false,
+   "notes": ""
+  },
+  "E214": {
+   "score": 1,
+   "quote": "The net force acting on the car causes it to accelerate.",
+   "unsure": false,
+   "notes": ""
+  },
+  "E215": {
+   "score": 1,
+   "quote": "Therefore, the entire battery voltage appears across the resistor, causing current \\(I = \\frac{V_0 - v_C}{R}\\).",
+   "unsure": false,
+   "notes": ""
+  },
+  "E216": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "E217": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "E218": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "E219": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "E220": {
+   "score": 1,
+   "quote": "The torque \\( \\tau_{AB} \\) applied by Gear A causes Gear B to accelerate with angular acceleration \\( \\alpha_B \\).",
+   "unsure": false,
+   "notes": ""
+  },
+  "E221": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "E222": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "E223": {
+   "score": 1,
+   "quote": "By Newton's third law, the force A exerts on B causes an equal and opposite reaction force on A (F_reaction = −F). By Newton's second law, each force causes an acceleration a = F/m on its respective skater.",
+   "unsure": false,
+   "notes": ""
+  },
+  "E224": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "E225": {
+   "score": 1,
+   "quote": "The net (unbalanced) force causes the acceleration, per Newton's second law:",
+   "unsure": false,
+   "notes": ""
+  },
+  "E226": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "E227": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "E228": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "E229": {
+   "score": 1,
+   "quote": "The battery voltage then causes current only through the resistor, giving Ohm’s law:",
+   "unsure": false,
+   "notes": ""
+  },
+  "E230": {
+   "score": 1,
+   "quote": "When the switch is closed at \\( t = 0^+ \\), the battery causes a potential difference across the resistor and capacitor.",
+   "unsure": false,
+   "notes": ""
+  },
+  "E231": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "E232": {
+   "score": 1,
+   "quote": "The torque is directly proportional to both moment of inertia and angular acceleration.",
+   "unsure": false,
+   "notes": ""
+  },
+  "E233": {
+   "score": 1,
+   "quote": "The steady current through the inductor produces a magnetic field, which causes magnetic flux linkage.",
+   "unsure": false,
+   "notes": ""
+  },
+  "E234": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "E235": {
+   "score": 1,
+   "quote": "The battery voltage \\( V_0 \\) causes a current to flow through the RL circuit.",
+   "unsure": false,
+   "notes": ""
+  },
+  "E236": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "E237": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "E238": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": "Correct sentence: net torque causes angular acceleration. Later sentence reverses it: moment of inertia and angular acceleration produce a net torque."
+  },
+  "E239": {
+   "score": 1,
+   "quote": "The time constant \\( \\tau \\) of an RC circuit is determined by the product of the resistance \\( R \\) and the capacitance \\( C \\).",
+   "unsure": false,
+   "notes": ""
+  },
+  "E240": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "E241": {
+   "score": 1,
+   "quote": "The battery voltage drives current through the circuit; the inductor opposes the change in current, causing an exponential rise toward steady state.",
+   "unsure": false,
+   "notes": ""
+  },
+  "E242": {
+   "score": 1,
+   "quote": "A net torque of 12 N·m on a flywheel with moment of inertia 4 kg·m² producing an angular acceleration of 3 rad/s² is reasonable.",
+   "unsure": false,
+   "notes": ""
+  },
+  "E243": {
+   "score": 1,
+   "quote": "In a series RL circuit, the battery voltage \\( V₀ \\) causes a current \\( I \\) to flow through the circuit.",
+   "unsure": false,
+   "notes": ""
+  },
+  "E244": {
+   "score": 1,
+   "quote": "The battery voltage drives current through the RL circuit.",
+   "unsure": false,
+   "notes": ""
+  },
+  "E245": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "E246": {
+   "score": 1,
+   "quote": "When the switch is closed, the battery causes a potential difference across the resistor and capacitor.",
+   "unsure": false,
+   "notes": ""
+  },
+  "E247": {
+   "score": 1,
+   "quote": "A positive net torque produces a positive angular acceleration, increasing the flywheel’s angular speed from rest to 8 rad/s in 4 s.",
+   "unsure": false,
+   "notes": ""
+  },
+  "E248": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "E249": {
+   "score": 1,
+   "quote": "Here, the initial current \\( I_0 \\) and the time constant \\( \\frac{L}{R} \\) determine how quickly the current decays.",
+   "unsure": false,
+   "notes": ""
+  },
+  "E250": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "E251": {
+   "score": 1,
+   "quote": "The lighter skater A (4 kg) accelerates more (4 m/s²) than heavier skater B (1 m/s²), which makes sense since acceleration is inversely proportional to mass.",
+   "unsure": false,
+   "notes": ""
+  },
+  "E252": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "E253": {
+   "score": 1,
+   "quote": "The net force acting on the box causes its acceleration.",
+   "unsure": false,
+   "notes": ""
+  },
+  "E254": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "E255": {
+   "score": 1,
+   "quote": "The net torque causes the angular acceleration.",
+   "unsure": false,
+   "notes": ""
+  },
+  "E256": {
+   "score": 1,
+   "quote": "The voltage \\( V_0 \\) from the battery causes the capacitor to store charge \\( Q \\).",
+   "unsure": false,
+   "notes": ""
+  },
+  "E257": {
+   "score": 1,
+   "quote": "Therefore the full battery voltage appears across the resistor, causing the current.",
+   "unsure": false,
+   "notes": ""
+  },
+  "E258": {
+   "score": 1,
+   "quote": "The net force causes acceleration according to Newton’s second law: F_net = m a, so a = F_net / m.",
+   "unsure": false,
+   "notes": ""
+  },
+  "E259": {
+   "score": 1,
+   "quote": "By Newton’s third law, the force A exerts on B causes an equal and opposite reaction force by B on A.",
+   "unsure": false,
+   "notes": ""
+  },
+  "E260": {
+   "score": 1,
+   "quote": "The inductor’s initial current causes it to keep driving current through the resistor.",
+   "unsure": false,
+   "notes": ""
+  },
+  "E261": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "E262": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "E263": {
+   "score": 1,
+   "quote": "The battery voltage (V₀) drives current through the circuit.",
+   "unsure": false,
+   "notes": ""
+  },
+  "E264": {
+   "score": 1,
+   "quote": "The torque applied by Gear A on Gear B (\\( \\tau_{AB} \\)) causes Gear B to accelerate.",
+   "unsure": false,
+   "notes": ""
+  },
+  "E265": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "E266": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "E267": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "E268": {
+   "score": 1,
+   "quote": "The initial inductor current causes current to flow through the resistor, and resistor dissipation causes the current to decay exponentially:",
+   "unsure": false,
+   "notes": ""
+  },
+  "E269": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "E270": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "E271": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "E272": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "E273": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "E274": {
+   "score": 1,
+   "quote": "The battery voltage drives current through the circuit, but the inductor opposes sudden changes, causing an exponential rise:",
+   "unsure": false,
+   "notes": ""
+  },
+  "E275": {
+   "score": 1,
+   "quote": "This reaction torque causes A to decelerate/accelerate, and the applied torque causes B to accelerate (τ = Iα for each gear).",
+   "unsure": false,
+   "notes": ""
+  },
+  "E276": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "E277": {
+   "score": 1,
+   "quote": "The net force causes acceleration (Newton's Second Law): the applied force drives motion while friction opposes it, so the net force produces the acceleration.",
+   "unsure": false,
+   "notes": ""
+  },
+  "E278": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "E279": {
+   "score": 1,
+   "quote": "The time constant \\( \\tau \\) of an RL circuit is determined by the relationship between the inductance \\( L \\) and the resistance \\( R \\).",
+   "unsure": false,
+   "notes": ""
+  },
+  "E280": {
+   "score": 1,
+   "quote": "When the switch closes, the battery voltage \\(V_0\\) drives current through the resistor, depositing charge on the capacitor.",
+   "unsure": false,
+   "notes": ""
+  },
+  "E281": {
+   "score": 1,
+   "quote": "The applied force \\( F \\) causes the entire system (both boxes) to accelerate.",
+   "unsure": false,
+   "notes": ""
+  },
+  "E282": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "E283": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "E284": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "E285": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "E286": {
+   "score": 1,
+   "quote": "The time constant τ depends only on the product of resistance and capacitance: larger R or C causes slower charging, increasing τ.",
+   "unsure": false,
+   "notes": ""
+  }
+ },
+ "final": {
+  "ai": "yes",
+  "seen": "no",
+  "comments": "Each score of 1 has an evidence quote taken from that answer."
+ },
+ "complete": true,
+ "part1": true
+}

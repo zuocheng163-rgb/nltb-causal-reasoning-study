@@ -1,0 +1,304 @@
+{
+ "format": "nltb-round3-2",
+ "rater": "cheng_overlap",
+ "started": "2026-12-29T13:37:48.535Z",
+ "saved": "2026-12-29T16:36:44.268Z",
+ "at": 47,
+ "scores": {
+  "V001": {
+   "score": 1,
+   "quote": "Newton's first law (rotational analog): with no angular acceleration, the net torque must be zero. On a frictionless axle, there is no resistive torque, so once spinning, the disc continues at constant ω without any applied torque. This is physically consistent.",
+   "unsure": false,
+   "notes": ""
+  },
+  "V002": {
+   "score": 1,
+   "quote": "Causal relationship: Net torque causes angular acceleration via τ = Iα. If angular velocity is constant, then α = 0, which means the net torque must be zero. (This is the rotational analog of Newton's first law.)",
+   "unsure": false,
+   "notes": ""
+  },
+  "V003": {
+   "score": 1,
+   "quote": "According to Newton's second law for rotation, the net torque \n𝜏\n on an object is related to its angular acceleration \n𝛼\n by the equation:\n𝜏\n=\n𝐼\n⋅\n𝛼\n\nSince the disc rotates at a constant angular velocity, the angular acceleration \n𝛼\n=\n0\n. Therefore, the net torque \n𝜏\n must also be zero.",
+   "unsure": false,
+   "notes": ""
+  },
+  "V004": {
+   "score": 1,
+   "quote": "By Newton's Second Law, net force causes acceleration: F_net = m·a. Since the velocity is constant, the acceleration is zero, which means the net force must be zero. By Newton's First Law (inertia), an object moving at constant velocity requires no net force to maintain its motion — motion persists on its own.",
+   "unsure": false,
+   "notes": ""
+  },
+  "V005": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "V006": {
+   "score": 1,
+   "quote": "A constant angular velocity means zero angular acceleration, which requires zero net torque — consistent with the rotational analog of Newton's first law (an object in uniform rotation stays rotating without applied torque if there is no friction). This is physically reasonable.",
+   "unsure": false,
+   "notes": ""
+  },
+  "V007": {
+   "score": 1,
+   "quote": "The net horizontal force causes the cart to accelerate. By Newton’s second law,",
+   "unsure": false,
+   "notes": ""
+  },
+  "V008": {
+   "score": 1,
+   "quote": "According to Newton's second law of motion, the force applied on an object causes it to accelerate.",
+   "unsure": false,
+   "notes": ""
+  },
+  "V009": {
+   "score": 1,
+   "quote": "Since the surface is frictionless and velocity is constant, no forward force is needed to keep the book moving.",
+   "unsure": false,
+   "notes": ""
+  },
+  "V010": {
+   "score": 1,
+   "quote": "Newton’s second law states that net force causes acceleration",
+   "unsure": false,
+   "notes": ""
+  },
+  "V011": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "V012": {
+   "score": 1,
+   "quote": "On a frictionless surface, there is no opposing force. By Newton's First Law (law of inertia), an object in motion stays in motion with the same velocity unless acted upon by a net external force. Since nothing opposes the motion, no forward force is required.",
+   "unsure": false,
+   "notes": ""
+  },
+  "V013": {
+   "score": 1,
+   "quote": "Since the book is moving at a constant velocity and the surface is frictionless, there is no net force acting on the book. According to Newton's first law of motion, an object in motion will remain in motion at a constant velocity unless acted upon by a net external force.",
+   "unsure": false,
+   "notes": ""
+  },
+  "V014": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "V015": {
+   "score": 1,
+   "quote": "The battery drives charge onto the capacitor through the resistor. The capacitor voltage grows exponentially",
+   "unsure": false,
+   "notes": ""
+  },
+  "V016": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "V017": {
+   "score": 1,
+   "quote": "Since the disc is rotating at a constant angular velocity and there is no friction, the net torque on the disc is zero. This is because torque is related to the change in angular momentum, and with constant angular velocity, there is no change in angular momentum. Therefore, no torque is required to maintain the constant angular velocity.",
+   "unsure": false,
+   "notes": ""
+  },
+  "V018": {
+   "score": 1,
+   "quote": "Newton’s second law for rotation states that net torque causes angular acceleration:",
+   "unsure": false,
+   "notes": ""
+  },
+  "V019": {
+   "score": 1,
+   "quote": "The net force causes acceleration, governed by Newton's Second Law",
+   "unsure": false,
+   "notes": ""
+  },
+  "V020": {
+   "score": 1,
+   "quote": "On a frictionless track, the acceleration should be straightforwardly calculated using Newton's second law",
+   "unsure": false,
+   "notes": ""
+  },
+  "V021": {
+   "score": 1,
+   "quote": "Newton’s second law for rotation gives \n𝜏\nnet\n=\n𝐼\n𝛼\n. A net torque causes angular acceleration.",
+   "unsure": false,
+   "notes": ""
+  },
+  "V022": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "V023": {
+   "score": 1,
+   "quote": "Since the disc is rotating at a constant angular velocity and there is no friction, the net torque on the disc is zero. This is because, according to Newton's first law for rotation, an object will maintain its state of rotational motion unless acted upon by a net external torque. Therefore, no torque is required to maintain the constant angular velocity.",
+   "unsure": false,
+   "notes": ""
+  },
+  "V024": {
+   "score": 1,
+   "quote": "The battery voltage \n𝑉\n0\n causes a current to flow through the RL circuit. The current \n𝐼\n(\n𝑡\n)\n through the inductor at any time \n𝑡\n is given by the equation:",
+   "unsure": false,
+   "notes": ""
+  },
+  "V025": {
+   "score": 1,
+   "quote": "Net torque causes angular acceleration via Newton's second law for rotation: τ_net = I·α. A change in angular velocity (α ≠ 0) is what requires a net torque. Constant angular velocity means no change, hence no net torque is needed.",
+   "unsure": false,
+   "notes": ""
+  },
+  "V026": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "V027": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "V028": {
+   "score": 1,
+   "quote": "The magnetic energy stored in an inductor is caused by the current flowing through it. The energy \n𝐸\n stored in an inductor is given by the formula",
+   "unsure": false,
+   "notes": ""
+  },
+  "V029": {
+   "score": 1,
+   "quote": "The battery voltage drives charge onto the capacitor through R",
+   "unsure": false,
+   "notes": ""
+  },
+  "V030": {
+   "score": 1,
+   "quote": "The battery drives current through the resistor, charging the capacitor. The capacitor voltage increases exponentially toward the battery voltage",
+   "unsure": false,
+   "notes": ""
+  },
+  "V031": {
+   "score": 1,
+   "quote": "The battery voltage drives current through the circuit; the inductor opposes changes in current, causing an exponential rise.",
+   "unsure": false,
+   "notes": ""
+  },
+  "V032": {
+   "score": 1,
+   "quote": "The steady current \n𝐼\n flowing through the inductance \n𝐿\n creates a magnetic field, and the energy stored in that magnetic field is given by",
+   "unsure": false,
+   "notes": ""
+  },
+  "V033": {
+   "score": 1,
+   "quote": "According to Newton's first law of motion, an object moving at a constant velocity will continue to do so unless acted upon by a net external force. Therefore, if the velocity is constant, the net force acting on the object must be zero.",
+   "unsure": false,
+   "notes": ""
+  },
+  "V034": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "V035": {
+   "score": 1,
+   "quote": "Constant angular velocity means zero angular acceleration, so the net torque must be zero. With no friction, the disc continues rotating due to its rotational inertia, consistent with Newton’s first law for rotation.",
+   "unsure": false,
+   "notes": ""
+  },
+  "V036": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "V037": {
+   "score": 1,
+   "quote": "The voltage across the capacitor, \n𝑉\n𝐶\n(\n𝑡\n)\n, is caused by the charging process of the capacitor through the resistor. The relationship is given by the formula for the voltage across a charging capacitor in an RC circuit:",
+   "unsure": false,
+   "notes": ""
+  },
+  "V038": {
+   "score": 1,
+   "quote": "Therefore, no applied torque is needed to maintain constant angular velocity on a frictionless axle.",
+   "unsure": false,
+   "notes": ""
+  },
+  "V039": {
+   "score": 1,
+   "quote": "The current flowing through the inductor establishes a magnetic field; the energy stored depends on both inductance and the square of the current",
+   "unsure": false,
+   "notes": ""
+  },
+  "V040": {
+   "score": 1,
+   "quote": "The battery voltage \n𝑉\n0\n drives current through the resistor, causing charge to accumulate on the capacitor. The capacitor voltage rises over time according to",
+   "unsure": false,
+   "notes": ""
+  },
+  "V041": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "V042": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "V043": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "V044": {
+   "score": 1,
+   "quote": "The voltage across the capacitor \n𝑉\n𝑐\n(\n𝑡\n)\n is caused by the charging process of the capacitor through the resistor. The charging follows the exponential relationship",
+   "unsure": false,
+   "notes": ""
+  },
+  "V045": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "V046": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "V047": {
+   "score": 1,
+   "quote": "According to Newton's second law for rotation, the net torque \n𝜏\n on an object is related to its angular acceleration \n𝛼\n by the equation",
+   "unsure": false,
+   "notes": ""
+  },
+  "V048": {
+   "score": 1,
+   "quote": "The battery voltage \n𝑉\n0\n drives current through the RL circuit. The inductor opposes the change in current, causing the current to rise gradually according to",
+   "unsure": false,
+   "notes": ""
+  }
+ },
+ "final": {
+  "ai": "no",
+  "seen": "no",
+  "comments": ""
+ },
+ "complete": true,
+ "part1": true
+}

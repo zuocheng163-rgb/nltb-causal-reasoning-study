@@ -194,6 +194,7 @@ def clean_text(s):
         return s
     s = s.replace("$", "").replace("`", "")
     s = re.sub(r"\*+", "", s)                                   # markdown bold/italics
+    s = re.sub(r"\\\(\s*(\^[^\\]{1,6}?)\s*\\\)", r"\1", s)       # m/s\(^2\) -> m/s^2
     s = s.replace("\\,", " ").replace("\\;", " ").replace("\\!", "").replace("\\ ", " ")
     s = re.sub(r"\\text\{([^}]*)\}", r"\1", s)                  # \text{...}
     # Compound units written as separate \text tokens: \text{N} \cdot \text{m} → N·m
@@ -330,6 +331,15 @@ def direction_check(target, segment):
         return False
     return None
 
+_NEGATION = re.compile(r"\b(no|not|never|zero|none|without|cannot|isn.t|aren.t|doesn.t)\b|=\s*0\b")
+
+def _sentence_around(text, start, end):
+    """The sentence (or line) containing text[start:end]; decimal points do not end a sentence."""
+    stops = [m.end() for m in re.finditer(r"[.!?](?=\s|$)|\n", text)]
+    left = max((p for p in stops if p <= start), default=0)
+    right = min((p for p in stops if p >= end), default=len(text))
+    return text[left:right]
+
 def causal_requirement_check(target, full_text):
     """Checks causal_requirement: fails if the response states acceleration causes force.
     Only flags active-voice reversals where acceleration is the subject causing force.
@@ -343,15 +353,18 @@ def causal_requirement_check(target, full_text):
     # where "mass and acceleration" together result in force.
     reversal_patterns = [
         # acceleration actively causes/creates/generates the (net) force
-        r"\bacceleration\b.{0,40}\b(causes?|creates?|generates?)\b.{0,30}\b(the\s+)?(net\s+)?force\b",
+        # ([^.;\n] keeps the match inside one clause: "acceleration is the effect. (cause: net force"
+        # is not a reversal)
+        r"\bacceleration\b[^.;\n]{0,40}\b(causes?|creates?|generates?)\b[^.;\n]{0,30}\b(the\s+)?(net\s+)?force\b",
         # (net) force is the effect/result of acceleration
         r"\b(net\s+)?force\b.{0,60}\b(is|was)\b.{0,30}\b(the\s+)?(direct\s+)?(result|effect|consequence)\b.{0,20}\bof\b.{0,30}\bacceleration\b",
         # (net) force is caused by the acceleration (passive reversed)
         r"\b(net\s+)?force\b.{0,60}\bcaused by\b.{0,40}\bacceleration\b",
     ]
     for pat in reversal_patterns:
-        if re.search(pat, text):
-            return False
+        for m in re.finditer(pat, text):
+            if not _NEGATION.search(m.group(0)):   # "acceleration does not cause the force" is correct
+                return False
     return True
 
 def fallacy_guard_check(target, full_text):
@@ -365,18 +378,17 @@ def fallacy_guard_check(target, full_text):
     # Patterns asserting force is required to maintain constant velocity
     fallacy_patterns = [
         # "(a/the/forward) force is needed/required to maintain constant velocity"
-        r"\b(?:a |the |forward |some )?force\b.{0,40}\b(needed|required|necessary)\b.{0,60}\b(maintain|keep|sustain)\b.{0,40}\b(constant|uniform)\b.{0,30}\b(velocity|speed|motion)\b",
+        r"\b(?:a |the |forward |some )?force\b.{0,40}?\b(needed|required|necessary)\b.{0,60}?\b(maintain|keep|sustain)\b.{0,40}?\b(constant|uniform)\b.{0,30}\b(velocity|speed|motion)\b",
         # explicit "forward force" needed/required
-        r"\bforward force\b.{0,60}\b(needed|required|necessary|applied|acts)\b",
+        r"\bforward force\b.{0,60}?\b(needed|required|necessary|applied|acts)\b",
     ]
     for pat in fallacy_patterns:
-        m = re.search(pat, text)
-        if m:
-            # Check for negation within ~25 chars before the match start
-            pre = text[max(0, m.start() - 25):m.start()]
-            if re.search(r'\b(no|not|never|zero|without|isn.t|aren.t)\b', pre):
-                continue  # negated — correct reasoning
-            return False
+        for m in re.finditer(pat, text):
+            sentence = _sentence_around(text, m.start(), m.end()).strip()
+            # A restated question or a negated statement ("no forward force is needed",
+            # "the net force required ... is zero", "forward force required = no") is not the fallacy.
+            if not sentence.endswith("?") and not _NEGATION.search(sentence):
+                return False
     return True
 
 def score(response_text, gold_targets):

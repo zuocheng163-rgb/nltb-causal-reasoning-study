@@ -1,0 +1,55 @@
+round3_caio_PART1.json | final questions: {'ai': 'no', 'seen': 'no', 'comments': ''} | not sure: 0
+round3_cheng_COMPLETE.json | final questions: {'ai': 'no', 'seen': 'no', 'comments': ''} | not sure: 0
+round3_cheng_overlap_COMPLETE.json | final questions: {'ai': 'no', 'seen': 'no', 'comments': ''} | not sure: 0
+  Caio, English with step: 48/48=100.0% [92.6,100.0]
+  Caio, English without step: 11/48=22.9% [13.3,36.5]
+Caio, English gpt-4o             std 16/16=100.0% [80.6,100.0] | no3 4/16=25.0% [10.2,49.5] | lost 12 gained 0 p=0.00049 | diff 75.0pp cluster[50.0,100.0]
+Caio, English claude-opus-4-8    std 16/16=100.0% [80.6,100.0] | no3 4/16=25.0% [10.2,49.5] | lost 12 gained 0 p=0.00049 | diff 75.0pp cluster[50.0,100.0]
+Caio, English deepseek-v4-pro    std 16/16=100.0% [80.6,100.0] | no3 3/16=18.8% [6.6,43.0] | lost 13 gained 0 p=0.00024 | diff 81.2pp cluster[55.6,100.0]
+Caio, English pooled             std 48/48=100.0% [92.6,100.0] | no3 11/48=22.9% [13.3,36.5] | lost 37 gained 0 p=1.5e-11 | diff 77.1pp cluster[52.6,100.0]
+  Cheng, Chinese with step: 48/48=100.0% [92.6,100.0]
+  Cheng, Chinese without step: 24/48=50.0% [36.4,63.6]
+Cheng, Chines gpt-4o             std 16/16=100.0% [80.6,100.0] | no3 11/16=68.8% [44.4,85.8] | lost 5 gained 0 p=0.062 | diff 31.2pp cluster[12.5,50.0]
+Cheng, Chines claude-opus-4-8    std 16/16=100.0% [80.6,100.0] | no3 10/16=62.5% [38.6,81.5] | lost 6 gained 0 p=0.031 | diff 37.5pp cluster[14.3,58.8]
+Cheng, Chines deepseek-v4-pro    std 16/16=100.0% [80.6,100.0] | no3 3/16=18.8% [6.6,43.0] | lost 13 gained 0 p=0.00024 | diff 81.2pp cluster[60.0,100.0]
+Cheng, Chines pooled             std 48/48=100.0% [92.6,100.0] | no3 24/48=50.0% [36.4,63.6] | lost 24 gained 0 p=1.2e-07 | diff 50.0pp cluster[35.6,62.5]
+  both with step: 96/96=100.0% [96.2,100.0]
+  both without step: 35/96=36.5% [27.5,46.4]
+both          gpt-4o             std 32/32=100.0% [89.3,100.0] | no3 15/32=46.9% [30.9,63.6] | lost 17 gained 0 p=1.5e-05 | diff 53.1pp cluster[34.3,71.4]
+both          claude-opus-4-8    std 32/32=100.0% [89.3,100.0] | no3 14/32=43.8% [28.2,60.7] | lost 18 gained 0 p=7.6e-06 | diff 56.2pp cluster[38.2,74.1]
+both          deepseek-v4-pro    std 32/32=100.0% [89.3,100.0] | no3 6/32=18.8% [8.9,35.3] | lost 26 gained 0 p=3e-08 | diff 81.2pp cluster[60.5,100.0]
+both          pooled             std 96/96=100.0% [96.2,100.0] | no3 35/96=36.5% [27.5,46.4] | lost 61 gained 0 p=8.7e-19 | diff 63.5pp cluster[46.2,78.9]
+
+Overlap: 48 English responses scored by both
+caio vs cheng, all               n=48 agree 97.9% kappa 0.95 [0.85,1.00] AC1 0.96 1/0 0 0/1 1
+caio vs cheng, with step         n=24 agree 100.0% kappa nan [nan,nan] AC1 1.00 1/0 0 0/1 0
+caio vs cheng, without step      n=24 agree 95.8% kappa 0.91 [0.52,1.00] AC1 0.92 1/0 0 0/1 1
+disputed: 1 of which without step: 1
+Caio, overlap gpt-4o             std 8/8=100.0% [67.6,100.0] | no3 3/8=37.5% [13.7,69.4] | lost 5 gained 0 p=0.062 | diff 62.5pp cluster[27.3,100.0]
+Caio, overlap claude-opus-4-8    std 8/8=100.0% [67.6,100.0] | no3 3/8=37.5% [13.7,69.4] | lost 5 gained 0 p=0.062 | diff 62.5pp cluster[27.3,100.0]
+Caio, overlap deepseek-v4-pro    std 8/8=100.0% [67.6,100.0] | no3 3/8=37.5% [13.7,69.4] | lost 5 gained 0 p=0.062 | diff 62.5pp cluster[27.3,100.0]
+Caio, overlap pooled             std 24/24=100.0% [86.2,100.0] | no3 9/24=37.5% [21.2,57.3] | lost 15 gained 0 p=6.1e-05 | diff 62.5pp cluster[27.3,100.0]
+Cheng, overlapgpt-4o             std 8/8=100.0% [67.6,100.0] | no3 4/8=50.0% [21.5,78.5] | lost 4 gained 0 p=0.12 | diff 50.0pp cluster[12.5,85.7]
+Cheng, overlapclaude-opus-4-8    std 8/8=100.0% [67.6,100.0] | no3 3/8=37.5% [13.7,69.4] | lost 5 gained 0 p=0.062 | diff 62.5pp cluster[27.3,100.0]
+Cheng, overlapdeepseek-v4-pro    std 8/8=100.0% [67.6,100.0] | no3 3/8=37.5% [13.7,69.4] | lost 5 gained 0 p=0.062 | diff 62.5pp cluster[27.3,100.0]
+Cheng, overlappooled             std 24/24=100.0% [86.2,100.0] | no3 10/24=41.7% [24.5,61.2] | lost 14 gained 0 p=0.00012 | diff 58.3pp cluster[24.2,95.2]
+smallest drop gpt-4o             std 8/8=100.0% [67.6,100.0] | no3 4/8=50.0% [21.5,78.5] | lost 4 gained 0 p=0.12 | diff 50.0pp cluster[12.5,85.7]
+smallest drop claude-opus-4-8    std 8/8=100.0% [67.6,100.0] | no3 3/8=37.5% [13.7,69.4] | lost 5 gained 0 p=0.062 | diff 62.5pp cluster[27.3,100.0]
+smallest drop deepseek-v4-pro    std 8/8=100.0% [67.6,100.0] | no3 3/8=37.5% [13.7,69.4] | lost 5 gained 0 p=0.062 | diff 62.5pp cluster[27.3,100.0]
+smallest drop pooled             std 24/24=100.0% [86.2,100.0] | no3 10/24=41.7% [24.5,61.2] | lost 14 gained 0 p=0.00012 | diff 58.3pp cluster[24.2,95.2]
+largest drop  gpt-4o             std 8/8=100.0% [67.6,100.0] | no3 3/8=37.5% [13.7,69.4] | lost 5 gained 0 p=0.062 | diff 62.5pp cluster[27.3,100.0]
+largest drop  claude-opus-4-8    std 8/8=100.0% [67.6,100.0] | no3 3/8=37.5% [13.7,69.4] | lost 5 gained 0 p=0.062 | diff 62.5pp cluster[27.3,100.0]
+largest drop  deepseek-v4-pro    std 8/8=100.0% [67.6,100.0] | no3 3/8=37.5% [13.7,69.4] | lost 5 gained 0 p=0.062 | diff 62.5pp cluster[27.3,100.0]
+largest drop  pooled             std 24/24=100.0% [86.2,100.0] | no3 9/24=37.5% [21.2,57.3] | lost 15 gained 0 p=6.1e-05 | diff 62.5pp cluster[27.3,100.0]
+
+Secondary: earlier scores
+score and quotation separated: S48
+caio vs sheet A, standard        n=48 agree 91.7% kappa 0.00 [0.00,0.00] AC1 0.91 1/0 4 0/1 0
+caio vs sheet A, no_step3        n=48 agree 66.7% kappa 0.28 [0.04,0.53] AC1 0.40 1/0 3 0/1 13
+cheng vs sheet A, standard       n=48 agree 97.9% kappa 0.00 [0.00,0.00] AC1 0.98 1/0 1 0/1 0
+cheng vs sheet A, no_step3       n=48 agree 54.2% kappa 0.08 [-0.15,0.31] AC1 0.11 1/0 7 0/1 15
+caio now vs cheng first pass, standard n=24 agree 87.5% kappa 0.00 [0.00,0.00] AC1 0.86 1/0 3 0/1 0
+caio now vs cheng first pass, no_step3 n=24 agree 83.3% kappa -0.09 [-0.25,0.00] AC1 0.80 1/0 2 0/1 2
+cheng now vs cheng first pass, standard n=24 agree 95.8% kappa 0.00 [0.00,0.00] AC1 0.96 1/0 1 0/1 0
+cheng now vs cheng first pass, no_step3 n=24 agree 62.5% kappa 0.25 [-0.05,0.50] AC1 0.25 1/0 5 0/1 4
+caio now vs caio earlier, no_step3 n=24 agree 66.7% kappa 0.08 [-0.04,0.33] AC1 0.50 1/0 1 0/1 7

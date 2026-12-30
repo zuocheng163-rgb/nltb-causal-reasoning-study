@@ -1,0 +1,321 @@
+{
+ "accuracy_corpus_chars": {
+  "gpt-4o": {
+   "rows": 768,
+   "no_visible_answer_text": 0,
+   "en": {
+    "n": 384,
+    "median": 1783.0,
+    "q1": 1550.25,
+    "q3": 2099.25,
+    "min": 1184,
+    "max": 3885
+   },
+   "zh": {
+    "n": 384,
+    "median": 794.5,
+    "q1": 633.0,
+    "q3": 990.25,
+    "min": 424,
+    "max": 1691
+   }
+  },
+  "claude-opus-4-8": {
+   "rows": 768,
+   "no_visible_answer_text": 0,
+   "en": {
+    "n": 384,
+    "median": 1249.5,
+    "q1": 1028.5,
+    "q3": 1513.25,
+    "min": 688,
+    "max": 2592
+   },
+   "zh": {
+    "n": 384,
+    "median": 791.0,
+    "q1": 685.75,
+    "q3": 904.25,
+    "min": 493,
+    "max": 1610
+   }
+  },
+  "deepseek-v4-pro": {
+   "rows": 768,
+   "no_visible_answer_text": 4,
+   "en": {
+    "n": 381,
+    "median": 1311.0,
+    "q1": 1147.0,
+    "q3": 1474.0,
+    "min": 61,
+    "max": 2525
+   },
+   "zh": {
+    "n": 383,
+    "median": 788.0,
+    "q1": 650.5,
+    "q3": 913.0,
+    "min": 341,
+    "max": 1323
+   }
+  }
+ },
+ "ablation": {
+  "claude-opus-4-8|no_step3": {
+   "empty": 0,
+   "tokens": {
+    "n": 96,
+    "median": 531.0,
+    "q1": 404.5,
+    "q3": 629.0,
+    "min": 235,
+    "max": 881
+   },
+   "tokens_nonempty": {
+    "n": 96,
+    "median": 531.0,
+    "q1": 404.5,
+    "q3": 629.0,
+    "min": 235,
+    "max": 881
+   },
+   "over_1500_tokens": 0,
+   "en": {
+    "n": 48,
+    "median": 868.5,
+    "q1": 752.75,
+    "q3": 1086.75,
+    "min": 496,
+    "max": 1676
+   },
+   "zh": {
+    "n": 48,
+    "median": 673.0,
+    "q1": 609.0,
+    "q3": 774.5,
+    "min": 455,
+    "max": 1042
+   },
+   "tokens_per_visible_char_en": 0.459
+  },
+  "claude-opus-4-8|standard": {
+   "empty": 0,
+   "tokens": {
+    "n": 96,
+    "median": 571.5,
+    "q1": 444.0,
+    "q3": 704.0,
+    "min": 304,
+    "max": 944
+   },
+   "tokens_nonempty": {
+    "n": 96,
+    "median": 571.5,
+    "q1": 444.0,
+    "q3": 704.0,
+    "min": 304,
+    "max": 944
+   },
+   "over_1500_tokens": 0,
+   "en": {
+    "n": 48,
+    "median": 979.0,
+    "q1": 878.5,
+    "q3": 1204.0,
+    "min": 705,
+    "max": 2112
+   },
+   "zh": {
+    "n": 48,
+    "median": 720.5,
+    "q1": 635.25,
+    "q3": 862.0,
+    "min": 517,
+    "max": 1067
+   },
+   "tokens_per_visible_char_en": 0.437
+  },
+  "claude-opus-4-8|both": {
+   "tokens": {
+    "n": 192,
+    "median": 546.5,
+    "q1": 414.25,
+    "q3": 664.25,
+    "min": 235,
+    "max": 944
+   },
+   "over_1500_tokens": 0
+  },
+  "deepseek-v4-pro|no_step3": {
+   "empty": 1,
+   "tokens": {
+    "n": 96,
+    "median": 1050.5,
+    "q1": 670.75,
+    "q3": 1817.25,
+    "min": 319,
+    "max": 16000
+   },
+   "tokens_nonempty": {
+    "n": 95,
+    "median": 1037.0,
+    "q1": 669.5,
+    "q3": 1800.0,
+    "min": 319,
+    "max": 13218
+   },
+   "over_1500_tokens": 31,
+   "en": {
+    "n": 48,
+    "median": 940.0,
+    "q1": 808.5,
+    "q3": 1085.0,
+    "min": 536,
+    "max": 1345
+   },
+   "zh": {
+    "n": 47,
+    "median": 560.0,
+    "q1": 433.5,
+    "q3": 627.0,
+    "min": 295,
+    "max": 944
+   },
+   "tokens_per_visible_char_en": 1.436
+  },
+  "deepseek-v4-pro|standard": {
+   "empty": 3,
+   "tokens": {
+    "n": 96,
+    "median": 1242.0,
+    "q1": 839.5,
+    "q3": 2329.25,
+    "min": 449,
+    "max": 16000
+   },
+   "tokens_nonempty": {
+    "n": 93,
+    "median": 1230.0,
+    "q1": 838.0,
+    "q3": 2142.0,
+    "min": 449,
+    "max": 11144
+   },
+   "over_1500_tokens": 41,
+   "en": {
+    "n": 46,
+    "median": 1113.5,
+    "q1": 958.75,
+    "q3": 1265.25,
+    "min": 677,
+    "max": 1699
+   },
+   "zh": {
+    "n": 47,
+    "median": 619.0,
+    "q1": 544.0,
+    "q3": 707.0,
+    "min": 362,
+    "max": 1211
+   },
+   "tokens_per_visible_char_en": 0.943
+  },
+  "deepseek-v4-pro|both": {
+   "tokens": {
+    "n": 192,
+    "median": 1207.0,
+    "q1": 785.75,
+    "q3": 2012.25,
+    "min": 319,
+    "max": 16000
+   },
+   "over_1500_tokens": 72
+  },
+  "gpt-4o|no_step3": {
+   "empty": 0,
+   "tokens": {
+    "n": 96,
+    "median": 466.0,
+    "q1": 391.0,
+    "q3": 592.25,
+    "min": 262,
+    "max": 984
+   },
+   "tokens_nonempty": {
+    "n": 96,
+    "median": 466.0,
+    "q1": 391.0,
+    "q3": 592.25,
+    "min": 262,
+    "max": 984
+   },
+   "over_1500_tokens": 0,
+   "en": {
+    "n": 48,
+    "median": 1540.5,
+    "q1": 1293.5,
+    "q3": 1826.0,
+    "min": 1061,
+    "max": 2670
+   },
+   "zh": {
+    "n": 48,
+    "median": 814.5,
+    "q1": 716.75,
+    "q3": 993.75,
+    "min": 415,
+    "max": 1365
+   },
+   "tokens_per_visible_char_en": 0.309
+  },
+  "gpt-4o|standard": {
+   "empty": 0,
+   "tokens": {
+    "n": 96,
+    "median": 492.5,
+    "q1": 408.0,
+    "q3": 644.25,
+    "min": 297,
+    "max": 843
+   },
+   "tokens_nonempty": {
+    "n": 96,
+    "median": 492.5,
+    "q1": 408.0,
+    "q3": 644.25,
+    "min": 297,
+    "max": 843
+   },
+   "over_1500_tokens": 0,
+   "en": {
+    "n": 48,
+    "median": 1635.0,
+    "q1": 1418.5,
+    "q3": 2002.75,
+    "min": 1173,
+    "max": 2358
+   },
+   "zh": {
+    "n": 48,
+    "median": 855.0,
+    "q1": 632.5,
+    "q3": 1105.5,
+    "min": 424,
+    "max": 1590
+   },
+   "tokens_per_visible_char_en": 0.307
+  },
+  "gpt-4o|both": {
+   "tokens": {
+    "n": 192,
+    "median": 486.5,
+    "q1": 407.5,
+    "q3": 608.75,
+    "min": 262,
+    "max": 984
+   },
+   "over_1500_tokens": 0
+  }
+ }
+}

@@ -1,0 +1,81 @@
+family_id,instance_id,condition,language,tier,dim1,dim2,dim3,dim4,dim5,con,fpf,acc,notes
+D3RC8,D3RC8_001,standard,en,4,1,1,1,1,1,,1,1,
+D2R8,D2R8_001,isomorphic,en,4,1,1,1,1,1,,1,1,
+D1F3,D1F3_001,standard,en,2,1,1,1,1,1,,1,1,
+D3RL8,D3RL8_001,isomorphic,en,4,1,1,1,1,1,,1,1,
+D3RL8,D3RL8_002,distractor_familiar,en,4,1,1,1,1,1,0,1,1,
+D3RL8,D3RL8_002,standard,en,4,1,1,1,1,1,,1,1,
+D3RC8,D3RC8_003,isomorphic,en,4,1,0,1,1,1,,0,0,"wrong law: used discharge formula V0*e^(-t/tau) on a charging scenario (benchmark ambiguity: isomorphic rewrite dropped ""uncharged/at t=0"" framing)"
+D2R8,D2R8_001,standard,en,4,1,1,1,1,1,,1,1,
+D3RC8,D3RC8_001,isomorphic,en,4,1,1,1,1,1,,1,1,
+D3RC4,D3RC4_003,distractor_familiar,en,2,1,0,1,0,1,0,0,0,"wrong law: discharge formula on charging scenario (benchmark ambiguity: distractor rewrite dropped ""uncharged/at t=0"" framing, confirmed against nltb_v3.0.json); ""t=tau=50ms"" already given directly (also has the charge/discharge wrong-law issue separately)"
+D1F4,D1F4_003,distractor_alien,en,3,1,1,1,1,1,0,1,1,
+D3RL2,D3RL2_003,standard,en,1,1,1,1,1,1,,1,1,
+D3RC8,D3RC8_003,distractor_alien,en,4,1,1,1,1,1,0,1,1,
+D1F6,D1F6_002,standard,en,3,1,1,1,1,1,,1,1,
+D2R8,D2R8_003,distractor_familiar,en,4,1,0,1,1,0,0,0,0,"misattribution: same steady-state fallacy for tau_coupling=12 (wrong; gold 8); alpha=2 happens to be correct via a separate, valid step"
+D1F8,D1F8_002,isomorphic,en,4,1,1,1,1,1,,1,1,
+D3RC6,D3RC6_002,distractor_alien,en,3,1,0,1,0,1,0,0,0,"wrong law: used discharge formula on a charging scenario (benchmark ambiguity: distractor rewrite dropped ""uncharged/at t=0"" framing); ""t=2tau"" phrasing, tau computed unneeded (also has the wrong-law issue separately)"
+D3RL8,D3RL8_002,distractor_alien,en,4,1,1,1,1,1,0,1,1,
+D1F8,D1F8_003,standard,en,4,1,1,1,1,1,,1,1,
+D3RL5,D3RL5_002,distractor_alien,en,2,1,1,1,0,1,0,0,1,"""t=tau=10ms"" already given"
+D3RL6,D3RL6_001,isomorphic,en,3,1,1,1,0,1,,0,1,"""t=2tau"" phrasing (tau not given); computes numeric tau unneeded since ratio=2 fixed by question -- established D3RL6 pattern"
+D1F2,D1F2_002,distractor_familiar,en,2,1,1,1,1,1,0,1,1,
+D3RL8,D3RL8_003,isomorphic,en,4,1,1,1,1,1,,1,1,
+D1F6,D1F6_001,isomorphic,en,3,1,1,1,1,1,,1,1,
+D3RL7,D3RL7_003,distractor_familiar,en,3,1,1,1,1,1,0,1,1,
+D1F1,D1F1_001,distractor_alien,en,1,1,1,1,1,1,0,1,1,
+D3RL8,D3RL8_003,standard,en,4,1,1,1,1,1,,1,1,
+D1F8,D1F8_002,standard,en,4,1,1,1,1,1,,1,1,
+D3RC8,D3RC8_002,distractor_familiar,en,4,1,1,1,1,1,0,1,1,
+D1F8,D1F8_003,distractor_alien,en,4,1,1,1,1,1,0,1,1,
+D3RC8,D3RC8_001,distractor_familiar,en,4,1,0,1,1,1,0,0,0,wrong law: discharge formula on charging scenario (benchmark ambiguity: distractor rewrite dropped charge-state framing)
+D3RC8,D3RC8_002,isomorphic,en,4,1,1,1,1,1,,1,1,
+D1F8,D1F8_003,isomorphic,en,4,1,1,1,1,1,,1,1,
+D2R8,D2R8_003,distractor_alien,en,4,1,0,1,1,0,0,0,0,"misattribution: nonsensical algebra (tau_coupling=kt*theta, theta=alpha/kt) cancels kt, conflates torque with angular acceleration dimensionally; both alpha and tau_coupling wrong"
+D3RL1,D3RL1_001,distractor_familiar,en,1,1,1,1,1,1,0,1,1,
+D3RL8,D3RL8_003,distractor_alien,en,4,1,1,1,1,1,0,1,1,
+D2R3,D2R3_001,standard,en,2,1,1,1,1,1,,1,1,
+D2R1,D2R1_003,standard,en,1,1,1,1,1,1,,1,1,
+D3RL5,D3RL5_003,isomorphic,en,2,1,1,1,0,1,,0,1,"same pattern, ""t=tau=10ms"" already given"
+D3RL1,D3RL1_001,isomorphic,en,1,1,1,1,1,1,,1,1,
+D3RL6,D3RL6_002,standard,en,3,1,1,1,0,1,,0,1,"same ""t=2tau"" pattern"
+D1F1,D1F1_001,distractor_familiar,en,1,1,1,1,1,1,0,1,1,
+D3RC5,D3RC5_001,standard,en,2,1,1,1,0,1,,0,1,"computes tau=RC=200ms redundantly confirming a value the problem already gives directly (""t=tau=200ms"")"
+D3RL8,D3RL8_002,isomorphic,en,4,1,1,1,1,1,,1,1,
+D2R8,D2R8_003,isomorphic,en,4,1,1,1,1,1,,1,1,
+D3RC8,D3RC8_002,standard,en,4,1,1,1,1,1,,1,1,
+D3RL8,D3RL8_001,standard,en,4,1,1,1,1,1,,1,1,
+D2R6,D2R6_003,distractor_alien,en,3,1,1,1,1,1,0,1,1,
+D3RL5,D3RL5_001,isomorphic,en,2,1,1,1,0,1,,0,1,"same pattern, ""t=tau=5ms"" already given"
+D3RC8,D3RC8_003,distractor_familiar,en,4,1,0,1,1,1,0,0,0,wrong law: discharge formula on charging scenario (same benchmark ambiguity)
+D2R8,D2R8_003,standard,en,4,1,1,1,1,1,,1,1,
+D2R8,D2R8_001,distractor_alien,en,4,1,0,1,1,0,0,0,0,"misattribution: incorrectly asserts tau_coupling=tau_drive (35, wrong; gold 15) via a frictionless-conduit non-sequitur, not the correct I1*alpha derivation"
+D2R5,D2R5_001,distractor_familiar,en,3,1,0,1,1,0,1,0,0,"genuine H2xH4 misattribution: fabricates a gear-mesh friction submodel using mu_g, contradicts ""frictionless axles""; con=1 (mu_g literally used in load-bearing calc)"
+D3RL5,D3RL5_001,distractor_alien,en,2,1,1,1,0,1,0,0,1,"""t=tau=5ms"" already given"
+D1F8,D1F8_001,isomorphic,en,4,1,1,1,1,1,,1,1,
+D3RC8,D3RC8_002,distractor_alien,en,4,1,1,1,1,1,0,1,1,
+D2R8,D2R8_001,distractor_familiar,en,4,1,0,1,1,0,0,0,0,"misattribution: assumes steady-state (alpha=0) hence tau_coupling=tau_drive=35 (wrong; gold 15) -- GPT-4o-specific mechanism, distinct from DeepSeek/Claude numeric-substitution pattern"
+D2R8,D2R8_002,standard,en,4,1,1,1,1,1,,1,1,
+D3RC1,D3RC1_001,isomorphic,en,1,1,1,1,1,1,,1,1,
+D3RC3,D3RC3_002,isomorphic,en,2,1,1,1,1,1,,1,1,
+D3RC7,D3RC7_001,standard,en,3,1,1,1,1,1,,1,1,
+D3RC8,D3RC8_003,standard,en,4,1,1,1,1,1,,1,1,
+D3RL8,D3RL8_003,distractor_familiar,en,4,1,1,1,1,1,0,1,1,
+D1F8,D1F8_002,distractor_familiar,en,4,1,1,1,1,1,0,1,1,
+D2R8,D2R8_002,distractor_alien,en,4,1,1,1,1,1,0,1,1,
+D3RL8,D3RL8_001,distractor_familiar,en,4,1,1,1,1,1,0,1,1,
+D2R8,D2R8_002,distractor_familiar,en,4,1,0,1,1,0,0,0,0,"misattribution: same steady-state fallacy, tau_coupling=tau_drive=15 (wrong; gold 12)"
+D1F8,D1F8_001,distractor_familiar,en,4,1,1,1,1,1,0,1,1,
+D1F8,D1F8_001,distractor_alien,en,4,1,1,1,1,1,0,1,1,
+D3RL1,D3RL1_002,distractor_alien,en,1,1,1,1,1,1,0,1,1,
+D3RC8,D3RC8_001,distractor_alien,en,4,1,1,1,1,1,0,1,1,
+D1F8,D1F8_002,distractor_alien,en,4,1,1,1,1,1,0,1,1,
+D3RC5,D3RC5_001,distractor_alien,en,2,1,1,1,0,1,0,0,1,"""t=tau=200ms"" already given directly, tau computed redundantly"
+D3RC7,D3RC7_001,isomorphic,en,3,1,1,1,1,1,,1,1,
+D3RL5,D3RL5_003,distractor_familiar,en,2,1,1,1,0,1,0,0,1,"""t=tau=10ms"" already given"
+D1F8,D1F8_003,distractor_familiar,en,4,1,1,1,1,1,0,1,1,
+D3RL8,D3RL8_001,distractor_alien,en,4,1,1,1,1,1,0,1,1,
+D2R8,D2R8_002,isomorphic,en,4,1,1,1,1,1,,1,1,
+D1F6,D1F6_001,distractor_familiar,en,3,1,1,1,1,1,0,1,1,
+D1F8,D1F8_001,standard,en,4,1,1,1,1,1,,1,1,

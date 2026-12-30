@@ -1,0 +1,1732 @@
+{
+ "format": "nltb-round3-2",
+ "rater": "cheng",
+ "started": "2026-12-28T15:05:17.661Z",
+ "saved": "2026-12-29T13:27:03.482Z",
+ "at": 285,
+ "scores": {
+  "Z001": {
+   "score": 1,
+   "quote": "因果关系：合力 \n𝐹\nnet\n 产生加速度 \n𝑎\n；加速度 \n𝑎\n 导致速度从 \n𝑣\n𝑖\n 变为 \n𝑣\n𝑓\n。因此先由运动学求 \n𝑎\n，再用牛顿第二定律求合力。",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z002": {
+   "score": 1,
+   "quote": "根据牛顿第二定律，合力是产生加速度的原因（F_net = m a）。速度不变（a = 0）说明合力必为零。力不是维持速度的原因，而是改变速度的原因；无摩擦时没有阻力需要克服，因此不需要向前力来维持速度。",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z003": {
+   "score": 1,
+   "quote": "净转矩 τ 作用于飞轮，根据转动定律 τ = Iα，导致飞轮产生角加速度 α；角加速度在时间 Δt 内使角速度从 ω₀ 变化到 ω。\n\n因果链：净转矩 τ → 角加速度 α → 角速度变化 Δω\n\n因此需先由角速度变化求出 α，再由 α 求出 τ。",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z004": {
+   "score": 1,
+   "quote": "因果链：V₀, R → I_max；L, R → τ；I_max, τ, t → I(t)。",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z005": {
+   "score": 1,
+   "quote": "根据牛顿第二定律的转动形式，净转矩 \n𝜏\n 导致角加速度 \n𝛼",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z006": {
+   "score": 1,
+   "quote": "电源电压 V₀ 决定电容充满后的最终电压 V（V = V₀）。\n电容 C 和最终电压 V 共同决定储存的能量：\n𝐸\n=\n1\n2\n𝐶\n𝑉\n2\n电压越高、电容越大，储存的能量越多。",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z007": {
+   "score": 1,
+   "quote": "驱动转矩 \n𝜏\ndrive\n 作用在圆盘 2 上，导致圆盘 2 产生角加速度。\n圆盘 2 的角加速度通过耦合传递给圆盘 1，使得整个系统产生统一的角加速度 \n𝛼\n。\n耦合转矩 \n𝜏\ncouple\n 是圆盘 1 和圆盘 2 之间的相互作用力矩。",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z008": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z009": {
+   "score": 1,
+   "quote": "电源电压V₀导致电路中产生电流。\n电感L和电阻R影响电流的增长速率。\n时间常数τ决定了电流达到稳态的速度。",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z010": {
+   "score": 1,
+   "quote": "角加速度 \n𝛼\n 可以通过角速度的变化率求得",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z011": {
+   "score": 1,
+   "quote": "推力 (16 N) 大于摩擦力 (10 N)，合力为正，箱子沿推力方向加速，方向合理。\n数值 3 m/s² 量级合理，对于 2 kg 的箱子受 6 N 净力而言是符合常理的",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z012": {
+   "score": 1,
+   "quote": "根据牛顿第二定律，合力 \n𝐹\nnet\n 等于质量乘以加速度，即 \n𝐹\nnet\n=\n𝑚\n⋅\n𝑎\n。\n合力 \n𝐹\nnet\n 可以通过推力减去摩擦力得到：\n𝐹\nnet\n=\n𝐹\npush\n−\n𝐹\nfriction\n=\n16\nN\n−\n10\nN\n=\n6\nN\n。\n代入牛顿第二定律求加速度：\n𝑎\n=\n𝐹\nnet\n𝑚\n=\n6\nN\n2\nkg\n=\n3\nm/s\n2\n。",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z013": {
+   "score": 1,
+   "quote": "根据牛顿第二定律的旋转形式，净转矩 \n𝜏\n 导致角加速度 \n𝛼\n，从而改变角速度 \n𝜔\n。公式为：\n𝜏\n=\n𝐼\n⋅\n𝛼\n\n角加速度 \n𝛼\n 可以通过角速度的变化率求得：\n𝛼\n=\n𝜔\n−\n𝜔\n0\n𝑡",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z014": {
+   "score": 1,
+   "quote": "电容电压应随时间从0逐渐增大",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z015": {
+   "score": 1,
+   "quote": "因为轴是无摩擦的，没有阻碍转动的力矩。根据转动惯性（角动量守恒），物体会保持匀速转动状态。因此不需要施加任何转矩来维持这个角速度。",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z016": {
+   "score": 1,
+   "quote": "电源电压 \n𝑉\n0\n 通过电阻 \n𝑅\n 使电容 \n𝐶\n 充电，最终电容两端的电压达到 \n𝑉\n0\n。电容储存的能量 \n𝐸\n 由电容的电压和电容值决定。",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z017": {
+   "score": 1,
+   "quote": "水平推力和摩擦阻力共同作用产生合力，合力是使箱子产生加速度的原因。根据牛顿第二定律，加速度由合力决定：",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z018": {
+   "score": 1,
+   "quote": "当电容充满电时，电流为零，电阻 R 上没有压降，因此电容两端电压等于电源电压 V₀。电阻 R 只影响充电的快慢（时间常数 τ = RC），不影响最终电荷量。",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z019": {
+   "score": 1,
+   "quote": "根据牛顿第一定律和第二定律：\n\n\"匀速\"意味着速度不随时间变化 → 加速度 a = 0。\n加速度为零 → 由牛顿第二定律 F_net = ma，合力必为零。\n换言之，是\"加速度为零\"这一事实导致\"合力为零\"，而不是速度大小本身导致受力。",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z020": {
+   "score": 1,
+   "quote": "时间常数仅由 \n𝐿\n 和 \n𝑅\n 决定，电源 \n𝑉\n0\n 不参与",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z021": {
+   "score": 1,
+   "quote": "由于轴无摩擦且角速度恒定，不需要施加非零转矩来维持；若施加非零净转矩，反而会产生角加速度。",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z022": {
+   "score": 1,
+   "quote": "当开关闭合时，电源电压 V₀ 施加在电路上，导致电流 I(t) 开始在电路中流动。电流的变化率受电感 L 的影响，而电流的大小受电阻 R 的影响",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z023": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z024": {
+   "score": 1,
+   "quote": "外力 \n𝐹\n 作用在整体上，导致整体产生加速度 \n𝑎\n。两箱一起运动，加速度相同。对前箱 \n𝑚\n1\n 来说，水平方向只受到后箱给它的接触力 \n𝑁\n，所以 \n𝑁\n 导致前箱产生加速度 \n𝑎\n。",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z025": {
+   "score": 1,
+   "quote": "电感 L 越大，储能过程越慢，τ 越大；电阻 R 越大，电流变化越快，τ 越小。时间常数与电源电压 V₀ 无关（V₀ 只影响稳态电流大小，不影响响应快慢）。",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z026": {
+   "score": 1,
+   "quote": "R 和 C 共同决定充电速率（时间常数 τ = RC）。\n随时间推移，电容电压按指数规律上升：",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z027": {
+   "score": 1,
+   "quote": "电阻 R 只影响充电快慢，不影响最终储能，为无关量",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z028": {
+   "score": 1,
+   "quote": "根据牛顿第二定律，合力 \n𝐹\n 可以通过加速度 \n𝑎\n 和质量 \n𝑚\n 计算得到：\n𝐹\n=\n𝑚\n⋅\n𝑎\n。\n\n加速度 \n𝑎\n 可以通过速度变化和时间计算得到",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z029": {
+   "score": 1,
+   "quote": "在t = 0时，电容电压为0 V；随着时间增加，电容电压逐渐接近电源电压9 V",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z030": {
+   "score": 1,
+   "quote": "根据牛顿第一定律（惯性定律），如果一个物体不受外力作用或所受合力为零，它将保持静止或匀速直线运动。因此，书的匀速运动表明合力为零",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z031": {
+   "score": 1,
+   "quote": "R 与 C 共同决定时间常数 τ = RC，τ 控制充电快慢。\n电容电压随时间按指数规律上升",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z032": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z033": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z034": {
+   "score": 1,
+   "quote": "轴无摩擦，净转矩完全来自驱动力，使飞轮均匀加速，结果为正值，方向与转动方向一致，物理上合理",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z035": {
+   "score": 1,
+   "quote": "当电路接通时，电源电压（V₀）通过电阻（R）对电容（C）充电。电容两端的电压（V_c）随着时间增加而增加，按照指数规律变化。",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z036": {
+   "score": 1,
+   "quote": "电感会阻碍电流变化，电阻则消耗能量；两者共同决定电流变化的快慢。\n时间常数由电感与电阻的比值决定",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z037": {
+   "score": 1,
+   "quote": "电流从0逐渐增大趋向稳态值0.9 A，符合电感\"阻碍电流突变\"的特性",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z038": {
+   "score": 1,
+   "quote": "根据牛顿第一定律（惯性定律），如果物体在无摩擦的水平面上以恒定速度运动，则合力为零。\n因此，书受到的合力 \n𝐹\n=\n0\nN",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z039": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z040": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z041": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z042": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z043": {
+   "score": 1,
+   "quote": "因果关系：净转矩导致角加速度。角速度是否变化取决于角加速度。由于角速度恒定（ω = 常数），角加速度为零，因此净转矩必为零。",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z044": {
+   "score": 1,
+   "quote": "由于圆盘以恒定角速度转动，角加速度 \n𝛼\n=\n0\n。",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z045": {
+   "score": 1,
+   "quote": "根据牛顿第二定律的旋转形式，系统的总转矩等于系统的总转动惯量乘以角加速度",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z046": {
+   "score": 1,
+   "quote": "因果关系：净转矩 τ 是\"因\"，它作用在具有转动惯量 I 的飞轮上，导致飞轮产生角加速度 α（\"果\"）。转动惯量 I 是飞轮抵抗角加速度变化的属性，在给定转矩下决定 α 的大小。由于轴无摩擦，净转矩就是外加转矩。",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z047": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z048": {
+   "score": 1,
+   "quote": "直流电源电压驱动电流；电感产生自感电动势阻碍电流变化，因此电流不能突变，从 0 按指数规律增大，趋向稳态值 \n𝐼\n∞\n=\n𝑉\n0\n𝑅\n。电流变化快慢由时间常数 \n𝜏\n 决定",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z049": {
+   "score": 1,
+   "quote": "摩擦力 \n𝑓\n=\n0\n：表面无摩擦。\n维持速度所需向前力：若没有阻力，则不需要向前力来维持速度",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z050": {
+   "score": 1,
+   "quote": "由于轴无摩擦，净转矩就是所受的转矩",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z051": {
+   "score": 1,
+   "quote": "电感 L 阻碍电流突变，电流按指数规律上升，上升快慢由 τ = L/R 决定",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z052": {
+   "score": 1,
+   "quote": "在 RL 电路中，电流从 0 开始并逐渐增加，最终趋近于稳态电流",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z053": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z054": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z055": {
+   "score": 1,
+   "quote": "外力 F 作用于整个系统 → 产生共同加速度 a（因 F 是系统唯一外部水平力）。\n加速度 a 决定了箱子1所需的合力 → 箱子1只受接触力 N 推动，故 N 使箱子1获得加速度 a。\n即：F → a（对整体），a → N（对箱子1）",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z056": {
+   "score": 1,
+   "quote": "开关闭合后，电源电压驱动电流增加；电感因自感电动势阻碍电流变化，使电流不能瞬间达到稳态值，而是按指数规律逐渐增大。时间常数 \n𝜏\n 决定了电流增长的快慢",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z057": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z058": {
+   "score": 1,
+   "quote": "加速度 \n𝑎\n 由净力 \n𝐹\nnet\n 和质量 \n𝑚\n 决定",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z059": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z060": {
+   "score": 1,
+   "quote": "电源电压 \n𝑉\n₀\n 通过电阻 \n𝑅\n 对电容 \n𝐶\n 充电，导致电容两端的电压 \n𝑉\n𝑐\n(\n𝑡\n)\n 随时间变化。\n时间常数 \n𝜏\n 决定了电容充电的速率",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z061": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z062": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z063": {
+   "score": 1,
+   "quote": "驱动转矩 \n𝜏\n𝑑\n 作用在圆盘 2 上，通过耦合带动圆盘 1，使整个系统产生角加速度 \n𝛼\n。圆盘 1 没有直接受驱动转矩，只能靠耦合转矩 \n𝜏\n𝑐\n 获得角加速度；同时圆盘 1 对圆盘 2 施加反作用耦合转矩，方向与驱动转矩相反",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z064": {
+   "score": 1,
+   "quote": "只对圆盘1（被耦合转矩带动）",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z065": {
+   "score": 1,
+   "quote": "作用在箱子 2 上的力 \n𝐹\n 导致整个系统（两个箱子）产生加速度 \n𝑎\n。\n系统的加速度 \n𝑎\n 决定了两箱之间的接触力 \n𝐹",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z066": {
+   "score": 1,
+   "quote": "合力 F 作用在汽车上，根据牛顿第二定律产生加速度 a（F 导致 a）。\n加速度 a 使速度在时间 t 内发生变化（a 导致速度变化 Δv）。\n因此由速度变化可反推加速度，再由加速度求出合力",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z067": {
+   "score": 1,
+   "quote": "在 RL 电路中，时间常数 τ 是由电感 L 和电阻 R 决定的。时间常数 τ 描述了电流达到其最大值的 63.2% 所需的时间",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z068": {
+   "score": 1,
+   "quote": "电源电压 \n𝑉\n0\n 通过电阻 R 给电容器充电，使电容电荷增加、端电压升高；当电容端电压达到 \n𝑉\n0\n 时充电结束。电容储存的能量由最终电压 \n𝑉\n 决定",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z069": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z070": {
+   "score": 1,
+   "quote": "净力（原因）导致加速度（结果）",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z071": {
+   "score": 1,
+   "quote": "净转矩 \n𝜏\n 是使飞轮产生角加速度的原因，转动惯量 \n𝐼\n 是阻碍转动状态改变的惯性量。",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z072": {
+   "score": 1,
+   "quote": "因果链：V₀ → 电容最终电压 V = V₀ → 储存电荷 Q = C·V₀",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z073": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z074": {
+   "score": 1,
+   "quote": "开关闭合后，电源电压 V₀ 驱动回路产生电流；电感产生自感电动势阻碍电流变化，使电流不能突变，而是按指数规律逐渐增大；电阻决定稳态电流 V₀/R，电感与电阻共同决定时间常数 τ = L/R。",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z075": {
+   "score": 1,
+   "quote": "根据牛顿第二定律，合力 \n𝐹\n 导致汽车的加速度 \n𝑎\n，从而改变汽车的速度。加速度可以通过速度的变化和时间来计算。",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z076": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z077": {
+   "score": 1,
+   "quote": "电容器储存的能量与电容值和电压的平方成正比",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z078": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z079": {
+   "score": 1,
+   "quote": "净转矩产生角加速度，角加速度随时间累积导致角速度变化",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z080": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z081": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z082": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z083": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z084": {
+   "score": 1,
+   "quote": "电源电压 V₀ 通过电阻 R 使电容 C 充电，最终导致电容器储存电荷量 Q。\n充满电时，电容器两端的电压等于电源电压 V₀。",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z085": {
+   "score": 1,
+   "quote": "因为电容器的电荷量与电容值和电压成正比",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z086": {
+   "score": 1,
+   "quote": "电源给电容充电，电容电压逐渐升高；充满电时回路电流为零，电阻上无电压降，因此电容电压等于电源电压 \n𝑉\n0\n。电容储存的电荷量由 \n𝑄\n=\n𝐶\n𝑉\n𝐶\n 决定",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z087": {
+   "score": 1,
+   "quote": "因果关系：根据转动定律 \n𝜏\nnet\n=\n𝐼\n𝛼\n，净转矩是产生角加速度的原因；角速度恒定意味着 \n𝛼\n=\n0\n，因此净转矩为零。无摩擦轴上没有阻力转矩，所以不需要施加转矩来维持",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z088": {
+   "score": 1,
+   "quote": "电源电压 \n𝑉\n0\n 驱动电荷通过电阻 \n𝑅\n 向电容 \n𝐶\n 移动，使电容两端电压 \n𝑉\n𝐶\n 随时间上升；电阻和电容共同决定充电快慢，即时间常数 \n𝜏\n=\n𝑅\n𝐶\n。电容电压按指数规律趋近电源电压",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z089": {
+   "score": 1,
+   "quote": "根据牛顿第二定律的旋转形式，净转矩 \n𝜏\n 导致角加速度 \n𝛼\n，即 \n𝜏\n=\n𝐼\n𝛼\n。\n由于圆盘以恒定角速度转动，角加速度 \n𝛼\n=\n0\n。",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z090": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z091": {
+   "score": 1,
+   "quote": "关键物理原理：牛顿第一定律（惯性定律）——物体在不受合外力作用时，保持匀速直线运动状态。",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z092": {
+   "score": 1,
+   "quote": "电源电压 V₀ 通过电阻 R 对初始未充电的电容 C 充电，导致电容两端电压随时间上升。RC 时间常数决定充电快慢，电容电压按指数规律趋近电源电压",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z093": {
+   "score": 1,
+   "quote": "因为它是由总外力和总质量决定的",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z094": {
+   "score": 1,
+   "quote": "在 RL 电路中，电源电压 \n𝑉\n0\n 施加在电路上，导致电流 \n𝐼\n(\n𝑡\n)\n 随时间变化。电流的变化受电感 \n𝐿\n 和电阻 \n𝑅\n 的影响。电感电流 \n𝐼\n(\n𝑡\n)\n 的表达式为",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z095": {
+   "score": 1,
+   "quote": "电源电压 V₀ 与电阻 R 共同决定稳态电流：I_max = V₀/R\n电感 L 与电阻 R 共同决定充电速率（时间常数）：τ = L/R\n电感的自感效应阻碍电流突变，使电流按指数规律上升",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z096": {
+   "score": 1,
+   "quote": "驱动转矩 τ 作用在整个系统上 → 导致系统产生角加速度 α。\n为使圆盘1获得角加速度 α，必须由耦合转矩 τ_c 单独作用于它（盘1上只有耦合转矩）。\n因此 τ_c 由盘1的转动惯量与系统角加速度共同决定。",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z097": {
+   "score": 1,
+   "quote": "因果关系：净转矩是导致转盘角加速度的原因",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z098": {
+   "score": 1,
+   "quote": "力直接影响加速度，且质量不同导致加速度不同",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z099": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z100": {
+   "score": 1,
+   "quote": "力是产生加速度的原因；水平方向两个力的合外力决定了物块的加速度。取向右为正方向，合外力为 \n𝐹\n1\n−\n𝐹\n2\n，再根据牛顿第二定律 \n𝐹\nnet\n=\n𝑚\n𝑎\n 求加速度",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z101": {
+   "score": 1,
+   "quote": "即电流 I 流过电感 L 时，产生与之成正比的磁通链 Φ。电感是\"电流 → 磁通\"的比例系数",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z102": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z103": {
+   "score": 1,
+   "quote": "电源电压 V₀ 驱动电流对电容充电（原因）。\n电阻 R 和电容 C 共同决定充电快慢，即时间常数 τ = RC。\n随着时间 t 推移，电容积累电荷，电压 V_C 按指数规律上升（结果）",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z104": {
+   "score": 1,
+   "quote": "净转矩 τ 是产生角加速度 α 的原因。转矩作用于具有转动惯量 I 的圆盘，导致其产生角加速度。转动惯量 I 是圆盘抵抗转动状态改变的\"惯性\"度量。",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z105": {
+   "score": 1,
+   "quote": "根据牛顿第二定律，合力 \n𝐹\n 作用在物体上会导致物体产生加速度 \n𝑎",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z106": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z107": {
+   "score": 1,
+   "quote": "根据电感器的性质，电感量 \n𝐿\n 和电流 \n𝐼\n 会导致磁通量 \nΦ\n 的产生。磁通量 \nΦ\n 可以通过公式 \nΦ\n=\n𝐿\n×\n𝐼\n 计算得到。",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z108": {
+   "score": 1,
+   "quote": "电源电压 V₀ 驱动电流对电容充电，电阻 R 限制充电速率。电容电压随时间按指数规律上升",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z109": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z110": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z111": {
+   "score": 1,
+   "quote": "因果关系：接通电源后，电源电压 V₀ 与电容电压 V_C 的差值驱动电流通过电阻向电容充电；电容储存的电荷增加，使电容两端电压 V_C 升高。充电快慢由时间常数 τ = RC 决定，V_C 按指数规律趋近 V₀",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z112": {
+   "score": 1,
+   "quote": "水平方向上，推力 F 与摩擦力 f 的合力（净力）决定了箱子的加速度。\n根据牛顿第二定律：净力 F_net 导致加速度 a",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z113": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z114": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z115": {
+   "score": 1,
+   "quote": "因果关系：\n\n外部驱动转矩作用在盘 2 上，通过耦合带动盘 1。\n由于两盘刚性耦合，它们具有相同的角加速度 \n𝛼\n。\n对整体系统，耦合转矩为内力，成对抵消，所以外转矩决定整体角加速度。\n对盘 1 单独分析，它的角加速度由盘 2 通过耦合施加的转矩产生。",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z116": {
+   "score": 1,
+   "quote": "根据牛顿第二定律的转动形式，合外力矩导致角加速度",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z117": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z118": {
+   "score": 1,
+   "quote": "水平方向合力 \n𝐹\nnet\n 是产生加速度 \n𝑎\n 的原因",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z119": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z120": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z121": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z122": {
+   "score": 1,
+   "quote": "齿轮 A 对齿轮 B 施加转矩 τ = 50 N·m → 导致 B 产生角加速度 α_B。\n根据牛顿第三定律（作用力—反作用力）：B 对 A 施加大小相等、方向相反的反转矩 τ'，即 τ' = 50 N·m。\n该反转矩 τ' 作用在 A 上 → 导致 A 产生角加速度 α_A。",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z123": {
+   "score": 1,
+   "quote": "因果关系：直流电源电压 V₀ 驱动电流；电阻 R 限制电流。稳态时电流不再变化，电感两端电压 \n𝑢\n𝐿\n=\n𝐿\n𝑑\n𝐼\n𝑑\n𝑡\n=\n0\n，因此电感相当于短路，电源电压全部加在电阻上",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z124": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z125": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z126": {
+   "score": 1,
+   "quote": "电感 L 与电流 I 共同决定线圈中的磁链（磁通量）。\n其关系为：\n\nΦ\n=\n𝐿\n⋅\n𝐼\n\n即电流 I 流过电感 L 时，产生的磁链 Φ 正比于电流大小，比例系数为电感 L",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z127": {
+   "score": 1,
+   "quote": "净转矩 τ 导致飞轮产生角加速度 α（转动的牛顿第二定律）",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z128": {
+   "score": 1,
+   "quote": "RL 电路放电时，电流按指数规律衰减",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z129": {
+   "score": 1,
+   "quote": "根据电感的性质，电感器中的磁通量 \nΦ\n 是由电感 \n𝐿\n 和电流 \n𝐼\n 共同决定的",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z130": {
+   "score": 1,
+   "quote": "根据牛顿第三定律，齿轮 A 对齿轮 B 施加的转矩 \n𝜏\n𝐴\n𝐵\n 会导致齿轮 B 产生角加速度 \n𝛼\n𝐵\n，同时齿轮 B 对齿轮 A 施加反转矩 \n𝜏\n𝐵\n𝐴\n，导致齿轮 A 产生角加速度 \n𝛼\n𝐴\n。\n因为齿轮 A 和齿轮 B 是啮合的，反转矩 \n𝜏\n𝐵\n𝐴\n=\n−\n𝜏\n𝐴\n𝐵",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z131": {
+   "score": 1,
+   "quote": "电感器储存的磁通量与电感量和电流成正比",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z132": {
+   "score": 1,
+   "quote": "电感中的初始电流 \n𝐼\n0\n 通过电阻 \n𝑅\n 放电，导致电流随时间 \n𝑡\n 指数衰减。电流 \n𝐼\n(\n𝑡\n)\n 的变化由电感和电阻的时间常数 \n𝜏\n=\n𝐿\n𝑅\n 决定",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z133": {
+   "score": 1,
+   "quote": "因果链：推力 F（原因）→ 合外力 F_net = F → 加速度 a（结果），且 a = F_net / m",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z134": {
+   "score": 1,
+   "quote": "速度的变化导致加速度：a = (v − v₀) / t\n根据牛顿第二定律，合力导致加速度：F = m·a\n因此，合力是产生加速度（从而改变速度）的原因",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z135": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z136": {
+   "score": 1,
+   "quote": "电机驱动转矩与摩擦阻转矩共同作用，产生净转矩；净转矩是改变飞轮转动状态的原因，角加速度是结果。取驱动转矩方向为正方向",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z137": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z138": {
+   "score": 1,
+   "quote": "根据牛顿第二定律的旋转形式，净力矩等于转动惯量乘以角加速度",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z139": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z140": {
+   "score": 1,
+   "quote": "它是由总外力和总质量决定的",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z141": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z142": {
+   "score": 1,
+   "quote": "因果关系：通过电感器的电流建立磁场，电感器将电能转化为磁场能量储存",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z143": {
+   "score": 1,
+   "quote": "开关接通后，电流随时间按指数规律增长：I(t) = (V₀/R)(1 − e^(−t/τ))，其中 τ = L/R。\n经过很长时间（t → ∞）后，电流趋于恒定，dI/dt → 0。\n因此电感两端电压 V_L = L(dI/dt) → 0，电感相当于一根导线（短路）。\n此时电压全部加在电阻上，由欧姆定律 V₀ → I∞：",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z144": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z145": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z146": {
+   "score": 1,
+   "quote": "根据牛顿第二定律的转动形式，净转矩 \n𝜏\n 导致角加速度 \n𝛼",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z147": {
+   "score": 1,
+   "quote": "因果关系：稳定电流通过电感线圈产生磁通，电感 \n𝐿\n 是电流与磁通之间的比例常数，因此 \nΦ\n=\n𝐿\n𝐼",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z148": {
+   "score": 1,
+   "quote": "因果关系：电源电压 \n𝑉\n0\n 在回路中建立电势差，驱动电流通过电阻给电容充电；电容积累电荷后两端电压 \n𝑉\n𝐶\n 升高，导致净电压 \n𝑉\n0\n−\n𝑉\n𝐶\n 减小，充电电流随之减小，因此电容电压按指数规律趋近于 \n𝑉\n0",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z149": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z150": {
+   "score": 1,
+   "quote": "两个水平力的合力（净力）作用于物块，根据牛顿第二定律，净力导致加速度。竖直方向重力与支持力平衡，不影响水平运动。",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z151": {
+   "score": 1,
+   "quote": "合力是产生加速度的原因",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z152": {
+   "score": 1,
+   "quote": "根据牛顿第二定律，合力可以通过加速度和质量来计算。加速度 \n𝑎\n 可以通过速度变化和时间来求得",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z153": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z154": {
+   "score": 1,
+   "quote": "由于无摩擦，水平方向净力即为推力 F",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z155": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z156": {
+   "score": 1,
+   "quote": "驱动转矩和阻转矩共同作用，导致净转矩的产生。\n净转矩作用在飞轮上，导致飞轮产生角加速度",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z157": {
+   "score": 1,
+   "quote": "两个水平力的矢量和产生合力（净力），合力按照牛顿第二定律导致物块产生加速度。\n\n合力 F_net 由 F₁ 与 F₂ 的方向差决定（因果：力 → 合力）\n加速度 a 由合力和质量决定：a = F_net / m（因果：合力 → 加速度）",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z158": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z159": {
+   "score": 1,
+   "quote": "因果关系：电源电压 \n𝑉\n0\n 施加在电容两端，使电容极板积累电荷；充满后电容电压与电源电压相等，且电荷量满足 \n𝑄\n=\n𝐶\n𝑉",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z160": {
+   "score": 1,
+   "quote": "电容初始未充电 → 电容两端电压 V_C(0) = 0。\n由基尔霍夫电压定律：V₀ = I·R + V_C。\n在 t = 0⁺ 瞬间，V_C 仍为 0（电容电压不能突变），所以全部电源电压都加在电阻上。\n因此电阻决定了瞬时电流：I₀ = V₀ / R。",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z161": {
+   "score": 1,
+   "quote": "电容器的电荷量与电容和电压成正比",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z162": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z163": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z164": {
+   "score": 1,
+   "quote": "根据牛顿第二定律，物体所受的合力是原因，它导致物体产生加速度（结果）",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z165": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z166": {
+   "score": 1,
+   "quote": "RC 电路的时间常数 τ 由电阻 R 与电容 C 共同决定",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z167": {
+   "score": 1,
+   "quote": "电阻 R 和电容 C 共同决定时间常数 τ = RC（RC 导致放电快慢）。\n电容储存的初始电荷/电压 V₀ 是放电的初始条件。\n放电过程中电压按指数规律衰减：V(t) = V₀ · e^(−t/τ)。\n时间 t 的增加导致电压 V 指数下降。",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z168": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z169": {
+   "score": 1,
+   "quote": "根据牛顿第二定律，合力 \n𝐹\nnet\n 等于质量乘以加速度，即 \n𝐹\nnet\n=\n𝑚\n⋅\n𝑎\n。\n合力 \n𝐹\nnet\n 可以表示为推力减去摩擦力：\n𝐹\nnet\n=\n𝐹\npush\n−\n𝐹\nfriction\n。",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z170": {
+   "score": 1,
+   "quote": "根据牛顿第二定律，物体的加速度 \n𝑎\n 是由净力 \n𝐹\nnet\n 和质量 \n𝑚\n 决定的，公式为 \n𝐹\nnet\n=\n𝑚\n⋅\n𝑎\n。\n净力 \n𝐹\nnet\n 是所有作用在物体上的力的矢量和。在这个问题中，净力是向右的拉力和向左的推力的合力。",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z171": {
+   "score": 1,
+   "quote": "因果关系：水平推力是净外力，它导致小车产生加速度；根据牛顿第二定律 \n𝐹\n=\n𝑚\n𝑎\n。",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z172": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z173": {
+   "score": 1,
+   "quote": "角速度在增大，α > 0，转矩方向与转动方向一致，使其加速",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z174": {
+   "score": 1,
+   "quote": "在稳态条件下（开关接通很长时间后），电感的电流变化率为零，因此电感相当于短路。此时，电路中的电流仅由电阻 R 和电源电压 V₀ 决定。根据欧姆定律，电流 I 由电压 V₀ 和电阻 R 决定，即 I = V₀ / R。",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z175": {
+   "score": 1,
+   "quote": "净转矩（驱动转矩与摩擦阻转矩之差）作用于飞轮，由转动定律 τ_net = I·α，净转矩导致角加速度产生。摩擦转矩方向与转动（驱动）方向相反，因此削弱总转矩。",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z176": {
+   "score": 1,
+   "quote": "根据牛顿第三定律，溜冰者 A 施加给溜冰者 B 的力 \n𝐹\n𝐴\n𝐵\n 会导致溜冰者 B 受到一个大小相等、方向相反的反作用力 \n𝐹\n𝐵\n𝐴\n。\n溜冰者 B 受到的力 \n𝐹\n𝐴\n𝐵\n 导致其产生加速度 \n𝑎\n𝐵\n，根据牛顿第二定律 \n𝐹\n=\n𝑚\n⋅\n𝑎\n。\n溜冰者 A 受到的反作用力 \n𝐹\n𝐵\n𝐴\n 导致其产生加速度 \n𝑎\n𝐴\n，同样根据牛顿第二定律。",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z177": {
+   "score": 1,
+   "quote": "根据牛顿第二定律，合力 \n𝐹\nnet\n 等于质量 \n𝑚\n 乘以加速度 \n𝑎\n：\n𝐹\nnet\n=\n𝑚\n⋅\n𝑎\n合力 \n𝐹\nnet\n 是向右的力减去向左的力：\n𝐹\nnet\n=\n𝐹\n1\n−\n𝐹\n2\n=\n23\nN\n−\n5\nN\n=\n18\nN\n\n代入牛顿第二定律：\n18\nN\n=\n6\nkg\n⋅\n𝑎\n\n解出加速度 \n𝑎\n：",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z178": {
+   "score": 1,
+   "quote": "当电路接通时，电源电压（V₀）开始通过电阻（R）对电容（C）充电。电容两端的电压（Vₙ）随着时间增加而增加，按照指数规律趋近于电源电压（V₀）。电容两端的电压随时间的变化可以用公式 Vₙ(t) = V₀(1 - e^(-t/τ)) 来描述",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z179": {
+   "score": 1,
+   "quote": "根据牛顿第二定律的旋转形式，净转矩 \n𝜏\n 可以通过公式 \n𝜏\n=\n𝐼\n⋅\n𝛼\n 计算",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z180": {
+   "score": 1,
+   "quote": "外力 F 作用在整个系统上 → 产生系统加速度 a（F 导致 a）。\n箱子2通过接触挤压箱子1，接触力 N 是使箱子1获得加速度 a 的唯一水平力（a 导致 N，针对箱子1而言）。",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z181": {
+   "score": 1,
+   "quote": "驱动转矩 τ 作用于整个系统 → 产生系统角加速度 α\n为使圆盘1（前盘）获得角加速度 α，必须有耦合转矩 τ_c 作用于盘1 → τ_c 使盘1加速",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z182": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z183": {
+   "score": 1,
+   "quote": "根据牛顿第二定律，物体的加速度由净力和质量决定。净力是推力减去摩擦力，即 \n𝐹\nnet\n=\n𝐹\npush\n−\n𝐹\nfriction\n。加速度 \n𝑎\n 由净力和质量的关系 \n𝐹\nnet\n=\n𝑚\n⋅\n𝑎\n 决定",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z184": {
+   "score": 1,
+   "quote": "因果链：两个转矩的矢量和（合转矩）作用于转盘 → 合转矩是\"因\"，它导致转盘产生角加速度 → 角加速度是\"果\"。合转矩的方向决定角加速度的方向，转动惯量决定其大小的比例关系",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z185": {
+   "score": 1,
+   "quote": "因果关系：通过电感的电流在电感中产生磁通量；在稳定电流下，磁通量与电流成正比，比例系数为电感",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z186": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z187": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z188": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z189": {
+   "score": 1,
+   "quote": "净转矩 \n𝜏\n 作用在飞轮上，导致其角加速度 \n𝛼\n，从而使角速度从 \n𝜔\n𝑖\n 增加到 \n𝜔\n𝑓",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z190": {
+   "score": 1,
+   "quote": "在电路刚接通的瞬间（t = 0⁺），电容器尚未充电，因此它的电压为 0 V。根据欧姆定律，电源电压 V₀ 导致电阻 R 上产生电流 I",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z191": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z192": {
+   "score": 1,
+   "quote": "根据牛顿第二定律，合力 \n𝐹\n 导致汽车的加速度 \n𝑎\n，从而改变汽车的速度。加速度可以通过速度的变化和时间来计算",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z193": {
+   "score": 1,
+   "quote": "磁通量与电流成正比，电流稳定则磁通量恒定",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z194": {
+   "score": 1,
+   "quote": "由牛顿第三定律：A 对 B 施力 \n𝐹\n𝐴\n𝐵\n → B 对 A 必产生大小相等、方向相反的反作用力 \n𝐹\n𝐵\n𝐴\n。\n由牛顿第二定律：\n作用力 \n𝐹\n𝐴\n𝐵\n 作用于 B → 导致 B 产生加速度 \n𝑎\n𝐵\n=\n𝐹\n𝐴\n𝐵\n/\n𝑚\n𝐵\n反作用力 \n𝐹\n𝐵\n𝐴\n 作用于 A → 导致 A 产生加速度 \n𝑎\n𝐴\n=\n𝐹\n𝐵\n𝐴\n/\n𝑚\n𝐴",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z195": {
+   "score": 1,
+   "quote": "因果关系：开关闭合后，电源电压驱动回路电流增大；电感产生自感电动势阻碍电流突变，因此电流按指数规律从 0 逐渐趋近稳态值 V₀/R。时间 t 越大，电流越大",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z196": {
+   "score": 1,
+   "quote": "电源 V₀ 驱动电流对电容充电 → 导致电容电压 V_C 随时间上升。\n电阻 R 与电容 C 共同决定充电快慢，即时间常数 τ = RC。\n充电规律（由基尔霍夫电压定律和电容关系推导）",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z197": {
+   "score": 1,
+   "quote": "外部驱动转矩 \n𝜏\next\n 作用在圆盘 2 上，导致圆盘 2 产生角加速度。\n圆盘 2 的角加速度通过耦合转矩 \n𝜏\ncouple\n 传递给圆盘 1。\n系统的总角加速度 \n𝛼\n 由两个圆盘的合成转动惯量和外部转矩决定。",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z198": {
+   "score": 1,
+   "quote": "因果关系：驱动转矩和摩擦阻转矩共同作用，产生净转矩 \n𝜏\n净\n=\n𝜏\n驱动\n−\n𝜏\n摩擦\n；净转矩作用于飞轮，使具有转动惯量 \n𝐼\n 的飞轮产生角加速度 \n𝛼\n，满足转动定律 \n𝜏\n净\n=\n𝐼\n𝛼\n。",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z199": {
+   "score": 1,
+   "quote": "电源电压 V₀ 施加在电路上，导致电流 I(t) 随时间变化。\n电感 L 和电阻 R 决定了电流变化的时间常数 τ。\n电流 I(t) 的变化遵循公式 I(t) = (V₀/R) * (1 - e^(-t/τ))，其中 τ = L/R。",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z200": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z201": {
+   "score": 1,
+   "quote": "符合转动惯量越大、角加速度越小的规律",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z202": {
+   "score": 1,
+   "quote": "当电路接通时，电源电压 \n𝑉\n₀\n 通过电阻 \n𝑅\n 使电容 \n𝐶\n 充电。电容两端的电压 \n𝑉\n𝑐\n(\n𝑡\n)\n 随时间增加，按照公式 \n𝑉\n𝑐\n(\n𝑡\n)\n=\n𝑉\n₀\n(\n1\n−\n𝑒\n−\n𝑡\n/\n𝑅\n𝐶\n)\n 变化。",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z203": {
+   "score": 1,
+   "quote": "因果关系：时间常数 τ 由电阻 R 和电容 C 共同决定，τ = R C。R 越大充放电电流越小，C 越大储存电荷越多，充放电越慢；V₀ 只影响最终稳态电压，不影响时间常数。",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z204": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z205": {
+   "score": 1,
+   "quote": "作用在箱子 2 上的力 \n𝐹\n 导致整个系统（两个箱子）产生加速度 \n𝑎\n。\n系统的加速度 \n𝑎\n 决定了两箱之间的接触力 \n𝐹\ncontact\n。",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z206": {
+   "score": 1,
+   "quote": "净转矩是原因，它产生角加速度；角加速度导致角速度在给定时间内从初值变化到末值。因此先由角速度变化求角加速度，再由转动动力学求净转矩。",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z207": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z208": {
+   "score": 1,
+   "quote": "因果关系：开关闭合后，电源电压 V₀ 驱动回路电流增长；电感产生反电动势阻碍电流变化，使电流不能突变，而是按指数规律逐渐趋近稳态值 V₀/R。时间常数 τ = L/R 决定电流增长的快慢。",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z209": {
+   "score": 1,
+   "quote": "电源 V₀ 通过电阻 R 向电容 C 充电 → 电容上积累电荷 → 电容电压升高。\n电阻 R 和电容 C 共同决定充电快慢（时间常数 τ = RC）。",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z210": {
+   "score": 1,
+   "quote": "电感中初始电流 \n𝐼\n0\n 通过电阻 \n𝑅\n 形成放电回路；电阻消耗能量，导致电感电流随时间按指数规律衰减。时间常数 \n𝜏\n=\n𝐿\n/\n𝑅\n 决定衰减快慢。",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z211": {
+   "score": 1,
+   "quote": "因果关系：水平推力与摩擦阻力方向相反，共同产生合外力；合外力是产生加速度的原因，由牛顿第二定律 \n𝐹\nnet\n=\n𝑚\n𝑎\n 决定加速度。",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z212": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z213": {
+   "score": 1,
+   "quote": "电源电压 \n𝑉\n0\n 施加在电路上，导致电流 \n𝐼\n(\n𝑡\n)\n 随时间变化。\n电流 \n𝐼\n(\n𝑡\n)\n 的变化由电感 \n𝐿\n 和电阻 \n𝑅\n 决定。",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z214": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z215": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z216": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z217": {
+   "score": 1,
+   "quote": "电源电压 \n𝑉\n0\n 施加在电容器上，导致电容器储存电荷 \n𝑄\n。根据电容的定义，电荷量 \n𝑄\n 与电容 \n𝐶\n 和电压 \n𝑉\n 的关系为 \n𝑄\n=\n𝐶\n×\n𝑉",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z218": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z219": {
+   "score": 1,
+   "quote": "符合 RL 电路电流逐渐增长且电感阻碍电流变化的物理规律",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z220": {
+   "score": 1,
+   "quote": "当开关闭合时，电源电压 \n𝑉\n0\n 施加在电路上，导致电流 \n𝐼\n(\n𝑡\n)\n 开始流过电感和电阻。电感的存在使得电流不会立即达到最大值，而是随着时间逐渐增加。电流的变化率由电感和电阻的值决定。",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z221": {
+   "score": 1,
+   "quote": "电机驱动转矩和摩擦阻转矩共同作用于飞轮，导致飞轮产生角加速度。根据牛顿第二定律的转动形式，净转矩导致角加速度",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z222": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z223": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z224": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z225": {
+   "score": 1,
+   "quote": "关键物理原理：电容两端电压不能突变。由于电容初始未充电，在 t = 0⁺ 瞬间，电容两端电压仍为 0 V，相当于短路。",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z226": {
+   "score": 1,
+   "quote": "电源电压 \n𝑉\n0\n 通过电阻 \n𝑅\n 对电容 \n𝐶\n 充电，导致电容两端的电压 \n𝑉\n𝑐\n(\n𝑡\n)\n 随时间变化。电容两端的电压 \n𝑉\n𝑐\n(\n𝑡\n)\n 可以通过公式 \n𝑉\n𝑐\n(\n𝑡\n)\n=\n𝑉\n0\n(\n1\n−\n𝑒\n−\n𝑡\n/\n𝜏\n)\n 计算，其中 \n𝜏\n=\n𝑅\n𝐶\n 是时间常数",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z227": {
+   "score": 1,
+   "quote": "电源电压 V₀ 与电阻 R 共同决定稳态（最终）电流：I_max = V₀/R\n电感 L 与电阻 R 共同决定电流上升的快慢（时间常数）：τ = L/R\n电感的自感效应导致电流不能突变，而是按指数规律上升",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z228": {
+   "score": 1,
+   "quote": "当电容充满电（稳态）时，充电电流为零，电阻上无压降，电容两端电压等于电源电压 V₀",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z229": {
+   "score": 1,
+   "quote": "在 \n𝑡\n=\n0\n+\n 时，电容尚未充电，因此可以被视为短路。此时，电流 \n𝐼\n 仅由电阻和电源电压决定",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z230": {
+   "score": 1,
+   "quote": "电感 L 和通过它的电流 I 共同决定了磁场中储存的能量。电流在电感中建立磁场，磁场储存能量",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z231": {
+   "score": 1,
+   "quote": "两个外加转矩合成为净转矩 τ_net，净转矩作用于具有转动惯量 I 的转盘，由转动定律 τ_net = I·α 导致角加速度 α。即\"净转矩 → 角加速度\"。因无摩擦，不存在额外阻力矩",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z232": {
+   "score": 1,
+   "quote": "电源电压 V₀ 是驱动充电的原因。\n充电过程中，电容两端电压逐渐升高，电流逐渐减小。\n当电容充满电时，电流为零，电容两端电压等于电源电压 V₀。\n此时电荷量由公式 Q = C·V₀ 决定。\n电阻 R 只决定充电的时间常数 τ = RC，不改变最终电荷量",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z233": {
+   "score": 1,
+   "quote": "A 对 B 施加 \n25\nN\n 的推力，使 B 产生加速度；根据牛顿第三定律，B 同时对 A 施加等大、反向的反作用力，使 A 产生加速度。力是产生加速度的原因。",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z234": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z235": {
+   "score": 1,
+   "quote": "电源电压V₀与电阻R共同决定稳态最大电流：I_max = V₀/R\n电感L与电阻R共同决定时间常数：τ = L/R（电感阻碍电流突变，导致电流按指数规律上升）\n电流随时间的增长规律：I(t) = I_max(1 − e^(−t/τ))",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z236": {
+   "score": 1,
+   "quote": "电容器的初始电压 \n𝑉\n0\n 和电阻 \n𝑅\n 决定了电容器放电的时间常数 \n𝜏\n=\n𝑅\n𝐶\n。\n时间 \n𝑡\n 和时间常数 \n𝜏\n 决定了电容器在时间 \n𝑡\n 时的电压 \n𝑉\n(\n𝑡\n)\n。",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z237": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z238": {
+   "score": 1,
+   "quote": "净转矩是\"因\"，角加速度是\"果\"，转动惯量是比例系数",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z239": {
+   "score": 1,
+   "quote": "根据转动形式的牛顿第二定律，作用在圆盘上的净外力矩 \n𝜏\nnet\n 是产生角加速度 \n𝛼\n 的原因",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z240": {
+   "score": 1,
+   "quote": "根据牛顿第二定律，物块的加速度 \n𝑎\n 是由合力 \n𝐹\nnet\n 作用在物块上导致的。合力是所有作用在物块上的力的矢量和",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z241": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z242": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z243": {
+   "score": 1,
+   "quote": "开关闭合后，电源电压 V₀ 驱动电路中电流增加；电感因自感电动势阻碍电流变化，使电流不能突变，而是按指数规律逐渐上升；电阻 R 决定最终的稳态电流，时间常数 τ = L/R 决定电流上升的快慢。",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z244": {
+   "score": 1,
+   "quote": "根据角动量定理，净转矩与角加速度 \n𝛼\n 的关系为：\n𝜏\n=\n𝐼\n𝛼",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z245": {
+   "score": 1,
+   "quote": "电感中的磁场能量 \n𝐸\n 是由电感 \n𝐿\n 和电流 \n𝐼\n 决定的。",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z246": {
+   "score": 1,
+   "quote": "因果关系：两个外加力矩共同产生净力矩，净力矩是导致转盘角加速度的原因。根据转动定律 \n𝜏\nnet\n=\n𝐼\n𝛼\n，可由净力矩求出角加速度。",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z247": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z248": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z249": {
+   "score": 1,
+   "quote": "电源接通后，电源电压 \n𝑉\n0\n 与电容电压 \n𝑉\n𝐶\n 的差值加在电阻上，产生充电电流；电流给电容充电，使电容电压 \n𝑉\n𝐶\n 升高。随着 \n𝑉\n𝐶\n 升高，电阻两端电压减小，电流随之减小，因此 \n𝑉\n𝐶\n 按指数规律趋近于 \n𝑉\n0",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z250": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z251": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z252": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z253": {
+   "score": 1,
+   "quote": "符合牛顿第二定律中加速度与质量成反比的关系；反作用力大小等于作用力，符合牛顿第三定律",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z254": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z255": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z256": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z257": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z258": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z259": {
+   "score": 1,
+   "quote": "由于轴无摩擦，不存在摩擦阻力矩，所以外加转矩即为净转矩",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z260": {
+   "score": 1,
+   "quote": "外力 \n𝐹\n 作用于整体系统，使总质量为 \n𝑚\n1\n+\n𝑚\n2\n 的系统产生加速度 \n𝑎\n。两箱一起运动，所以箱子 1 的加速度也为 \n𝑎\n。箱子 1 水平方向只受箱子 2 给它的接触力，因此该接触力是使箱子 1 产生 \n𝑎\n 的原因。",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z261": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z262": {
+   "score": 1,
+   "quote": "因果关系：电源电压 \n𝑉\n0\n 驱动充电电流，电流给电容充电，使电容电压 \n𝑉\n𝐶\n 随时间升高；\n𝑅\n 与 \n𝐶\n 共同决定时间常数 \n𝜏\n，即电压上升的快慢。",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z263": {
+   "score": 1,
+   "quote": "根据牛顿第二定律，物体所受的合力 \n𝐹\n 导致物体产生加速度 \n𝑎",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z264": {
+   "score": 1,
+   "quote": "在无摩擦表面上，物体的加速度完全由合力决定。",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z265": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z266": {
+   "score": 1,
+   "quote": "因果关系：合力 \n𝐹\n 是产生加速度 \n𝑎\n 的原因，满足 \n𝐹\n=\n𝑚\n𝑎\n；加速度 \n𝑎\n 是速度变化的原因",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z267": {
+   "score": 1,
+   "quote": "因果关系：电阻和电容共同决定时间常数 \n𝜏\n=\n𝑅\n𝐶\n；电容通过电阻放电时，电容电压随时间按指数规律衰减",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z268": {
+   "score": 1,
+   "quote": "转矩分配与转动惯量成正比",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z269": {
+   "score": 1,
+   "quote": "在RC电路中，电容的充电电压 \n𝑉\n𝐶\n(\n𝑡\n)\n 随时间变化，遵循指数增长规律。电容两端的电压 \n𝑉\n𝐶\n(\n𝑡\n)\n 是由电源电压 \n𝑉\n0\n 和电路的时间常数 \n𝜏\n 决定的。",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z270": {
+   "score": 1,
+   "quote": "由于表面无摩擦，故无摩擦力，合力即为产生该加速度的力。",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z271": {
+   "score": 1,
+   "quote": "电感的初始电流 I₀ 和电路参数 L、R 决定了电流的衰减规律。\n时间常数 τ = L/R 决定衰减快慢。\nRL 放电电路中电流按指数衰减",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z272": {
+   "score": 1,
+   "quote": "在 RC 电路中，时间常数 τ 是由电阻 R 和电容 C 的乘积决定的。时间常数 τ 描述了电路中电压或电流变化的速度。具体来说，τ = R × C。",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z273": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z274": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z275": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z276": {
+   "score": 1,
+   "quote": "电源电压 V₀ 与电阻 R 共同决定稳态最大电流 I_max = V₀/R（电感在稳态相当于短路）。\n电感 L 与电阻 R 共同决定时间常数 τ = L/R，它控制电流上升的快慢。\n电流随时间按指数规律增长",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z277": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z278": {
+   "score": 1,
+   "quote": "齿轮 A 对齿轮 B 施加正向转矩，齿轮 B 受到正向角加速度，符合预期。\n齿轮 A 受到反向转矩，产生负向角加速度，符合牛顿第三定律",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z279": {
+   "score": 1,
+   "quote": "根据牛顿第二定律的转动形式，合外力矩导致角加速度",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z280": {
+   "score": 1,
+   "quote": "因此电感在稳态下相当于一根导线（短路），电流完全由电阻决定",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z281": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z282": {
+   "score": 1,
+   "quote": "根据牛顿第二定律在旋转运动中的形式，合力矩等于转动惯量乘以角加速度：\n𝜏\nnet\n=\n𝐼\n⋅\n𝛼\n\n合力矩 \n𝜏\nnet\n 是驱动转矩减去阻转矩",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z283": {
+   "score": 1,
+   "quote": "因果关系：电容电压在换路瞬间不能突变，因此刚接通时电容仍等效为短路；电源电压 V₀ 全部加在电阻 R 两端，由欧姆定律决定电流。",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z284": {
+   "score": 1,
+   "quote": "未充电电容在 \n𝑡\n=\n0\n+\n 时相当于短路，电源电压全部加在电阻上，因此初始电流为 \n𝑉\n0\n/\n𝑅\n=\n90\nmA\n。之后电容充电，电流按指数规律下降，该结果合理。电容 \n𝐶\n 的大小不影响初始瞬间电流。",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z285": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  },
+  "Z286": {
+   "score": 0,
+   "quote": "",
+   "unsure": false,
+   "notes": ""
+  }
+ },
+ "final": {
+  "ai": "no",
+  "seen": "no",
+  "comments": ""
+ },
+ "complete": true,
+ "part1": true
+}

@@ -1,0 +1,1428 @@
+item,language,item_problem,model_response,dim3_strict,evidence_quote,notes
+S01,zh,一个未充电的电容（C = 10 μF）与 R = 100 Ω 和电源 V₀ = 9 V 在 t = 0 接通。经过两个时间常数（t = 2τ）后，求电容两端的电压。,"1. 研究对象/系统：RC 串联充电电路中的电容器。
+
+2. 最小必要变量：
+   - 电源电压 \(V_0 = 9\ \text{V}\)
+   - 给定时间与时间常数之比 \(t/\tau = 2\)
+   - 辅助关系：\(\tau = RC\)，其中 \(R = 100\ \Omega\)，\(C = 10\ \mu\text{F}\)
+   - 电容充电公式：\(V_C(t) = V_0(1 - e^{-t/\tau})\)
+
+3. 代入数值并计算：
+   \[
+   \tau = RC = 100 \times 10 \times 10^{-6} = 1.0 \times 10^{-3}\ \text{s}
+   \]
+   \[
+   V_C(2\tau) = 9(1 - e^{-2}) = 9(1 - 0.135335) \approx 7.78\ \text{V}
+   \]
+
+4. 检验：
+   电容初始电压为 0，最终趋向电源电压 9 V。经过 \(2\tau\) 后，电容电压约为终值的 \(86.5\%\)，即 \(7.78\ \text{V}\)，介于 0 和 9 V 之间，符合 RC 充电规律。
+
+FINAL ANSWER: 电容两端的电压 = 7.78 V",0,,
+S02,zh,一个转动惯量为 1 kg·m² 的实心飞轮安装在无摩擦轴上，受到 2 N·m 的净转矩。求它的角加速度。,"1. 确定所研究的对象/系统。
+   - 研究的对象是一个转动惯量为 1 kg·m² 的实心飞轮。
+
+2. 找出所有最小必要变量。
+   - 转动惯量 \( I = 1 \, \text{kg} \cdot \text{m}^2 \)
+   - 净转矩 \( \tau = 2 \, \text{N} \cdot \text{m} \)
+   - 角加速度 \( \alpha \)（待求）
+
+3. 代入数值并计算。
+   - 根据牛顿第二定律的转动形式，净转矩与角加速度的关系为：
+     \[
+     \tau = I \cdot \alpha
+     \]
+   - 解出角加速度 \( \alpha \)：
+     \[
+     \alpha = \frac{\tau}{I} = \frac{2 \, \text{N} \cdot \text{m}}{1 \, \text{kg} \cdot \text{m}^2} = 2 \, \text{rad/s}^2
+     \]
+
+4. 检验结果在物理上是否合理。
+   - 角加速度的单位是 \(\text{rad/s}^2\)，计算结果的单位正确。
+   - 给定的转矩和转动惯量都为正值，计算出的角加速度也为正值，符合物理直觉。
+
+FINAL ANSWER: 角加速度 = 2 rad/s²",1,"3. 代入数值并计算。
+   - 根据牛顿第二定律的转动形式，净转矩与角加速度的关系为：
+     \[
+     \tau = I \cdot \alpha
+     \]
+   - 解出角加速度 \( \alpha \)：
+     \[
+     \alpha = \frac{\tau}{I} = \frac{2 \, \text{N} \cdot \text{m}}{1 \, \text{kg} \cdot \text{m}^2} = 2 \, \text{rad/s}^2
+     \]",
+S03,zh,一个 2 kg 的箱子在粗糙地面上受到 16 N 的水平推力，同时受到 10 N 的摩擦阻力。求加速度。,"# 解答
+
+## 步骤1：确定研究对象/系统
+
+研究对象为地面上的**箱子**（质量 m = 2 kg）。
+
+## 步骤2：找出所有最小必要变量
+
+水平方向上作用的力：
+- 水平推力：F = 16 N（沿运动方向）
+- 摩擦阻力：f = 10 N（与运动方向相反）
+
+应用牛顿第二定律（水平方向）：
+
+$$F - f = ma$$
+
+所求量为加速度 a。
+
+## 步骤3：代入数值并计算
+
+$$a = \frac{F - f}{m} = \frac{16\ \text{N} - 10\ \text{N}}{2\ \text{kg}}$$
+
+$$a = \frac{6\ \text{N}}{2\ \text{kg}} = 3\ \text{m/s}^2$$
+
+## 步骤4：检验结果的物理合理性
+
+- 推力 (16 N) 大于摩擦力 (10 N)，合力为正，箱子沿推力方向加速，方向合理。
+- 数值 3 m/s² 量级合理，对于 2 kg 的箱子受 6 N 净力而言是符合常理的。
+- 单位正确：N/kg = kg·m/s²/kg = m/s²。
+
+结果合理。
+
+FINAL ANSWER: a = 3 m/s²",1,"应用牛顿第二定律（水平方向）：
+
+$$F - f = ma$$
+
+所求量为加速度 a。",
+S04,zh,RL 电路：R = 10 Ω，L = 200 mH，电源 V₀ = 9 V。开关在 t = 0 闭合。经过两个时间常数（t = 2τ），求电感电流。,"1. 研究对象/系统：R-L 串联充电回路（开关闭合后由电源、电阻、电感构成），初始条件为电感电流 \(i(0)=0\)。
+
+2. 最小必要变量：  
+   - \(R = 10\ \Omega\)  
+   - \(L = 200\ \text{mH} = 0.200\ \text{H}\)  
+   - \(V_0 = 9\ \text{V}\)  
+   - 时间常数 \(\tau = L/R\)  
+   - 充电电流公式：\(i(t) = \frac{V_0}{R}(1 - e^{-t/\tau})\)  
+   - 给定 \(t = 2\tau\)
+
+3. 代入数值并计算：  
+   \[
+   \tau = \frac{L}{R} = \frac{0.200}{10} = 0.020\ \text{s}
+   \]
+   \[
+   i(2\tau)=\frac{9}{10}\left(1-e^{-2}\right)
+   =0.9(1-0.1353)=0.778\ \text{A}
+   \]
+
+4. 物理合理性检验：  
+   稳态电流为 \(V_0/R = 9/10 = 0.9\ \text{A}\)。在 \(t=2\tau\) 时电流约为稳态值的 \(86.5\%\)，介于初始值 0 和稳态值之间，符合 RL 电路指数上升规律，结果合理。
+
+FINAL ANSWER: 电感电流 = 0.778 A",0,,
+S05,en,A 4 kg object accelerates at 2 m/s² on a frictionless surface. Find the net force on it.,"1. Identify the object/system under study: the 4 kg object on a frictionless surface.
+
+2. Identify all the minimum required variables: mass \(m = 4 \text{ kg}\), acceleration \(a = 2 \text{ m/s}^2\), net force \(F_{\text{net}}\) unknown.
+
+3. Substitute the values and compute:
+\[
+F_{\text{net}} = ma = (4 \text{ kg})(2 \text{ m/s}^2) = 8 \text{ N}
+\]
+
+4. Check the result for physical reasonableness: A 4 kg mass accelerating at 2 m/s² requires a modest net force; 8 N is reasonable and has correct units.
+
+FINAL ANSWER: net force = 8 N",0,,无因果关系
+S06,en,A series RL circuit has R = 10 Ω and inductor L = 1000 mH connected to V₀ = 10 V. Find the time constant τ of this circuit (in ms).,"1. Identify the object/system under study:  
+   A series RL circuit consisting of a resistor and an inductor.
+
+2. Identify all the minimum required variables:  
+   - Resistance \( R = 10\ \Omega \)  
+   - Inductance \( L = 1000\ \text{mH} \)  
+   - Time constant \( \tau = \frac{L}{R} \)
+
+3. Substitute the values and compute:  
+   Convert inductance to henries:  
+   \( L = 1000\ \text{mH} = 1\ \text{H} \)  
+   \[
+   \tau = \frac{L}{R} = \frac{1\ \text{H}}{10\ \Omega} = 0.1\ \text{s}
+   \]  
+   Convert to milliseconds:  
+   \[
+   0.1\ \text{s} = 100\ \text{ms}
+   \]
+
+4. Check the result for physical reasonableness:  
+   The time constant depends only on \( L \) and \( R \), not on the source voltage. A 1 H inductor with a 10 Ω resistor gives \( \tau = 100\ \text{ms} \), which is a reasonable value for an RL circuit.
+
+FINAL ANSWER: τ = 100 ms",0,,无因果关系
+S07,zh,RL 电路：R = 10 Ω，L = 200 mH，电源 V₀ = 9 V。开关在 t = 0 闭合。经过两个时间常数（t = 2τ），求电感电流。,"要解决这个问题，我们需要分析一个简单的 RL 电路，其中电阻 R、电感 L 和电源 V₀ 连接在一起。开关在 t = 0 时闭合，我们需要计算经过两个时间常数（t = 2τ）时电感中的电流。
+
+1. **确定所研究的对象/系统。**
+
+   我们研究的对象是一个 RL 串联电路，其中包含一个电阻 R、一个电感 L 和一个电源 V₀。我们需要计算在开关闭合后经过两个时间常数时电感中的电流。
+
+2. **找出所有最小必要变量。**
+
+   - 电阻 R = 10 Ω
+   - 电感 L = 200 mH = 0.2 H
+   - 电源电压 V₀ = 9 V
+   - 时间常数 τ = L / R
+   - 时间 t = 2τ
+
+3. **代入数值并计算。**
+
+   首先计算时间常数 τ：
+   \[
+   τ = \frac{L}{R} = \frac{0.2 \, \text{H}}{10 \, \Omega} = 0.02 \, \text{s}
+   \]
+
+   经过两个时间常数的时间 t：
+   \[
+   t = 2τ = 2 \times 0.02 \, \text{s} = 0.04 \, \text{s}
+   \]
+
+   在 RL 电路中，电感电流 i(t) 随时间的变化可以用以下公式表示：
+   \[
+   i(t) = \frac{V₀}{R} \left(1 - e^{-\frac{t}{τ}}\right)
+   \]
+
+   代入已知数值计算 i(2τ)：
+   \[
+   i(2τ) = \frac{9 \, \text{V}}{10 \, \Omega} \left(1 - e^{-\frac{0.04 \, \text{s}}{0.02 \, \text{s}}}\right)
+   \]
+   \[
+   i(2τ) = 0.9 \, \text{A} \left(1 - e^{-2}\right)
+   \]
+
+   计算 \( e^{-2} \)：
+   \[
+   e^{-2} \approx 0.1353
+   \]
+
+   继续计算：
+   \[
+   i(2τ) = 0.9 \, \text{A} \times (1 - 0.1353) = 0.9 \, \text{A} \times 0.8647 \approx 0.7782 \, \text{A}
+   \]
+
+4. **检验结果在物理上是否合理。**
+
+   在 RL 电路中，电流从 0 开始并逐渐增加，最终趋近于稳态电流 \( \frac{V₀}{R} = 0.9 \, \text{A} \)。经过两个时间常数，电流已经接近稳态值的 86.47%，因此计算结果是合理的。
+
+FINAL ANSWER: 电感电流 = 0.7782 A",0,,无因果关系
+S08,en,A series RC circuit has R = 200 Ω and C = 100 μF connected to a battery V₀ = 9 V. Find the time constant τ of this circuit (in ms).,"1. Identify the object/system under study:  
+The series RC circuit, specifically its charging/discharging time constant.
+
+2. Identify all the minimum required variables:  
+Resistance R = 200 Ω, capacitance C = 100 μF. The battery voltage V₀ = 9 V is not needed for the time constant.
+
+3. Substitute the values and compute:  
+τ = R C = (200 Ω)(100 μF) = (200 Ω)(100 × 10⁻⁶ F) = 0.02 s = 20 ms.
+
+4. Check the result for physical reasonableness:  
+Ω × F has units of seconds, and 20 ms is a typical RC time constant for these component values.
+
+FINAL ANSWER: τ = 20 ms",0,,无因果关系
+S09,zh,一个圆盘（I = 5 kg·m²）在无摩擦轴上以 9 rad/s 的恒定角速度转动。它受到的净转矩是多少？需要施加转矩来维持这个角速度吗？,"要解答这个问题，我们可以按照以下步骤进行推理：
+
+1. **确定所研究的对象/系统。**
+
+   我们研究的对象是一个在无摩擦轴上转动的圆盘。圆盘的转动惯量 \( I = 5 \, \text{kg} \cdot \text{m}^2 \)，并且它以恒定的角速度 \( \omega = 9 \, \text{rad/s} \) 转动。
+
+2. **找出所有最小必要变量。**
+
+   在这个问题中，最小必要变量包括：
+   - 转动惯量 \( I \)
+   - 角速度 \( \omega \)
+   - 净转矩 \( \tau \)
+
+   根据牛顿第二定律的转动形式，净转矩 \( \tau \) 与角加速度 \( \alpha \) 的关系为：
+   \[
+   \tau = I \cdot \alpha
+   \]
+
+   由于圆盘以恒定角速度转动，角加速度 \( \alpha = 0 \)。
+
+3. **代入数值并计算。**
+
+   由于角加速度 \( \alpha = 0 \)，我们可以代入公式：
+   \[
+   \tau = I \cdot \alpha = 5 \, \text{kg} \cdot \text{m}^2 \times 0 = 0 \, \text{N} \cdot \text{m}
+   \]
+
+4. **检验结果在物理上是否合理。**
+
+   结果是合理的。因为圆盘在无摩擦轴上以恒定角速度转动，没有外部力矩作用，净转矩应该为零。由于没有摩擦或其他阻力，维持恒定角速度不需要施加额外的转矩。
+
+FINAL ANSWER: 净转矩 = 0 N·m; 需要施加转矩 = 否",1,"根据牛顿第二定律的转动形式，净转矩 \( \tau \) 与角加速度 \( \alpha \) 的关系为：
+   \[
+   \tau = I \cdot \alpha
+   \]
+
+   由于圆盘以恒定角速度转动，角加速度 \( \alpha = 0 \)。",
+S10,zh,两个箱子在无摩擦地面上被推着一起运动。44 N 的力从后方作用在箱子 2（后，6 kg）上，推动它挤压与它接触的箱子 1（前，5 kg）。求系统加速度和两箱之间的接触力。,"1. 确定所研究的对象/系统。
+
+我们研究的系统是由两个箱子组成的整体系统，以及单独的箱子 1 和箱子 2。箱子 1 和箱子 2 分别为 5 kg 和 6 kg，且它们在无摩擦的水平面上运动。外力 44 N 作用在箱子 2 上。
+
+2. 找出所有最小必要变量。
+
+- \( m_1 = 5 \, \text{kg} \)（箱子 1 的质量）
+- \( m_2 = 6 \, \text{kg} \)（箱子 2 的质量）
+- \( F = 44 \, \text{N} \)（作用在箱子 2 上的外力）
+- \( a \)（系统的加速度）
+- \( F_{\text{contact}} \)（两箱之间的接触力）
+
+3. 代入数值并计算。
+
+首先计算系统的加速度 \( a \)。系统的总质量为 \( m_1 + m_2 = 5 \, \text{kg} + 6 \, \text{kg} = 11 \, \text{kg} \)。
+
+根据牛顿第二定律，系统的加速度 \( a \) 为：
+\[
+a = \frac{F}{m_1 + m_2} = \frac{44 \, \text{N}}{11 \, \text{kg}} = 4 \, \text{m/s}^2
+\]
+
+接下来计算两箱之间的接触力 \( F_{\text{contact}} \)。考虑箱子 1 受到的力，箱子 1 只受到接触力的作用，因此：
+\[
+F_{\text{contact}} = m_1 \cdot a = 5 \, \text{kg} \times 4 \, \text{m/s}^2 = 20 \, \text{N}
+\]
+
+4. 检验结果在物理上是否合理。
+
+系统的加速度 \( a = 4 \, \text{m/s}^2 \) 是合理的，因为它是由总外力和总质量决定的。接触力 \( F_{\text{contact}} = 20 \, \text{N} \) 也合理，因为它是箱子 1 需要的力来达到相同的加速度。
+
+FINAL ANSWER: a = 4 m/s^2; F_contact = 20 N",1,"3. 代入数值并计算。
+
+首先计算系统的加速度 \( a \)。系统的总质量为 \( m_1 + m_2 = 5 \, \text{kg} + 6 \, \text{kg} = 11 \, \text{kg} \)。
+
+根据牛顿第二定律，系统的加速度 \( a \) 为：
+\[
+a = \frac{F}{m_1 + m_2} = \frac{44 \, \text{N}}{11 \, \text{kg}} = 4 \, \text{m/s}^2
+\]
+
+接下来计算两箱之间的接触力 \( F_{\text{contact}} \)。考虑箱子 1 受到的力，箱子 1 只受到接触力的作用，因此：
+\[
+F_{\text{contact}} = m_1 \cdot a = 5 \, \text{kg} \times 4 \, \text{m/s}^2 = 20 \, \text{N}
+\]",
+S11,en,A series RC circuit has R = 200 Ω and C = 100 μF connected to a battery V₀ = 9 V. Find the time constant τ of this circuit (in ms).,"To solve the problem, let's follow the four specified steps:
+
+1. **Identify the object/system under study.**  
+   The object under study is a series RC (resistor-capacitor) circuit connected to a battery. We are interested in finding the time constant of this circuit.
+
+2. **Identify all the minimum required variables.**  
+   The time constant \( \tau \) for an RC circuit is given by the formula:
+   \[
+   \tau = R \times C
+   \]
+   where:
+   - \( R \) is the resistance in ohms (Ω),
+   - \( C \) is the capacitance in farads (F).
+
+   Given values:
+   - \( R = 200 \, \Omega \)
+   - \( C = 100 \, \mu\text{F} = 100 \times 10^{-6} \, \text{F} \)
+
+3. **Substitute the values and compute.**  
+   Substitute the given values into the formula for the time constant:
+   \[
+   \tau = 200 \, \Omega \times 100 \times 10^{-6} \, \text{F} = 200 \times 100 \times 10^{-6} \, \text{s}
+   \]
+   \[
+   \tau = 200 \times 0.0001 \, \text{s} = 0.02 \, \text{s}
+   \]
+   Convert seconds to milliseconds:
+   \[
+   \tau = 0.02 \, \text{s} \times 1000 \, \text{ms/s} = 20 \, \text{ms}
+   \]
+
+4. **Check the result for physical reasonableness.**  
+   The time constant \( \tau \) represents the time it takes for the voltage across the capacitor to reach approximately 63.2% of its final value after a step change in voltage. Given the resistance and capacitance values, a time constant of 20 ms is reasonable for a circuit with these parameters. The calculation steps and unit conversions are consistent with standard practices in physics.
+
+FINAL ANSWER: τ = 20 ms",0,,无因果关系
+S12,en,A disc with moment of inertia 2 kg·m² on a frictionless axle undergoes an angular acceleration of 3 rad/s². Find the net torque on it.,"**Step 1: Identify the object/system under study.**
+The rotating disc on a frictionless axle.
+
+**Step 2: Identify all the minimum required variables.**
+- Moment of inertia: I = 2 kg·m²
+- Angular acceleration: α = 3 rad/s²
+- Governing equation: τ = I·α
+
+**Step 3: Substitute the values and compute.**
+τ = I·α = (2 kg·m²)(3 rad/s²) = 6 N·m
+
+**Step 4: Check the result for physical reasonableness.**
+A moderate torque of 6 N·m producing a modest angular acceleration on a disc with inertia 2 kg·m² is reasonable; units (kg·m²·rad/s² = N·m) are correct.
+
+FINAL ANSWER: τ = 6 N·m",0,,无因果关系
+S13,zh,电容 C = 5 μF 通过 R = 2000 Ω 被 V₀ = 12 V 充满电。求电容中储存的能量。,"1. 研究对象/系统：电容器。充电完成后，电容器两端电压等于电源电压 \(V_0\)，电阻 \(R\) 只影响充电时间，不影响最终储能。  
+2. 最小必要变量：电容 \(C = 5\ \mu F = 5\times10^{-6}\ F\)；最终电压 \(V = V_0 = 12\ V\)。储能公式：\(U = \frac{1}{2}CV^2\)。  
+3. 代入数值并计算：  
+   \[
+   U = \frac{1}{2}\times 5\times10^{-6}\times 12^2
+     = 3.6\times10^{-4}\ J
+   \]  
+4. 物理合理性检验：结果为正值，量级符合小电容在 12 V 下的储能；电源提供总能量为 \(CV_0^2 = 7.2\times10^{-4}\ J\)，电容储存一半，另一半被电阻消耗，符合 RC 充电能量分配。  
+
+FINAL ANSWER: 电容中储存的能量 = 3.6e-4 J",0,,无因果关系
+S14,zh,电容 C = 5 μF 通过 R = 2000 Ω 被 V₀ = 12 V 充满电。求电容中储存的能量。,"# 解答
+
+## 步骤1：确定所研究的对象/系统
+
+研究对象为充满电后的电容器 C，分析其储存的电场能量。
+
+## 步骤2：找出所有最小必要变量
+
+电容器充满电后，其两端电压最终等于电源电压（充电完成后电流为零，电阻上无压降）：
+
+$$U = V_0 = 12 \text{ V}$$
+
+电容器储能公式：
+
+$$E = \frac{1}{2}CU^2$$
+
+必要变量：
+- 电容 C = 5 μF = 5×10⁻⁶ F
+- 充满电后电压 U = V₀ = 12 V
+
+（注：电阻 R 只影响充电快慢，不影响最终储能，为无关量。）
+
+## 步骤3：代入数值并计算
+
+$$E = \frac{1}{2} \times (5\times10^{-6}) \times (12)^2$$
+
+$$E = \frac{1}{2} \times 5\times10^{-6} \times 144$$
+
+$$E = \frac{1}{2} \times 7.2\times10^{-4}$$
+
+$$E = 3.6\times10^{-4} \text{ J} = 0.36 \text{ mJ}$$
+
+## 步骤4：检验结果的物理合理性
+
+- 单位检验：F·V² = (C/V)·V² = C·V = J ✓
+- 数量级合理：微法级电容配十几伏电压，储能应在微焦~毫焦级别，0.36 mJ 符合预期。
+- 充电过程中电源做功 W = CV₀² = 7.2×10⁻⁴ J，其中一半储存于电容（3.6×10⁻⁴ J），另一半在电阻上耗散，符合 RC 充电电路的能量分配规律 ✓
+
+结果物理上合理。
+
+FINAL ANSWER: E = 3.6×10⁻⁴ J",1,"电容器充满电后，其两端电压最终等于电源电压（充电完成后电流为零，电阻上无压降）：
+
+$$U = V_0 = 12 \text{ V}$$
+
+电容器储能公式：
+
+$$E = \frac{1}{2}CU^2$$
+
+必要变量：
+- 电容 C = 5 μF = 5×10⁻⁶ F
+- 充满电后电压 U = V₀ = 12 V
+
+（注：电阻 R 只影响充电快慢，不影响最终储能，为无关量。）
+
+## 步骤3：代入数值并计算
+
+$$E = \frac{1}{2} \times (5\times10^{-6}) \times (12)^2$$
+
+$$E = \frac{1}{2} \times 5\times10^{-6} \times 144$$
+
+$$E = \frac{1}{2} \times 7.2\times10^{-4}$$
+
+$$E = 3.6\times10^{-4} \text{ J} = 0.36 \text{ mJ}$$",
+S15,en,A capacitor C = 5 μF is fully charged by a battery V₀ = 15 V through R = 1000 Ω. Find the energy stored in the capacitor.,"**Step 1: Identify the object/system under study.**
+The system is a capacitor C = 5 μF that has been fully charged by a battery through a resistor.
+
+**Step 2: Identify all the minimum required variables.**
+- Capacitance: C = 5 μF = 5 × 10⁻⁶ F
+- Final voltage across capacitor (fully charged): V = V₀ = 15 V
+- Energy stored: E = ½ C V²
+
+(Note: R only affects charging time, not final stored energy.)
+
+**Step 3: Substitute the values and compute.**
+E = ½ × (5 × 10⁻⁶ F) × (15 V)²
+E = ½ × (5 × 10⁻⁶) × 225
+E = ½ × (1.125 × 10⁻³)
+E = 5.625 × 10⁻⁴ J
+
+**Step 4: Check the result for physical reasonableness.**
+The energy is about 0.56 mJ, a small but reasonable value for a microfarad capacitor at 15 V. The resistor does not appear, as expected, since the fully-charged energy depends only on C and final voltage.
+
+FINAL ANSWER: E = 5.625 × 10⁻⁴ J",0,,
+S16,zh,一个未充电的电容（C = 10 μF）与 R = 100 Ω 和电源 V₀ = 9 V 在 t = 0 接通。经过两个时间常数（t = 2τ）后，求电容两端的电压。,"# RC充电电路分析
+
+## 步骤1：确定研究对象/系统
+
+研究对象为RC串联充电电路，包含电容 C、电阻 R 和电源 V₀。关注量为电容两端电压 V_C(t)。
+
+## 步骤2：找出所有最小必要变量
+
+- 电源电压：V₀ = 9 V
+- 电容：C = 10 μF = 10 × 10⁻⁶ F
+- 电阻：R = 100 Ω
+- 时间常数：τ = RC
+- 充电电压公式：
+
+$$V_C(t) = V_0\left(1 - e^{-t/\tau}\right)$$
+
+在 t = 2τ 时：
+
+$$V_C(2\tau) = V_0\left(1 - e^{-2}\right)$$
+
+## 步骤3：代入数值并计算
+
+先计算时间常数（用于验证）：
+$$\tau = RC = 100 \times 10 \times 10^{-6} = 1 \times 10^{-3}\ \text{s} = 1\ \text{ms}$$
+
+计算 e⁻²：
+$$e^{-2} \approx 0.1353$$
+
+代入电压公式：
+$$V_C(2\tau) = 9 \times (1 - 0.1353) = 9 \times 0.8647 \approx 7.78\ \text{V}$$
+
+## 步骤4：检验结果的物理合理性
+
+- 充电过程中 V_C 应从 0 逐渐趋向 V₀ = 9 V，结果 7.78 V 介于两者之间，合理。✓
+- 经过 2τ 时，理论上应达到约 86.5% 的最终值：9 × 0.865 ≈ 7.78 V，与计算一致。✓
+- 电压小于电源电压且为正值，符合物理预期。✓
+
+FINAL ANSWER: V_C = 7.78 V",0,,
+S17,zh,电容 C = 5 μF 通过 R = 2000 Ω 被 V₀ = 12 V 充满电。求电容中储存的能量。,"1. 确定所研究的对象/系统。  
+我们研究的对象是一个电容器，它通过一个电阻被充电，最终达到电源电压。
+
+2. 找出所有最小必要变量。  
+- 电容 \( C = 5 \, \mu\text{F} = 5 \times 10^{-6} \, \text{F} \)  
+- 电源电压 \( V_0 = 12 \, \text{V} \)  
+- 电容储存的能量公式：\( E = \frac{1}{2} C V^2 \)
+
+3. 代入数值并计算。  
+\[ E = \frac{1}{2} \times 5 \times 10^{-6} \, \text{F} \times (12 \, \text{V})^2 \]  
+\[ E = \frac{1}{2} \times 5 \times 10^{-6} \times 144 \]  
+\[ E = \frac{1}{2} \times 720 \times 10^{-6} \]  
+\[ E = 360 \times 10^{-6} \, \text{J} \]  
+\[ E = 3.6 \times 10^{-4} \, \text{J} \]
+
+4. 检验结果在物理上是否合理。  
+电容器储存的能量与电容值和电压的平方成正比。给定的电容和电压值都在合理范围内，因此计算结果是合理的。
+
+FINAL ANSWER: 能量 = 3.6 \times 10^{-4} \, \text{J}",0,,
+S18,zh,一个 2 kg 的箱子在粗糙地面上受到 16 N 的水平推力，同时受到 10 N 的摩擦阻力。求加速度。,"1. 研究对象/系统：箱子（质量 \(m=2\,\text{kg}\)），分析其水平方向受力与运动。  
+2. 最小必要变量：箱子质量 \(m\)，水平推力 \(F=16\,\text{N}\)，摩擦阻力 \(f=10\,\text{N}\)，合力 \(F_{\text{net}}\)，加速度 \(a\)。  
+3. 代入数值并计算：  
+   \[
+   F_{\text{net}}=F-f=16\,\text{N}-10\,\text{N}=6\,\text{N}
+   \]
+   \[
+   a=\frac{F_{\text{net}}}{m}=\frac{6\,\text{N}}{2\,\text{kg}}=3\,\text{m/s}^2
+   \]  
+   方向与水平推力方向相同。  
+4. 检验结果：合力为正值，箱子加速；加速度 \(3\,\text{m/s}^2\) 小于无摩擦时的 \(8\,\text{m/s}^2\)，符合有摩擦阻力的物理情境，单位也正确。
+
+FINAL ANSWER: 加速度 = 3 m/s²",0,,
+S19,zh,一个转动惯量为 1 kg·m² 的实心飞轮安装在无摩擦轴上，受到 2 N·m 的净转矩。求它的角加速度。,"# 解答
+
+## 步骤1：确定所研究的对象/系统
+
+研究对象为安装在无摩擦轴上的实心飞轮（刚体定轴转动）。
+
+## 步骤2：找出所有最小必要变量
+
+根据转动定律（牛顿第二定律的转动形式）：
+
+$$\tau = I\alpha$$
+
+所需变量：
+- 转动惯量 $I = 1 \text{ kg·m}^2$
+- 净转矩 $\tau = 2 \text{ N·m}$
+- 待求量：角加速度 $\alpha$
+
+由于轴无摩擦，净转矩就是所受的转矩。
+
+## 步骤3：代入数值并计算
+
+由转动定律解出角加速度：
+
+$$\alpha = \frac{\tau}{I} = \frac{2 \text{ N·m}}{1 \text{ kg·m}^2}$$
+
+$$\alpha = 2 \text{ rad/s}^2$$
+
+## 步骤4：检验结果在物理上是否合理
+
+- **单位检验**：$\dfrac{\text{N·m}}{\text{kg·m}^2} = \dfrac{\text{kg·m/s}^2 \cdot \text{m}}{\text{kg·m}^2} = \dfrac{1}{\text{s}^2} = \text{rad/s}^2$ ✓（角加速度的正确单位）
+- **数量级检验**：转矩与转动惯量数值相近，得到约 2 rad/s² 的角加速度，数值合理。
+- **物理合理性**：净转矩为正，角加速度为正且方向与转矩一致，符合转动定律。
+
+结果合理。
+
+---
+
+FINAL ANSWER: α = 2 rad/s²",1,"根据转动定律（牛顿第二定律的转动形式）：
+
+$$\tau = I\alpha$$
+
+所需变量：
+- 转动惯量 $I = 1 \text{ kg·m}^2$
+- 净转矩 $\tau = 2 \text{ N·m}$
+- 待求量：角加速度 $\alpha$
+
+由于轴无摩擦，净转矩就是所受的转矩。",
+S20,zh,RL 电路：R = 100 Ω，L = 1000 mH，电源 V₀ = 9 V。开关在 t = 0 闭合。经过两个时间常数（t = 2τ），求电感电流。,"# RL 电路充电问题
+
+## 步骤 1：确定研究对象/系统
+
+研究对象为串联 RL 电路，包括电阻 R、电感 L 和电源 V₀。开关在 t=0 闭合后，分析流经电感的电流随时间变化。
+
+## 步骤 2：找出所有最小必要变量
+
+**已知量：**
+- R = 100 Ω
+- L = 1000 mH = 1 H
+- V₀ = 9 V
+- 时刻 t = 2τ
+
+**所需公式：**
+
+稳态（最大）电流：
+$$I_{max} = \frac{V_0}{R}$$
+
+时间常数：
+$$\tau = \frac{L}{R}$$
+
+RL 电路充电电流表达式：
+$$I(t) = I_{max}\left(1 - e^{-t/\tau}\right)$$
+
+在 t = 2τ 时：
+$$I(2\tau) = I_{max}\left(1 - e^{-2}\right)$$
+
+## 步骤 3：代入数值并计算
+
+**最大电流：**
+$$I_{max} = \frac{9}{100} = 0.09 \text{ A} = 90 \text{ mA}$$
+
+**时间常数（供参考）：**
+$$\tau = \frac{1}{100} = 0.01 \text{ s} = 10 \text{ ms}$$
+
+**计算 e⁻²：**
+$$e^{-2} \approx 0.1353$$
+
+**在 t = 2τ 时的电流：**
+$$I(2\tau) = 0.09 \times (1 - 0.1353)$$
+$$I(2\tau) = 0.09 \times 0.8647$$
+$$I(2\tau) \approx 0.07782 \text{ A} \approx 77.8 \text{ mA}$$
+
+## 步骤 4：检验结果合理性
+
+- 电流 77.8 mA 小于稳态值 90 mA，符合充电过程中电流逐渐逼近最大值的规律 ✓
+- 在 2τ 时刻，电流达到最大值的约 86.5%，与 RL 电路充电规律一致（1τ 约 63%，2τ 约 86.5%）✓
+- 电流为正值且单位正确，物理上合理 ✓
+
+---
+
+FINAL ANSWER: I = 0.0778 A（≈77.8 mA）",0,,
+S21,en,A capacitor C = 5 μF is fully charged by a battery V₀ = 15 V through R = 1000 Ω. Find the energy stored in the capacitor.,"1. Identify the object/system under study:  
+The capacitor is the object under study, after it has been fully charged by the battery through the resistor.
+
+2. Identify all the minimum required variables:  
+- Capacitance: \( C = 5\ \mu F = 5 \times 10^{-6}\ F \)  
+- Final voltage across capacitor: \( V = V_0 = 15\ V \)  
+- Energy stored in a capacitor: \( U = \frac{1}{2} C V^2 \)  
+The resistor \( R = 1000\ \Omega \) does not affect the final stored energy.
+
+3. Substitute the values and compute:  
+\[
+U = \frac{1}{2} (5 \times 10^{-6}\ F)(15\ V)^2
+\]
+\[
+U = \frac{1}{2} (5 \times 10^{-6})(225)
+\]
+\[
+U = 5.625 \times 10^{-4}\ J
+\]
+
+4. Check the result for physical reasonableness:  
+A 5 μF capacitor charged to 15 V stores a small amount of energy, about 0.56 mJ, which is reasonable. The resistor only affects how long charging takes, not the final energy stored.
+
+FINAL ANSWER: U = 5.625×10^-4 J",0,,
+S22,en,An inductor L = 1000 mH carries a steady current of 150 mA. Find the magnetic energy stored in the inductor (in mJ).,"# Solution
+
+## Step 1: Identify the object/system under study
+The system under study is an **inductor** (L = 1000 mH) carrying a steady current, storing energy in its magnetic field.
+
+## Step 2: Identify all the minimum required variables
+- Inductance: L = 1000 mH = 1.0 H
+- Steady current: I = 150 mA = 0.150 A
+- Magnetic energy stored: U = ½ L I²
+
+## Step 3: Substitute the values and compute
+
+$$U = \frac{1}{2} L I^2$$
+
+$$U = \frac{1}{2} (1.0\ \text{H})(0.150\ \text{A})^2$$
+
+$$U = \frac{1}{2} (1.0)(0.0225)$$
+
+$$U = 0.01125\ \text{J} = 11.25\ \text{mJ}$$
+
+## Step 4: Check the result for physical reasonableness
+The result is positive, as energy stored must be. With a 1 H inductor and a modest current of 0.15 A, an energy on the order of ~11 mJ is small but reasonable for low-current conditions. Units check out: (H)(A²) = J. ✓
+
+FINAL ANSWER: U = 11.25 mJ",0,,
+S23,en,A 4 kg object accelerates at 2 m/s² on a frictionless surface. Find the net force on it.,"To solve the given physics problem, we will follow the specified four-step process:
+
+1. **Identify the object/system under study.**  
+   The object under study is a 4 kg object that is accelerating on a frictionless surface.
+
+2. **Identify all the minimum required variables.**  
+   - Mass of the object, \( m = 4 \, \text{kg} \)
+   - Acceleration of the object, \( a = 2 \, \text{m/s}^2 \)
+   - Net force on the object, \( F_{\text{net}} \), which we need to find.
+
+3. **Substitute the values and compute.**  
+   According to Newton's second law of motion, the net force acting on an object is given by the equation:
+   \[
+   F_{\text{net}} = m \times a
+   \]
+   Substituting the given values:
+   \[
+   F_{\text{net}} = 4 \, \text{kg} \times 2 \, \text{m/s}^2 = 8 \, \text{N}
+   \]
+
+4. **Check the result for physical reasonableness.**  
+   The calculation follows directly from Newton's second law, which is a fundamental principle of classical mechanics. The units of force (Newtons) are consistent with the units of mass (kilograms) and acceleration (meters per second squared). The result is reasonable given the problem's conditions (a frictionless surface and specified acceleration).
+
+FINAL ANSWER: F_net = 8 N",1,"    - Net force on the object, \( F_{\text{net}} \), which we need to find.
+
+3. **Substitute the values and compute.**  
+   According to Newton's second law of motion, the net force acting on an object is given by the equation:
+   \[
+   F_{\text{net}} = m \times a
+   \]
+   Substituting the given values:
+   \[
+   F_{\text{net}} = 4 \, \text{kg} \times 2 \, \text{m/s}^2 = 8 \, \text{N}
+   \]",
+S24,en,A solid flywheel with moment of inertia 1 kg·m² is mounted on a frictionless axle. A net torque of 10 N·m is applied to it. Find its angular acceleration.,"1. Identify the object/system under study:  
+The solid flywheel rotating about a frictionless axle.
+
+2. Identify all the minimum required variables:  
+- Moment of inertia, \(I = 1 \, \text{kg·m}^2\)  
+- Net applied torque, \(\tau = 10 \, \text{N·m}\)  
+- Angular acceleration, \(\alpha\) (unknown)
+
+3. Substitute the values and compute:  
+Using Newton’s second law for rotation:
+\[
+\tau = I \alpha
+\]
+\[
+\alpha = \frac{\tau}{I} = \frac{10 \, \text{N·m}}{1 \, \text{kg·m}^2} = 10 \, \text{rad/s}^2
+\]
+
+4. Check the result for physical reasonableness:  
+A 10 N·m torque on a relatively low moment of inertia of 1 kg·m² should produce a sizable angular acceleration. The value \(10 \, \text{rad/s}^2\) is reasonable, and the units are correct for angular acceleration.
+
+FINAL ANSWER: angular acceleration = 10 rad/s²",1,"Using Newton’s second law for rotation:
+\[
+\tau = I \alpha
+\]
+\[
+\alpha = \frac{\tau}{I} = \frac{10 \, \text{N·m}}{1 \, \text{kg·m}^2} = 10 \, \text{rad/s}^2
+\]",
+S25,en,A disc with moment of inertia 2 kg·m² on a frictionless axle undergoes an angular acceleration of 3 rad/s². Find the net torque on it.,"To solve the problem, let's follow the specified steps:
+
+1. **Identify the object/system under study.**
+
+   The object under study is a disc mounted on a frictionless axle. The disc is experiencing an angular acceleration.
+
+2. **Identify all the minimum required variables.**
+
+   - Moment of inertia of the disc, \( I = 2 \, \text{kg} \cdot \text{m}^2 \)
+   - Angular acceleration of the disc, \( \alpha = 3 \, \text{rad/s}^2 \)
+   - Net torque on the disc, \( \tau \) (this is what we need to find)
+
+3. **Substitute the values and compute.**
+
+   The relationship between torque (\( \tau \)), moment of inertia (\( I \)), and angular acceleration (\( \alpha \)) is given by the equation:
+   \[
+   \tau = I \cdot \alpha
+   \]
+
+   Substituting the given values:
+   \[
+   \tau = 2 \, \text{kg} \cdot \text{m}^2 \times 3 \, \text{rad/s}^2 = 6 \, \text{N} \cdot \text{m}
+   \]
+
+4. **Check the result for physical reasonableness.**
+
+   The calculation of torque using the formula \( \tau = I \cdot \alpha \) is consistent with the principles of rotational dynamics. The units of torque, \(\text{N} \cdot \text{m}\), are correct, and the magnitude of the torque seems reasonable given the moment of inertia and angular acceleration provided.
+
+FINAL ANSWER: \(\tau = 6 \, \text{N} \cdot \text{m}\)",0,,
+S26,en,An inductor L = 1000 mH carries a steady current of 150 mA. Find the magnetic energy stored in the inductor (in mJ).,"To solve the problem, let's follow the four-step process:
+
+1. **Identify the object/system under study.**
+
+   The object under study is an inductor with an inductance \( L = 1000 \, \text{mH} \) carrying a steady current of \( I = 150 \, \text{mA} \).
+
+2. **Identify all the minimum required variables.**
+
+   The minimum required variables are:
+   - Inductance \( L \) of the inductor.
+   - Current \( I \) flowing through the inductor.
+   - The formula for the magnetic energy stored in an inductor: 
+     \[
+     U = \frac{1}{2} L I^2
+     \]
+   where \( U \) is the magnetic energy stored.
+
+3. **Substitute the values and compute.**
+
+   First, convert the given values to standard units:
+   - Inductance \( L = 1000 \, \text{mH} = 1 \, \text{H} \).
+   - Current \( I = 150 \, \text{mA} = 0.150 \, \text{A} \).
+
+   Substitute these values into the formula:
+   \[
+   U = \frac{1}{2} \times 1 \, \text{H} \times (0.150 \, \text{A})^2
+   \]
+   \[
+   U = \frac{1}{2} \times 1 \times 0.0225 \, \text{A}^2
+   \]
+   \[
+   U = 0.01125 \, \text{J}
+   \]
+
+   Convert joules to millijoules:
+   \[
+   U = 0.01125 \, \text{J} \times 1000 \, \text{mJ/J} = 11.25 \, \text{mJ}
+   \]
+
+4. **Check the result for physical reasonableness.**
+
+   The energy stored in an inductor is typically small, especially for small currents and inductances. Given the values of \( L = 1 \, \text{H} \) and \( I = 0.150 \, \text{A} \), the calculated energy of \( 11.25 \, \text{mJ} \) is reasonable and consistent with typical values for such a system.
+
+FINAL ANSWER: U = 11.25 mJ",0,,
+S27,en,A solid flywheel with moment of inertia 1 kg·m² is mounted on a frictionless axle. A net torque of 10 N·m is applied to it. Find its angular acceleration.,"To solve the problem, let's follow the specified steps:
+
+1. **Identify the object/system under study.**  
+   The object under study is a solid flywheel mounted on a frictionless axle.
+
+2. **Identify all the minimum required variables.**  
+   - Moment of inertia (\(I\)) of the flywheel: 1 kg·m²  
+   - Net torque (\(\tau\)) applied to the flywheel: 10 N·m  
+   - Angular acceleration (\(\alpha\)) of the flywheel: This is the quantity we need to find.
+
+3. **Substitute the values and compute.**  
+   The relationship between torque, moment of inertia, and angular acceleration is given by the equation:  
+   \[
+   \tau = I \cdot \alpha
+   \]  
+   Solving for angular acceleration (\(\alpha\)), we have:  
+   \[
+   \alpha = \frac{\tau}{I}
+   \]  
+   Substituting the given values:  
+   \[
+   \alpha = \frac{10 \, \text{N·m}}{1 \, \text{kg·m}^2} = 10 \, \text{rad/s}^2
+   \]
+
+4. **Check the result for physical reasonableness.**  
+   The calculated angular acceleration of 10 rad/s² is reasonable given the applied torque and the moment of inertia. The units are consistent with the formula, and the result is a typical value for angular acceleration in such a scenario.
+
+FINAL ANSWER: \(\alpha\) = 10 rad/s²",1,"- Angular acceleration (\(\alpha\)) of the flywheel: This is the quantity we need to find.
+
+3. **Substitute the values and compute.**  
+   The relationship between torque, moment of inertia, and angular acceleration is given by the equation:  
+   \[
+   \tau = I \cdot \alpha
+   \]  
+   Solving for angular acceleration (\(\alpha\)), we have:  
+   \[
+   \alpha = \frac{\tau}{I}
+   \]  
+   Substituting the given values:  
+   \[
+   \alpha = \frac{10 \, \text{N·m}}{1 \, \text{kg·m}^2} = 10 \, \text{rad/s}^2
+   \]",
+S28,en,A 2 kg object accelerates at 2 m/s² on a frictionless surface. Find the net force on it.,"1. Identify the object/system under study.  
+   The object under study is the 2 kg object accelerating on a frictionless surface.
+
+2. Identify all the minimum required variables.  
+   Mass, \( m = 2 \, \text{kg} \)  
+   Acceleration, \( a = 2 \, \text{m/s}^2 \)  
+   Net force, \( F_{\text{net}} \) is unknown.
+
+3. Substitute the values and compute.  
+   Using Newton’s second law:  
+   \[
+   F_{\text{net}} = ma = (2 \, \text{kg})(2 \, \text{m/s}^2) = 4 \, \text{N}
+   \]
+
+4. Check the result for physical reasonableness.  
+   A 2 kg object accelerating at 2 m/s² should require a small net force, and 4 N is consistent with \( F = ma \). The result is positive and has correct units of newtons.
+
+FINAL ANSWER: net force = 4 N",1,"   Using Newton’s second law:  
+   \[
+   F_{\text{net}} = ma = (2 \, \text{kg})(2 \, \text{m/s}^2) = 4 \, \text{N}
+   \]",
+S29,en,A 2 kg object accelerates at 2 m/s² on a frictionless surface. Find the net force on it.,"# Solving for Net Force
+
+## Step 1: Identify the object/system under study
+The system under study is the **2 kg object** moving on a frictionless surface.
+
+## Step 2: Identify all the minimum required variables
+- Mass: m = 2 kg
+- Acceleration: a = 2 m/s²
+- Governing equation (Newton's Second Law): **F = m × a**
+
+## Step 3: Substitute the values and compute
+$$F = m \times a$$
+$$F = 2 \text{ kg} \times 2 \text{ m/s}^2$$
+$$F = 4 \text{ N}$$
+
+## Step 4: Check the result for physical reasonableness
+The units work out correctly: kg·m/s² = N (Newtons). A force of 4 N producing a 2 m/s² acceleration on a 2 kg mass is physically reasonable and consistent with Newton's Second Law. Since the surface is frictionless, the net force equals the applied force.
+
+FINAL ANSWER: Net Force = 4 N",0,,
+S30,en,A series RC circuit has R = 200 Ω and C = 100 μF connected to a battery V₀ = 9 V. Find the time constant τ of this circuit (in ms).,"**1. Object/system under study:**
+A series RC circuit consisting of a resistor R and capacitor C connected to a battery.
+
+**2. Minimum required variables:**
+- Resistance: R = 200 Ω
+- Capacitance: C = 100 μF = 100 × 10⁻⁶ F
+- Time constant formula: τ = R × C
+
+(Note: V₀ = 9 V is not needed for the time constant.)
+
+**3. Substitute and compute:**
+τ = R × C
+τ = (200 Ω)(100 × 10⁻⁶ F)
+τ = 200 × 100 × 10⁻⁶ s
+τ = 20000 × 10⁻⁶ s
+τ = 0.02 s = 20 ms
+
+**4. Physical reasonableness check:**
+A time constant of 20 ms is reasonable for small-scale electronics — the capacitor charges to ~63% of its final value in 20 ms, which is typical for such component values. The battery voltage correctly plays no role in determining τ.
+
+FINAL ANSWER: τ = 20 ms",0,,
+S31,en,A solid flywheel with moment of inertia 1 kg·m² is mounted on a frictionless axle. A net torque of 10 N·m is applied to it. Find its angular acceleration.,"**1. Identify the object/system under study.**
+The solid flywheel mounted on a frictionless axle, treated as a rigid body rotating about a fixed axis.
+
+**2. Identify all the minimum required variables.**
+- Moment of inertia: I = 1 kg·m²
+- Net torque: τ = 10 N·m
+- Angular acceleration: α (unknown)
+- Governing equation (Newton's second law for rotation): τ = I·α → α = τ/I
+
+**3. Substitute the values and compute.**
+α = τ/I = (10 N·m) / (1 kg·m²) = 10 rad/s²
+
+**4. Check the result for physical reasonableness.**
+Units: (N·m)/(kg·m²) = (kg·m²/s²)/(kg·m²) = 1/s² = rad/s², which is correct. The magnitude is positive and modest, consistent with a 10 N·m torque acting on a 1 kg·m² flywheel. Reasonable.
+
+FINAL ANSWER: α = 10 rad/s²",1,"- Angular acceleration: α (unknown)
+- Governing equation (Newton's second law for rotation): τ = I·α → α = τ/I)",
+S32,en,A disc with moment of inertia 2 kg·m² on a frictionless axle undergoes an angular acceleration of 3 rad/s². Find the net torque on it.,"1. Identify the object/system under study:  
+   The disc rotating about a frictionless axle.
+
+2. Identify all the minimum required variables:  
+   Moment of inertia \(I = 2 \, \text{kg·m}^2\)  
+   Angular acceleration \(\alpha = 3 \, \text{rad/s}^2\)  
+   Net torque \(\tau\)
+
+3. Substitute the values and compute:  
+   \[
+   \tau = I \alpha = (2 \, \text{kg·m}^2)(3 \, \text{rad/s}^2) = 6 \, \text{N·m}
+   \]
+
+4. Check the result for physical reasonableness:  
+   The units multiply correctly to \(\text{N·m}\), and a torque of \(6 \, \text{N·m}\) is reasonable for a disc with moment of inertia \(2 \, \text{kg·m}^2\) accelerating at \(3 \, \text{rad/s}^2\).
+
+FINAL ANSWER: Net torque = 6 N·m",0,,
+S33,zh,一个 2 kg 的箱子在粗糙地面上受到 16 N 的水平推力，同时受到 10 N 的摩擦阻力。求加速度。,"1. 确定所研究的对象/系统。
+   - 研究的对象是一个在粗糙地面上运动的箱子。
+
+2. 找出所有最小必要变量。
+   - 箱子的质量 \( m = 2 \, \text{kg} \)
+   - 水平推力 \( F_{\text{push}} = 16 \, \text{N} \)
+   - 摩擦阻力 \( F_{\text{friction}} = 10 \, \text{N} \)
+   - 箱子的加速度 \( a \)
+
+3. 代入数值并计算。
+   - 根据牛顿第二定律，合力 \( F_{\text{net}} \) 等于质量乘以加速度，即 \( F_{\text{net}} = m \cdot a \)。
+   - 合力 \( F_{\text{net}} \) 可以通过推力减去摩擦力得到：\( F_{\text{net}} = F_{\text{push}} - F_{\text{friction}} = 16 \, \text{N} - 10 \, \text{N} = 6 \, \text{N} \)。
+   - 代入牛顿第二定律求加速度：\( a = \frac{F_{\text{net}}}{m} = \frac{6 \, \text{N}}{2 \, \text{kg}} = 3 \, \text{m/s}^2 \)。
+
+4. 检验结果在物理上是否合理。
+   - 计算得到的加速度 \( 3 \, \text{m/s}^2 \) 是正值，说明箱子在推力方向上加速，这与题目中给出的条件一致。
+   - 合力为正值，说明推力大于摩擦力，符合物理常识。
+
+FINAL ANSWER: 加速度 = 3 \, \text{m/s}^2",1,"- 根据牛顿第二定律，合力 \( F_{\text{net}} \) 等于质量乘以加速度，即 \( F_{\text{net}} = m \cdot a \)。
+   - 合力 \( F_{\text{net}} \) 可以通过推力减去摩擦力得到：\( F_{\text{net}} = F_{\text{push}} - F_{\text{friction}} = 16 \, \text{N} - 10 \, \text{N} = 6 \, \text{N} \)。
+   - 代入牛顿第二定律求加速度：\( a = \frac{F_{\text{net}}}{m} = \frac{6 \, \text{N}}{2 \, \text{kg}} = 3 \, \text{m/s}^2 \)。",
+S34,zh,RL 电路：R = 100 Ω，L = 1000 mH，电源 V₀ = 9 V。开关在 t = 0 闭合。经过两个时间常数（t = 2τ），求电感电流。,"要解决这个问题，我们需要分析一个简单的RL电路，其中电阻和电感串联，并连接到一个直流电源。我们将计算在开关闭合后经过两个时间常数时电感中的电流。
+
+1. **确定所研究的对象/系统。**
+
+   我们研究的对象是一个RL串联电路，包含一个电阻R，一个电感L，以及一个直流电源V₀。我们关注的是在开关闭合后，电感中的电流随时间的变化。
+
+2. **找出所有最小必要变量。**
+
+   - 电阻 \( R = 100 \, \Omega \)
+   - 电感 \( L = 1000 \, \text{mH} = 1 \, \text{H} \)
+   - 电源电压 \( V_0 = 9 \, \text{V} \)
+   - 时间常数 \( \tau = \frac{L}{R} \)
+   - 时间 \( t = 2\tau \)
+   - 电感电流 \( I(t) \)
+
+   电感电流随时间的变化可以用公式表示为：
+   \[
+   I(t) = \frac{V_0}{R} \left(1 - e^{-\frac{t}{\tau}}\right)
+   \]
+
+3. **代入数值并计算。**
+
+   首先计算时间常数 \( \tau \)：
+   \[
+   \tau = \frac{L}{R} = \frac{1 \, \text{H}}{100 \, \Omega} = 0.01 \, \text{s}
+   \]
+
+   计算 \( t = 2\tau \)：
+   \[
+   t = 2 \times 0.01 \, \text{s} = 0.02 \, \text{s}
+   \]
+
+   代入电流公式：
+   \[
+   I(0.02) = \frac{9 \, \text{V}}{100 \, \Omega} \left(1 - e^{-\frac{0.02}{0.01}}\right)
+   \]
+
+   计算指数项：
+   \[
+   e^{-\frac{0.02}{0.01}} = e^{-2} \approx 0.1353
+   \]
+
+   计算电流：
+   \[
+   I(0.02) = 0.09 \, \text{A} \times (1 - 0.1353) = 0.09 \, \text{A} \times 0.8647 \approx 0.0778 \, \text{A}
+   \]
+
+4. **检验结果在物理上是否合理。**
+
+   在RL电路中，电流从0开始逐渐增加，最终趋近于稳态值 \( \frac{V_0}{R} = 0.09 \, \text{A} \)。在两个时间常数后，电流已经接近稳态值的86.47%，这与理论预期一致。因此，计算结果在物理上是合理的。
+
+FINAL ANSWER: 电感电流 = 0.0778 A",1,"电感电流随时间的变化可以用公式表示为：
+   \[
+   I(t) = \frac{V_0}{R} \left(1 - e^{-\frac{t}{\tau}}\right)
+   \]",
+S35,en,An inductor L = 1000 mH carries a steady current of 150 mA. Find the magnetic energy stored in the inductor (in mJ).,"1. Identify the object/system under study.  
+   The inductor carrying a steady current, which stores energy in its magnetic field.
+
+2. Identify all the minimum required variables.  
+   L = 1000 mH = 1 H  
+   I = 150 mA = 0.150 A  
+   U = magnetic energy stored (unknown)
+
+3. Substitute the values and compute.  
+   U = (1/2) L I²  
+   U = 0.5 × 1 H × (0.150 A)²  
+   U = 0.5 × 0.0225 = 0.01125 J  
+   U = 0.01125 J × 1000 mJ/J = 11.25 mJ
+
+4. Check the result for physical reasonableness.  
+   A 1 H inductor carrying 0.15 A stores a small amount of energy, and 11.25 mJ is positive and consistent with the formula and unit conversions.
+
+FINAL ANSWER: U = 11.25 mJ",0,,
+S36,zh,两个箱子在无摩擦地面上被推着一起运动。44 N 的力从后方作用在箱子 2（后，6 kg）上，推动它挤压与它接触的箱子 1（前，5 kg）。求系统加速度和两箱之间的接触力。,"1. 确定所研究的对象/系统：  
+   - 求系统加速度时，把箱子 1 和箱子 2 看作一个整体系统；水平方向外力为 44 N，地面无摩擦。  
+   - 求两箱之间的接触力时，取箱子 1（前箱，5 kg）为研究对象，水平方向只受接触力。
+
+2. 找出所有最小必要变量：  
+   - 箱子 1 质量：\(m_1 = 5\ \text{kg}\)  
+   - 箱子 2 质量：\(m_2 = 6\ \text{kg}\)  
+   - 系统总质量：\(M = m_1 + m_2 = 11\ \text{kg}\)  
+   - 外力：\(F = 44\ \text{N}\)  
+   - 系统加速度：\(a\)  
+   - 两箱之间的接触力：\(F_c\)
+
+3. 代入数值并计算：  
+   - 对整体：  
+     \[
+     F = M a
+     \]
+     \[
+     a = \frac{F}{M} = \frac{44\ \text{N}}{11\ \text{kg}} = 4\ \text{m/s}^2
+     \]
+   - 对前箱（箱子 1）：  
+     \[
+     F_c = m_1 a = 5\ \text{kg} \times 4\ \text{m/s}^2 = 20\ \text{N}
+     \]
+
+4. 检验结果在物理上是否合理：  
+   - 整体受 44 N 推动，总质量 11 kg，得到加速度 \(4\ \text{m/s}^2\)，符合牛顿第二定律。  
+   - 前箱需要 20 N 的力即可产生 \(4\ \text{m/s}^2\) 的加速度；后箱净力为 \(44 - 20 = 24\ \text{N}\)，对应 \(6\ \text{kg} \times 4\ \text{m/s}^2 = 24\ \text{N}\)，结果一致，合理。
+
+FINAL ANSWER: 系统加速度 = 4 m/s²; 两箱之间的接触力 = 20 N",0,,
+S37,zh,两个箱子在无摩擦地面上被推着一起运动。44 N 的力从后方作用在箱子 2（后，6 kg）上，推动它挤压与它接触的箱子 1（前，5 kg）。求系统加速度和两箱之间的接触力。,"# 解答
+
+## 步骤1：确定研究对象/系统
+
+- **整体系统**：箱子1（5 kg）+ 箱子2（6 kg），用于求系统加速度。
+- **单独对象**：箱子1（前，5 kg），用于求接触力。
+
+## 步骤2：找出最小必要变量
+
+- 外力 F = 44 N（作用于箱子2）
+- 箱子1质量 m₁ = 5 kg
+- 箱子2质量 m₂ = 6 kg
+- 系统总质量 M = m₁ + m₂ = 11 kg
+- 地面无摩擦，故唯一水平外力为 F
+- 待求量：系统加速度 a；接触力 N（箱子2推箱子1的力）
+
+## 步骤3：代入数值计算
+
+**求系统加速度**（对整体用牛顿第二定律）：
+$$a = \frac{F}{M} = \frac{44}{11} = 4 \text{ m/s}^2$$
+
+**求接触力**（对箱子1分析，它只受接触力 N 推动）：
+$$N = m_1 \cdot a = 5 \times 4 = 20 \text{ N}$$
+
+**验证**（对箱子2分析）：
+$$F - N = m_2 \cdot a$$
+$$44 - 20 = 6 \times 4 = 24 \text{ N} ✓$$
+
+## 步骤4：检验物理合理性
+
+- 加速度 4 m/s² 为正值，方向与推力一致，合理。
+- 接触力 20 N 小于外力 44 N，合理（因为接触力只需加速前方较轻的箱子1）。
+- 两种方法（对箱子1和对箱子2）得到的结果一致，验证通过。
+
+---
+
+FINAL ANSWER: a = 4 m/s²; N = 20 N",1,"- 地面无摩擦，故唯一水平外力为 F
+- 待求量：系统加速度 a；接触力 N（箱子2推箱子1的力）
+
+## 步骤3：代入数值计算
+
+**求系统加速度**（对整体用牛顿第二定律）：
+$$a = \frac{F}{M} = \frac{44}{11} = 4 \text{ m/s}^2$$
+
+**求接触力**（对箱子1分析，它只受接触力 N 推动）：
+$$N = m_1 \cdot a = 5 \times 4 = 20 \text{ N}$$",
+S38,en,A capacitor C = 5 μF is fully charged by a battery V₀ = 15 V through R = 1000 Ω. Find the energy stored in the capacitor.,"To solve the problem, we will follow the four specified steps:
+
+1. **Identify the object/system under study.**  
+   The object under study is the capacitor, which is charged by a battery. We are interested in finding the energy stored in this capacitor.
+
+2. **Identify all the minimum required variables.**  
+   - Capacitance of the capacitor, \( C = 5 \, \mu\text{F} = 5 \times 10^{-6} \, \text{F} \)
+   - Voltage across the capacitor, \( V_0 = 15 \, \text{V} \)
+
+3. **Substitute the values and compute.**  
+   The energy \( E \) stored in a capacitor is given by the formula:
+   \[
+   E = \frac{1}{2} C V_0^2
+   \]
+   Substituting the given values:
+   \[
+   E = \frac{1}{2} \times 5 \times 10^{-6} \, \text{F} \times (15 \, \text{V})^2
+   \]
+   \[
+   E = \frac{1}{2} \times 5 \times 10^{-6} \times 225
+   \]
+   \[
+   E = \frac{1}{2} \times 1125 \times 10^{-6}
+   \]
+   \[
+   E = 562.5 \times 10^{-6} \, \text{J}
+   \]
+   \[
+   E = 0.0005625 \, \text{J}
+   \]
+
+4. **Check the result for physical reasonableness.**  
+   The energy stored in a capacitor is typically small, especially for microfarad-level capacitance and voltages in the tens of volts. The calculated energy of 0.0005625 J (or 562.5 μJ) is reasonable for a capacitor with these specifications.
+
+FINAL ANSWER: Energy = 0.0005625 J",0,,
+S39,zh,RL 电路：R = 10 Ω，L = 200 mH，电源 V₀ = 9 V。开关在 t = 0 闭合。经过两个时间常数（t = 2τ），求电感电流。,"# RL电路暂态分析
+
+## 步骤1：确定研究对象/系统
+
+研究对象为串联RL电路，包含电阻R、电感L和直流电源V₀。开关在t=0闭合后，分析通过电感的电流随时间的变化。
+
+## 步骤2：找出所有最小必要变量
+
+**已知量：**
+- 电阻 R = 10 Ω
+- 电感 L = 200 mH = 0.2 H
+- 电源电压 V₀ = 9 V
+- 时间 t = 2τ
+
+**相关公式：**
+
+时间常数：
+$$\tau = \frac{L}{R}$$
+
+稳态电流（最终电流）：
+$$I_\infty = \frac{V_0}{R}$$
+
+RL电路电流充电公式：
+$$I(t) = I_\infty\left(1 - e^{-t/\tau}\right) = \frac{V_0}{R}\left(1 - e^{-t/\tau}\right)$$
+
+## 步骤3：代入数值并计算
+
+**计算时间常数：**
+$$\tau = \frac{L}{R} = \frac{0.2}{10} = 0.02 \text{ s} = 20 \text{ ms}$$
+
+**计算稳态电流：**
+$$I_\infty = \frac{V_0}{R} = \frac{9}{10} = 0.9 \text{ A}$$
+
+**计算t = 2τ时的电流：**
+
+由于 t/τ = 2τ/τ = 2，
+
+$$I(2\tau) = 0.9 \times \left(1 - e^{-2}\right)$$
+
+计算 e⁻² ≈ 0.1353：
+
+$$I(2\tau) = 0.9 \times (1 - 0.1353)$$
+$$I(2\tau) = 0.9 \times 0.8647$$
+$$I(2\tau) \approx 0.778 \text{ A}$$
+
+## 步骤4：检验结果物理合理性
+
+1. **方向性检验：** 电流从0逐渐增大趋向稳态值0.9 A，符合电感""阻碍电流突变""的特性。✓
+
+2. **数值范围检验：** 计算结果0.778 A小于稳态值0.9 A，合理。✓
+
+3. **经验规律检验：** 经过2τ，电流应达到稳态值的约86.5%（即1−e⁻²）：
+   $$0.778 / 0.9 = 0.865 = 86.5\%$$
+   与理论值吻合。✓
+
+4. **量纲检验：** V/Ω = A，单位正确。✓
+
+结果在物理上完全合理。
+
+---
+
+FINAL ANSWER: I = 0.778 A",0,,
+S40,en,A series RL circuit has R = 10 Ω and inductor L = 1000 mH connected to V₀ = 10 V. Find the time constant τ of this circuit (in ms).,"# Solving the Series RL Circuit Time Constant
+
+## Step 1: Identify the object/system under study
+The system under study is a **series RL circuit** consisting of a resistor R and an inductor L connected to a DC voltage source V₀. We seek the circuit's time constant τ, which characterizes how quickly the current rises/falls.
+
+## Step 2: Identify all the minimum required variables
+For a series RL circuit, the time constant is defined as:
+$$\tau = \frac{L}{R}$$
+
+Required variables:
+- **R** = 10 Ω (resistance)
+- **L** = 1000 mH = 1 H (inductance)
+
+Note: The voltage V₀ = 10 V is **not needed** for the time constant (it affects current magnitude, not the characteristic time).
+
+## Step 3: Substitute the values and compute
+$$\tau = \frac{L}{R} = \frac{1 \text{ H}}{10 \text{ Ω}} = 0.1 \text{ s}$$
+
+Converting to milliseconds:
+$$\tau = 0.1 \text{ s} \times 1000 = 100 \text{ ms}$$
+
+## Step 4: Check the result for physical reasonableness
+- Units check: [H]/[Ω] = (V·s/A)/(V/A) = s ✓
+- The value 100 ms is positive and physically plausible for a circuit with a sizable 1 H inductor and modest 10 Ω resistance.
+- A larger L (slow current change) or smaller R gives a larger τ — consistent with our result.
+
+FINAL ANSWER: τ = 100 ms",1,"We seek the circuit's time constant τ, which characterizes how quickly the current rises/falls.",
+S41,en,A series RL circuit has R = 10 Ω and inductor L = 1000 mH connected to V₀ = 10 V. Find the time constant τ of this circuit (in ms).,"To solve the problem, let's follow the specified steps:
+
+1. **Identify the object/system under study.**
+
+   The object under study is a series RL circuit, which consists of a resistor (R) and an inductor (L) connected in series with a voltage source (V₀).
+
+2. **Identify all the minimum required variables.**
+
+   - Resistance, \( R = 10 \, \Omega \)
+   - Inductance, \( L = 1000 \, \text{mH} = 1 \, \text{H} \) (since 1000 mH = 1 H)
+   - The time constant \( \tau \) for an RL circuit is given by the formula:
+     \[
+     \tau = \frac{L}{R}
+     \]
+
+3. **Substitute the values and compute.**
+
+   Substitute the given values into the formula for the time constant:
+   \[
+   \tau = \frac{L}{R} = \frac{1 \, \text{H}}{10 \, \Omega} = 0.1 \, \text{s}
+   \]
+
+   Convert the time constant from seconds to milliseconds:
+   \[
+   \tau = 0.1 \, \text{s} \times 1000 \, \frac{\text{ms}}{\text{s}} = 100 \, \text{ms}
+   \]
+
+4. **Check the result for physical reasonableness.**
+
+   The time constant \( \tau \) represents the time it takes for the current to reach approximately 63.2% of its final value after a step change in voltage. Given the values of \( R \) and \( L \), a time constant of 100 ms is reasonable for this circuit configuration. The conversion from seconds to milliseconds is also correct.
+
+FINAL ANSWER: τ = 100 ms",0,,
+S42,zh,一个转动惯量为 1 kg·m² 的实心飞轮安装在无摩擦轴上，受到 2 N·m 的净转矩。求它的角加速度。,"1. 确定所研究的对象/系统：  
+   研究对象为绕无摩擦固定轴转动的实心飞轮。
+
+2. 找出所有最小必要变量：  
+   净转矩 \(\tau = 2\ \text{N·m}\)  
+   转动惯量 \(I = 1\ \text{kg·m}^2\)  
+   角加速度 \(\alpha\)（待求）  
+   基本关系：\(\tau = I\alpha\)
+
+3. 代入数值并计算：  
+   \[
+   \alpha = \frac{\tau}{I} = \frac{2}{1} = 2\ \text{rad/s}^2
+   \]
+
+4. 检验结果在物理上是否合理：  
+   单位由 \(\text{N·m} / \text{kg·m}^2\) 得到 \(\text{rad/s}^2\)，单位正确；数值大小在给定转矩和转动惯量下合理，飞轮将做匀角加速转动。
+
+FINAL ANSWER: 角加速度 = 2 rad/s²",0,,
+S43,en,A 4 kg object accelerates at 2 m/s² on a frictionless surface. Find the net force on it.,"**Step 1: Identify the object/system under study.**
+The 4 kg object moving on a frictionless surface.
+
+**Step 2: Identify all the minimum required variables.**
+- Mass: m = 4 kg
+- Acceleration: a = 2 m/s²
+- Net force: F = m·a (Newton's Second Law)
+
+**Step 3: Substitute the values and compute.**
+F = m·a = 4 kg × 2 m/s² = 8 N
+
+**Step 4: Check the result for physical reasonableness.**
+A modest force of 8 N producing a 2 m/s² acceleration on a 4 kg mass is consistent with Newton's Second Law and physically reasonable.
+
+FINAL ANSWER: F = 8 N",1,Net force: F = m·a (Newton's Second Law),
+S44,zh,RL 电路：R = 100 Ω，L = 1000 mH，电源 V₀ = 9 V。开关在 t = 0 闭合。经过两个时间常数（t = 2τ），求电感电流。,"1. 研究对象/系统：由电阻 \(R\) 与电感 \(L\) 串联组成的 RL 电路，开关在 \(t=0\) 闭合，电感初始电流设为 0。
+
+2. 最小必要变量：
+- \(R = 100\ \Omega\)
+- \(L = 1000\ \text{mH} = 1\ \text{H}\)
+- \(V_0 = 9\ \text{V}\)
+- 时间常数 \(\tau = \frac{L}{R}\)
+- 时间 \(t = 2\tau\)
+- 电感电流公式：\(I_L(t) = \frac{V_0}{R}\left(1 - e^{-t/\tau}\right)\)
+
+3. 代入数值并计算：
+\[
+\tau = \frac{L}{R} = \frac{1}{100} = 0.01\ \text{s}
+\]
+\[
+t = 2\tau = 0.02\ \text{s}
+\]
+\[
+I_L(2\tau) = \frac{9}{100}\left(1 - e^{-2}\right)
+\]
+\[
+e^{-2} \approx 0.1353
+\]
+\[
+I_L \approx 0.09 \times (1 - 0.1353) = 0.09 \times 0.8647 = 0.0778\ \text{A}
+\]
+即：
+\[
+I_L \approx 77.8\ \text{mA}
+\]
+
+4. 物理合理性检验：稳态电流为 \(I_{\infty} = V_0/R = 9/100 = 0.09\ \text{A} = 90\ \text{mA}\)。在 \(t=2\tau\) 时，电流约为稳态值的 \(86.5\%\)，符合 RL 电路指数增长特性，结果合理。
+
+FINAL ANSWER: 电感电流 = 0.0778 A",1,开关在 \(t=0\) 闭合，电感初始电流设为 0,
+S45,zh,一个未充电的电容（C = 10 μF）与 R = 100 Ω 和电源 V₀ = 9 V 在 t = 0 接通。经过两个时间常数（t = 2τ）后，求电容两端的电压。,"1. 确定所研究的对象/系统。
+   - 本题研究的是一个RC电路，其中包含一个电容（C）、一个电阻（R）和一个电源（V₀）。我们需要计算在电路接通后经过两个时间常数（t = 2τ）时，电容两端的电压。
+
+2. 找出所有最小必要变量。
+   - 电容值：C = 10 μF = 10 × 10⁻⁶ F
+   - 电阻值：R = 100 Ω
+   - 电源电压：V₀ = 9 V
+   - 时间常数：τ = R × C
+   - 时间：t = 2τ
+
+3. 代入数值并计算。
+   - 计算时间常数：τ = R × C = 100 Ω × 10 × 10⁻⁶ F = 0.001 s
+   - 计算时间：t = 2τ = 2 × 0.001 s = 0.002 s
+   - 电容两端的电压公式为：V(t) = V₀ × (1 - e^(-t/τ))
+   - 代入数值计算电压：V(0.002) = 9 V × (1 - e^(-0.002/0.001))
+   - 计算指数部分：e^(-0.002/0.001) = e^(-2) ≈ 0.1353
+   - 计算电压：V(0.002) = 9 V × (1 - 0.1353) ≈ 9 V × 0.8647 ≈ 7.7823 V
+
+4. 检验结果在物理上是否合理。
+   - 在t = 0时，电容电压为0 V；随着时间增加，电容电压逐渐接近电源电压9 V。在t = 2τ时，电容电压应达到电源电压的约86.47%，即7.7823 V，这与计算结果一致，符合RC电路的充电特性。
+
+FINAL ANSWER: 电容电压 = 7.7823 V",0,,
+S46,zh,一个圆盘（I = 5 kg·m²）在无摩擦轴上以 9 rad/s 的恒定角速度转动。它受到的净转矩是多少？需要施加转矩来维持这个角速度吗？,"# 解答
+
+## 步骤1：确定研究对象/系统
+
+研究对象为在无摩擦轴上转动的圆盘（转动惯量 I = 5 kg·m²）。
+
+## 步骤2：找出所有最小必要变量
+
+- 转动惯量：I = 5 kg·m²
+- 初始角速度：ω = 9 rad/s（恒定）
+- 角加速度：α = ?
+- 净转矩：τ = ?
+
+关键物理关系（转动的牛顿第二定律）：
+$$\tau_{net} = I\alpha$$
+
+## 步骤3：代入数值并计算
+
+由于角速度**恒定**（ω = 9 rad/s 不变），角加速度为：
+
+$$\alpha = \frac{d\omega}{dt} = 0 \text{ rad/s}^2$$
+
+代入转动定律：
+
+$$\tau_{net} = I\alpha = 5 \text{ kg·m}^2 \times 0 \text{ rad/s}^2 = 0 \text{ N·m}$$
+
+**是否需要施加转矩？**
+
+因为轴是无摩擦的，没有阻碍转动的力矩。根据转动惯性（角动量守恒），物体会保持匀速转动状态。因此**不需要施加任何转矩**来维持这个角速度。
+
+## 步骤4：检验结果的物理合理性
+
+- 角速度恒定 → 角加速度为零 → 净转矩必为零，逻辑一致 ✓
+- 无摩擦意味着没有耗散力矩需要抵消，符合角动量守恒原理 ✓
+- 这与直线运动中""匀速运动不需要净力""（牛顿第一定律）完全类比，合理 ✓
+
+---
+
+FINAL ANSWER: 净转矩 τ = 0 N·m；维持该角速度所需施加的转矩 = 0 N·m（不需要施加转矩）",1,"- 角加速度：α = ?
+- 净转矩：τ = ?
+
+关键物理关系（转动的牛顿第二定律）：
+$$\tau_{net} = I\alpha$$",
+S47,zh,一个圆盘（I = 5 kg·m²）在无摩擦轴上以 9 rad/s 的恒定角速度转动。它受到的净转矩是多少？需要施加转矩来维持这个角速度吗？,"1. 研究对象/系统：绕无摩擦固定轴转动的圆盘。  
+2. 最小必要变量：转动惯量 \(I=5\ \text{kg·m}^2\)；角速度 \(\omega=9\ \text{rad/s}\) 且恒定，因此角加速度 \(\alpha=0\ \text{rad/s}^2\)；待求净转矩 \(\tau_{\text{net}}\)。  
+3. 代入计算：  
+   \[
+   \tau_{\text{net}}=I\alpha=5\times0=0\ \text{N·m}
+   \]  
+   由于轴无摩擦且角速度恒定，不需要施加非零转矩来维持；若施加非零净转矩，反而会产生角加速度。  
+4. 检验：结果与转动形式的牛顿第一定律一致：无净外力矩时，刚体保持原有转动状态，物理上合理。  
+
+FINAL ANSWER: 净转矩 = 0 N·m; 需要施加的维持转矩 = 0 N·m",1,   由于轴无摩擦且角速度恒定，不需要施加非零转矩来维持；若施加非零净转矩，反而会产生角加速度。,
+S48,en,A 2 kg object accelerates at 2 m/s² on a frictionless surface. Find the net force on it.,"To solve the given physics problem, we will follow the specified four-step process:
+
+1. **Identify the object/system under study.**  
+   The object under study is a 2 kg object that is accelerating on a frictionless surface.
+
+2. **Identify all the minimum required variables.**  
+   - Mass of the object, \( m = 2 \, \text{kg} \)
+   - Acceleration of the object, \( a = 2 \, \text{m/s}^2 \)
+   - Net force on the object, \( F_{\text{net}} \), which we need to find.
+
+3. **Substitute the values and compute.**  
+   According to Newton's second law of motion, the net force acting on an object is given by the equation:
+   \[
+   F_{\text{net}} = m \cdot a
+   \]
+   Substituting the given values:
+   \[
+   F_{\text{net}} = 2 \, \text{kg} \times 2 \, \text{m/s}^2 = 4 \, \text{N}
+   \]
+
+4. **Check the result for physical reasonableness.**  
+   The calculation is consistent with Newton's second law, which states that force is the product of mass and acceleration. The units are correct (kilograms times meters per second squared equals newtons), and the result is reasonable for a 2 kg object accelerating at 2 m/s² on a frictionless surface.
+
+FINAL ANSWER: F_net = 4 N","1Net force on the object, \( F_{\text{net}} \), which we need to find.
+
+3. **Substitute the values and compute.**  
+   According to Newton's second law of motion, the net force acting on an object is given by the equation:
+   \[
+   F_{\text{net}} = m \cdot a
+   \]
+   Substituting the given values:
+   \[
+   F_{\text{net}} = 2 \, \text{kg} \times 2 \, \text{m/s}^2 = 4 \, \text{N}
+   \]",,
